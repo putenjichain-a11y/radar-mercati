@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-06T20:30:00Z",
+"aggiornato": "2026-12-07T00:40:00Z",
 "articoli": [
 {
 "id": "2026-12-04-nfp",
@@ -216,6 +216,365 @@
 {
 "titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000",
 "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+}
+]
+},
+{
+"id": "2026-12-07-borsa-23-ore",
+"t": "2026-12-07T02:00:00Z",
+"categoria": "azionario",
+"titolo": "Wall Street ora tratta 23 ore al giorno",
+"sottotitolo": "Da domenica notte Nasdaq e NYSE Arca hanno una sessione notturna: le azioni USA si muovono anche mentre in America si dorme.",
+"testo": [
+"Dalle 21:00 di New York di domenica 6 dicembre (le 03:00 italiane di lunedì) Nasdaq e NYSE Arca hanno aperto una nuova sessione notturna fino alle 4:00 del mattino di New York. Con le sessioni già esistenti, le azioni USA si scambiano quasi 23 ore su 24 dal lunedì al venerdì, con una pausa di un'ora la sera.",
+"Il floor del New York Stock Exchange non cambia orari, ma i titoli quotati al NYSE si possono scambiare di notte sulle piattaforme elettroniche. Gli indici di riferimento e le chiusure ufficiali restano quelle di sempre."
+],
+"perche": "Fino a ieri di notte si muovevano solo i futures su Nasdaq e S&P. Ora anche le singole azioni, come Nvidia, possono reagire alle notizie asiatiche ed europee prima dell'apertura: i gap del mattino potrebbero formarsi già nella notte.",
+"livelli": [],
+"asset": [
+"NQ",
+"ES"
+],
+"fonti": [
+{
+"titolo": "Axios — Overnight stock trading is coming",
+"url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+},
+{
+"titolo": "Nasdaq — 23/5 Trading Information Hub",
+"url": "https://www.nasdaq.com/23-5-trading"
+},
+{
+"titolo": "The News — Wall Street goes 23/5 from Dec 6",
+"url": "https://thenews.com.pk/latest/1426305-wall-street-goes-235-from-dec-6-how-overnight-trading-works"
+}
+]
+},
+{
+"id": "2026-12-04-nvidia-controlli",
+"t": "2026-12-04T23:00:00Z",
+"categoria": "azionario",
+"titolo": "Nvidia ammette \"debolezze rilevanti\" nei controlli contabili",
+"sottotitolo": "Il rapporto trimestrale slitta: l'indagine sul CEO Huang arriva fino ai conti.",
+"testo": [
+"Venerdì sera Nvidia ha depositato alla SEC l'avviso di ritardo (NT 10-Q) per il trimestre chiuso il 25 ottobre. La società dice di aver trovato debolezze rilevanti nei controlli interni sui bilanci e conta di depositare il 10-Q entro i cinque giorni di proroga.",
+"Il problema nasce dall'indagine del consiglio, aperta l'8 novembre, sulle relazioni del CEO Jensen Huang e su possibili violazioni delle regole sull'export di chip. Nvidia precisa che i bilanci già pubblicati non contengono errori, ma le conclusioni precedenti sull'efficacia dei controlli non vanno più considerate affidabili. Giovedì Huang aveva testimoniato davanti alla commissione bancaria del Senato."
+],
+"perche": "Nvidia pesa moltissimo sul Nasdaq 100: finché il 10-Q non è depositato, ogni notizia sul titolo può muovere l'indice. La scadenza della proroga cade questa settimana, la stessa della Fed.",
+"livelli": [
+"NQ: 27.000 da riconquistare (stima)"
+],
+"asset": [
+"NQ"
+],
+"fonti": [
+{
+"titolo": "Axios — Nvidia acknowledges material weaknesses",
+"url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+},
+{
+"titolo": "Dealroom — Nvidia delays its quarterly filing",
+"url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/"
+},
+{
+"titolo": "Stock Analysis — Nvidia delays its 10-Q",
+"url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+}
+]
+},
+{
+"id": "2026-12-03-openai-ricavi",
+"t": "2026-12-03T23:30:00Z",
+"categoria": "azionario",
+"titolo": "OpenAI ferma a 50 miliardi di ricavi annui, il Nasdaq la paga",
+"sottotitolo": "Secondo il Wall Street Journal è quasi il 20% sotto l'obiettivo interno del trimestre.",
+"testo": [
+"A fine novembre i ricavi annualizzati di OpenAI erano intorno ai 50 miliardi di dollari: più o meno come due mesi prima e quasi il 20% sotto l'obiettivo interno del quarto trimestre, secondo il Wall Street Journal. Nel terzo trimestre i ricavi erano cresciuti di circa il 50%.",
+"La notizia è uscita giovedì sera: i futures sul Nasdaq 100 hanno perso circa l'1,8%, SoftBank è arrivata a cedere il 10% a Tokyo. Venerdì sono scesi soprattutto i titoli legati alla spesa in data center, come CoreWeave e Nebius."
+],
+"perche": "Il mercato legge i ricavi di OpenAI come un termometro della spesa in intelligenza artificiale, che sostiene Nvidia e buona parte del Nasdaq.",
+"livelli": [],
+"asset": [
+"NQ"
+],
+"fonti": [
+{
+"titolo": "Dealroom — OpenAI's revenue stalls at a $50B run rate",
+"url": "https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4/"
+},
+{
+"titolo": "ValueAdd VC — OpenAI trails its Q4 revenue target",
+"url": "https://valueaddvc.com/pulse/openai-revenue-50b-run-rate-20-percent-below-target-2026"
+}
+]
+},
+{
+"id": "2026-12-05-reko-diq",
+"t": "2026-12-05T09:00:00Z",
+"categoria": "materie",
+"titolo": "Attacco alla miniera di Reko Diq: il rischio Pakistan entra nel rame",
+"sottotitolo": "Militanti prendono ostaggi in uno dei più grandi giacimenti di rame e oro non ancora sfruttati.",
+"testo": [
+"Sabato militanti hanno attaccato un campo del progetto Reko Diq di Barrick Mining nel Belucistan, in Pakistan, prendendo diversi ostaggi, anche stranieri. Il governo lo attribuisce a gruppi legati all'Esercito di liberazione del Belucistan e ha avviato un'operazione militare.",
+"Reko Diq è uno dei maggiori giacimenti di rame e oro ancora da sviluppare al mondo. Barrick ne possiede il 50% e aveva già rallentato i lavori, rinviando la revisione del progetto a metà 2027 per la sicurezza. La miniera non è ancora in produzione."
+],
+"perche": "Non toglie rame oggi, ma rende più incerta l'offerta dei prossimi anni: un tema in più a sostegno dei metalli industriali.",
+"livelli": [],
+"asset": [
+"HG",
+"XAUUSD"
+],
+"fonti": [
+{
+"titolo": "CP24 — Militants take hostages at Barrick's project in Pakistan",
+"url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+},
+{
+"titolo": "Devdiscourse — Militants take hostages at Barrick mining project",
+"url": "https://www.devdiscourse.com/article/international/4016881-militants-take-hostages-at-barrick-mining-project-in-pakistan"
+},
+{
+"titolo": "Mining.com — Pakistan separatists unravel Barrick's Reko Diq plans",
+"url": "https://www.mining.com/pakistan-separatists-unravel-barricks-reko-diq-plans/"
+}
+]
+},
+{
+"id": "2026-12-02-petrolio-surplus",
+"t": "2026-12-02T10:00:00Z",
+"categoria": "materie",
+"titolo": "Petrolio: il 2027 promette un eccesso di offerta, l'OPEC+ si divide",
+"sottotitolo": "Rystad stima fino a 5 milioni di barili al giorno di troppo; l'Iraq chiede una quota più alta.",
+"testo": [
+"Rystad Energy vede nel 2027 un eccesso di offerta fino a 5 milioni di barili al giorno, con il Brent in media intorno agli 80 dollari, perché le esportazioni dal Medio Oriente si stanno riprendendo. Anche IEA (3,8 milioni) e Macquarie (3 milioni) prevedono un surplus.",
+"Il gruppo OPEC+ ha lasciato invariate le quote, ma all'interno cresce la tensione: l'Iraq contesta la stima della sua capacità e chiede un tetto di produzione più alto. A novembre il Brent aveva perso quasi il 20%, chiudendo intorno ai 96 dollari."
+],
+"perche": "Le previsioni di surplus spingono il petrolio verso il basso, mentre gli attacchi nel Golfo lo spingono verso l'alto: il prezzo oscilla fra questi due racconti, e con lui le attese d'inflazione.",
+"livelli": [
+"Brent: 90 e 100 dollari aree psicologiche"
+],
+"asset": [
+"USOIL"
+],
+"fonti": [
+{
+"titolo": "TT News — Oil market risks 'big, big surplus' in 2027, Rystad warns",
+"url": "https://www.ttnews.com/articles/oil-market-big-surplus-2027"
+},
+{
+"titolo": "OilPrice — OPEC+ deadlocked as Iraq demands higher quota",
+"url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html"
+},
+{
+"titolo": "Coinpaper — Oil price forecast for December 2026",
+"url": "https://coinpaper.com/39641/oil-price-forecast-for-december-2026-can-brent-stay-above-90"
+}
+]
+},
+{
+"id": "2026-12-01-hormuz-mine",
+"t": "2026-12-01T21:30:00Z",
+"categoria": "macro",
+"titolo": "Mine a Hormuz e missili su Riad: il petrolio torna a salire",
+"sottotitolo": "Brent +5% in un giorno; Trump dice di non cercare più un accordo con l'Iran.",
+"testo": [
+"Martedì 1 dicembre Brent e WTI sono saliti di quasi il 5%, chiudendo a 94,79 e 86,41 dollari, dopo che l'Iran ha riferito di tre petroliere danneggiate da mine nello Stretto di Hormuz.",
+"Lo stesso giorno la coalizione a guida saudita ha detto di aver abbattuto missili Houthi diretti verso Riad. Trump ha dichiarato che Washington vuole una fine duratura della guerra e non cerca più un accordo con l'Iran."
+],
+"perche": "Ogni nuovo fronte nel Golfo riaccende il premio di rischio sul petrolio e quindi sull'inflazione, il tema che tiene alta la Fed. È anche un fattore di domanda di beni rifugio come l'oro.",
+"livelli": [
+"Brent: 94,79 chiusura del 1/12"
+],
+"asset": [
+"USOIL",
+"XAUUSD"
+],
+"fonti": [
+{
+"titolo": "Nation Thailand — Oil gains nearly 5% on 1 December as Hormuz fears mount",
+"url": "https://www.nationthailand.com/news/world/40074157"
+}
+]
+},
+{
+"id": "2026-12-04-bitcoin-sotto-50000",
+"t": "2026-12-04T15:00:00Z",
+"categoria": "crypto",
+"titolo": "Bitcoin perde quota 50.000, la prima volta da agosto 2024",
+"sottotitolo": "Liquidazioni per oltre un miliardo e ETF in uscita: il minimo tocca circa 47.500.",
+"testo": [
+"Venerdì bitcoin è sceso a circa 49.100 dollari, perdendo per la prima volta quota 50.000 da agosto 2024; nel pomeriggio ha toccato circa 47.560. È intorno al 60% sotto il massimo storico vicino ai 126.000.",
+"Secondo CoinGlass le liquidazioni sulle crypto hanno superato 1,1 miliardi in 24 ore, quasi l'80% su posizioni long di bitcoin. Giovedì gli ETF spot su bitcoin avevano registrato uscite nette per circa 715 milioni."
+],
+"perche": "La vendita di leva su bitcoin accompagna quella sui titoli AI: è un segnale di avversione al rischio che pesa anche sul Nasdaq.",
+"livelli": [
+"BTC: 50.000 da riconquistare; minimo di venerdì circa 47.500"
+],
+"asset": [
+"BTC",
+"NQ"
+],
+"fonti": [
+{
+"titolo": "crypto.news — Bitcoin breaks $50,000",
+"url": "https://crypto.news/bitcoin-below-50000-traders-eye-40000/"
+},
+{
+"titolo": "KuCoin/Coinpedia — Bitcoin falls below $50,000",
+"url": "https://www.kucoin.com/news/flash/bitcoin-falls-below-50-000-amid-etf-outflows-and-market-weakness"
+},
+{
+"titolo": "Decrypt — Trump Media and Bitcoin liquidation levels",
+"url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?amp=1"
+}
+]
+},
+{
+"id": "2026-12-04-trump-media-btc",
+"t": "2026-12-04T20:00:00Z",
+"categoria": "crypto",
+"titolo": "Trump Media sotto pressione sul prestito garantito da bitcoin",
+"sottotitolo": "Bitcoin è sceso dentro la zona di liquidazione stimata: la società ha versato 25 milioni.",
+"testo": [
+"Trump Media si è finanziata con prestiti garantiti da bitcoin presso Blockchain.com e Coinbase. Sul prestito da 200 milioni di Blockchain.com, il creditore può vendere il collaterale se il rapporto prestito/garanzia arriva all'87%.",
+"Secondo stime di CNBC la soglia cadeva fra 49.200 e 51.500 dollari, e venerdì bitcoin è sceso sotto. Una fonte di Reuters riferisce che la società ha trasferito 25 milioni per coprire una richiesta di margine."
+],
+"perche": "Le aziende che hanno messo bitcoin a garanzia possono diventare venditrici forzate proprio sui minimi, accelerando le discese.",
+"livelli": [
+"BTC: 49.200–51.500 zona di liquidazione stimata"
+],
+"asset": [
+"BTC"
+],
+"fonti": [
+{
+"titolo": "Decrypt — Trump Media could get rekt",
+"url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?amp=1"
+},
+{
+"titolo": "Cointelegraph — Trump Media reveals Bitcoin loan terms",
+"url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
+},
+{
+"titolo": "Reuters via GV Wire — Trump Media transfers $25 million",
+"url": "https://gvwire.com/2026/12/04/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says/"
+}
+]
+},
+{
+"id": "2026-12-03-cloudflare-quantum",
+"t": "2026-12-03T16:00:00Z",
+"categoria": "crypto",
+"titolo": "Cloudflare anticipa al 2027 la difesa dai computer quantistici",
+"sottotitolo": "Riguarda anche la crittografia su cui si basano le firme di bitcoin. Saylor: nessun attacco dimostrato.",
+"testo": [
+"Cloudflare ha annunciato che porterà tutta la sua rete alla crittografia post-quantistica entro il 2027, due anni prima del previsto, sostituendo i sistemi basati su RSA e curve ellittiche. Le firme di bitcoin usano proprio le curve ellittiche.",
+"L'annuncio è arrivato dopo un appello di agenzie di sicurezza USA e grandi aziende tech a fare in fretta. Michael Saylor ha ricordato che non è stato dimostrato alcun attacco pratico alla crittografia di bitcoin, e un crittografo di Coinbase ha detto che le debolezze segnalate finora sembrano classiche, non quantistiche."
+],
+"perche": "È uno dei motivi della vendita su bitcoin di questi giorni: il timore non è un furto avvenuto, ma i tempi lenti con cui bitcoin potrebbe aggiornarsi.",
+"livelli": [],
+"asset": [
+"BTC"
+],
+"fonti": [
+{
+"titolo": "Bitcoin Magazine — Cloudflare speeds up quantum deadline",
+"url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin"
+},
+{
+"titolo": "EdgeX/Bitcoin Magazine — Cloudflare pulls post-quantum deadline forward",
+"url": "https://pro.edgex.exchange/en-US/news/article/cloudflare-post-quantum-2027-saylor-bitcoin"
+}
+]
+},
+{
+"id": "2026-12-04-tesorerie-bitcoin",
+"t": "2026-12-04T10:00:00Z",
+"categoria": "crypto",
+"titolo": "Le aziende-tesoreria di bitcoin passano da compratrici a venditrici",
+"sottotitolo": "Metaplanet valuta vendite; Strategy ha già venduto sotto il suo prezzo medio di carico.",
+"testo": [
+"Bloomberg riporta che Metaplanet, uno dei maggiori detentori societari di bitcoin, sta valutando vendite. Strategy, il primo detentore, aveva già ripreso a vendere bitcoin a circa 63.957 dollari, sotto il costo medio di circa 75.400, per pagare dividendi e riacquistare azioni.",
+"Queste società hanno comprato a prezzi più alti di quelli attuali: con bitcoin intorno a 50.000, gran parte delle loro riserve è in perdita."
+],
+"perche": "Per anni sono state una fonte costante di domanda; se diventano venditrici, il mercato perde un sostegno importante.",
+"livelli": [],
+"asset": [
+"BTC"
+],
+"fonti": [
+{
+"titolo": "Bloomberg Government — Metaplanet weighs crypto sales",
+"url": "https://news.bgov.com/crypto/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales"
+},
+{
+"titolo": "Asianet Newsable — Strategy ends four-week pause with Bitcoin sale",
+"url": "https://newsable.asianetnews.com/markets/mstr-stock-slides-after-strategy-ends-four-week-pause-with-104m-bitcoin-sale-articleshow-l4bphyi"
+}
+]
+},
+{
+"id": "2026-12-06-fed-rialzo",
+"t": "2026-12-06T12:00:00Z",
+"categoria": "tassi",
+"titolo": "Fed, mercoledì il rialzo: decidono i prezzi, non Trump",
+"sottotitolo": "Il mercato dà per quasi certi 25 punti base il 9 dicembre, nonostante il lavoro debole.",
+"testo": [
+"La Fed guidata da Kevin Warsh si riunisce l'8 e 9 dicembre. Il tasso è fra 3,75% e 4% dopo il rialzo di settembre, il primo dal 2023, e la pausa di ottobre. Già prima della riunione di ottobre i futures davano circa l'88% di probabilità a un rialzo di 25 punti base a dicembre.",
+"La spinta viene dall'inflazione alimentata dalla guerra con l'Iran e dai dazi. Trump chiede tassi più bassi, ma la maggior parte del comitato si aspetta di alzarli o tenerli fermi. Il rapporto sul lavoro di novembre (−6.000 posti) ha abbassato le attese sui rialzi del 2027 più che su quello di dicembre."
+],
+"perche": "Mercoledì sera conterà più il tono di Warsh e la proiezione dei tassi per il 2027 della decisione in sé: è lì che si muovono dollaro, oro e Nasdaq.",
+"livelli": [
+"DXY: 104,70 dopo le NFP; 105,17 prima del dato"
+],
+"asset": [
+"DXY",
+"XAUUSD",
+"NQ"
+],
+"fonti": [
+{
+"titolo": "Admiral Markets — Warsh press conference October 2026",
+"url": "https://admiralmarkets.com/analytics/traders-blog/warsh-press-conference-october-2026"
+},
+{
+"titolo": "investingLive — December rate hike bets barely budge",
+"url": "https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/"
+},
+{
+"titolo": "Daily Beast — Fed holds after September hike",
+"url": "https://www.thedailybeast.com/trump-suffers-blow-as-fed-blows-off-interest-rate-cut"
+}
+]
+},
+{
+"id": "2026-12-01-inflazione-eurozona",
+"t": "2026-12-01T10:00:00Z",
+"categoria": "tassi",
+"titolo": "Inflazione dell'eurozona in calo al 3,7%, ma la BCE alzerà lo stesso",
+"sottotitolo": "Primo calo dopo quattro aumenti; il rialzo del 17 dicembre resta quasi certo.",
+"testo": [
+"A novembre l'inflazione dell'eurozona è scesa al 3,7% dal 4,0% di ottobre, sotto le attese; quella di fondo al 2,4%. Pesa l'energia, ancora in crescita del 18% annuo ma in rallentamento. L'Italia resta al 5,6%, la Germania al 2,7%, la Francia al 3,2%.",
+"Il tasso sui depositi della BCE è al 2,50%. Prima del dato il mercato dava oltre il 90% di probabilità a un rialzo di 25 punti base il 17 dicembre, e gli economisti ritengono che un mese più morbido non basti a cambiare idea."
+],
+"perche": "BCE e Fed alzano insieme: il differenziale dei tassi pesa sull'euro-dollaro e quindi sul dollaro index, che guida anche l'oro.",
+"livelli": [],
+"asset": [
+"EURUSD",
+"DXY"
+],
+"fonti": [
+{
+"titolo": "investingLive — Eurozone November preliminary CPI",
+"url": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/"
+},
+{
+"titolo": "Admiral Markets — Eurozone inflation November 2026 preview",
+"url": "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview"
+},
+{
+"titolo": "Kurs.com.ua — Inflazione eurozona per paese",
+"url": "https://kurs.com.ua/en/novost/1490703-infljacija-v-evrozoni-spovilnilasja-vpershe-za-p039jat-misjaciv"
 }
 ]
 }
