@@ -1,42 +1,223 @@
-{"aggiornato":"2026-12-06T18:30:00Z","articoli":[
-{"id":"2026-12-04-nfp","t":"2026-12-04T14:45:00Z","categoria":"tassi","breaking":true,
- "titolo":"Il lavoro americano si ferma: −6.000 posti a novembre",
- "sottotitolo":"Attesi +92.000. Dollaro e rendimenti scendono, ma il rialzo Fed del 9 dicembre resta nei prezzi.",
- "testo":["Il rapporto sull'occupazione di novembre ha segnato −6.000 posti contro i +92.000 attesi. La disoccupazione è scesa al 4,0% e i salari sono cresciuti dello 0,2% nel mese, meno del previsto. Anche settembre e ottobre sono stati rivisti al ribasso, per circa 78.000 posti in tutto.","La prima reazione è stata netta: il decennale americano è sceso di circa 7 punti base al 5,00% e l'indice del dollaro è passato da 105,17 a 104,70. Il mercato però continua a dare per scontato il rialzo di 25 punti base della Fed di mercoledì 9 dicembre: a muoversi sono state soprattutto le attese sui rialzi del 2027."],
- "perche":"Un dato così debole con la Fed ancora in modalità rialzo rende la riunione del 9 dicembre più delicata: conta il tono di Powell sui prossimi passi più della decisione in sé.",
- "livelli":["DXY: 104,70 minimo dopo il dato, 105,17 livello prima del dato","Decennale USA: 5,00%"],
- "asset":["DXY","XAUUSD"],
- "fonti":[{"titolo":"FXEmpire — US Non-Farm Payrolls fall by 6,000, dollar and Treasury yields retreat","url":"https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"},{"titolo":"Reuters via Euronext — Dollar drops after jobs report but still up for the week","url":"https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"}]},
-{"id":"2026-12-04-nvidia","t":"2026-12-04T21:10:00Z","categoria":"azionario","breaking":false,
- "titolo":"Nvidia −8% sul bilancio in ritardo, il Nasdaq perde 27.000",
- "sottotitolo":"Il dato sul lavoro passa in secondo piano: sugli indici comanda di nuovo il tema AI.",
- "testo":["Secondo Semafor, Nvidia rinvierà il deposito del rapporto trimestrale (10-Q) che scadeva venerdì. Il titolo ha chiuso intorno a −8% e ha trascinato AMD, Broadcom e Intel. Pesano anche le indiscrezioni del Wall Street Journal su ricavi di OpenAI sotto l'obiettivo interno.","In chiusura l'S&P 500 ha perso l'1,47% a 7.297,07 e il Nasdaq Composite il 2,36% a 24.187,18. Il Dow ha tenuto meglio, −0,76%: il calo è concentrato su chip e intelligenza artificiale. Il VIX è salito intorno a 21,8."],
- "perche":"Il Nasdaq 100 ha rotto quota 27.000 e lunedì riapre con il dubbio sul 10-Q di Nvidia: ogni notizia sul titolo può muovere l'intero indice.",
- "livelli":["NQ: resistenze 27.000, 27.115 e 27.218; supporti 26.800 e 26.500 (stime)","ES: resistenza 7.320, poi 7.350; supporti 7.250 e 7.200"],
- "asset":["NQ","ES"],
- "fonti":[{"titolo":"Reuters via MarketScreener — Wall St slides as Nvidia, OpenAI fuel fresh AI jitters","url":"https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"},{"titolo":"Finwire (Invezz) — Nasdaq falls 2.4% as Nvidia plunges 8%","url":"https://finwire.io/news/stock-markets-news/nasdaq-falls-24-as-nvidia-plunges-8-on-delayed-filing-report"}]},
-{"id":"2026-12-04-oro","t":"2026-12-04T21:20:00Z","categoria":"materie","breaking":false,
- "titolo":"L'oro rimbalza dal minimo e chiude la settimana a +3,2%",
- "sottotitolo":"Giornata a V: sotto 3.650 prima del dato, sopra 3.750 in chiusura.",
- "testo":["Prima dei dati sul lavoro l'oro era sceso intorno a 3.637–3.645, schiacciato dal dollaro ai massimi da 21 mesi. Il dato debole ha cambiato la giornata: calo dei rendimenti e del dollaro, e rimbalzo prima oltre 3.700 e poi sopra 3.730.","Il future Comex ha chiuso a 3.756,40, con un rialzo settimanale del 3,21%. Lo spot è arrivato intorno a 3.769 a metà mattina di New York. Attenzione: spot e future hanno prezzi diversi, conta lo strumento che si opera."],
- "perche":"Con la Fed che alza i tassi ma un mercato del lavoro che si indebolisce, l'oro torna a beneficiare di ogni calo dei rendimenti reali.",
- "livelli":["Resistenze: 3.780, 3.789, 3.800","Supporti: 3.730, 3.700, poi il minimo di venerdì 3.637–3.645"],
- "asset":["XAUUSD"],
- "fonti":[{"titolo":"Goldseek — Comex gold ends the week 3.21% higher at $3,756.40","url":"https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"},{"titolo":"TipRanks — Gold rebounds near $3,770 after surprise U.S. job losses","url":"https://www.tipranks.com/news/gold-rebounds-near-3770-after-surprise-u-s-job-losses-pull-dollar-off-21-month-high"}]},
-{"id":"2026-12-04-yen","t":"2026-12-04T17:00:00Z","categoria":"tassi","breaking":false,
- "titolo":"Lo yen oltre 160: il mercato guarda a Tokyo",
- "sottotitolo":"USD/JPY ha toccato 161 in Asia. Le banche indicano 162–164 come zona di possibile intervento.",
- "testo":["Il cambio dollaro-yen ha toccato 161,00 nella sessione asiatica di venerdì ed è rimasto intorno a 160,6 nel pomeriggio europeo. Il Nikkei ha perso il 2,7%.","Citi vede un intervento giapponese prima di quota 164, ING indica 162 come livello di allerta. La Bank of Japan si riunisce il 17–18 dicembre con un tono restrittivo."],
- "perche":"Un intervento a sorpresa sullo yen può far rientrare in fretta il carry trade e muovere anche Nasdaq e oro nelle ore asiatiche.",
- "livelli":["USD/JPY: 161,00 massimo di venerdì; 162 e 164 aree indicate da ING e Citi"],
- "asset":["USDJPY","NQ"],
- "fonti":[{"titolo":"Reuters via Euronext — Dollar drops after jobs report but still up for the week","url":"https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"}]},
-{"id":"2026-12-04-michigan","t":"2026-12-04T15:10:00Z","categoria":"tassi","breaking":false,
- "titolo":"Fiducia dei consumatori al massimo da febbraio",
- "sottotitolo":"Michigan a 55,7 contro 53,4 attesi; inflazione attesa a un anno al 3,5%.",
- "testo":["L'indice preliminare di dicembre dell'Università del Michigan è salito a 55,7, sopra le attese di 53,4 e il dato precedente di 51,0. Le attese d'inflazione a un anno sono scese al 3,5%.","È un segnale in controtendenza rispetto al rapporto sul lavoro: le famiglie si sentono meglio anche se le assunzioni rallentano."],
- "perche":"Inflazione attesa più bassa e fiducia in ripresa danno argomenti alla Fed per fermarsi dopo il rialzo di dicembre.",
- "livelli":[],
- "asset":["DXY"],
- "fonti":[{"titolo":"Trend&Ticker — Consumer sentiment rises to 55.7 in December","url":"https://trendandticker.com/news/markets/capital-markets/2026-12-04/consumer-sentiment-december-preliminary-55-7-expectations"}]}
-]}
+{
+"aggiornato": "2026-12-06T20:30:00Z",
+"articoli": [
+{
+"id": "2026-12-04-nfp",
+"t": "2026-12-04T14:45:00Z",
+"categoria": "macro",
+"breaking": true,
+"titolo": "Il lavoro americano si ferma: −6.000 posti a novembre",
+"sottotitolo": "Attesi +92.000. Dollaro e rendimenti scendono, ma il rialzo Fed del 9 dicembre resta nei prezzi.",
+"testo": [
+"Il rapporto sull'occupazione di novembre ha segnato −6.000 posti contro i +92.000 attesi. La disoccupazione è scesa al 4,0% e i salari sono cresciuti dello 0,2% nel mese, meno del previsto. Anche settembre e ottobre sono stati rivisti al ribasso, per circa 78.000 posti in tutto.",
+"La prima reazione è stata netta: il decennale americano è sceso di circa 7 punti base al 5,00% e l'indice del dollaro è passato da 105,17 a 104,70. Il mercato però continua a dare per scontato il rialzo di 25 punti base della Fed di mercoledì 9 dicembre: a muoversi sono state soprattutto le attese sui rialzi del 2027."
+],
+"perche": "Un dato così debole con la Fed ancora in modalità rialzo rende la riunione del 9 dicembre più delicata: conta il tono di Powell sui prossimi passi più della decisione in sé.",
+"livelli": [
+"DXY: 104,70 minimo dopo il dato, 105,17 livello prima del dato",
+"Decennale USA: 5,00%"
+],
+"asset": [
+"DXY",
+"XAUUSD"
+],
+"fonti": [
+{
+"titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000, dollar and Treasury yields retreat",
+"url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+},
+{
+"titolo": "Reuters via Euronext — Dollar drops after jobs report but still up for the week",
+"url": "https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"
+}
+]
+},
+{
+"id": "2026-12-04-nvidia",
+"t": "2026-12-04T21:10:00Z",
+"categoria": "azionario",
+"breaking": false,
+"titolo": "Nvidia −8% sul bilancio in ritardo, il Nasdaq perde 27.000",
+"sottotitolo": "Il dato sul lavoro passa in secondo piano: sugli indici comanda di nuovo il tema AI.",
+"testo": [
+"Secondo Semafor, Nvidia rinvierà il deposito del rapporto trimestrale (10-Q) che scadeva venerdì. Il titolo ha chiuso intorno a −8% e ha trascinato AMD, Broadcom e Intel. Pesano anche le indiscrezioni del Wall Street Journal su ricavi di OpenAI sotto l'obiettivo interno.",
+"In chiusura l'S&P 500 ha perso l'1,47% a 7.297,07 e il Nasdaq Composite il 2,36% a 24.187,18. Il Dow ha tenuto meglio, −0,76%: il calo è concentrato su chip e intelligenza artificiale. Il VIX è salito intorno a 21,8."
+],
+"perche": "Il Nasdaq 100 ha rotto quota 27.000 e lunedì riapre con il dubbio sul 10-Q di Nvidia: ogni notizia sul titolo può muovere l'intero indice.",
+"livelli": [
+"NQ: resistenze 27.000, 27.115 e 27.218; supporti 26.800 e 26.500 (stime)",
+"ES: resistenza 7.320, poi 7.350; supporti 7.250 e 7.200"
+],
+"asset": [
+"NQ",
+"ES"
+],
+"fonti": [
+{
+"titolo": "Reuters via MarketScreener — Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+"url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+},
+{
+"titolo": "Finwire (Invezz) — Nasdaq falls 2.4% as Nvidia plunges 8%",
+"url": "https://finwire.io/news/stock-markets-news/nasdaq-falls-24-as-nvidia-plunges-8-on-delayed-filing-report"
+}
+]
+},
+{
+"id": "2026-12-04-oro",
+"t": "2026-12-04T21:20:00Z",
+"categoria": "materie",
+"breaking": false,
+"titolo": "L'oro rimbalza dal minimo e chiude la settimana a +3,2%",
+"sottotitolo": "Giornata a V: sotto 3.650 prima del dato, sopra 3.750 in chiusura.",
+"testo": [
+"Prima dei dati sul lavoro l'oro era sceso intorno a 3.637–3.645, schiacciato dal dollaro ai massimi da 21 mesi. Il dato debole ha cambiato la giornata: calo dei rendimenti e del dollaro, e rimbalzo prima oltre 3.700 e poi sopra 3.730.",
+"Il future Comex ha chiuso a 3.756,40, con un rialzo settimanale del 3,21%. Lo spot è arrivato intorno a 3.769 a metà mattina di New York. Attenzione: spot e future hanno prezzi diversi, conta lo strumento che si opera."
+],
+"perche": "Con la Fed che alza i tassi ma un mercato del lavoro che si indebolisce, l'oro torna a beneficiare di ogni calo dei rendimenti reali.",
+"livelli": [
+"Resistenze: 3.780, 3.789, 3.800",
+"Supporti: 3.730, 3.700, poi il minimo di venerdì 3.637–3.645"
+],
+"asset": [
+"XAUUSD"
+],
+"fonti": [
+{
+"titolo": "Goldseek — Comex gold ends the week 3.21% higher at $3,756.40",
+"url": "https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"
+},
+{
+"titolo": "TipRanks — Gold rebounds near $3,770 after surprise U.S. job losses",
+"url": "https://www.tipranks.com/news/gold-rebounds-near-3770-after-surprise-u-s-job-losses-pull-dollar-off-21-month-high"
+}
+]
+},
+{
+"id": "2026-12-04-yen",
+"t": "2026-12-04T17:00:00Z",
+"categoria": "tassi",
+"breaking": false,
+"titolo": "Lo yen oltre 160: il mercato guarda a Tokyo",
+"sottotitolo": "USD/JPY ha toccato 161 in Asia. Le banche indicano 162–164 come zona di possibile intervento.",
+"testo": [
+"Il cambio dollaro-yen ha toccato 161,00 nella sessione asiatica di venerdì ed è rimasto intorno a 160,6 nel pomeriggio europeo. Il Nikkei ha perso il 2,7%.",
+"Citi vede un intervento giapponese prima di quota 164, ING indica 162 come livello di allerta. La Bank of Japan si riunisce il 17–18 dicembre con un tono restrittivo."
+],
+"perche": "Un intervento a sorpresa sullo yen può far rientrare in fretta il carry trade e muovere anche Nasdaq e oro nelle ore asiatiche.",
+"livelli": [
+"USD/JPY: 161,00 massimo di venerdì; 162 e 164 aree indicate da ING e Citi"
+],
+"asset": [
+"USDJPY",
+"NQ"
+],
+"fonti": [
+{
+"titolo": "Reuters via Euronext — Dollar drops after jobs report but still up for the week",
+"url": "https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"
+}
+]
+},
+{
+"id": "2026-12-04-michigan",
+"t": "2026-12-04T15:10:00Z",
+"categoria": "macro",
+"breaking": false,
+"titolo": "Fiducia dei consumatori al massimo da febbraio",
+"sottotitolo": "Michigan a 55,7 contro 53,4 attesi; inflazione attesa a un anno al 3,5%.",
+"testo": [
+"L'indice preliminare di dicembre dell'Università del Michigan è salito a 55,7, sopra le attese di 53,4 e il dato precedente di 51,0. Le attese d'inflazione a un anno sono scese al 3,5%.",
+"È un segnale in controtendenza rispetto al rapporto sul lavoro: le famiglie si sentono meglio anche se le assunzioni rallentano."
+],
+"perche": "Inflazione attesa più bassa e fiducia in ripresa danno argomenti alla Fed per fermarsi dopo il rialzo di dicembre.",
+"livelli": [],
+"asset": [
+"DXY"
+],
+"fonti": [
+{
+"titolo": "Trend&Ticker — Consumer sentiment rises to 55.7 in December",
+"url": "https://trendandticker.com/news/markets/capital-markets/2026-12-04/consumer-sentiment-december-preliminary-55-7-expectations"
+}
+]
+},
+{
+"id": "2026-12-03-bitcoin",
+"t": "2026-12-03T11:00:00Z",
+"categoria": "crypto",
+"breaking": false,
+"titolo": "Bitcoin crolla verso 52.000, minimo da oltre un anno",
+"sottotitolo": "−11% in un giorno: pesano i timori sul calcolo quantistico, i rendimenti sopra il 5% e il dollaro forte.",
+"testo": [
+"Giovedì 3 dicembre bitcoin è sceso fino a circa 52.800 dollari, con una perdita di circa l'11% in 24 ore. Venerdì mattina era intorno a 51.000. Ethereum è sceso sotto 1.600.",
+"Dietro la vendita ci sono più fattori insieme: i timori sulla sicurezza crittografica legati ai computer quantistici, il rendimento del decennale americano sopra il 5% e un dollaro ai massimi da 21 mesi. Novembre si era già chiuso con un calo di circa il 23%, il peggior mese dal giugno 2022."
+],
+"perche": "Bitcoin è un termometro del rischio: la sua debolezza accompagna la vendita sui titoli AI e sul Nasdaq di questi giorni.",
+"livelli": [
+"BTC: 54.000 indicato da Glassnode e Bitfinex come soglia da riconquistare in chiusura settimanale",
+"BTC: 52.000–53.000 zona dei minimi di giovedì"
+],
+"asset": [
+"BTC",
+"NQ"
+],
+"fonti": [
+{
+"titolo": "CoinStats — Bitcoin below $56,500 during Asian trading on December 3",
+"url": "https://coinstats.app/news/be1d73ab49cbe09f88a5d4c62694983c95b56834880f3cf55b13f284019c6b99_Bitcoin-price-decline-puts-it-below-56500-after-a-4-drop/"
+},
+{
+"titolo": "Fortune — Price of Bitcoin, December 4, 2026",
+"url": "https://fortune.com/article/price-of-bitcoin-12-04-2026/"
+},
+{
+"titolo": "Bitcoin World — Bitcoin falls 2.7%, eight-week losing streak",
+"url": "https://bitcoinworld.co.in/bitcoin-falls-2-7-eight-week-losing-streak/"
+}
+]
+},
+{
+"id": "2026-12-04-review-settimana",
+"t": "2026-12-04T21:50:00Z",
+"tipo": "review",
+"categoria": "macro",
+"breaking": false,
+"titolo": "Market Review della settimana: AI e Nvidia affondano il Nasdaq, l'oro chiude a +3%",
+"sottotitolo": "Lavoro USA in calo, dollaro forte ma in frenata, bitcoin ai minimi da un anno. Mercoledì la Fed.",
+"testo": [
+"Indici: venerdì l'S&P 500 ha chiuso a 7.297,07 (−1,47%) e il Nasdaq Composite a 24.187,18 (−2,36%), trascinati da Nvidia (−8%) sul rinvio del rapporto trimestrale. Il Nasdaq 100 ha perso quota 27.000; il VIX è salito verso 21,8.",
+"Macro e dollaro: il rapporto sul lavoro ha segnato −6.000 posti contro +92.000 attesi. Il dollaro è sceso da 105,17 a 104,70 e il decennale al 5,00%, ma il rialzo Fed di mercoledì 9 resta nei prezzi. Lo yen ha superato quota 160.",
+"Oro e crypto: il future Comex ha chiuso a 3.756,40, +3,21% nella settimana, rimbalzando dai minimi di venerdì mattina sotto 3.650. Bitcoin invece è sceso fino all'area 51.000–53.000, minimo da oltre un anno."
+],
+"perche": "La settimana prossima è dominata dalla Fed del 9 dicembre: tono di Powell su 2027, Nvidia e yen sono i tre fattori che possono muovere NQ, oro e dollaro.",
+"livelli": [
+"NQ: 27.000 da riconquistare; supporti stimati 26.800 e 26.500",
+"Oro: 3.780–3.800 resistenze, 3.700 supporto",
+"DXY: 104,70 e 105,17",
+"USD/JPY: 162–164 zona di possibile intervento"
+],
+"asset": [
+"NQ",
+"ES",
+"XAUUSD",
+"DXY",
+"BTC"
+],
+"fonti": [
+{
+"titolo": "Reuters via MarketScreener — Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+"url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+},
+{
+"titolo": "Goldseek — Comex gold ends the week 3.21% higher",
+"url": "https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"
+},
+{
+"titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000",
+"url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+}
+]
+}
+]
+}

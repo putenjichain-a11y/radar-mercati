@@ -77,6 +77,20 @@ input[type="search"] { font: inherit; font-size: 14px; padding: 6px 10px; border
 .ar-rd .box { background: var(--surface); border-radius: 12px; max-width: 720px; width: 100%; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px }
 .ar-rd h3 { margin: 0; font-family: var(--cond); font-size: 25px; line-height: 1.2 } .ar-rd p { margin: 0 }
 .ar-rd .lv { background: var(--sunk); border-radius: 8px; padding: 8px 10px; font-size: 13.5px }
+.ar-lead { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px }
+.ar-lead .first { grid-column: 1 / -1 }
+.ar-lead .ar-ev:not(.first) h3 { font-size: 17px }
+@media (max-width: 760px) { .ar-lead { grid-template-columns: minmax(0, 1fr) } }
+.ar-ic { width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; flex: none; color: #fff }
+.ar-ic svg { width: 21px; height: 21px } .ar-ic.big { width: 46px; height: 46px } .ar-ic.big svg { width: 28px; height: 28px }
+.ar-ic.azionario { background: #2f6fb3 } .ar-ic.materie { background: #b08410 } .ar-ic.tassi { background: #6b4fb0 }
+.ar-ic.crypto { background: #d0721b } .ar-ic.macro { background: #2d8a7a } .ar-ic.review { background: #555 }
+.ar-live { display: inline-block; background: var(--loss); color: #fff; font-weight: 700; font-size: 10.5px; letter-spacing: .08em; padding: 1px 6px; border-radius: 4px; animation: arlive 1.6s ease-in-out infinite }
+@keyframes arlive { 50% { opacity: .55 } }
+@media (prefers-reduced-motion: reduce) { .ar-live { animation: none } }
+.ar-rv { border: 1px solid var(--line); border-left: 4px solid #555; border-radius: 8px; padding: 10px 12px; display: flex; gap: 10px; cursor: pointer; align-items: flex-start }
+.ar-rv:hover { border-color: var(--ink) } .ar-rv > div:last-child { display: flex; flex-direction: column; gap: 3px }
+.ar-feed .it { flex-direction: row !important; gap: 10px !important; align-items: flex-start } .ar-feed .it > div:last-child { display: flex; flex-direction: column; gap: 2px }
 /* [06/12/2026] Macro del giorno (stessa analisi della scheda Macro del journal, file macro.json) */
 .mc { display: flex; flex-direction: column; gap: 12px }
 .mc .tit { font-weight: 600; font-size: 16px } .mc .sin { margin: 0 }
@@ -891,34 +905,50 @@ function mercato() {
   el.title = "Borsa di New York, 9:30–16:00 ora di New York. Festività e mezze giornate incluse.";
 }
 
-const AR_CAT = [["azionario", "Azionario e Nasdaq"], ["materie", "Materie prime"], ["tassi", "Tassi e valute"], ["crypto", "Crypto e geopolitica"]];
-const AR = { list: [], cat: "", page: 0, open: null };
-const arCat = k => (AR_CAT.find(c => c[0] === k) || [k, k])[1];
+const AR_CAT = [["azionario", "Azionario e Nasdaq"], ["materie", "Materie prime"], ["tassi", "Tassi e valute"], ["crypto", "Crypto"], ["macro", "Macro e geopolitica"]];
+const AR_IC = {
+  azionario: '<path d="M4 19V13M10 19V9M16 19V11M22 19V5" /><path d="M3 21h20" />',
+  materie: '<path d="M3 18l3-8h14l3 8z" /><path d="M7 10l2-5h8l2 5" />',
+  tassi: '<path d="M6 19L19 5" /><circle cx="7" cy="7" r="2.5" /><circle cx="18" cy="17" r="2.5" />',
+  crypto: '<circle cx="12.5" cy="12" r="9" /><path d="M10 7.5v9M10 7.5h3.5a2 2 0 010 4H10M10 11.5h4a2.3 2.3 0 010 4.6h-4" />',
+  macro: '<circle cx="12.5" cy="12" r="9" /><path d="M3.5 12h18M12.5 3c2.6 3 2.6 15 0 18M12.5 3c-2.6 3-2.6 15 0 18" />',
+  review: '<path d="M5 4h14v16H5z" /><path d="M8 9h8M8 13h8M8 17h5" />'
+};
+const AR = { list: [], cat: "", page: 0 };
+const arCat = k => k === "review" ? "Market Review" : (AR_CAT.find(c => c[0] === k) || [k, k])[1];
+const arKey = a => a.tipo === "review" ? "review" : a.categoria;
+const arIc = (a, big) => `<div class="ar-ic ${esc(arKey(a))}${big ? " big" : ""}" aria-hidden="true"><svg viewBox="0 0 25 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${AR_IC[arKey(a)] || AR_IC.macro}</svg></div>`;
+const arLbl = a => `${a.breaking ? "Breaking · " : ""}${a.tipo === "review" ? "Market Review" : esc(arCat(a.categoria))}`;
 const arWhen = a => { const d = new Date(a.t); return isNaN(d) ? "" : d.toLocaleString("it-IT", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" }); };
 function articoli() {
   fetch("articoli.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => {
     AR.list = ((j && j.articoli) || []).filter(a => a && a.titolo).sort((a, b) => String(b.t).localeCompare(String(a.t)));
-    $("ar-note").textContent = AR.list.length ? `${AR.list.length} articoli · aggiornato ${fa(j.aggiornato)} · 4 volte al giorno nei feriali` : "";
+    const live = AR.list.length && (Date.now() - new Date(AR.list[0].t)) < 3 * 3600e3;
+    $("ar-note").innerHTML = AR.list.length ? `${live ? '<span class="ar-live">LIVE</span> ' : ""}${AR.list.length} articoli · aggiornato ${esc(fa(j.aggiornato))} · 4 volte al giorno nei feriali` : "";
     disegnaArticoli();
   }).catch(() => { if (!AR.list.length) $("ar").innerHTML = '<div class="lbl-s">News non raggiungibili in questo momento.</div>'; });
 }
 function disegnaArticoli() {
   const el = $("ar"); if (!el) return;
-  $("ar-cat").innerHTML = [["", "Tutte"], ...AR_CAT].map(([k, n]) => `<button class="seg" type="button" data-arcat="${k}" aria-pressed="${AR.cat === k}">${esc(n)}</button>`).join("");
+  $("ar-cat").innerHTML = [["", "Tutte"], ...AR_CAT, ["review", "Market Review"]].map(([k, n]) => `<button class="seg" type="button" data-arcat="${k}" aria-pressed="${AR.cat === k}">${esc(n)}</button>`).join("");
   if (!AR.list.length) { el.innerHTML = '<div class="lbl-s">Ancora nessun articolo.</div>'; return; }
-  const L = AR.cat ? AR.list.filter(a => a.categoria === AR.cat) : AR.list;
-  const card = a => `<div class="ar-card" data-ar="${esc(a.id)}"><span class="ar-tag${a.breaking ? " br" : ""}">${a.breaking ? "Breaking · " : ""}${esc(arCat(a.categoria))}</span><b>${esc(a.titolo)}</b><span>${esc(a.sottotitolo || "")}</span><span>${esc(arWhen(a))}</span></div>`;
+  const L = !AR.cat ? AR.list : AR.cat === "review" ? AR.list.filter(a => a.tipo === "review") : AR.list.filter(a => a.categoria === AR.cat && a.tipo !== "review");
+  const card = a => `<div class="ar-card" data-ar="${esc(a.id)}"><span class="ar-tag${a.breaking ? " br" : ""}">${arLbl(a)}</span><b>${esc(a.titolo)}</b><span>${esc(a.sottotitolo || "")}</span><span>${esc(arWhen(a))}</span></div>`;
   let top = "";
   if (!AR.cat) {
-    const ev = AR.list.find(a => a.breaking && (Date.now() - new Date(a.t)) < 36 * 3600e3) || AR.list[0];
-    const ult = AR.list.filter(a => a !== ev).slice(0, 6);
-    top = `<div class="ar-top"><div class="ar-ev" data-ar="${esc(ev.id)}"><span class="ar-tag${ev.breaking ? " br" : ""}">${ev.breaking ? "Breaking · " : "In evidenza · "}${esc(arCat(ev.categoria))}</span><h3>${esc(ev.titolo)}</h3><p>${esc(ev.sottotitolo || "")}</p><span class="lbl-s">${esc(arWhen(ev))}</span></div>
-      <div><div class="lbl-s" style="font-weight:600;margin-bottom:6px">Ultime</div><ol class="ar-ult">${ult.map(a => `<li data-ar="${esc(a.id)}">${esc(a.titolo)} <span class="lbl-s">· ${esc(arCat(a.categoria))}</span></li>`).join("")}</ol></div></div>
-      <div class="ar-blk">${AR_CAT.map(([k, n]) => { const c = AR.list.filter(a => a.categoria === k).slice(0, 3); return `<div class="ar-col"><div class="h"><b>${esc(n)}</b><button type="button" data-arcat="${k}">Tutto →</button></div>${c.length ? c.map(card).join("") : '<span class="lbl-s">Nessun articolo recente.</span>'}</div>`; }).join("")}</div>`;
+    const news = AR.list.filter(a => a.tipo !== "review");
+    const br = news.find(a => a.breaking && (Date.now() - new Date(a.t)) < 36 * 3600e3);
+    const lead = (br ? [br, ...news.filter(a => a !== br)] : news).slice(0, 4);
+    const ult = AR.list.filter(a => !lead.includes(a)).slice(0, 6);
+    const rv = AR.list.find(a => a.tipo === "review");
+    top = `<div class="ar-lead">${lead.map((a, i) => `<div class="ar-ev${i ? "" : " first"}" data-ar="${esc(a.id)}">${arIc(a, !i)}<span class="ar-tag${a.breaking ? " br" : ""}">${arLbl(a)}</span><h3>${esc(a.titolo)}</h3><p>${esc(a.sottotitolo || "")}</p><span class="lbl-s">${esc(arWhen(a))}</span></div>`).join("")}</div>
+      <div class="ar-top">${rv ? `<div class="ar-rv" data-ar="${esc(rv.id)}">${arIc(rv)}<div><span class="ar-tag">Market Review · ${esc(arWhen(rv))}</span><b>${esc(rv.titolo)}</b><span class="lbl-s">${esc(rv.sottotitolo || "")}</span></div></div>` : '<div class="lbl-s">La prima Market Review esce alla chiusura di Wall Street.</div>'}
+        <div>${ult.length ? `<div class="lbl-s" style="font-weight:600;margin-bottom:6px">Ultime</div><ol class="ar-ult">${ult.map(a => `<li data-ar="${esc(a.id)}">${esc(a.titolo)} <span class="lbl-s">· ${arLbl(a)}</span></li>`).join("")}</ol>` : ""}</div></div>
+      <div class="ar-blk">${AR_CAT.map(([k, n]) => { const c = news.filter(a => a.categoria === k).slice(0, 3); return `<div class="ar-col"><div class="h"><b>${esc(n)}</b><button type="button" data-arcat="${k}">Tutto →</button></div>${c.length ? c.map(card).join("") : '<span class="lbl-s">Nessun articolo recente.</span>'}</div>`; }).join("")}</div>`;
   }
   const per = 8, pages = Math.max(1, Math.ceil(L.length / per)); AR.page = Math.min(AR.page, pages - 1);
-  const feed = L.slice(AR.page * per, AR.page * per + per).map(a => `<div class="it" data-ar="${esc(a.id)}"><span class="ar-tag">${esc(arCat(a.categoria))} · ${esc(arWhen(a))}</span><b>${esc(a.titolo)}</b><span class="lbl-s">${esc(a.sottotitolo || "")}</span></div>`).join("");
-  el.innerHTML = `${top}<div><div class="lbl-s" style="font-weight:600">${AR.cat ? esc(arCat(AR.cat)) : "Tutte le news"}</div><div class="ar-feed">${feed}</div>
+  const feed = L.slice(AR.page * per, AR.page * per + per).map(a => `<div class="it" data-ar="${esc(a.id)}">${arIc(a)}<div><span class="ar-tag">${arLbl(a)} · ${esc(arWhen(a))}</span><b>${esc(a.titolo)}</b><span class="lbl-s">${esc(a.sottotitolo || "")}</span></div></div>`).join("");
+  el.innerHTML = `${top}<div><div class="lbl-s" style="font-weight:600">${AR.cat ? esc(arCat(AR.cat)) : "Tutte le news"}</div><div class="ar-feed">${feed || '<span class="lbl-s">Nessun articolo in questa sezione.</span>'}</div>
     ${pages > 1 ? `<div class="ar-pg"><button class="ghost" type="button" data-arpg="-1" ${AR.page ? "" : "disabled"}>←</button><span>Pagina ${AR.page + 1} di ${pages}</span><button class="ghost" type="button" data-arpg="1" ${AR.page < pages - 1 ? "" : "disabled"}>→</button></div>` : ""}</div>
     <div class="lbl-s">Articoli scritti con l'AI da fonti web citate in ogni pezzo: informazione, non consiglio di investimento.</div>`;
 }
@@ -926,7 +956,7 @@ function apriArticolo(id) {
   const a = AR.list.find(x => x.id === id); if (!a) return;
   const d = document.createElement("div"); d.className = "ar-rd"; d.id = "ar-rd";
   const fonti = (a.fonti || []).filter(f => /^https?:\/\//.test(f.url || "")).map(f => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titolo || f.url)}</a></li>`).join("");
-  d.innerHTML = `<div class="box" role="dialog" aria-modal="true"><div style="display:flex;justify-content:space-between;gap:8px"><span class="ar-tag${a.breaking ? " br" : ""}">${a.breaking ? "Breaking · " : ""}${esc(arCat(a.categoria))} · ${esc(arWhen(a))}</span><button class="ghost" type="button" data-arx>✕</button></div>
+  d.innerHTML = `<div class="box" role="dialog" aria-modal="true"><div style="display:flex;justify-content:space-between;gap:8px"><span class="ar-tag${a.breaking ? " br" : ""}">${arLbl(a)} · ${esc(arWhen(a))}</span><button class="ghost" type="button" data-arx>✕</button></div>
     <h3>${esc(a.titolo)}</h3>${a.sottotitolo ? `<p class="muted">${esc(a.sottotitolo)}</p>` : ""}
     ${(a.testo || []).map(t => `<p>${esc(t)}</p>`).join("")}
     ${a.perche ? `<p><b>Perché conta.</b> ${esc(a.perche)}</p>` : ""}
