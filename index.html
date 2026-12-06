@@ -65,7 +65,7 @@ input[type="search"] { font: inherit; font-size: 14px; padding: 6px 10px; border
 .ar-tag.br { color: var(--loss) }
 .ar-ult { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px }
 .ar-ult li { cursor: pointer } .ar-ult li:hover { color: var(--ink) }
-.ar-blk { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 12px }
+.ar-blk { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 12px }
 .ar-col { display: flex; flex-direction: column; gap: 8px }
 .ar-col .h { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 3px }
 .ar-col .h b { font-family: var(--cond); font-size: 16px } .ar-col .h button { border: 0; background: none; color: var(--ink); font-size: 12.5px; padding: 0 }
@@ -937,10 +937,10 @@ function disegnaArticoli() {
   let top = "";
   if (!AR.cat) {
     const news = AR.list.filter(a => a.tipo !== "review");
-    const br = news.find(a => a.breaking && (Date.now() - new Date(a.t)) < 36 * 3600e3);
+    const br = news.find(a => a.breaking && (new Date(news[0].t) - new Date(a.t)) < 24 * 3600e3);
     const lead = (br ? [br, ...news.filter(a => a !== br)] : news).slice(0, 4);
-    const ult = AR.list.filter(a => !lead.includes(a)).slice(0, 6);
     const rv = AR.list.find(a => a.tipo === "review");
+    const ult = AR.list.filter(a => !lead.includes(a) && a !== rv).slice(0, 6);
     top = `<div class="ar-lead">${lead.map((a, i) => `<div class="ar-ev${i ? "" : " first"}" data-ar="${esc(a.id)}">${arIc(a, !i)}<span class="ar-tag${a.breaking ? " br" : ""}">${arLbl(a)}</span><h3>${esc(a.titolo)}</h3><p>${esc(a.sottotitolo || "")}</p><span class="lbl-s">${esc(arWhen(a))}</span></div>`).join("")}</div>
       <div class="ar-top">${rv ? `<div class="ar-rv" data-ar="${esc(rv.id)}">${arIc(rv)}<div><span class="ar-tag">Market Review · ${esc(arWhen(rv))}</span><b>${esc(rv.titolo)}</b><span class="lbl-s">${esc(rv.sottotitolo || "")}</span></div></div>` : '<div class="lbl-s">La prima Market Review esce alla chiusura di Wall Street.</div>'}
         <div>${ult.length ? `<div class="lbl-s" style="font-weight:600;margin-bottom:6px">Ultime</div><ol class="ar-ult">${ult.map(a => `<li data-ar="${esc(a.id)}">${esc(a.titolo)} <span class="lbl-s">· ${arLbl(a)}</span></li>`).join("")}</ol>` : ""}</div></div>
