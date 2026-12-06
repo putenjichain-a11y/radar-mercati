@@ -54,6 +54,18 @@ header.top .spacer { margin-left: auto }
 .seg[aria-pressed="true"] { background: var(--ink-soft); border-color: var(--ink); color: var(--ink); font-weight: 500 }
 input[type="search"] { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--sunk); color: var(--fg); min-width: 150px; flex: 1 1 150px; max-width: 260px }
 
+/* [06/12/2026] Macro del giorno (stessa analisi della scheda Macro del journal, file macro.json) */
+.mc { display: flex; flex-direction: column; gap: 12px }
+.mc .tit { font-weight: 600; font-size: 16px } .mc .sin { margin: 0 }
+.mc-bias { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 10px }
+.mc-b { border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; background: var(--sunk); display: flex; flex-direction: column; gap: 4px; min-width: 0 }
+.mc-b .a { display: flex; justify-content: space-between; gap: 8px; align-items: baseline } .mc-b .px { font-family: var(--mono); font-weight: 600 }
+.mc-b .dir { font-size: 13px; font-weight: 500 } .mc-b .lv { font-size: 12.5px; font-family: var(--mono) } .mc-b .nt { font-size: 12px; color: var(--muted) }
+.mc-sc { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px }
+.mc-sc h3 { margin: 0; font-size: 15px } .mc-case { display: grid; grid-template-columns: 10px minmax(0, 1fr); gap: 2px 8px; font-size: 13.5px; padding-top: 4px; border-top: 1px solid var(--grid) }
+.mc-case .dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px } .mc-case .dot.caldo { background: var(--loss) } .mc-case .dot.linea { background: var(--faint) } .mc-case .dot.freddo { background: var(--ink) }
+.mc-cb { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 8px; font-size: 13px }
+.mc-cb > div { border-left: 3px solid var(--line); padding-left: 8px; display: flex; flex-direction: column; gap: 2px }
 .rows { display: flex; flex-direction: column }
 .row { display: grid; grid-template-columns: 26px minmax(0,1fr) auto auto; gap: 6px 10px; align-items: center;
   padding: 9px 0; border-bottom: 1px solid var(--grid) }
@@ -184,6 +196,11 @@ footer { font-size: 12px; color: var(--faint); line-height: 1.6 }
   <section class="panel" data-id="sn">
     <div class="ph"><h2>Come sta andando</h2><span class="note" id="sn-note"></span></div>
     <div class="sintesi" id="sintesi"></div>
+  </section>
+
+  <section class="panel" data-id="mc">
+    <div class="ph"><h2>Macro del giorno</h2><span class="note" id="mc-note"></span></div>
+    <div id="mc" class="mc"><div class="lbl-s">Carico l'analisi macro…</div></div>
   </section>
 
   <section class="panel" data-id="hm">
@@ -845,7 +862,35 @@ function mercato() {
   el.title = "Borsa di New York, 9:30–16:00 ora di New York. Festività e mezze giornate incluse.";
 }
 
-function render() { mercato(); riempiSettori(); sintesi(); heatmap(); contributi(); livelli(); gap(); indici(); prezzi(); news(); trimestrali(); calendario(); piede(); }
+let MC = null;
+function macroDir(d) { d = String(d || "").toLowerCase(); return /rialz/.test(d) ? "gain" : /ribass/.test(d) ? "loss" : "muted"; }
+function macro() {
+  const el = $("mc"); if (!el) return;
+  fetch("macro.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(m => {
+    MC = m;
+    if (!m || !m.titolo) { el.innerHTML = '<div class="lbl-s">Analisi macro non ancora disponibile.</div>'; $("mc-note").textContent = ""; return; }
+    $("mc-note").textContent = (m.etichetta ? m.etichetta + " · " : "") + "aggiornata " + fa(m.aggiornato) + " · 4 volte al giorno nei feriali";
+    const bias = (m.bias || []).map(b => `<div class="mc-b"><div class="a"><b>${esc(b.asset)}</b><span class="px">${esc(b.prezzo || "")}</span></div>
+      <span class="dir ${macroDir(b.direzione)}">${esc(b.direzione || "")}</span>
+      ${(b.supporti || []).length ? `<span class="lv">Supporti ${esc(b.supporti.join(" · "))}</span>` : ""}
+      ${(b.resistenze || []).length ? `<span class="lv">Resistenze ${esc(b.resistenze.join(" · "))}</span>` : ""}
+      ${b.nota ? `<span class="nt">${esc(b.nota)}</span>` : ""}</div>`).join("");
+    const scen = (m.scenari || []).map(sc => `<div class="mc-sc"><h3>${esc(sc.titolo)}${sc.quando ? ` <span class="lbl-s">· ${esc(sc.quando)}</span>` : ""}</h3>
+      ${sc.contesto ? `<div class="lbl-s">${esc(sc.contesto)}</div>` : ""}
+      ${(sc.casi || []).map(c => `<div class="mc-case"><span class="dot ${esc(c.tipo || "")}"></span><div><b>${esc(c.nome || "")}</b>${c.prob ? ` <span class="lbl-s">${esc(c.prob)}</span>` : ""}<br>${c.condizione ? `<span class="muted">Se ${esc(c.condizione)}:</span> ` : ""}${esc(c.effetto || "")}</div></div>`).join("")}</div>`).join("");
+    const cb = (m.banche || []).map(b => `<div><b>${esc(b.nome)}</b><span class="num">${esc(b.tasso || "")}</span><span>${esc(b.tono || "")}</span>${b.prossima ? `<span class="lbl-s">prossima riunione ${esc(b.prossima)}</span>` : ""}</div>`).join("");
+    const nw = (m.news || []).map(n => `<li><span class="num muted">${esc(n.ora || "")}</span> ${esc(n.titolo)}${n.fonte ? ` <span class="lbl-s">· ${esc(n.fonte)}</span>` : ""}</li>`).join("");
+    const fonti = (m.fonti || []).filter(f => /^https?:\/\//.test(f.url || "")).map(f => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titolo || f.url)}</a></li>`).join("");
+    el.innerHTML = `<div class="tit">${esc(m.titolo)}</div>${m.sintesi ? `<p class="sin">${esc(m.sintesi)}</p>` : ""}
+      ${bias ? `<div class="mc-bias">${bias}</div>` : ""}
+      ${scen ? `<div class="lbl-s">Scenari sugli eventi del giorno (probabilità stimate)</div>${scen}` : ""}
+      ${nw ? `<details><summary class="lbl-s">News che muovono i mercati (${(m.news || []).length})</summary><ul style="margin:6px 0 0 18px;padding:0;font-size:13.5px">${nw}</ul></details>` : ""}
+      ${cb ? `<details><summary class="lbl-s">Banche centrali</summary><div class="mc-cb" style="margin-top:6px">${cb}</div></details>` : ""}
+      ${fonti ? `<details><summary class="lbl-s">Fonti (${(m.fonti || []).length})</summary><ul style="margin:6px 0 0 18px;padding:0;font-size:12.5px">${fonti}</ul></details>` : ""}
+      <div class="lbl-s">Analisi preparata con l'AI da fonti web: non è un consiglio di investimento.</div>`;
+  }).catch(() => { if (!MC) el.innerHTML = '<div class="lbl-s">Analisi macro non raggiungibile in questo momento.</div>'; });
+}
+function render() { macro(); mercato(); riempiSettori(); sintesi(); heatmap(); contributi(); livelli(); gap(); indici(); prezzi(); news(); trimestrali(); calendario(); piede(); }
 
 document.addEventListener("click", ev => {
   const mv = ev.target.closest("[data-mv]");
@@ -888,6 +933,7 @@ sezioni();
 const tema = store.get("radar-tema"); if (tema) document.documentElement.setAttribute("data-theme", tema);
 render();
 setInterval(mercato, 1000);
+setInterval(macro, 5 * 60000);
 setInterval(() => { sintesi(); heatmap(); contributi(); livelli(); gap(); indici(); prezzi(); news(); trimestrali(); }, 60000);
 </script>
 </body>
