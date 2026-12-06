@@ -54,6 +54,29 @@ header.top .spacer { margin-left: auto }
 .seg[aria-pressed="true"] { background: var(--ink-soft); border-color: var(--ink); color: var(--ink); font-weight: 500 }
 input[type="search"] { font: inherit; font-size: 14px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--sunk); color: var(--fg); min-width: 150px; flex: 1 1 150px; max-width: 260px }
 
+/* [06/12/2026] News spiegate (articoli.json, scritti 4 volte al giorno nei feriali) */
+.ar { display: flex; flex-direction: column; gap: 14px }
+.ar-top { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 14px }
+@media (max-width: 760px) { .ar-top { grid-template-columns: minmax(0, 1fr) } }
+.ar-ev { border: 1px solid var(--line); border-radius: 10px; padding: 14px; background: var(--sunk); display: flex; flex-direction: column; gap: 6px; cursor: pointer }
+.ar-ev:hover, .ar-card:hover { border-color: var(--ink) }
+.ar-ev h3 { margin: 0; font-family: var(--cond); font-size: 22px; line-height: 1.2 } .ar-ev p { margin: 0 }
+.ar-tag { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink) }
+.ar-tag.br { color: var(--loss) }
+.ar-ult { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px }
+.ar-ult li { cursor: pointer } .ar-ult li:hover { color: var(--ink) }
+.ar-blk { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 12px }
+.ar-col { display: flex; flex-direction: column; gap: 8px }
+.ar-col .h { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 3px }
+.ar-col .h b { font-family: var(--cond); font-size: 16px } .ar-col .h button { border: 0; background: none; color: var(--ink); font-size: 12.5px; padding: 0 }
+.ar-card { border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; cursor: pointer; display: flex; flex-direction: column; gap: 3px }
+.ar-card b { font-size: 14px; line-height: 1.3 } .ar-card span { font-size: 12.5px; color: var(--muted) }
+.ar-feed { display: flex; flex-direction: column } .ar-feed .it { padding: 9px 0; border-bottom: 1px solid var(--grid); cursor: pointer; display: flex; flex-direction: column; gap: 2px }
+.ar-feed .it:hover b { color: var(--ink) } .ar-pg { display: flex; gap: 8px; align-items: center; justify-content: center; font-size: 13px }
+.ar-rd { position: fixed; inset: 0; background: rgba(0,0,0,.45); z-index: 60; display: flex; align-items: flex-start; justify-content: center; padding: 30px 12px; overflow-y: auto }
+.ar-rd .box { background: var(--surface); border-radius: 12px; max-width: 720px; width: 100%; padding: 20px 22px; display: flex; flex-direction: column; gap: 10px }
+.ar-rd h3 { margin: 0; font-family: var(--cond); font-size: 25px; line-height: 1.2 } .ar-rd p { margin: 0 }
+.ar-rd .lv { background: var(--sunk); border-radius: 8px; padding: 8px 10px; font-size: 13.5px }
 /* [06/12/2026] Macro del giorno (stessa analisi della scheda Macro del journal, file macro.json) */
 .mc { display: flex; flex-direction: column; gap: 12px }
 .mc .tit { font-weight: 600; font-size: 16px } .mc .sin { margin: 0 }
@@ -196,6 +219,12 @@ footer { font-size: 12px; color: var(--faint); line-height: 1.6 }
   <section class="panel" data-id="sn">
     <div class="ph"><h2>Come sta andando</h2><span class="note" id="sn-note"></span></div>
     <div class="sintesi" id="sintesi"></div>
+  </section>
+
+  <section class="panel" data-id="ar">
+    <div class="ph"><h2>News spiegate</h2><span class="note" id="ar-note"></span><span class="spacer"></span>
+      <div class="filters" id="ar-cat"></div></div>
+    <div id="ar" class="ar"><div class="lbl-s">Carico le news…</div></div>
   </section>
 
   <section class="panel" data-id="mc">
@@ -862,6 +891,50 @@ function mercato() {
   el.title = "Borsa di New York, 9:30–16:00 ora di New York. Festività e mezze giornate incluse.";
 }
 
+const AR_CAT = [["azionario", "Azionario e Nasdaq"], ["materie", "Materie prime"], ["tassi", "Tassi e valute"], ["crypto", "Crypto e geopolitica"]];
+const AR = { list: [], cat: "", page: 0, open: null };
+const arCat = k => (AR_CAT.find(c => c[0] === k) || [k, k])[1];
+const arWhen = a => { const d = new Date(a.t); return isNaN(d) ? "" : d.toLocaleString("it-IT", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Rome" }); };
+function articoli() {
+  fetch("articoli.json?" + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => {
+    AR.list = ((j && j.articoli) || []).filter(a => a && a.titolo).sort((a, b) => String(b.t).localeCompare(String(a.t)));
+    $("ar-note").textContent = AR.list.length ? `${AR.list.length} articoli · aggiornato ${fa(j.aggiornato)} · 4 volte al giorno nei feriali` : "";
+    disegnaArticoli();
+  }).catch(() => { if (!AR.list.length) $("ar").innerHTML = '<div class="lbl-s">News non raggiungibili in questo momento.</div>'; });
+}
+function disegnaArticoli() {
+  const el = $("ar"); if (!el) return;
+  $("ar-cat").innerHTML = [["", "Tutte"], ...AR_CAT].map(([k, n]) => `<button class="seg" type="button" data-arcat="${k}" aria-pressed="${AR.cat === k}">${esc(n)}</button>`).join("");
+  if (!AR.list.length) { el.innerHTML = '<div class="lbl-s">Ancora nessun articolo.</div>'; return; }
+  const L = AR.cat ? AR.list.filter(a => a.categoria === AR.cat) : AR.list;
+  const card = a => `<div class="ar-card" data-ar="${esc(a.id)}"><span class="ar-tag${a.breaking ? " br" : ""}">${a.breaking ? "Breaking · " : ""}${esc(arCat(a.categoria))}</span><b>${esc(a.titolo)}</b><span>${esc(a.sottotitolo || "")}</span><span>${esc(arWhen(a))}</span></div>`;
+  let top = "";
+  if (!AR.cat) {
+    const ev = AR.list.find(a => a.breaking && (Date.now() - new Date(a.t)) < 36 * 3600e3) || AR.list[0];
+    const ult = AR.list.filter(a => a !== ev).slice(0, 6);
+    top = `<div class="ar-top"><div class="ar-ev" data-ar="${esc(ev.id)}"><span class="ar-tag${ev.breaking ? " br" : ""}">${ev.breaking ? "Breaking · " : "In evidenza · "}${esc(arCat(ev.categoria))}</span><h3>${esc(ev.titolo)}</h3><p>${esc(ev.sottotitolo || "")}</p><span class="lbl-s">${esc(arWhen(ev))}</span></div>
+      <div><div class="lbl-s" style="font-weight:600;margin-bottom:6px">Ultime</div><ol class="ar-ult">${ult.map(a => `<li data-ar="${esc(a.id)}">${esc(a.titolo)} <span class="lbl-s">· ${esc(arCat(a.categoria))}</span></li>`).join("")}</ol></div></div>
+      <div class="ar-blk">${AR_CAT.map(([k, n]) => { const c = AR.list.filter(a => a.categoria === k).slice(0, 3); return `<div class="ar-col"><div class="h"><b>${esc(n)}</b><button type="button" data-arcat="${k}">Tutto →</button></div>${c.length ? c.map(card).join("") : '<span class="lbl-s">Nessun articolo recente.</span>'}</div>`; }).join("")}</div>`;
+  }
+  const per = 8, pages = Math.max(1, Math.ceil(L.length / per)); AR.page = Math.min(AR.page, pages - 1);
+  const feed = L.slice(AR.page * per, AR.page * per + per).map(a => `<div class="it" data-ar="${esc(a.id)}"><span class="ar-tag">${esc(arCat(a.categoria))} · ${esc(arWhen(a))}</span><b>${esc(a.titolo)}</b><span class="lbl-s">${esc(a.sottotitolo || "")}</span></div>`).join("");
+  el.innerHTML = `${top}<div><div class="lbl-s" style="font-weight:600">${AR.cat ? esc(arCat(AR.cat)) : "Tutte le news"}</div><div class="ar-feed">${feed}</div>
+    ${pages > 1 ? `<div class="ar-pg"><button class="ghost" type="button" data-arpg="-1" ${AR.page ? "" : "disabled"}>←</button><span>Pagina ${AR.page + 1} di ${pages}</span><button class="ghost" type="button" data-arpg="1" ${AR.page < pages - 1 ? "" : "disabled"}>→</button></div>` : ""}</div>
+    <div class="lbl-s">Articoli scritti con l'AI da fonti web citate in ogni pezzo: informazione, non consiglio di investimento.</div>`;
+}
+function apriArticolo(id) {
+  const a = AR.list.find(x => x.id === id); if (!a) return;
+  const d = document.createElement("div"); d.className = "ar-rd"; d.id = "ar-rd";
+  const fonti = (a.fonti || []).filter(f => /^https?:\/\//.test(f.url || "")).map(f => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titolo || f.url)}</a></li>`).join("");
+  d.innerHTML = `<div class="box" role="dialog" aria-modal="true"><div style="display:flex;justify-content:space-between;gap:8px"><span class="ar-tag${a.breaking ? " br" : ""}">${a.breaking ? "Breaking · " : ""}${esc(arCat(a.categoria))} · ${esc(arWhen(a))}</span><button class="ghost" type="button" data-arx>✕</button></div>
+    <h3>${esc(a.titolo)}</h3>${a.sottotitolo ? `<p class="muted">${esc(a.sottotitolo)}</p>` : ""}
+    ${(a.testo || []).map(t => `<p>${esc(t)}</p>`).join("")}
+    ${a.perche ? `<p><b>Perché conta.</b> ${esc(a.perche)}</p>` : ""}
+    ${(a.livelli || []).length ? `<div class="lv"><b>Livelli da guardare</b><br>${a.livelli.map(esc).join("<br>")}</div>` : ""}
+    ${fonti ? `<div class="lbl-s">Fonti</div><ul style="margin:0 0 0 18px;padding:0;font-size:12.5px">${fonti}</ul>` : ""}</div>`;
+  document.body.appendChild(d); document.body.style.overflow = "hidden";
+}
+function chiudiArticolo() { const d = $("ar-rd"); if (d) d.remove(); document.body.style.overflow = ""; }
 let MC = null;
 function macroDir(d) { d = String(d || "").toLowerCase(); return /rialz/.test(d) ? "gain" : /ribass/.test(d) ? "loss" : "muted"; }
 function macro() {
@@ -890,9 +963,16 @@ function macro() {
       <div class="lbl-s">Analisi preparata con l'AI da fonti web: non è un consiglio di investimento.</div>`;
   }).catch(() => { if (!MC) el.innerHTML = '<div class="lbl-s">Analisi macro non raggiungibile in questo momento.</div>'; });
 }
-function render() { macro(); mercato(); riempiSettori(); sintesi(); heatmap(); contributi(); livelli(); gap(); indici(); prezzi(); news(); trimestrali(); calendario(); piede(); }
+function render() { articoli(); macro(); mercato(); riempiSettori(); sintesi(); heatmap(); contributi(); livelli(); gap(); indici(); prezzi(); news(); trimestrali(); calendario(); piede(); }
 
 document.addEventListener("click", ev => {
+  if (ev.target.closest("[data-arx]") || ev.target.id === "ar-rd") { chiudiArticolo(); return; }
+  const arc = ev.target.closest("[data-arcat]");
+  if (arc) { AR.cat = arc.dataset.arcat; AR.page = 0; disegnaArticoli(); document.querySelector('section[data-id="ar"]').scrollIntoView({ block: "start" }); return; }
+  const arp = ev.target.closest("[data-arpg]");
+  if (arp) { AR.page += +arp.dataset.arpg; disegnaArticoli(); return; }
+  const ara = ev.target.closest("[data-ar]");
+  if (ara) { apriArticolo(ara.dataset.ar); return; }
   const mv = ev.target.closest("[data-mv]");
   if (mv) { const sec = mv.closest("section"), d = +mv.dataset.mv;
     if (d < 0 && sec.previousElementSibling && sec.previousElementSibling.matches("section")) sec.parentNode.insertBefore(sec, sec.previousElementSibling);
@@ -928,12 +1008,13 @@ document.addEventListener("click", ev => {
 $("cerca").addEventListener("input", e => { S.q = e.target.value.trim(); prezzi(); });
 $("settore").addEventListener("change", e => { S.set = e.target.value; S.tutti = false; prezzi(); });
 let rsz; window.addEventListener("resize", () => { clearTimeout(rsz); rsz = setTimeout(heatmap, 150); });
-document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("graf").hidden) chiudiGrafico(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") { chiudiArticolo(); if (!$("graf").hidden) chiudiGrafico(); } });
 sezioni();
 const tema = store.get("radar-tema"); if (tema) document.documentElement.setAttribute("data-theme", tema);
 render();
 setInterval(mercato, 1000);
 setInterval(macro, 5 * 60000);
+setInterval(articoli, 5 * 60000);
 setInterval(() => { sintesi(); heatmap(); contributi(); livelli(); gap(); indici(); prezzi(); news(); trimestrali(); }, 60000);
 </script>
 </body>
