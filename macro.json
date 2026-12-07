@@ -1,42 +1,377 @@
-{"data":"2026-12-04","etichetta":"Venerdì · chiusura: NFP −6K, Nvidia −8%, oro su","aggiornato":"2026-12-04T21:47:06Z",
-"titolo":"Chiusura: Wall Street in forte calo per Nvidia (Nasdaq −2,4%, S&P −1,5%), mentre l'oro chiude la settimana in rialzo dopo l'NFP a −6K.",
-"sintesi":"L'NFP di novembre è uscito a −6K contro +92K attesi (salari +0,2%, disoccupazione 4,0%): dollaro e rendimenti giù, oro su. Sull'oro e sul dollaro ha vinto lo scenario del lavoro debole; sugli indici no: Nvidia ha perso circa l'8% sulla notizia del 10-Q in ritardo e ha trascinato la tecnologia. In chiusura S&P 500 7.297,07 (−1,47%), Nasdaq Composite 24.187,18 (−2,36%), Dow 50.766,17 (−0,76%) (Invezz via Finwire); VIX intorno a 21,8 (+18%). Oro future Comex chiuso a 3.756,40 (+3,2% nella settimana, Goldseek), dopo un minimo intorno a 3.637–3.645 prima del dato; decennale al 5,00% (−7 pb); DXY 104,86 (−0,22%). Il Michigan delle 16:00 è salito a 55,7 (attesi 53,4), inflazione attesa a 1 anno al 3,5%. Il rialzo Fed di 25 pb del 9 dicembre è dato per completamente prezzato (CME FedWatch via Reuters). Non verificati: chiusure del Nasdaq 100 e dei future NQ/ES, prezzo spot dell'oro in chiusura, rendimento del 2 anni. Per domani: lunedì riapre con il tema Nvidia (il 10-Q va depositato, ogni titolo può muovere il Nasdaq), USD/JPY a 160,6 vicino alla zona d'intervento giapponese, RBA lunedì-martedì e soprattutto la Fed del 9 dicembre (rialzo di 25 pb atteso). Oro sopra 3.700 e indici sotto i livelli pre-dato: sono i due fatti da cui ripartire.",
-"bias":[
-{"asset":"XAUUSD","prezzo":"Future Comex 3.756,40 in chiusura (Goldseek). Spot intorno a 3.769 a metà mattina di New York (TipRanks, 17:43 UTC); spot in chiusura non verificato.","direzione":"rialzista · ha recuperato tutto il calo della notte e chiude la settimana in rialzo","supporti":["3.730 (ex resistenza del mattino)","3.700 (tondo, livello del post-dato)","3.637–3.645 (minimo del giorno, prima del dato)"],"resistenze":["3.780 (massimo di giovedì, TipRanks)","3.789 (area toccata dal future alle 17:50 italiane)","3.800 (tondo)"],"nota":"Giornata a V: minimo intorno a 3.637–3.645 prima dell'NFP, poi rimbalzo oltre 3.700 e sopra 3.730 nel pomeriggio, come nello scenario debole. Ha aiutato il calo del decennale al 5,00% e del dollaro. I livelli spot e future differiscono: controlla sulla piattaforma quale strumento stai guardando. Fonti: FXEmpire, TipRanks, The Company Chronicle, Goldseek."},
-{"asset":"NQ (Nasdaq 100)","prezzo":"Nasdaq 100 cash 26.908,66 (−2,54%) in una quotazione intraday di MarketScreener (ora non indicata). Chiusura del Nasdaq 100 e del future non verificate; Nasdaq Composite chiuso a 24.187,18 (−2,36%).","direzione":"ribassista · Nvidia −8% sul 10-Q in ritardo, rotto 27.000","supporti":["26.800 (stima)","26.500 (stima)"],"resistenze":["27.000 (tondo, perso)","27.115 (S1 di FXEmpire)","27.218 (livello pre-dato)"],"nota":"Lo scenario del mattino «sotto 27.000 si apre 26.800» si è realizzato. Il driver non è stato il dato ma Nvidia (Semafor: rinvio del 10-Q) e i ricavi OpenAI sotto le attese. VIX a circa 21,8. Fonti: Invezz via Finwire, Reuters via MarketScreener, FXEmpire, Stocktitan."},
-{"asset":"ES (S&P 500)","prezzo":"S&P 500 cash 7.297,07 (−1,47%) in chiusura (Invezz via Finwire). Chiusura del future non verificata.","direzione":"ribassista · chiude sotto 7.300 e sotto il minimo di ieri","supporti":["7.250 (stima)","7.200 (tondo)"],"resistenze":["7.320 (minimo di ieri, ora resistenza)","7.350 (area di apertura)","7.373 (livello pre-dato)"],"nota":"Ha rotto 7.320 e chiuso sotto 7.300: lo scenario «sotto 7.320 verso 7.300» è andato a segno. Dow solo −0,76%: il calo è concentrato su chip e AI. Fonti: Invezz via Finwire, Reuters via MarketScreener."},
-{"asset":"DXY","prezzo":"104,86 (−0,22%) nel pomeriggio (Reuters via Euronext, ora non indicata). Prima del dato 105,17, subito dopo 104,70 (FXEmpire).","direzione":"neutrale · cede dal massimo di 21 mesi ma chiude la sesta settimana in rialzo","supporti":["104,70 (minimo post-dato)","104,50","104,00 (tondo)"],"resistenze":["105,07–105,17 (livelli del mattino e pre-dato)","105,50 (TraderFactor)"],"nota":"Il dato debole ha tolto un po' di slancio, ma il rialzo Fed della prossima settimana è del tutto prezzato e sostiene il dollaro. EUR/USD 1,0834, USD/JPY 160,64, GBP/USD 1,2988. Fonti: Reuters via Euronext, FXEmpire."}
-],
-"scenari":[{"titolo":"NFP di novembre","quando":"Ven 04 · 14:30","contesto":"Esito finale: ha vinto lo scenario debole su oro, dollaro e rendimenti (oro future chiuso a 3.756,40, DXY 104,86, decennale 5,00%). Sugli indici ha vinto il tema Nvidia: S&P 500 7.297,07 (−1,47%), Nasdaq −2,36%, sotto i livelli pre-dato. Rialzo Fed del 9 dicembre del tutto prezzato.","casi":[
-{"tipo":"caldo","nome":"Mercato del lavoro forte","condizione":"NFP sopra 150K, oppure disoccupazione 4,0% o salari 0,4% e oltre","effetto":"Dollaro sopra 105,50, rendimenti su. XAU verso 3.638 e 3.600; NQ verso 26.800–26.500; ES sotto 7.300 verso 7.250.","prob":"scartato"},
-{"tipo":"linea","nome":"In linea","condizione":"NFP tra 60K e 150K, disoccupazione 4,1%, salari 0,3%","effetto":"Spike iniziale poi ritorno al tema della notte (AI e dollaro). XAU in range 3.660–3.730; ES 7.300–7.362; NQ 26.800–27.023.","prob":"scartato"},
-{"tipo":"freddo","nome":"Mercato del lavoro debole","condizione":"NFP sotto 60K, oppure disoccupazione 4,2% e oltre o salari 0,2% e sotto","effetto":"Uscito e confermato in chiusura su oro e dollaro: XAU oltre 3.730 fino all'area 3.770–3.789, DXY sotto 104,88. Non confermato sugli indici: ES chiuso a 7.297 e Nasdaq −2,4% per Nvidia.","prob":"uscito"}]}],
-"news":[
-{"ora":"22:00","titolo":"Chiusura: S&P 500 7.297,07 (−1,47%), Nasdaq Composite 24.187,18 (−2,36%), Dow 50.766,17 (−0,76%); Nvidia circa −8%","fonte":"Invezz via Finwire"},
-{"ora":"pomeriggio","titolo":"Oro future Comex chiude a 3.756,40, +3,21% nella settimana; spot intorno a 3.769 a metà mattina di New York","fonte":"Goldseek; TipRanks"},
-{"ora":"pomeriggio","titolo":"Il dollaro scende dopo il dato ma chiude la sesta settimana in rialzo; DXY 104,86, rialzo Fed di 25 pb del tutto prezzato","fonte":"Reuters via Euronext"},
-{"ora":"16:00","titolo":"Fiducia Michigan di dicembre a 55,7 (attesi 53,4), migliore da febbraio; inflazione attesa a 1 anno 3,5%","fonte":"Trend&Ticker; Fattail"},
-{"ora":"pomeriggio","titolo":"Decennale USA scende di circa 7 pb al 5,00% dopo il dato; revisioni di settembre e ottobre −78K","fonte":"The Company Chronicle"},
-{"ora":"15:10","titolo":"Nvidia affonda: secondo Semafor rinvierà il 10-Q in scadenza oggi; vendite su AMD, Broadcom, Intel","fonte":"Reuters via MarketScreener"},
-{"ora":"14:30","titolo":"NFP di novembre −6K contro +92K attesi; disoccupazione 4,0%; salari +0,2% m/m","fonte":"Unusual Whales; Bloomingbit; IUX24"},
-{"ora":"notte","titolo":"WSJ: OpenAI chiude novembre a ~50 miliardi di ricavi annualizzati, 20% sotto l'obiettivo interno","fonte":"Yahoo Finance; Reuters Morning Bid"}
-],
-"banche":[
-{"nome":"Fed","tasso":"3,75–4,00%","tono":"Da falco: rialzo di 25 pb il 9 dicembre del tutto prezzato","prossima":"8–9 dicembre"},
-{"nome":"BCE","tasso":"Depositi 2,50% · rifinanziamento 2,65%","tono":"Verso un rialzo a dicembre","prossima":"17 dicembre"},
-{"nome":"BoE","tasso":"4,00%","tono":"Da falco","prossima":"17 dicembre"},
-{"nome":"BoJ","tasso":"1,25%","tono":"Da falco","prossima":"17–18 dicembre"},
-{"nome":"RBA","tasso":"4,85%","tono":"Da falco","prossima":"7–8 dicembre"},
-{"nome":"PBoC","tasso":"LPR 1 anno 3,0% · 5 anni 3,5%","tono":"Fermi, con misure di sostegno alla borsa","prossima":"Dicembre (LPR)"},
-{"nome":"RBI (India)","tasso":"6,00%","tono":"Da falco: +50 pb a sorpresa","prossima":"Non verificata"}
-],
-"fonti":[
-{"titolo":"ForexFactory — calendario della settimana","url":"https://nfs.faireconomy.media/ff_calendar_thisweek.json"},
-{"titolo":"Reuters via MarketScreener — Wall St slides as Nvidia, OpenAI fuel fresh AI jitters (04/12)","url":"https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"},
-{"titolo":"Finwire (Invezz) — Nasdaq falls 2.4% as Nvidia plunges 8% on delayed filing report (04/12)","url":"https://finwire.io/news/stock-markets-news/nasdaq-falls-24-as-nvidia-plunges-8-on-delayed-filing-report"},
-{"titolo":"FXEmpire — US Non-Farm Payrolls fall by 6,000, dollar and Treasury yields retreat (04/12)","url":"https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"},
-{"titolo":"TipRanks — Gold rebounds near $3,770 after surprise U.S. job losses (04/12)","url":"https://www.tipranks.com/news/gold-rebounds-near-3770-after-surprise-u-s-job-losses-pull-dollar-off-21-month-high"},
-{"titolo":"Goldseek — Comex gold ends the week 3.21% higher at $3,756.40 (04/12)","url":"https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"},
-{"titolo":"Reuters via Euronext — Dollar drops after jobs report but still up for the week (04/12)","url":"https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"},
-{"titolo":"Trend&Ticker — Consumer sentiment rises to 55.7 in December (04/12)","url":"https://trendandticker.com/news/markets/capital-markets/2026-12-04/consumer-sentiment-december-preliminary-55-7-expectations"}
-]}
+{
+ "data": "2026-12-07",
+ "etichetta": "Lun 07 · settimana della Fed, oggi niente dati USA",
+ "aggiornato": "2026-12-07T07:52:00Z",
+ "titolo": "Settimana della Fed: oggi niente dati USA, contano Nvidia (10-Q entro mercoledì) e il tono dell'apertura di New York.",
+ "sintesi": "Si apre la settimana della Fed: mercoledì alle 20:00 è atteso un rialzo di 25 pb (circa 95% secondo i future, Trading Economics) e giovedì alle 14:30 esce l'inflazione USA (CPI). Nella notte Asia debole e future USA in calo (S&P −0,2%, Nasdaq −0,4/−0,5%): pesa ancora Nvidia, che deve depositare il rapporto trimestrale entro mercoledì 9. Oro fermo intorno a 3.790, dollaro vicino a 105 (massimi da marzo 2025), USD/JPY 160,8 vicino alla zona d'intervento; bitcoin è rimbalzato verso 46.000–47.000 dopo un minimo intorno a 41.000 nel weekend. Oggi niente dati USA rilevanti: contano il discorso di de Cos (BCE) alle 14:30, l'apertura di New York alle 15:30 e, nella notte, la decisione RBA (04:30). Prezzi da fonti web (Reuters via Business Standard, IC Markets, AP): livelli dei future NQ/ES non verificati.",
+ "bias": [
+  {
+   "asset": "XAUUSD",
+   "prezzo": "Circa 3.788 stabile (Reuters via Business Standard, 04:20 italiane); 3.794,80 nel quadro IC Markets del mattino; spot 3.778,64 secondo Mitrade.",
+   "direzione": "rialzista · in pausa sotto 3.800 in attesa di Fed e CPI",
+   "supporti": [
+    "3.730 (ex resistenza di venerdì)",
+    "3.679–3.694 (S1 Mitrade) e 3.700 tondo",
+    "3.637–3.645 (minimo di venerdì prima dell'NFP)"
+   ],
+   "resistenze": [
+    "3.786–3.811 (R1 Mitrade, comprende 3.800)",
+    "3.860–3.890 (R2 Mitrade)",
+    "3.880 (sopra, secondo Saxo, conferma del minimo di ciclo)"
+   ],
+   "nota": "Dopo l'NFP a −6K il trend è tornato su, ma il rialzo Fed del 9 dicembre (del tutto prezzato) e il dollaro vicino a 105 frenano la salita. Spot e future differiscono di qualche dollaro: controlla lo strumento sulla piattaforma. Fonti: Business Standard (Reuters), IC Markets, Mitrade."
+  },
+  {
+   "asset": "NQ (Nasdaq 100)",
+   "prezzo": "Future −0,36% (IC Markets) / −0,5% (Reuters via Business Standard) nella notte; livello del future non verificato. Riferimento: Nasdaq 100 cash 26.908,66 venerdì (MarketScreener, intraday).",
+   "direzione": "ribassista · sotto 27.000, Nvidia ancora sotto pressione",
+   "supporti": [
+    "26.800 (stima)",
+    "26.500 (stima)"
+   ],
+   "resistenze": [
+    "27.000 (tondo)",
+    "27.115 (S1 FXEmpire di venerdì)",
+    "27.218 (livello pre-NFP)"
+   ],
+   "nota": "Nvidia ha chiuso venerdì a 138,81 dollari (−7,8%) e il 10-Q va depositato entro mercoledì 9; giovedì 10 Huang davanti alla commissione Intelligence della Camera. Ogni notizia sul titolo può muovere l'indice. Fonti: Yahoo Finance, Reuters via Business Standard, IC Markets."
+  },
+  {
+   "asset": "ES (S&P 500)",
+   "prezzo": "Future −0,2/−0,23% nella notte (Reuters via Business Standard, IC Markets); livello non verificato. Riferimento: S&P 500 cash 7.297,07 in chiusura venerdì (−1,47%).",
+   "direzione": "ribassista · sotto 7.300 e sotto il minimo di giovedì",
+   "supporti": [
+    "7.250 (stima)",
+    "7.200 (tondo)"
+   ],
+   "resistenze": [
+    "7.300 (tondo)",
+    "7.320 (minimo di giovedì)",
+    "7.350 (stima)"
+   ],
+   "nota": "Il calo è concentrato su chip e AI (Dow solo −0,8% venerdì). Settimana con Fed, CPI e trimestrali di Broadcom, Adobe, Costco. Fonti: AP, IC Markets, Invezz via Finwire."
+  },
+  {
+   "asset": "DXY",
+   "prezzo": "Intorno a 105, vicino ai massimi da marzo 2025 (Trading Economics, 07/12). EUR/USD 1,0828, USD/JPY 160,77–160,80 (AP, Reuters).",
+   "direzione": "neutrale con tono forte · sostenuto dal rialzo Fed prezzato",
+   "supporti": [
+    "104,70 (minimo dopo l'NFP)",
+    "104,50",
+    "104,00 (tondo)"
+   ],
+   "resistenze": [
+    "105,17 (livello pre-NFP)",
+    "105,50 (TraderFactor)"
+   ],
+   "nota": "Dopo l'NFP debole i mercati vedono due rialzi nel 2027 invece di tre, ma quello di mercoledì è quasi certo. USD/JPY sotto il massimo di 4 mesi di 161,475: il rischio intervento del Giappone limita il dollaro. Fonti: Trading Economics, Business Standard (Reuters), AP."
+  }
+ ],
+ "scenari": [
+  {
+   "titolo": "Apertura di New York senza dati USA",
+   "quando": "Lun 07 · 15:30",
+   "contesto": "Nessun dato USA ad alto impatto oggi: lo scenario è sul tema Nvidia e sull'attesa della Fed. Future in calo nella notte, oro fermo sotto 3.800, dollaro vicino a 105. Probabilità stimate, non dati.",
+   "casi": [
+    {
+     "tipo": "caldo",
+     "nome": "Nuove vendite su chip e AI",
+     "condizione": "Nvidia apre di nuovo in calo o escono notizie negative sul 10-Q; dollaro sopra 105,17",
+     "effetto": "NQ sotto 26.800 verso 26.500; ES sotto 7.250; XAU frenato dal dollaro tra 3.730 e 3.790.",
+     "prob": "~35% (stima)"
+    },
+    {
+     "tipo": "linea",
+     "nome": "Attesa della Fed, range stretto",
+     "condizione": "Nessuna notizia nuova su Nvidia, volumi bassi prima di mercoledì",
+     "effetto": "NQ tra 26.800 e 27.000; ES tra 7.250 e 7.320; XAU tra 3.760 e 3.811.",
+     "prob": "~45% (stima)"
+    },
+    {
+     "tipo": "freddo",
+     "nome": "Rimbalzo degli indici",
+     "condizione": "Nvidia recupera (notizie sul deposito del 10-Q in anticipo) e dollaro sotto 104,70",
+     "effetto": "NQ sopra 27.000 verso 27.218; ES sopra 7.320 verso 7.350; XAU oltre 3.811 verso 3.860.",
+     "prob": "~20% (stima)"
+    }
+   ]
+  }
+ ],
+ "news": [
+  {
+   "ora": "08:30",
+   "titolo": "Future USA in calo prima della Fed: S&P −0,2%, Nasdaq −0,4/−0,5%; EuroStoxx 50 e DAX −0,4/−0,5%",
+   "fonte": "Reuters via Business Standard; IC Markets"
+  },
+  {
+   "ora": "08:30",
+   "titolo": "Oro fermo intorno a 3.788–3.795, sotto 3.800; argento 46,02",
+   "fonte": "Reuters via Business Standard; IC Markets"
+  },
+  {
+   "ora": "08:30",
+   "titolo": "Decennale USA al 5,02–5,03%; i future vedono 89 pb di rialzi totali entro luglio",
+   "fonte": "Reuters via Business Standard; IC Markets"
+  },
+  {
+   "ora": "06:40",
+   "titolo": "Asia contrastata: Nikkei −0,4%, Kospi −0,7%, Shanghai −0,9%, Hang Seng +0,5%",
+   "fonte": "AP"
+  },
+  {
+   "ora": "06:40",
+   "titolo": "Petrolio in rialzo: Brent 92,87 (+1,4%), WTI 84,25; flussi dal Golfo intorno all'80% del pre-guerra",
+   "fonte": "AP; Reuters via Business Standard"
+  },
+  {
+   "ora": "06:40",
+   "titolo": "USD/JPY 160,8, sotto il massimo di 4 mesi di 161,475: il rischio intervento frena il dollaro",
+   "fonte": "AP; Reuters via Business Standard"
+  },
+  {
+   "ora": "07:45",
+   "titolo": "Fed: rialzo di 25 pb dato al 95% circa; dopo l'NFP debole i mercati vedono due rialzi nel 2027 invece di tre",
+   "fonte": "Trading Economics"
+  },
+  {
+   "ora": "Dom",
+   "titolo": "Wall Street apre la sessione notturna: azioni USA scambiabili quasi 23 ore al giorno",
+   "fonte": "AP; Axios / Nasdaq"
+  },
+  {
+   "ora": "Dom",
+   "titolo": "Bitcoin rimbalza oltre 46.000 (punte a 47.000) dopo un minimo intorno a 41.000 sulla paura quantistica",
+   "fonte": "Bitcoin.com; The Block"
+  },
+  {
+   "ora": "Dom",
+   "titolo": "Saylor: la crittografia di bitcoin resta sicura; Strategy ha 852.500 BTC a 75.424 dollari di costo medio",
+   "fonte": "The Block; SEC (8-K Strategy)"
+  },
+  {
+   "ora": "Sab",
+   "titolo": "OpenAI e Anthropic: le debolezze crittografiche scoperte non toccano le firme di bitcoin ed Ethereum",
+   "fonte": "KuCoin News; Crypto Briefing"
+  },
+  {
+   "ora": "Sab",
+   "titolo": "Nvidia: il 10-Q va depositato entro mercoledì 9; giovedì 10 Huang davanti alla commissione Intelligence della Camera",
+   "fonte": "Yahoo Finance; Reuters via Business Standard"
+  },
+  {
+   "ora": "Sab",
+   "titolo": "Attacco con ostaggi alla miniera di rame e oro Reko Diq (Barrick) in Pakistan",
+   "fonte": "Reuters via CP24"
+  },
+  {
+   "ora": "Ven",
+   "titolo": "Nvidia chiude a 138,81 (−7,8%) e ammette debolezze nei controlli contabili (NT 10-Q)",
+   "fonte": "Yahoo Finance; Axios / SEC"
+  },
+  {
+   "ora": "Ven",
+   "titolo": "Petrolio chiude la settimana in calo: Brent 91,63, WTI 83,15 (−1,4%); pesano le stime di surplus per il 2027",
+   "fonte": "Bloomberg via Rigzone"
+  },
+  {
+   "ora": "Ven",
+   "titolo": "Bitcoin sotto 50.000 per la prima volta da agosto 2024; liquidazioni oltre 1,1 miliardi",
+   "fonte": "crypto.news / CoinGlass"
+  },
+  {
+   "ora": "Ven",
+   "titolo": "Trump Media versa 25 milioni per una richiesta di margine sul prestito garantito da bitcoin",
+   "fonte": "Reuters"
+  },
+  {
+   "ora": "Gio",
+   "titolo": "Sussidi di disoccupazione a 181.000, minimo dal 1969; Challenger: tagli annunciati a novembre +71%",
+   "fonte": "Reuters via Spokesman-Review"
+  },
+  {
+   "ora": "Gio",
+   "titolo": "OpenAI ferma a circa 50 miliardi di ricavi annui, quasi 20% sotto l'obiettivo interno",
+   "fonte": "Wall Street Journal"
+  },
+  {
+   "ora": "Gio",
+   "titolo": "Cloudflare anticipa al 2027 la migrazione alla crittografia post-quantistica",
+   "fonte": "Bitcoin Magazine"
+  },
+  {
+   "ora": "Mar 01",
+   "titolo": "Inflazione eurozona al 3,7% da 4,0%; BCE comunque verso il rialzo del 17 dicembre",
+   "fonte": "Eurostat"
+  },
+  {
+   "ora": "Mar 01",
+   "titolo": "Mine a Hormuz: Brent +5% a 94,79; Rystad vede un surplus fino a 5 mln barili/giorno nel 2027; l'Iraq chiede una quota OPEC+ più alta",
+   "fonte": "Reuters / Rystad; OilPrice"
+  },
+  {
+   "ora": "Lun 30/11",
+   "titolo": "Trump chiede a Israele di non colpire l'Iran finché non c'è un nuovo governo; il petrolio quasi non reagisce",
+   "fonte": "Yahoo News"
+  },
+  {
+   "ora": "Lun 23/11",
+   "titolo": "Huang torna CEO di Nvidia dopo l'intervento di Trump: il titolo +31,5% in un giorno",
+   "fonte": "Yahoo Finance"
+  }
+ ],
+ "banche": [
+  {
+   "nome": "Fed",
+   "tasso": "3,75–4,00%",
+   "tono": "Da falco: rialzo di 25 pb mercoledì quasi certo",
+   "prossima": "8–9 dicembre (decisione mer 20:00, conferenza 20:30)",
+   "nota": "Future: circa 95% per 25 pb e 5% per 50 pb (Trading Economics); 89 pb di rialzi totali entro luglio (Reuters). Occhi su dot plot e tono di Warsh. Periodo di silenzio."
+  },
+  {
+   "nome": "BCE",
+   "tasso": "Depositi 2,50% · rifinanziamento 2,65%",
+   "tono": "Verso un rialzo a dicembre",
+   "prossima": "17 dicembre",
+   "nota": "Oggi alle 14:30 parla Pablo Hernández de Cos, nominato successore di Lagarde; mercoledì alle 10:10 parla Lagarde. Inflazione di novembre al 3,7%."
+  },
+  {
+   "nome": "BoE",
+   "tasso": "4,00%",
+   "tono": "Da falco",
+   "prossima": "17 dicembre",
+   "nota": "Bailey parla oggi alle 10:15. Venerdì alle 08:00 il PIL mensile (atteso 0,1%)."
+  },
+  {
+   "nome": "BoJ",
+   "tasso": "1,25%",
+   "tono": "Da falco",
+   "prossima": "17–18 dicembre",
+   "nota": "USD/JPY 160,8, massimo di 4 mesi a 161,475: il rischio di intervento è ciò che frena il dollaro (Reuters)."
+  },
+  {
+   "nome": "RBA",
+   "tasso": "4,85%",
+   "tono": "Da falco, attesa una pausa",
+   "prossima": "Mar 08, 04:30 italiane",
+   "nota": "Attesa invariata dopo cinque rialzi quest'anno (Reuters via Business Standard)."
+  },
+  {
+   "nome": "BoC",
+   "tasso": "2,50%",
+   "tono": "Verso il rialzo",
+   "prossima": "Mer 09, 15:45",
+   "nota": "Atteso un rialzo a 2,75% (ForexFactory; Reuters la dà come probabile)."
+  },
+  {
+   "nome": "RBNZ",
+   "tasso": "Non verificato",
+   "tono": "Verso il rialzo",
+   "prossima": "Mer 09",
+   "nota": "Rialzo probabile secondo Reuters via Business Standard."
+  },
+  {
+   "nome": "BNS (Svizzera)",
+   "tasso": "0,00%",
+   "tono": "Fermi",
+   "prossima": "Gio 10, 09:30",
+   "nota": "Attesa invariata; il mercato dà circa 22% di probabilità a un rialzo (Reuters)."
+  },
+  {
+   "nome": "PBoC",
+   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5%",
+   "tono": "Fermi, con misure di sostegno alla borsa",
+   "prossima": "Dicembre (LPR)",
+   "nota": "Shanghai −0,9% stamattina (AP)."
+  }
+ ],
+ "fonti": [
+  {
+   "titolo": "ForexFactory — calendario della settimana",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
+  {
+   "titolo": "Reuters via Business Standard — Asian stocks slip as Nvidia selloff and rate decisions weigh (07/12)",
+   "url": "https://www.business-standard.com/markets/news/asian-stocks-slip-as-nvidia-selloff-and-rate-decisions-weigh-on-sentiment-126120700054_1.html"
+  },
+  {
+   "titolo": "AP via Click2Houston — Asian shares mostly decline as caution sets in over AI-related shares (07/12)",
+   "url": "https://www.click2houston.com/business/2026/12/07/asian-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/"
+  },
+  {
+   "titolo": "IC Markets — Stock futures decline ahead of Fed decision (07/12)",
+   "url": "https://www.icmarkets.com.au/blog/stock-futures-decline-ahead-of-fed-decision-7th-december-2026-ic-markets/"
+  },
+  {
+   "titolo": "Mitrade — Gold nears 3,800 after weak jobs, Fed test (07/12)",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-nears-3800-weak-jobs-fed-test"
+  },
+  {
+   "titolo": "Trading Economics — Dollar index news (07/12)",
+   "url": "https://tradingeconomics.com/united-states/currency/news/595099"
+  },
+  {
+   "titolo": "Yahoo Finance — Nvidia delays its 10-Q (05/12)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
+  },
+  {
+   "titolo": "Yahoo Finance — NVDA rose 31% the day Nvidia reinstated Jensen Huang",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-rose-31-day-nvidia-181525034.html"
+  },
+  {
+   "titolo": "Bitcoin.com — Crypto market sheds 20% in a week despite bitcoin's Sunday rebound (06/12)",
+   "url": "https://news.bitcoin.com/market-updates/crypto-market-sheds-20-in-a-week-despite-bitcoins-sunday-rebound/"
+  },
+  {
+   "titolo": "KuCoin News — Crypto market rebounds after OpenAI and Anthropic address quantum security fears",
+   "url": "https://www.kucoin.com/news/flash/crypto-market-rebounds-after-openai-and-anthropic-address-quantum-security-fears"
+  },
+  {
+   "titolo": "The Block — Saylor says bitcoin remains secure against quantum threats (06/12)",
+   "url": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824"
+  },
+  {
+   "titolo": "SEC — Strategy Inc, 8-K del 30/11/2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526480940/mstr-20261130.htm"
+  },
+  {
+   "titolo": "Reuters via Spokesman-Review — Weekly jobless claims drop to 57-1/2-year low (03/12)",
+   "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/"
+  },
+  {
+   "titolo": "Yahoo News — Trump tells Netanyahu to hold off on Iran strikes (01/12)",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-tells-netanyahu-hold-off-104507298.html"
+  },
+  {
+   "titolo": "Rigzone (Bloomberg) — Oil ends week lower amid market slump (04/12)",
+   "url": "https://www.rigzone.com/news/oil_ends_week_lower_amid_market_slump-04-dec-2026-185247-article"
+  },
+  {
+   "titolo": "Trading Economics — Copper news",
+   "url": "https://tradingeconomics.com/commodity/copper/news/606535"
+  },
+  {
+   "titolo": "Axios — Overnight stock trading is coming",
+   "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+  },
+  {
+   "titolo": "Axios — Nvidia acknowledges material weaknesses",
+   "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+  },
+  {
+   "titolo": "crypto.news — Bitcoin breaks $50,000",
+   "url": "https://crypto.news/bitcoin-below-50000-traders-eye-40000/"
+  },
+  {
+   "titolo": "CP24 — Militants take hostages at Barrick's project in Pakistan",
+   "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+  },
+  {
+   "titolo": "investingLive — Eurozone November preliminary CPI",
+   "url": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/"
+  },
+  {
+   "titolo": "Nation Thailand — Oil gains nearly 5% on 1 December",
+   "url": "https://www.nationthailand.com/news/world/40074157"
+  }
+ ]
+}
