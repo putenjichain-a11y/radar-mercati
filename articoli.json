@@ -1,6 +1,299 @@
 {
- "aggiornato": "2026-12-07T07:53:37Z",
+ "aggiornato": "2026-12-08T17:15:00Z",
  "articoli": [
+  {
+   "id": "2026-12-08-petrolio-gas",
+   "t": "2026-12-08T15:09:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio fermo intorno a 90 nonostante le petroliere colpite, il gas europeo sale",
+   "sottotitolo": "Brent sotto 90 in mattinata e poi 90,51; stoccaggi europei di gas al minimo dal 2011",
+   "testo": [
+    "Secondo un aggiornamento iraniano, lunedì tre petroliere hanno preso fuoco dopo aver urtato mine nello Stretto di Hormuz. Il petrolio quasi non ha reagito: il Brent è sceso fino a 89,81 dollari in mattinata e nel pomeriggio è a 90,51 (+0,7%), il WTI a 82,25. Il mercato guarda soprattutto all'eccesso di offerta atteso per il 2027.",
+    "Il gas europeo invece sale: lunedì il future TTF di gennaio ha aperto con un rialzo del 4,1%. Gli stoccaggi dell'Unione europea vengono svuotati a ritmo record e a novembre erano al 64,5%, il livello più basso per quel periodo dal 2011."
+   ],
+   "perche": "Il petrolio debole frena l'inflazione attesa e quindi la pressione sui tassi; il gas caro pesa invece sull'economia europea e sull'euro.",
+   "livelli": [
+    "Brent: 90 (tondo)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "OilPrice — Brent Crude Slips Below $90 as Traders Shrug Off Tanker Attacks",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+    },
+    {
+     "titolo": "AP via Pittsburgh Post-Gazette — Wall Street opens higher, ending two-day sell-off",
+     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/"
+    },
+    {
+     "titolo": "WiseVoter — European gas futures climb back above $900 (07/12)",
+     "url": "https://wisevoter.com/world/2026/12/07/european-gas-futures-climb-above-900"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-nvidia-rimbalzo",
+   "t": "2026-12-08T14:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Nvidia rimbalza, ma il rapporto trimestrale resta un'incognita",
+   "sottotitolo": "Dopo −16% in quattro sedute il titolo sale di circa l'1%, Wall Street apre in rialzo",
+   "testo": [
+    "Wall Street ha aperto in leggero rialzo dopo due giorni di vendite: all'apertura S&P 500 +0,1/+0,2%, Nasdaq +0,2/+0,6% e Dow +154 punti. Lunedì l'S&P 500 aveva chiuso a 7.222,54 (−1,02%) e il Nasdaq a 23.826 (−1,49%).",
+    "Nvidia guadagna tra lo 0,5% e l'1,6% intorno a 133 dollari, dopo aver perso più del 16% in quattro sedute. Il rimbalzo però non risolve il problema: il rapporto trimestrale (10-Q) va depositato entro mercoledì e secondo il Wall Street Journal potrebbe dover rendere note operazioni con la società Megaspeed. Giovedì il CEO Jensen Huang sarà ascoltato dalla commissione Intelligence della Camera.",
+    "In recupero anche altri titoli dei chip, come Micron (+2% dopo −6,7% lunedì) e Broadcom."
+   ],
+   "perche": "Nvidia pesa molto sul Nasdaq 100: un nuovo rinvio del 10-Q mercoledì, lo stesso giorno della Fed, può riportare le vendite sugli indici.",
+   "livelli": [
+    "Nasdaq 100 cash: 26.454 (chiusura di lunedì), 27.000",
+    "S&P 500 cash: 7.222 e 7.300"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP via Pittsburgh Post-Gazette — Wall Street opens higher, ending two-day sell-off",
+     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/"
+    },
+    {
+     "titolo": "Finwire (Invezz) — Dow opens 154 points higher as Nvidia leads tech rebound",
+     "url": "https://finwire.io/news/stock-markets-news/dow-opens-154-points-higher-as-nvidia-leads-tech-rebound"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "titolo": "Reuters via MarketScreener — Stocks bounce as tech selloff eases ahead of key central bank decisions",
+     "url": "https://www.marketscreener.com/news/asian-shares-gain-with-central-banks-in-focus-oil-aussie-dollar-fall-ce7851d3d18ef223"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-tesla",
+   "t": "2026-12-08T14:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Tesla ancora giù dopo lo stop alla fusione con SpaceX",
+   "sottotitolo": "−10,4% lunedì e altro calo oggi, mentre il resto del mercato rimbalza",
+   "testo": [
+    "Tesla ha perso il 10,4% lunedì dopo la fine dei colloqui di fusione con SpaceX, saltati sulla valutazione. Oggi il titolo cede ancora tra l'1,4% e il 3,3%, mentre il resto del Nasdaq rimbalza.",
+    "Senza la fusione, secondo Reuters, Tesla deve giustificare da sola le spese per robotaxi e robot umanoidi. SpaceX, quotata da poco, ha perso il 2,9% lunedì e oggi recupera circa l'1,5%."
+   ],
+   "perche": "È un calo specifico del titolo: pesa sul Nasdaq ma non indica da solo una nuova ondata di vendite sugli indici.",
+   "livelli": [],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP via BNN Bloomberg — Wall Street gains ground following a two-day sell-off",
+     "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/08/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-street-lower/"
+    },
+    {
+     "titolo": "AP via Pittsburgh Post-Gazette — Wall Street opens higher, ending two-day sell-off",
+     "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "titolo": "Finwire (Invezz) — Dow opens 154 points higher as Nvidia leads tech rebound",
+     "url": "https://finwire.io/news/stock-markets-news/dow-opens-154-points-higher-as-nvidia-leads-tech-rebound"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-lavoro-oro",
+   "t": "2026-12-08T13:56:00Z",
+   "categoria": "materie",
+   "titolo": "Le assunzioni rallentano e l'oro resta vicino a 3.800",
+   "sottotitolo": "ADP: 9.000 posti a settimana nel settore privato; oro spot 3.783 dopo il massimo di ieri a 3.822",
+   "testo": [
+    "Secondo la stima settimanale di ADP, nelle quattro settimane fino al 21 novembre le aziende private americane hanno aggiunto in media 9.000 posti a settimana, contro 16.500 nel periodo precedente. Anche la fiducia delle piccole imprese (NFIB) è scesa al livello più basso da due anni, con piani di assunzione in calo.",
+    "L'oro spot sale dello 0,2% a 3.783,56 dollari (15:33 italiane), il future di febbraio a 3.808,40. Lunedì il metallo aveva toccato 3.822,83, il massimo dal 18 novembre. Il mercato dà al 95% un rialzo dei tassi di 25 pb mercoledì (CME FedWatch). L'argento è a 45,33."
+   ],
+   "perche": "Un mercato del lavoro che rallenta limita quanti altri rialzi la Fed potrà fare dopo mercoledì: è questo che sostiene l'oro nonostante il dollaro forte.",
+   "livelli": [
+    "XAUUSD: 3.822,83 (massimo di lunedì), 3.800",
+    "XAUUSD: 3.730 e 3.700 (supporti)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "WiseVoter — ADP private hiring slows to 9,000 weekly (08/12)",
+     "url": "https://wisevoter.com/world/us/2026/12/08/adp-private-hiring-slows-9000-weekly"
+    },
+    {
+     "titolo": "Reuters via Business Recorder — Gold edges up as traders brace for Fed's final rate decision of the year",
+     "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-dollaro",
+   "t": "2026-12-08T13:50:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro vicino ai massimi prima della Fed, lo yen resta oltre 160",
+   "sottotitolo": "DXY a 104,8–104,9 con il rialzo di mercoledì già nel prezzo",
+   "testo": [
+    "Il dollaro index sale dello 0,2% intorno a 104,8–104,9, vicino al massimo da marzo 2025. L'euro scende a 1,084, la sterlina a 1,299 e il dollaro vale 160,4–160,6 yen. Il decennale USA è stabile intorno al 5,0%.",
+    "Il rialzo di 25 pb di mercoledì è quasi tutto prezzato e Morgan Stanley discute di un altro rialzo a gennaio. Trump intanto ripete che \"non c'è vera inflazione\". Il freno al dollaro resta il Giappone: sopra 160 yen il mercato teme un intervento, e la Banca del Giappone è attesa al rialzo la settimana prossima."
+   ],
+   "perche": "Con il rialzo già scontato, alla Fed basta un tono meno duro del previsto per far scendere il dollaro: è il rischio principale per chi è lungo DXY e un possibile aiuto per l'oro.",
+   "livelli": [
+    "DXY: 104,70 / 104,90 / 105,17",
+    "USD/JPY: 160 e 161,47 (massimo di 4 mesi)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters via MarketScreener — Stocks bounce as tech selloff eases ahead of key central bank decisions",
+     "url": "https://www.marketscreener.com/news/asian-shares-gain-with-central-banks-in-focus-oil-aussie-dollar-fall-ce7851d3d18ef223"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "titolo": "AP via BNN Bloomberg — Wall Street gains ground following a two-day sell-off",
+     "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/08/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-street-lower/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-bitcoin-etf",
+   "t": "2026-12-08T12:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin fermo vicino a 48.000, tornano gli acquisti sugli ETF",
+   "sottotitolo": "+214 milioni lunedì grazie a Fidelity, mentre BlackRock perde ancora",
+   "testo": [
+    "Lunedì gli ETF spot su bitcoin negli Stati Uniti hanno raccolto 214 milioni di dollari, il primo afflusso netto da mercoledì scorso. Il fondo di Fidelity ha incassato 340,4 milioni, quello di BlackRock ha perso 119,6 milioni. Da inizio dicembre il saldo resta negativo per circa 1,2 miliardi (dati Farside).",
+    "Bitcoin si muove intorno a 47.800–47.900 dollari dopo il minimo del weekend, il più basso da gennaio 2024. Le opzioni mostrano ancora paura: la volatilità a breve è sopra 80% e le put sono più care delle call. Ether è intorno a 1.410."
+   ],
+   "perche": "Bitcoin si muove con il Nasdaq e con le attese sui tassi: la Fed di mercoledì e il CPI di giovedì restano i passaggi chiave.",
+   "livelli": [
+    "Bitcoin: 50.000 (tondo), minimo del weekend intorno a 41.000"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "CoinDesk — Bitcoin holds steady as ETF inflows return (08/12)",
+     "url": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-germania-cina",
+   "t": "2026-12-08T07:00:00Z",
+   "categoria": "macro",
+   "titolo": "La Germania produce meno, la Cina esporta di più",
+   "sottotitolo": "Produzione industriale tedesca −2,8% a ottobre, auto −12,3%; export cinese +30,2% a novembre",
+   "testo": [
+    "A ottobre la produzione industriale tedesca è scesa del 2,8% rispetto a settembre (−2,4% sull'anno), molto peggio del −0,1% atteso. Il calo viene soprattutto dall'auto, −12,3% dopo il +16,6% di settembre (dati preliminari Destatis).",
+    "Nello stesso giorno la Cina ha comunicato un export di novembre in crescita del 30,2% sull'anno: l'avanzo commerciale si avvicina al record dell'anno scorso, quasi 1.200 miliardi di dollari."
+   ],
+   "perche": "Un'industria tedesca debole rende più difficile per la BCE alzare i tassi senza danni e pesa sull'euro, quindi aiuta il DXY.",
+   "livelli": [
+    "DXY: 104,90 (massimo da marzo 2025)"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — German factory output drops 2.8% in October",
+     "url": "https://www.investing.com/news/economic-indicators/german-factory-output-drops-28-in-october-led-by-auto-sector-93CH-5072683"
+    },
+    {
+     "titolo": "AP via WTOP — China's trade surplus edges closer to last year's record",
+     "url": "https://wtop.com/world/2026/12/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar-30-2-from-a-year-earlier"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-shutdown",
+   "t": "2026-12-08T01:46:00Z",
+   "categoria": "macro",
+   "breaking": true,
+   "titolo": "Shutdown USA: venerdì scade il finanziamento, Trump alza la posta",
+   "sottotitolo": "Il Congresso lavora a una proroga fino all'inizio del 2027, Trump minaccia truppe e aiuti esteri",
+   "testo": [
+    "Il governo federale americano resta senza fondi da venerdì a mezzanotte se il Congresso non approva una nuova legge di spesa. In entrambe le camere si lavora a una proroga temporanea che coprirebbe la spesa fino all'inizio del 2027, ma un accordo non è ancora stato annunciato.",
+    "Trump ha avvertito sui social che, se i democratici dovessero causare lo shutdown, sposterebbe truppe da Asia, Europa e Africa e non potrebbe garantire altri aiuti esteri, Ucraina compresa. Per ora i mercati trattano la scadenza come una trattativa: oggi indici in rialzo e VIX in calo intorno a 22,4–22,6."
+   ],
+   "perche": "Uno shutdown può rinviare la pubblicazione dei dati ufficiali (lavoro, inflazione) e pesare sul dollaro; in passato l'oro ne ha beneficiato come bene rifugio. Il rischio cade venerdì, dopo Fed e CPI.",
+   "livelli": [
+    "ES: 7.222 (chiusura di lunedì) e 7.300",
+    "XAUUSD: 3.822,83 (massimo di lunedì)",
+    "DXY: 104,70 / 104,90"
+   ],
+   "asset": [
+    "ES",
+    "NQ",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "WAFB — Clock ticks towards federal government shutdown (08/12)",
+     "url": "https://www.wafb.com/2026/12/08/clock-ticks-towards-federal-government-shutdown/"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "titolo": "Finwire (Invezz) — Dow opens 154 points higher as Nvidia leads tech rebound",
+     "url": "https://finwire.io/news/stock-markets-news/dow-opens-154-points-higher-as-nvidia-leads-tech-rebound"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-nyfed-aspettative",
+   "t": "2026-12-07T16:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Gli americani temono meno l'inflazione e più di perdere il lavoro",
+   "sottotitolo": "Fed di New York: attese di inflazione a un anno al 3,5%, timore di licenziamento al massimo da marzo 2025",
+   "testo": [
+    "Nel sondaggio di novembre della Fed di New York le attese di inflazione a un anno sono scese al 3,5% dal 3,9%; quelle a tre anni al 3,2% e quelle a cinque anni sono ferme al 3,0%.",
+    "Sale invece la paura per il lavoro: la probabilità media di perdere il posto nei prossimi 12 mesi è al 15,4% (da 13,9%), il valore più alto da marzo 2025."
+   ],
+   "perche": "Attese di inflazione in calo e più timori sul lavoro sono argomenti per una Fed più cauta dopo il rialzo di mercoledì: conta per dollaro, oro e indici.",
+   "livelli": [],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Federal Reserve Bank of New York — Survey of Consumer Expectations, novembre 2026",
+     "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207"
+    }
+   ]
+  },
   {
    "id": "2026-12-07-banche-centrali-settimana",
    "t": "2026-12-07T07:45:00Z",
