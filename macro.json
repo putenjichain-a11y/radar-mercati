@@ -1,9 +1,9 @@
 {
  "data": "2026-12-09",
  "etichetta": "Mer 09 · FOMC: decisione 20:00, Warsh 20:30",
- "aggiornato": "2026-12-09T08:15:00Z",
+ "aggiornato": "2026-12-09T08:40:00Z",
  "titolo": "Giorno della Fed: rialzo di 25 pb quasi certo, conta il grafico dei tassi delle 20:00 e il tono di Warsh alle 20:30.",
- "sintesi": "Stanotte l'Asia ha venduto i tecnologici (Nikkei e Kospi −1%, Tokyo Electron oltre −7%) per i timori su Nvidia, che deve depositare oggi il rapporto trimestrale in ritardo; la Nuova Zelanda ha alzato i tassi al 3,00% e prevede altri rialzi, l'inflazione cinese è scesa allo 0,6% (Reuters, SMM). Il mercato prezza al 95% circa un rialzo Fed di 25 pb a 4,00–4,25%: il rialzo è già nel prezzo, quindi conta se il grafico dei tassi (dot plot) indica altri rialzi nel 2027; JPMorgan e BNY avvertono che un dot plot meno duro del mercato può far scendere il dollaro (investingLive). In Asia oro intorno a 3.754 dollari, dollaro vicino ai massimi di 21 mesi con USD/JPY a 160,9, Brent 90,8, bitcoin 47.447 (Reuters). Oggi: alle 10:10 Lagarde, alle 15:45 la Banca del Canada (attesa a 2,75%), alle 16:30 le scorte di petrolio EIA, alle 20:00 la Fed e alle 20:30 la conferenza di Warsh. Nota fonti: in questo giro il calendario ForexFactory e la pagina news di bedroomtrader non erano raggiungibili (permesso di lettura non approvato); il calendario è quello del giro precedente, verificato con Reuters e le anteprime delle banche centrali.",
+ "sintesi": "Stanotte l'Asia ha venduto i tecnologici (Nikkei e Kospi −1%, Tokyo Electron oltre −7%) per i timori su Nvidia, che deve depositare oggi il rapporto trimestrale in ritardo; la Nuova Zelanda ha alzato i tassi al 3,00% e prevede altri rialzi, l'inflazione cinese è scesa allo 0,6% (Reuters, SMM). Il mercato prezza al 95% circa un rialzo Fed di 25 pb a 4,00–4,25%: il rialzo è già nel prezzo, quindi conta se il grafico dei tassi (dot plot) indica altri rialzi nel 2027; JPMorgan e BNY avvertono che un dot plot meno duro del mercato può far scendere il dollaro (investingLive). In Asia oro intorno a 3.754 dollari, dollaro vicino ai massimi di 21 mesi con USD/JPY a 160,9, Brent 90,8, bitcoin 47.447 (Reuters). Oggi: alle 10:10 Lagarde, alle 15:45 la Banca del Canada (attesa a 2,75%), alle 16:30 le scorte di petrolio EIA, alle 20:00 la Fed e alle 20:30 la conferenza di Warsh. Calendario verificato su ForexFactory; la pagina news di bedroomtrader (38 titoli) è stata letta da una copia dell'8 dicembre sera.",
  "bias": [
   {
    "asset": "XAUUSD",
@@ -180,6 +180,96 @@
    "ora": "Ven",
    "titolo": "NFP di novembre −6K contro +92K attesi: dollaro e rendimenti giù, oro su",
    "fonte": "BLS via FXEmpire"
+  },
+  {
+   "ora": "Lun",
+   "titolo": "Fed di New York: attese di inflazione a 1 anno al 3,5% (da 3,9%), timore di perdere il lavoro al 15,4%, massimo da marzo 2025",
+   "fonte": "Federal Reserve Bank of New York"
+  },
+  {
+   "ora": "Lun",
+   "titolo": "Gas europeo TTF in rialzo dopo l'attacco a una nave GNL, con gli stoccaggi UE ai minimi; petrolio fermo nonostante le petroliere colpite a Hormuz",
+   "fonte": "WiseVoter; Reuters via Yahoo Finance"
+  },
+  {
+   "ora": "Lun",
+   "titolo": "Germania: produzione industriale di ottobre −2,8% (auto −12,3%); Cina: export di novembre +30,2%",
+   "fonte": "Destatis via Investing.com; AP"
+  },
+  {
+   "ora": "Lun",
+   "titolo": "Fondi ancora lunghi di dollari, lo yen netto lungo sceso a circa 90.600 contratti (CFTC)",
+   "fonte": "FXStreet (dati CFTC)"
+  },
+  {
+   "ora": "Lun",
+   "titolo": "ETF bitcoin: +214 milioni lunedì, primo afflusso dopo giorni di uscite",
+   "fonte": "CoinDesk (dati Farside)"
+  },
+  {
+   "ora": "Dom",
+   "titolo": "Wall Street apre la sessione notturna: azioni USA scambiabili quasi 23 ore al giorno",
+   "fonte": "AP; Axios"
+  },
+  {
+   "ora": "Dom",
+   "titolo": "Bitcoin rimbalza oltre 46.000 dopo il minimo intorno a 41.000 sulla paura quantistica",
+   "fonte": "Bitcoin.com; The Block"
+  },
+  {
+   "ora": "Sab",
+   "titolo": "Attacco con ostaggi alla miniera di rame e oro Reko Diq (Barrick) in Pakistan",
+   "fonte": "Reuters via CP24"
+  },
+  {
+   "ora": "Ven",
+   "titolo": "Nvidia rinvia il 10-Q e ammette debolezze nei controlli contabili; titolo −7,8%",
+   "fonte": "CNBC; Axios"
+  },
+  {
+   "ora": "Ven",
+   "titolo": "Bitcoin sotto 50.000 per la prima volta da agosto 2024; Trump Media versa 25 milioni di margine sul prestito in bitcoin; le aziende-tesoreria (Metaplanet) passano a vendere",
+   "fonte": "crypto.news; Reuters"
+  },
+  {
+   "ora": "Gio",
+   "titolo": "Huang al Senato per tre ore sul caso Megaspeed: nega di aver passato informazioni riservate; il titolo regge",
+   "fonte": "NBC News; CNBC"
+  },
+  {
+   "ora": "Gio",
+   "titolo": "Sussidi di disoccupazione a 181.000, minimo dal 1969",
+   "fonte": "Reuters via Spokesman-Review"
+  },
+  {
+   "ora": "Gio",
+   "titolo": "OpenAI ferma a circa 50 miliardi di ricavi annui, sotto l'obiettivo interno; Cloudflare anticipa al 2027 la difesa post-quantistica",
+   "fonte": "Wall Street Journal; Bitcoin Magazine"
+  },
+  {
+   "ora": "Mer 02",
+   "titolo": "Trump esclude un accordo con l'Iran e punta su blocco navale e sanzioni; Teheran minaccia l'export di petrolio del Golfo",
+   "fonte": "Stars and Stripes"
+  },
+  {
+   "ora": "Mar 01",
+   "titolo": "JOLTS di ottobre a 7,74 milioni (attesi 7,46); ISM manifatturiero 55,4 (atteso 55,0)",
+   "fonte": "BLS; ISM via investingLive"
+  },
+  {
+   "ora": "Mar 01",
+   "titolo": "Inflazione eurozona al 3,7% da 4,0%; BCE comunque verso il rialzo del 17 dicembre",
+   "fonte": "Eurostat"
+  },
+  {
+   "ora": "Mar 01",
+   "titolo": "Mine a Hormuz e missili su Riad; Rystad vede un surplus di petrolio nel 2027, l'Iraq chiede una quota OPEC+ più alta",
+   "fonte": "Reuters / Rystad; OilPrice"
+  },
+  {
+   "ora": "Lun 30/11",
+   "titolo": "Trump chiede a Israele di non colpire l'Iran; il petrolio quasi non reagisce",
+   "fonte": "Yahoo News"
   }
  ],
  "banche": [
@@ -317,8 +407,28 @@
    "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line"
   },
   {
-   "titolo": "ForexFactory — calendario della settimana (non raggiungibile in questo giro, dati del giro precedente)",
+   "titolo": "ForexFactory — calendario della settimana",
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
+  {
+   "titolo": "BLS — JOLTS, ottobre 2026",
+   "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+  },
+  {
+   "titolo": "investingLive — US ISM manufacturing PMI for November 55.4 vs 55.0 expected",
+   "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
+  },
+  {
+   "titolo": "Stars and Stripes — Trump: economic pressure, not diplomacy, on Iran (02/12)",
+   "url": "https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html"
+  },
+  {
+   "titolo": "NBC News — Senators grill Nvidia CEO Jensen Huang (03/12)",
+   "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
+  },
+  {
+   "titolo": "FXStreet — CFTC report: euro short covering gains momentum (05/12)",
+   "url": "https://www.fxstreet.com/analysis/cftc-report-euro-short-covering-gains-momentum-202612051631"
   }
  ]
 }

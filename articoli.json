@@ -1,6 +1,94 @@
 {
- "aggiornato": "2026-12-09T08:20:00Z",
+ "aggiornato": "2026-12-09T08:40:00Z",
  "articoli": [
+  {
+   "id": "2026-12-09-boc",
+   "t": "2026-12-09T07:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Canada: oggi atteso il secondo rialzo di fila",
+   "sottotitolo": "Alle 15:45 la Banca del Canada, il mercato prezza 2,75% all'80%",
+   "testo": [
+    "La Banca del Canada annuncia la decisione alle 15:45 italiane. TD Securities si aspetta un rialzo di 25 punti base al 2,75%, il secondo consecutivo dopo la ripartenza delle strette a ottobre, e stima che il mercato lo prezzi all'80%.",
+    "Per i mesi successivi TD vede un'asticella più alta per altri aumenti, con decisioni legate ai dati e senza promettere una pausa."
+   ],
+   "perche": "Arriva un quarto d'ora dopo l'apertura di Wall Street e poche ore prima della Fed: può muovere il dollaro canadese e, di riflesso, il DXY.",
+   "livelli": [],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXStreet — Bank of Canada: December hike to 2.75% expected (TD Securities)",
+     "url": "https://www.fxstreet.com/news/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-fed-oggi",
+   "t": "2026-12-09T03:06:00Z",
+   "categoria": "tassi",
+   "breaking": true,
+   "titolo": "Fed, oggi il rialzo: il mercato guarda al grafico dei tassi",
+   "sottotitolo": "Rialzo di 25 punti base quasi certo alle 20:00, poi la conferenza di Warsh alle 20:30",
+   "testo": [
+    "La Federal Reserve decide oggi alle 20:00 italiane e il mercato dà per scontato, con una probabilità intorno al 95%, un rialzo di un quarto di punto che porterebbe i tassi a 4,00–4,25%. Il restante 5% circa va su un rialzo di mezzo punto. Alle 20:30 parla il presidente Kevin Warsh.",
+    "Poiché il rialzo è già nei prezzi, a muovere il mercato saranno le proiezioni dei membri della Fed. A settembre il loro grafico indicava tassi intorno al 4,1% a fine 2027, mentre i future ne prezzano circa 4,65%: una distanza di mezzo punto. Il consenso si aspetta che il nuovo grafico mostri un altro rialzo nel 2027.",
+    "Secondo investingLive, JPMorgan e BNY avvertono che se le proiezioni resteranno sotto le attese del mercato il dollaro potrebbe scendere anche con il rialzo. Domani alle 14:30 arriva l'inflazione di novembre, il secondo test della settimana."
+   ],
+   "perche": "Il dollaro è vicino ai massimi di 21 mesi: un grafico dei tassi meno duro del previsto può spingere l'oro sopra 3.800 e aiutare gli indici; uno più duro rafforza il dollaro e pesa su oro e Nasdaq. Le due candele delle 20:00 e delle 20:30 sono spesso volatili e a due direzioni.",
+   "livelli": [
+    "DXY: 104,50 / 104,90 / 105,17",
+    "XAUUSD: 3.730 / 3.800 / 3.822,83",
+    "NQ (Nasdaq 100): 26.454 / 27.000",
+    "ES (S&P 500): 7.222 / 7.300"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/"
+    },
+    {
+     "titolo": "Admiral Markets — Fed Decision 9 December 2026: preview",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-petrolio-houthi",
+   "t": "2026-12-09T02:46:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio intorno a 91: drone sul gas saudita, scorte USA in salita",
+   "sottotitolo": "Goldman alza la stima di dicembre sul Brent a 105 dollari",
+   "testo": [
+    "Il Brent ha chiuso martedì a 90,75 dollari (+1%) e il WTI a 82,29. Nella notte asiatica il Brent si è mosso fra 90,5 e 91 dollari: fonti diverse riportano un piccolo rialzo e un piccolo calo a orari diversi.",
+    "Martedì un drone degli Houthi ha colpito un impianto del gas a Khamis Mushait, nel sud dell'Arabia Saudita, e gli Stati Uniti hanno sanzionato una rete che trasporta petrolio iraniano. Dall'altra parte, l'API ha segnalato scorte di greggio in aumento di 2,23 milioni di barili, più del previsto; oggi alle 16:30 i dati ufficiali EIA.",
+    "Goldman Sachs ha alzato la stima di dicembre sul Brent da 90 a 105 dollari (Reuters)."
+   ],
+   "perche": "Il petrolio alto tiene vive le attese di inflazione proprio prima di Fed e CPI: più energia cara significa meno spazio per una Fed morbida.",
+   "livelli": [
+    "Brent: 90 (tondo) / 95"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "WiseVoter (Reuters) — Brent crude rises to $91 as Houthi drone strikes Saudi gas facility",
+     "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
+    },
+    {
+     "titolo": "HDFC Sky — Oil prices today, Dec 9, 2026",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+    }
+   ]
+  },
   {
    "id": "2026-12-09-bitcoin-fed",
    "t": "2026-12-09T02:41:00Z",
@@ -53,58 +141,6 @@
    ]
   },
   {
-   "id": "2026-12-09-petrolio-houthi",
-   "t": "2026-12-09T02:46:00Z",
-   "categoria": "materie",
-   "titolo": "Petrolio intorno a 91: drone sul gas saudita, scorte USA in salita",
-   "sottotitolo": "Goldman alza la stima di dicembre sul Brent a 105 dollari",
-   "testo": [
-    "Il Brent ha chiuso martedì a 90,75 dollari (+1%) e il WTI a 82,29. Nella notte asiatica il Brent si è mosso fra 90,5 e 91 dollari: fonti diverse riportano un piccolo rialzo e un piccolo calo a orari diversi.",
-    "Martedì un drone degli Houthi ha colpito un impianto del gas a Khamis Mushait, nel sud dell'Arabia Saudita, e gli Stati Uniti hanno sanzionato una rete che trasporta petrolio iraniano. Dall'altra parte, l'API ha segnalato scorte di greggio in aumento di 2,23 milioni di barili, più del previsto; oggi alle 16:30 i dati ufficiali EIA.",
-    "Goldman Sachs ha alzato la stima di dicembre sul Brent da 90 a 105 dollari (Reuters)."
-   ],
-   "perche": "Il petrolio alto tiene vive le attese di inflazione proprio prima di Fed e CPI: più energia cara significa meno spazio per una Fed morbida.",
-   "livelli": [
-    "Brent: 90 (tondo) / 95"
-   ],
-   "asset": [
-    "XAUUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "WiseVoter (Reuters) — Brent crude rises to $91 as Houthi drone strikes Saudi gas facility",
-     "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
-    },
-    {
-     "titolo": "HDFC Sky — Oil prices today, Dec 9, 2026",
-     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-cina-inflazione",
-   "t": "2026-12-09T01:30:00Z",
-   "categoria": "macro",
-   "titolo": "Cina, l'inflazione rallenta allo 0,6%",
-   "sottotitolo": "Prezzi alla produzione ancora alti ma in frenata, calano i gioielli d'oro",
-   "testo": [
-    "I prezzi al consumo cinesi di novembre sono saliti dello 0,6% su base annua, dallo 0,7% di ottobre, e sono scesi dello 0,2% sul mese. L'inflazione di fondo è rimasta allo 0,8%.",
-    "I prezzi alla produzione crescono del 5,3% annuo, dal 5,7% di ottobre, e sul mese calano dello 0,3%: è il primo rallentamento dopo mesi di accelerazione, complice il petrolio più debole. I gioielli d'oro costano l'8,5% in meno di un anno fa, primo calo annuo da marzo 2022 (dati dell'istituto di statistica cinese riportati da SMM)."
-   ],
-   "perche": "Una Cina con meno pressione sui prezzi frena la domanda di materie prime; il calo dei prezzi dei gioielli è un dato da guardare per la domanda fisica di oro.",
-   "livelli": [],
-   "asset": [
-    "XAUUSD"
-   ],
-   "fonti": [
-    {
-     "titolo": "SMM — NBS: November CPI up 0.6% YoY, PPI up 5.3% YoY",
-     "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy"
-    }
-   ]
-  },
-  {
    "id": "2026-12-09-nvidia-10q",
    "t": "2026-12-09T02:00:00Z",
    "categoria": "azionario",
@@ -143,24 +179,24 @@
    ]
   },
   {
-   "id": "2026-12-09-boc",
-   "t": "2026-12-09T07:00:00Z",
-   "categoria": "tassi",
-   "titolo": "Canada: oggi atteso il secondo rialzo di fila",
-   "sottotitolo": "Alle 15:45 la Banca del Canada, il mercato prezza 2,75% all'80%",
+   "id": "2026-12-09-cina-inflazione",
+   "t": "2026-12-09T01:30:00Z",
+   "categoria": "macro",
+   "titolo": "Cina, l'inflazione rallenta allo 0,6%",
+   "sottotitolo": "Prezzi alla produzione ancora alti ma in frenata, calano i gioielli d'oro",
    "testo": [
-    "La Banca del Canada annuncia la decisione alle 15:45 italiane. TD Securities si aspetta un rialzo di 25 punti base al 2,75%, il secondo consecutivo dopo la ripartenza delle strette a ottobre, e stima che il mercato lo prezzi all'80%.",
-    "Per i mesi successivi TD vede un'asticella più alta per altri aumenti, con decisioni legate ai dati e senza promettere una pausa."
+    "I prezzi al consumo cinesi di novembre sono saliti dello 0,6% su base annua, dallo 0,7% di ottobre, e sono scesi dello 0,2% sul mese. L'inflazione di fondo è rimasta allo 0,8%.",
+    "I prezzi alla produzione crescono del 5,3% annuo, dal 5,7% di ottobre, e sul mese calano dello 0,3%: è il primo rallentamento dopo mesi di accelerazione, complice il petrolio più debole. I gioielli d'oro costano l'8,5% in meno di un anno fa, primo calo annuo da marzo 2022 (dati dell'istituto di statistica cinese riportati da SMM)."
    ],
-   "perche": "Arriva un quarto d'ora dopo l'apertura di Wall Street e poche ore prima della Fed: può muovere il dollaro canadese e, di riflesso, il DXY.",
+   "perche": "Una Cina con meno pressione sui prezzi frena la domanda di materie prime; il calo dei prezzi dei gioielli è un dato da guardare per la domanda fisica di oro.",
    "livelli": [],
    "asset": [
-    "DXY"
+    "XAUUSD"
    ],
    "fonti": [
     {
-     "titolo": "FXStreet — Bank of Canada: December hike to 2.75% expected (TD Securities)",
-     "url": "https://www.fxstreet.com/news/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536"
+     "titolo": "SMM — NBS: November CPI up 0.6% YoY, PPI up 5.3% YoY",
+     "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy"
     }
    ]
   },
@@ -188,42 +224,6 @@
     {
      "titolo": "investingLive — RBNZ's Silk says higher rate track is a projection, not a promise",
      "url": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-fed-oggi",
-   "t": "2026-12-09T03:06:00Z",
-   "categoria": "tassi",
-   "breaking": true,
-   "titolo": "Fed, oggi il rialzo: il mercato guarda al grafico dei tassi",
-   "sottotitolo": "Rialzo di 25 punti base quasi certo alle 20:00, poi la conferenza di Warsh alle 20:30",
-   "testo": [
-    "La Federal Reserve decide oggi alle 20:00 italiane e il mercato dà per scontato, con una probabilità intorno al 95%, un rialzo di un quarto di punto che porterebbe i tassi a 4,00–4,25%. Il restante 5% circa va su un rialzo di mezzo punto. Alle 20:30 parla il presidente Kevin Warsh.",
-    "Poiché il rialzo è già nei prezzi, a muovere il mercato saranno le proiezioni dei membri della Fed. A settembre il loro grafico indicava tassi intorno al 4,1% a fine 2027, mentre i future ne prezzano circa 4,65%: una distanza di mezzo punto. Il consenso si aspetta che il nuovo grafico mostri un altro rialzo nel 2027.",
-    "Secondo investingLive, JPMorgan e BNY avvertono che se le proiezioni resteranno sotto le attese del mercato il dollaro potrebbe scendere anche con il rialzo. Domani alle 14:30 arriva l'inflazione di novembre, il secondo test della settimana."
-   ],
-   "perche": "Il dollaro è vicino ai massimi di 21 mesi: un grafico dei tassi meno duro del previsto può spingere l'oro sopra 3.800 e aiutare gli indici; uno più duro rafforza il dollaro e pesa su oro e Nasdaq. Le due candele delle 20:00 e delle 20:30 sono spesso volatili e a due direzioni.",
-   "livelli": [
-    "DXY: 104,50 / 104,90 / 105,17",
-    "XAUUSD: 3.730 / 3.800 / 3.822,83",
-    "NQ (Nasdaq 100): 26.454 / 27.000",
-    "ES (S&P 500): 7.222 / 7.300"
-   ],
-   "asset": [
-    "DXY",
-    "XAUUSD",
-    "NQ",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "investingLive — Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/"
-    },
-    {
-     "titolo": "Admiral Markets — Fed Decision 9 December 2026: preview",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
     }
    ]
   },
@@ -375,7 +375,8 @@
    "sottotitolo": "DXY a 104,8–104,9 con il rialzo di mercoledì già nel prezzo",
    "testo": [
     "Il dollaro index sale dello 0,2% intorno a 104,8–104,9, vicino al massimo da marzo 2025. L'euro scende a 1,084, la sterlina a 1,299 e il dollaro vale 160,4–160,6 yen. Il decennale USA è stabile intorno al 5,0%.",
-    "Il rialzo di 25 pb di mercoledì è quasi tutto prezzato e Morgan Stanley discute di un altro rialzo a gennaio. Trump intanto ripete che \"non c'è vera inflazione\". Il freno al dollaro resta il Giappone: sopra 160 yen il mercato teme un intervento, e la Banca del Giappone è attesa al rialzo la settimana prossima."
+    "Il rialzo di 25 pb di mercoledì è quasi tutto prezzato e Morgan Stanley discute di un altro rialzo a gennaio. Trump intanto ripete che \"non c'è vera inflazione\". Il freno al dollaro resta il Giappone: sopra 160 yen il mercato teme un intervento, e la Banca del Giappone è attesa al rialzo la settimana prossima.",
+    "Il posizionamento conta: secondo i dati CFTC i fondi restano lunghi di dollari, mentre la posizione netta lunga sullo yen è scesa a circa 90.600 contratti. Con molti operatori già dalla stessa parte, un dato o una Fed meno duri del previsto possono innescare vendite di dollari."
    ],
    "perche": "Con il rialzo già scontato, alla Fed basta un tono meno duro del previsto per far scendere il dollaro: è il rischio principale per chi è lungo DXY e un possibile aiuto per l'oro.",
    "livelli": [
@@ -398,6 +399,10 @@
     {
      "titolo": "AP via BNN Bloomberg — Wall Street gains ground following a two-day sell-off",
      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/08/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-street-lower/"
+    },
+    {
+     "titolo": "FXStreet — CFTC report: euro short covering gains momentum (05/12)",
+     "url": "https://www.fxstreet.com/analysis/cftc-report-euro-short-covering-gains-momentum-202612051631"
     }
    ]
   },
@@ -645,6 +650,37 @@
    ]
   },
   {
+   "id": "2026-12-07-borsa-23-ore",
+   "t": "2026-12-07T02:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street ora tratta 23 ore al giorno",
+   "sottotitolo": "Da domenica notte Nasdaq e NYSE Arca hanno una sessione notturna: le azioni USA si muovono anche mentre in America si dorme.",
+   "testo": [
+    "Dalle 21:00 di New York di domenica 6 dicembre (le 03:00 italiane di lunedì) Nasdaq e NYSE Arca hanno aperto una nuova sessione notturna fino alle 4:00 del mattino di New York. Con le sessioni già esistenti, le azioni USA si scambiano quasi 23 ore su 24 dal lunedì al venerdì, con una pausa di un'ora la sera.",
+    "Il floor del New York Stock Exchange non cambia orari, ma i titoli quotati al NYSE si possono scambiare di notte sulle piattaforme elettroniche. Gli indici di riferimento e le chiusure ufficiali restano quelle di sempre."
+   ],
+   "perche": "Fino a ieri di notte si muovevano solo i futures su Nasdaq e S&P. Ora anche le singole azioni, come Nvidia, possono reagire alle notizie asiatiche ed europee prima dell'apertura: i gap del mattino potrebbero formarsi già nella notte.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Axios — Overnight stock trading is coming",
+     "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+    },
+    {
+     "titolo": "Nasdaq — 23/5 Trading Information Hub",
+     "url": "https://www.nasdaq.com/23-5-trading"
+    },
+    {
+     "titolo": "The News — Wall Street goes 23/5 from Dec 6",
+     "url": "https://thenews.com.pk/latest/1426305-wall-street-goes-235-from-dec-6-how-overnight-trading-works"
+    }
+   ]
+  },
+  {
    "id": "2026-12-06-bitcoin-paura-quantistica",
    "t": "2026-12-06T20:15:00Z",
    "categoria": "crypto",
@@ -711,79 +747,100 @@
    ]
   },
   {
-   "id": "2026-12-03-sussidi-disoccupazione",
-   "t": "2026-12-03T13:30:00Z",
-   "categoria": "macro",
-   "titolo": "Sussidi di disoccupazione al minimo dal 1969",
-   "sottotitolo": "181.000 richieste contro 195.000 attese: pochi licenziamenti, anche se le assunzioni rallentano.",
+   "id": "2026-12-06-fed-rialzo",
+   "t": "2026-12-06T12:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Fed, mercoledì il rialzo: decidono i prezzi, non Trump",
+   "sottotitolo": "Il mercato dà per quasi certi 25 punti base il 9 dicembre, nonostante il lavoro debole.",
    "testo": [
-    "Le nuove richieste di sussidio nella settimana fino al 28 novembre sono scese a 181.000, il livello più basso da maggio 1969, contro le 195.000 attese. Le richieste continuative sono salite di 44.000 a 1,73 milioni, segno che chi perde il lavoro fa più fatica a trovarne un altro.",
-    "Il report Challenger ha contato 75.321 tagli annunciati a novembre (+71% sul mese), ma da inizio anno i tagli restano il 41% sotto il 2025. Il giorno del dato il dollaro è salito e i rendimenti pure. Il giorno dopo il rapporto sull'occupazione ha però mostrato −6.000 posti a novembre."
+    "La Fed guidata da Kevin Warsh si riunisce l'8 e 9 dicembre. Il tasso è fra 3,75% e 4% dopo il rialzo di settembre, il primo dal 2023, e la pausa di ottobre. Già prima della riunione di ottobre i futures davano circa l'88% di probabilità a un rialzo di 25 punti base a dicembre.",
+    "La spinta viene dall'inflazione alimentata dalla guerra con l'Iran e dai dazi. Trump chiede tassi più bassi, ma la maggior parte del comitato si aspetta di alzarli o tenerli fermi. Il rapporto sul lavoro di novembre (−6.000 posti) ha abbassato le attese sui rialzi del 2027 più che su quello di dicembre."
    ],
-   "perche": "Pochi licenziamenti e salari ancora solidi sono il motivo per cui la Fed alza i tassi anche con un mercato del lavoro che assume meno.",
-   "livelli": [],
+   "perche": "Mercoledì sera conterà più il tono di Warsh e la proiezione dei tassi per il 2027 della decisione in sé: è lì che si muovono dollaro, oro e Nasdaq.",
+   "livelli": [
+    "DXY: 104,70 dopo le NFP; 105,17 prima del dato"
+   ],
    "asset": [
     "DXY",
-    "XAUUSD"
+    "XAUUSD",
+    "NQ"
    ],
    "fonti": [
     {
-     "titolo": "Reuters via Spokesman-Review — US weekly jobless claims drop to 57-1/2-year low",
-     "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-30-trump-israele-iran",
-   "t": "2026-11-30T23:00:00Z",
-   "categoria": "macro",
-   "titolo": "Trump frena Israele sull'Iran, il petrolio quasi non reagisce",
-   "sottotitolo": "Niente nuovi attacchi finché Israele non avrà un governo con un mandato chiaro.",
-   "testo": [
-    "Domenica 29 novembre Trump ha detto ad Axios che Israele non deve colpire di nuovo l'Iran finché non ci sarà un nuovo governo con un mandato chiaro, e ha negato di aver dato il via libera a nuovi attacchi. Netanyahu guida un governo provvisorio e sta trattando un governo di unità nazionale con Gadi Eisenkot.",
-    "Il petrolio ha reagito poco: martedì 1 dicembre mattina il WTI saliva dello 0,9% a 83,81 dollari e il Brent dell'1% circa a 91,73. Lo stesso giorno il comando americano ha detto di aver distrutto un mezzo iraniano che tentava di posare mine nello Stretto di Hormuz."
-   ],
-   "perche": "Una frenata sull'escalation riduce il premio di rischio sul petrolio, ma gli incidenti a Hormuz lo tengono vivo: è uno dei motivi per cui l'oro resta richiesto.",
-   "livelli": [
-    "Brent: 90 e 95 dollari aree psicologiche"
-   ],
-   "asset": [
-    "USOIL",
-    "XAUUSD"
-   ],
-   "fonti": [
-    {
-     "titolo": "Yahoo News — Trump tells Netanyahu to hold off on Iran strikes",
-     "url": "https://www.yahoo.com/news/politics/articles/trump-tells-netanyahu-hold-off-104507298.html"
-    }
-   ]
-  },
-  {
-   "id": "2026-11-23-huang-torna-nvidia",
-   "t": "2026-11-23T21:00:00Z",
-   "categoria": "azionario",
-   "titolo": "Huang torna alla guida di Nvidia con la spinta di Trump",
-   "sottotitolo": "Il titolo +31,5% in un giorno, ma l'indagine interna continua fino ai conti.",
-   "testo": [
-    "Jensen Huang si era dimesso il 12 novembre, tra un'indagine dell'FBI e le audizioni al Congresso legate a una sua relazione personale. Il 23 novembre il consiglio di Nvidia lo ha reintegrato come CEO e il titolo ha chiuso a 165,05 dollari, +31,48%, la sua seduta migliore dal 2003.",
-    "Trump ha detto di aver convinto il consiglio; la Casa Bianca ha confermato che il presidente era collegato alla riunione del 22 novembre. Il consiglio ha scritto alla SEC di aver ricevuto rassicurazioni dal governo sulla sicurezza nazionale, ma l'indagine dei consiglieri indipendenti continua. Da lì è nato il problema dei controlli contabili che ha fatto slittare il 10-Q e ha riportato il titolo a 138,81 dollari venerdì 4 dicembre."
-   ],
-   "perche": "Nvidia è il titolo più pesante del Nasdaq 100: la vicenda Huang è passata dal rischio reputazionale a quello sui conti, e il mercato lo sta prezzando.",
-   "livelli": [
-    "NVDA: 124,50 minimo dell'anno; 138,81 chiusura del 4/12"
-   ],
-   "asset": [
-    "NQ",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "Yahoo Finance — NVDA rose 31% the day Nvidia reinstated Jensen Huang",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-rose-31-day-nvidia-181525034.html"
+     "titolo": "Admiral Markets — Warsh press conference October 2026",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/warsh-press-conference-october-2026"
     },
     {
-     "titolo": "Reuters via MarketScreener — Trump's interactions with ex-Nvidia CEO Jensen Huang in the spotlight",
-     "url": "https://www.marketscreener.com/news/trump-s-interactions-with-ex-nvidia-ceo-jensen-huang-in-the-spotlight-ce785edbd08ef727"
+     "titolo": "investingLive — December rate hike bets barely budge",
+     "url": "https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/"
+    },
+    {
+     "titolo": "Daily Beast — Fed holds after September hike",
+     "url": "https://www.thedailybeast.com/trump-suffers-blow-as-fed-blows-off-interest-rate-cut"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-05-reko-diq",
+   "t": "2026-12-05T09:00:00Z",
+   "categoria": "materie",
+   "titolo": "Attacco alla miniera di Reko Diq: il rischio Pakistan entra nel rame",
+   "sottotitolo": "Militanti prendono ostaggi in uno dei più grandi giacimenti di rame e oro non ancora sfruttati.",
+   "testo": [
+    "Sabato militanti hanno attaccato un campo del progetto Reko Diq di Barrick Mining nel Belucistan, in Pakistan, prendendo diversi ostaggi, anche stranieri. Il governo lo attribuisce a gruppi legati all'Esercito di liberazione del Belucistan e ha avviato un'operazione militare.",
+    "Reko Diq è uno dei maggiori giacimenti di rame e oro ancora da sviluppare al mondo. Barrick ne possiede il 50% e aveva già rallentato i lavori, rinviando la revisione del progetto a metà 2027 per la sicurezza. La miniera non è ancora in produzione."
+   ],
+   "perche": "Non toglie rame oggi, ma rende più incerta l'offerta dei prossimi anni: un tema in più a sostegno dei metalli industriali.",
+   "livelli": [],
+   "asset": [
+    "HG",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "CP24 — Militants take hostages at Barrick's project in Pakistan",
+     "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
+    },
+    {
+     "titolo": "Devdiscourse — Militants take hostages at Barrick mining project",
+     "url": "https://www.devdiscourse.com/article/international/4016881-militants-take-hostages-at-barrick-mining-project-in-pakistan"
+    },
+    {
+     "titolo": "Mining.com — Pakistan separatists unravel Barrick's Reko Diq plans",
+     "url": "https://www.mining.com/pakistan-separatists-unravel-barricks-reko-diq-plans/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-nvidia-controlli",
+   "t": "2026-12-04T23:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Nvidia ammette \"debolezze rilevanti\" nei controlli contabili",
+   "sottotitolo": "Il rapporto trimestrale slitta: l'indagine sul CEO Huang arriva fino ai conti.",
+   "testo": [
+    "Venerdì sera Nvidia ha depositato alla SEC l'avviso di ritardo (NT 10-Q) per il trimestre chiuso il 25 ottobre. La società dice di aver trovato debolezze rilevanti nei controlli interni sui bilanci e conta di depositare il 10-Q entro i cinque giorni di proroga.",
+    "Il problema nasce dall'indagine del consiglio, aperta l'8 novembre, sulle relazioni del CEO Jensen Huang e su possibili violazioni delle regole sull'export di chip. Nvidia precisa che i bilanci già pubblicati non contengono errori, ma le conclusioni precedenti sull'efficacia dei controlli non vanno più considerate affidabili. Giovedì Huang aveva testimoniato davanti alla commissione bancaria del Senato.",
+    "Il titolo ha chiuso venerdì a 138,81 dollari (−7,8%). La proroga scade intorno a mercoledì 9 dicembre, il giorno della Fed; giovedì 10 Huang è atteso a un'audizione a porte chiuse della commissione Intelligence della Camera (Yahoo Finance)."
+   ],
+   "perche": "Nvidia pesa moltissimo sul Nasdaq 100: finché il 10-Q non è depositato, ogni notizia sul titolo può muovere l'indice. La scadenza della proroga cade questa settimana, la stessa della Fed.",
+   "livelli": [
+    "NQ: 27.000 da riconquistare (stima)"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Axios — Nvidia acknowledges material weaknesses",
+     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    },
+    {
+     "titolo": "Dealroom — Nvidia delays its quarterly filing",
+     "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/"
+    },
+    {
+     "titolo": "Stock Analysis — Nvidia delays its 10-Q",
+     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
     },
     {
      "titolo": "Yahoo Finance — Nvidia delays its 10-Q",
@@ -792,33 +849,74 @@
    ]
   },
   {
-   "id": "2026-12-04-nfp",
-   "t": "2026-12-04T14:45:00Z",
+   "id": "2026-12-04-review-settimana",
+   "t": "2026-12-04T21:50:00Z",
+   "tipo": "review",
    "categoria": "macro",
-   "breaking": true,
-   "titolo": "Il lavoro americano si ferma: −6.000 posti a novembre",
-   "sottotitolo": "Attesi +92.000. Dollaro e rendimenti scendono, ma il rialzo Fed del 9 dicembre resta nei prezzi.",
+   "breaking": false,
+   "titolo": "Market Review della settimana: AI e Nvidia affondano il Nasdaq, l'oro chiude a +3%",
+   "sottotitolo": "Lavoro USA in calo, dollaro forte ma in frenata, bitcoin ai minimi da un anno. Mercoledì la Fed.",
    "testo": [
-    "Il rapporto sull'occupazione di novembre ha segnato −6.000 posti contro i +92.000 attesi. La disoccupazione è scesa al 4,0% e i salari sono cresciuti dello 0,2% nel mese, meno del previsto. Anche settembre e ottobre sono stati rivisti al ribasso, per circa 78.000 posti in tutto.",
-    "La prima reazione è stata netta: il decennale americano è sceso di circa 7 punti base al 5,00% e l'indice del dollaro è passato da 105,17 a 104,70. Il mercato però continua a dare per scontato il rialzo di 25 punti base della Fed di mercoledì 9 dicembre: a muoversi sono state soprattutto le attese sui rialzi del 2027."
+    "Indici: venerdì l'S&P 500 ha chiuso a 7.297,07 (−1,47%) e il Nasdaq Composite a 24.187,18 (−2,36%), trascinati da Nvidia (−8%) sul rinvio del rapporto trimestrale. Il Nasdaq 100 ha perso quota 27.000; il VIX è salito verso 21,8.",
+    "Macro e dollaro: il rapporto sul lavoro ha segnato −6.000 posti contro +92.000 attesi. Il dollaro è sceso da 105,17 a 104,70 e il decennale al 5,00%, ma il rialzo Fed di mercoledì 9 resta nei prezzi. Lo yen ha superato quota 160.",
+    "Oro e crypto: il future Comex ha chiuso a 3.756,40, +3,21% nella settimana, rimbalzando dai minimi di venerdì mattina sotto 3.650. Bitcoin invece è sceso fino all'area 51.000–53.000, minimo da oltre un anno."
    ],
-   "perche": "Un dato così debole con la Fed ancora in modalità rialzo rende la riunione del 9 dicembre più delicata: conta il tono di Powell sui prossimi passi più della decisione in sé.",
+   "perche": "La settimana prossima è dominata dalla Fed del 9 dicembre: tono di Powell su 2027, Nvidia e yen sono i tre fattori che possono muovere NQ, oro e dollaro.",
    "livelli": [
-    "DXY: 104,70 minimo dopo il dato, 105,17 livello prima del dato",
-    "Decennale USA: 5,00%"
+    "NQ: 27.000 da riconquistare; supporti stimati 26.800 e 26.500",
+    "Oro: 3.780–3.800 resistenze, 3.700 supporto",
+    "DXY: 104,70 e 105,17",
+    "USD/JPY: 162–164 zona di possibile intervento"
    ],
    "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
     "DXY",
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters via MarketScreener — Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+    },
+    {
+     "titolo": "Goldseek — Comex gold ends the week 3.21% higher",
+     "url": "https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"
+    },
+    {
+     "titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000",
+     "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-oro",
+   "t": "2026-12-04T21:20:00Z",
+   "categoria": "materie",
+   "breaking": false,
+   "titolo": "L'oro rimbalza dal minimo e chiude la settimana a +3,2%",
+   "sottotitolo": "Giornata a V: sotto 3.650 prima del dato, sopra 3.750 in chiusura.",
+   "testo": [
+    "Prima dei dati sul lavoro l'oro era sceso intorno a 3.637–3.645, schiacciato dal dollaro ai massimi da 21 mesi. Il dato debole ha cambiato la giornata: calo dei rendimenti e del dollaro, e rimbalzo prima oltre 3.700 e poi sopra 3.730.",
+    "Il future Comex ha chiuso a 3.756,40, con un rialzo settimanale del 3,21%. Lo spot è arrivato intorno a 3.769 a metà mattina di New York. Attenzione: spot e future hanno prezzi diversi, conta lo strumento che si opera."
+   ],
+   "perche": "Con la Fed che alza i tassi ma un mercato del lavoro che si indebolisce, l'oro torna a beneficiare di ogni calo dei rendimenti reali.",
+   "livelli": [
+    "Resistenze: 3.780, 3.789, 3.800",
+    "Supporti: 3.730, 3.700, poi il minimo di venerdì 3.637–3.645"
+   ],
+   "asset": [
     "XAUUSD"
    ],
    "fonti": [
     {
-     "titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000, dollar and Treasury yields retreat",
-     "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+     "titolo": "Goldseek — Comex gold ends the week 3.21% higher at $3,756.40",
+     "url": "https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"
     },
     {
-     "titolo": "Reuters via Euronext — Dollar drops after jobs report but still up for the week",
-     "url": "https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"
+     "titolo": "TipRanks — Gold rebounds near $3,770 after surprise U.S. job losses",
+     "url": "https://www.tipranks.com/news/gold-rebounds-near-3770-after-surprise-u-s-job-losses-pull-dollar-off-21-month-high"
     }
    ]
   },
@@ -854,32 +952,34 @@
    ]
   },
   {
-   "id": "2026-12-04-oro",
-   "t": "2026-12-04T21:20:00Z",
-   "categoria": "materie",
-   "breaking": false,
-   "titolo": "L'oro rimbalza dal minimo e chiude la settimana a +3,2%",
-   "sottotitolo": "Giornata a V: sotto 3.650 prima del dato, sopra 3.750 in chiusura.",
+   "id": "2026-12-04-trump-media-btc",
+   "t": "2026-12-04T20:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Trump Media sotto pressione sul prestito garantito da bitcoin",
+   "sottotitolo": "Bitcoin è sceso dentro la zona di liquidazione stimata: la società ha versato 25 milioni.",
    "testo": [
-    "Prima dei dati sul lavoro l'oro era sceso intorno a 3.637–3.645, schiacciato dal dollaro ai massimi da 21 mesi. Il dato debole ha cambiato la giornata: calo dei rendimenti e del dollaro, e rimbalzo prima oltre 3.700 e poi sopra 3.730.",
-    "Il future Comex ha chiuso a 3.756,40, con un rialzo settimanale del 3,21%. Lo spot è arrivato intorno a 3.769 a metà mattina di New York. Attenzione: spot e future hanno prezzi diversi, conta lo strumento che si opera."
+    "Trump Media si è finanziata con prestiti garantiti da bitcoin presso Blockchain.com e Coinbase. Sul prestito da 200 milioni di Blockchain.com, il creditore può vendere il collaterale se il rapporto prestito/garanzia arriva all'87%.",
+    "Secondo stime di CNBC la soglia cadeva fra 49.200 e 51.500 dollari, e venerdì bitcoin è sceso sotto. Una fonte di Reuters riferisce che la società ha trasferito 25 milioni per coprire una richiesta di margine."
    ],
-   "perche": "Con la Fed che alza i tassi ma un mercato del lavoro che si indebolisce, l'oro torna a beneficiare di ogni calo dei rendimenti reali.",
+   "perche": "Le aziende che hanno messo bitcoin a garanzia possono diventare venditrici forzate proprio sui minimi, accelerando le discese.",
    "livelli": [
-    "Resistenze: 3.780, 3.789, 3.800",
-    "Supporti: 3.730, 3.700, poi il minimo di venerdì 3.637–3.645"
+    "BTC: 49.200–51.500 zona di liquidazione stimata"
    ],
    "asset": [
-    "XAUUSD"
+    "BTC"
    ],
    "fonti": [
     {
-     "titolo": "Goldseek — Comex gold ends the week 3.21% higher at $3,756.40",
-     "url": "https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"
+     "titolo": "Decrypt — Trump Media could get rekt",
+     "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?amp=1"
     },
     {
-     "titolo": "TipRanks — Gold rebounds near $3,770 after surprise U.S. job losses",
-     "url": "https://www.tipranks.com/news/gold-rebounds-near-3770-after-surprise-u-s-job-losses-pull-dollar-off-21-month-high"
+     "titolo": "Cointelegraph — Trump Media reveals Bitcoin loan terms",
+     "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
+    },
+    {
+     "titolo": "Reuters via GV Wire — Trump Media transfers $25 million",
+     "url": "https://gvwire.com/2026/12/04/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says/"
     }
    ]
   },
@@ -933,6 +1033,200 @@
    ]
   },
   {
+   "id": "2026-12-04-bitcoin-sotto-50000",
+   "t": "2026-12-04T15:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin perde quota 50.000, la prima volta da agosto 2024",
+   "sottotitolo": "Liquidazioni per oltre un miliardo e ETF in uscita: il minimo tocca circa 47.500.",
+   "testo": [
+    "Venerdì bitcoin è sceso a circa 49.100 dollari, perdendo per la prima volta quota 50.000 da agosto 2024; nel pomeriggio ha toccato circa 47.560. È intorno al 60% sotto il massimo storico vicino ai 126.000.",
+    "Secondo CoinGlass le liquidazioni sulle crypto hanno superato 1,1 miliardi in 24 ore, quasi l'80% su posizioni long di bitcoin. Giovedì gli ETF spot su bitcoin avevano registrato uscite nette per circa 715 milioni."
+   ],
+   "perche": "La vendita di leva su bitcoin accompagna quella sui titoli AI: è un segnale di avversione al rischio che pesa anche sul Nasdaq.",
+   "livelli": [
+    "BTC: 50.000 da riconquistare; minimo di venerdì circa 47.500"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "crypto.news — Bitcoin breaks $50,000",
+     "url": "https://crypto.news/bitcoin-below-50000-traders-eye-40000/"
+    },
+    {
+     "titolo": "KuCoin/Coinpedia — Bitcoin falls below $50,000",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-falls-below-50-000-amid-etf-outflows-and-market-weakness"
+    },
+    {
+     "titolo": "Decrypt — Trump Media and Bitcoin liquidation levels",
+     "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?amp=1"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-nfp",
+   "t": "2026-12-04T14:45:00Z",
+   "categoria": "macro",
+   "breaking": true,
+   "titolo": "Il lavoro americano si ferma: −6.000 posti a novembre",
+   "sottotitolo": "Attesi +92.000. Dollaro e rendimenti scendono, ma il rialzo Fed del 9 dicembre resta nei prezzi.",
+   "testo": [
+    "Il rapporto sull'occupazione di novembre ha segnato −6.000 posti contro i +92.000 attesi. La disoccupazione è scesa al 4,0% e i salari sono cresciuti dello 0,2% nel mese, meno del previsto. Anche settembre e ottobre sono stati rivisti al ribasso, per circa 78.000 posti in tutto.",
+    "La prima reazione è stata netta: il decennale americano è sceso di circa 7 punti base al 5,00% e l'indice del dollaro è passato da 105,17 a 104,70. Il mercato però continua a dare per scontato il rialzo di 25 punti base della Fed di mercoledì 9 dicembre: a muoversi sono state soprattutto le attese sui rialzi del 2027."
+   ],
+   "perche": "Un dato così debole con la Fed ancora in modalità rialzo rende la riunione del 9 dicembre più delicata: conta il tono di Powell sui prossimi passi più della decisione in sé.",
+   "livelli": [
+    "DXY: 104,70 minimo dopo il dato, 105,17 livello prima del dato",
+    "Decennale USA: 5,00%"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000, dollar and Treasury yields retreat",
+     "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+    },
+    {
+     "titolo": "Reuters via Euronext — Dollar drops after jobs report but still up for the week",
+     "url": "https://live.euronext.com/en/financial-news/dollar-drops-after-jobs-report-still-week"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-tesorerie-bitcoin",
+   "t": "2026-12-04T10:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Le aziende-tesoreria di bitcoin passano da compratrici a venditrici",
+   "sottotitolo": "Metaplanet valuta vendite; Strategy ha già venduto sotto il suo prezzo medio di carico.",
+   "testo": [
+    "Bloomberg riporta che Metaplanet, uno dei maggiori detentori societari di bitcoin, sta valutando vendite. Strategy, il primo detentore, aveva già ripreso a vendere bitcoin a circa 63.957 dollari, sotto il costo medio di circa 75.400, per pagare dividendi e riacquistare azioni.",
+    "Queste società hanno comprato a prezzi più alti di quelli attuali: con bitcoin intorno a 50.000, gran parte delle loro riserve è in perdita."
+   ],
+   "perche": "Per anni sono state una fonte costante di domanda; se diventano venditrici, il mercato perde un sostegno importante.",
+   "livelli": [],
+   "asset": [
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg Government — Metaplanet weighs crypto sales",
+     "url": "https://news.bgov.com/crypto/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales"
+    },
+    {
+     "titolo": "Asianet Newsable — Strategy ends four-week pause with Bitcoin sale",
+     "url": "https://newsable.asianetnews.com/markets/mstr-stock-slides-after-strategy-ends-four-week-pause-with-104m-bitcoin-sale-articleshow-l4bphyi"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-openai-ricavi",
+   "t": "2026-12-03T23:30:00Z",
+   "categoria": "azionario",
+   "titolo": "OpenAI ferma a 50 miliardi di ricavi annui, il Nasdaq la paga",
+   "sottotitolo": "Secondo il Wall Street Journal è quasi il 20% sotto l'obiettivo interno del trimestre.",
+   "testo": [
+    "A fine novembre i ricavi annualizzati di OpenAI erano intorno ai 50 miliardi di dollari: più o meno come due mesi prima e quasi il 20% sotto l'obiettivo interno del quarto trimestre, secondo il Wall Street Journal. Nel terzo trimestre i ricavi erano cresciuti di circa il 50%.",
+    "La notizia è uscita giovedì sera: i futures sul Nasdaq 100 hanno perso circa l'1,8%, SoftBank è arrivata a cedere il 10% a Tokyo. Venerdì sono scesi soprattutto i titoli legati alla spesa in data center, come CoreWeave e Nebius."
+   ],
+   "perche": "Il mercato legge i ricavi di OpenAI come un termometro della spesa in intelligenza artificiale, che sostiene Nvidia e buona parte del Nasdaq.",
+   "livelli": [],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Dealroom — OpenAI's revenue stalls at a $50B run rate",
+     "url": "https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4/"
+    },
+    {
+     "titolo": "ValueAdd VC — OpenAI trails its Q4 revenue target",
+     "url": "https://valueaddvc.com/pulse/openai-revenue-50b-run-rate-20-percent-below-target-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-cloudflare-quantum",
+   "t": "2026-12-03T16:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Cloudflare anticipa al 2027 la difesa dai computer quantistici",
+   "sottotitolo": "Riguarda anche la crittografia su cui si basano le firme di bitcoin. Saylor: nessun attacco dimostrato.",
+   "testo": [
+    "Cloudflare ha annunciato che porterà tutta la sua rete alla crittografia post-quantistica entro il 2027, due anni prima del previsto, sostituendo i sistemi basati su RSA e curve ellittiche. Le firme di bitcoin usano proprio le curve ellittiche.",
+    "L'annuncio è arrivato dopo un appello di agenzie di sicurezza USA e grandi aziende tech a fare in fretta. Michael Saylor ha ricordato che non è stato dimostrato alcun attacco pratico alla crittografia di bitcoin, e un crittografo di Coinbase ha detto che le debolezze segnalate finora sembrano classiche, non quantistiche."
+   ],
+   "perche": "È uno dei motivi della vendita su bitcoin di questi giorni: il timore non è un furto avvenuto, ma i tempi lenti con cui bitcoin potrebbe aggiornarsi.",
+   "livelli": [],
+   "asset": [
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bitcoin Magazine — Cloudflare speeds up quantum deadline",
+     "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin"
+    },
+    {
+     "titolo": "EdgeX/Bitcoin Magazine — Cloudflare pulls post-quantum deadline forward",
+     "url": "https://pro.edgex.exchange/en-US/news/article/cloudflare-post-quantum-2027-saylor-bitcoin"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-huang-senato",
+   "t": "2026-12-03T15:13:00Z",
+   "categoria": "azionario",
+   "titolo": "Huang al Senato: tre ore di domande sul caso Megaspeed",
+   "sottotitolo": "Il capo di Nvidia nega di aver passato informazioni riservate",
+   "testo": [
+    "Il 3 dicembre Jensen Huang è stato ascoltato per circa tre ore dalla commissione Bancaria del Senato sui chip di Nvidia finiti in Cina attraverso il cliente Megaspeed. Huang ha detto di non aver mai fornito informazioni sensibili o riservate alla persona sospettata di lavorare per Pechino (NBC News).",
+    "La commissione ha fissato per il 17 dicembre l'audizione del segretario al Commercio Howard Lutnick. Il giorno dopo l'audizione Nvidia ha rinviato il rapporto trimestrale per debolezze nei controlli interni, che il mercato considera il vero problema."
+   ],
+   "perche": "Il rischio per il Nasdaq 100 non è politico ma contabile: oggi scade il termine per il 10-Q di Nvidia.",
+   "livelli": [
+    "NQ (Nasdaq 100): 26.454 / 27.000"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "NBC News — Senators grill Nvidia CEO Jensen Huang",
+     "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
+    },
+    {
+     "titolo": "CNBC — Huang transcript",
+     "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-sussidi-disoccupazione",
+   "t": "2026-12-03T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Sussidi di disoccupazione al minimo dal 1969",
+   "sottotitolo": "181.000 richieste contro 195.000 attese: pochi licenziamenti, anche se le assunzioni rallentano.",
+   "testo": [
+    "Le nuove richieste di sussidio nella settimana fino al 28 novembre sono scese a 181.000, il livello più basso da maggio 1969, contro le 195.000 attese. Le richieste continuative sono salite di 44.000 a 1,73 milioni, segno che chi perde il lavoro fa più fatica a trovarne un altro.",
+    "Il report Challenger ha contato 75.321 tagli annunciati a novembre (+71% sul mese), ma da inizio anno i tagli restano il 41% sotto il 2025. Il giorno del dato il dollaro è salito e i rendimenti pure. Il giorno dopo il rapporto sull'occupazione ha però mostrato −6.000 posti a novembre."
+   ],
+   "perche": "Pochi licenziamenti e salari ancora solidi sono il motivo per cui la Fed alza i tassi anche con un mercato del lavoro che assume meno.",
+   "livelli": [],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters via Spokesman-Review — US weekly jobless claims drop to 57-1/2-year low",
+     "url": "https://www.spokesman.com/stories/2026/dec/03/us-labor-market-resilient-as-weekly-jobless-claims/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-bitcoin",
    "t": "2026-12-03T11:00:00Z",
    "categoria": "crypto",
@@ -968,169 +1262,31 @@
    ]
   },
   {
-   "id": "2026-12-04-review-settimana",
-   "t": "2026-12-04T21:50:00Z",
-   "tipo": "review",
+   "id": "2026-12-02-iran-blocco",
+   "t": "2026-12-02T12:00:00Z",
    "categoria": "macro",
-   "breaking": false,
-   "titolo": "Market Review della settimana: AI e Nvidia affondano il Nasdaq, l'oro chiude a +3%",
-   "sottotitolo": "Lavoro USA in calo, dollaro forte ma in frenata, bitcoin ai minimi da un anno. Mercoledì la Fed.",
+   "titolo": "Trump esclude l'accordo con l'Iran e punta sul blocco",
+   "sottotitolo": "Pressione economica invece della diplomazia, Teheran minaccia il petrolio del Golfo",
    "testo": [
-    "Indici: venerdì l'S&P 500 ha chiuso a 7.297,07 (−1,47%) e il Nasdaq Composite a 24.187,18 (−2,36%), trascinati da Nvidia (−8%) sul rinvio del rapporto trimestrale. Il Nasdaq 100 ha perso quota 27.000; il VIX è salito verso 21,8.",
-    "Macro e dollaro: il rapporto sul lavoro ha segnato −6.000 posti contro +92.000 attesi. Il dollaro è sceso da 105,17 a 104,70 e il decennale al 5,00%, ma il rialzo Fed di mercoledì 9 resta nei prezzi. Lo yen ha superato quota 160.",
-    "Oro e crypto: il future Comex ha chiuso a 3.756,40, +3,21% nella settimana, rimbalzando dai minimi di venerdì mattina sotto 3.650. Bitcoin invece è sceso fino all'area 51.000–53.000, minimo da oltre un anno."
+    "Il presidente americano ha escluso un'intesa con l'Iran e ha indicato la strada della pressione economica, con blocco navale e sanzioni (Stars and Stripes). Teheran ha risposto minacciando le esportazioni di petrolio dei paesi del Golfo.",
+    "Il petrolio ha reagito con un rialzo contenuto: il mercato tratta lo Stretto di Hormuz come un rischio da pagare con un premio sul prezzo, non come un'interruzione reale delle forniture. Il 9 dicembre gli Stati Uniti hanno aggiunto nuove sanzioni su una rete che trasporta greggio iraniano."
    ],
-   "perche": "La settimana prossima è dominata dalla Fed del 9 dicembre: tono di Powell su 2027, Nvidia e yen sono i tre fattori che possono muovere NQ, oro e dollaro.",
+   "perche": "Finché Hormuz resta un premio e non uno shock, il petrolio oscilla fra 90 e 95 dollari; un blocco effettivo delle forniture sarebbe un fattore di inflazione e un sostegno per l'oro.",
    "livelli": [
-    "NQ: 27.000 da riconquistare; supporti stimati 26.800 e 26.500",
-    "Oro: 3.780–3.800 resistenze, 3.700 supporto",
-    "DXY: 104,70 e 105,17",
-    "USD/JPY: 162–164 zona di possibile intervento"
+    "Brent: 90 / 95"
    ],
    "asset": [
-    "NQ",
-    "ES",
     "XAUUSD",
-    "DXY",
-    "BTC"
+    "DXY"
    ],
    "fonti": [
     {
-     "titolo": "Reuters via MarketScreener — Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
-     "url": "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624"
+     "titolo": "Stars and Stripes — Trump: economic pressure, not diplomacy, on Iran (02/12)",
+     "url": "https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html"
     },
     {
-     "titolo": "Goldseek — Comex gold ends the week 3.21% higher",
-     "url": "https://goldseek.com/article/comex-gold-ends-week-321-higher-375640"
-    },
-    {
-     "titolo": "FXEmpire — US Non-Farm Payrolls fall by 6,000",
-     "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-07-borsa-23-ore",
-   "t": "2026-12-07T02:00:00Z",
-   "categoria": "azionario",
-   "titolo": "Wall Street ora tratta 23 ore al giorno",
-   "sottotitolo": "Da domenica notte Nasdaq e NYSE Arca hanno una sessione notturna: le azioni USA si muovono anche mentre in America si dorme.",
-   "testo": [
-    "Dalle 21:00 di New York di domenica 6 dicembre (le 03:00 italiane di lunedì) Nasdaq e NYSE Arca hanno aperto una nuova sessione notturna fino alle 4:00 del mattino di New York. Con le sessioni già esistenti, le azioni USA si scambiano quasi 23 ore su 24 dal lunedì al venerdì, con una pausa di un'ora la sera.",
-    "Il floor del New York Stock Exchange non cambia orari, ma i titoli quotati al NYSE si possono scambiare di notte sulle piattaforme elettroniche. Gli indici di riferimento e le chiusure ufficiali restano quelle di sempre."
-   ],
-   "perche": "Fino a ieri di notte si muovevano solo i futures su Nasdaq e S&P. Ora anche le singole azioni, come Nvidia, possono reagire alle notizie asiatiche ed europee prima dell'apertura: i gap del mattino potrebbero formarsi già nella notte.",
-   "livelli": [],
-   "asset": [
-    "NQ",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "Axios — Overnight stock trading is coming",
-     "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
-    },
-    {
-     "titolo": "Nasdaq — 23/5 Trading Information Hub",
-     "url": "https://www.nasdaq.com/23-5-trading"
-    },
-    {
-     "titolo": "The News — Wall Street goes 23/5 from Dec 6",
-     "url": "https://thenews.com.pk/latest/1426305-wall-street-goes-235-from-dec-6-how-overnight-trading-works"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-nvidia-controlli",
-   "t": "2026-12-04T23:00:00Z",
-   "categoria": "azionario",
-   "titolo": "Nvidia ammette \"debolezze rilevanti\" nei controlli contabili",
-   "sottotitolo": "Il rapporto trimestrale slitta: l'indagine sul CEO Huang arriva fino ai conti.",
-   "testo": [
-    "Venerdì sera Nvidia ha depositato alla SEC l'avviso di ritardo (NT 10-Q) per il trimestre chiuso il 25 ottobre. La società dice di aver trovato debolezze rilevanti nei controlli interni sui bilanci e conta di depositare il 10-Q entro i cinque giorni di proroga.",
-    "Il problema nasce dall'indagine del consiglio, aperta l'8 novembre, sulle relazioni del CEO Jensen Huang e su possibili violazioni delle regole sull'export di chip. Nvidia precisa che i bilanci già pubblicati non contengono errori, ma le conclusioni precedenti sull'efficacia dei controlli non vanno più considerate affidabili. Giovedì Huang aveva testimoniato davanti alla commissione bancaria del Senato.",
-    "Il titolo ha chiuso venerdì a 138,81 dollari (−7,8%). La proroga scade intorno a mercoledì 9 dicembre, il giorno della Fed; giovedì 10 Huang è atteso a un'audizione a porte chiuse della commissione Intelligence della Camera (Yahoo Finance)."
-   ],
-   "perche": "Nvidia pesa moltissimo sul Nasdaq 100: finché il 10-Q non è depositato, ogni notizia sul titolo può muovere l'indice. La scadenza della proroga cade questa settimana, la stessa della Fed.",
-   "livelli": [
-    "NQ: 27.000 da riconquistare (stima)"
-   ],
-   "asset": [
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Axios — Nvidia acknowledges material weaknesses",
-     "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
-    },
-    {
-     "titolo": "Dealroom — Nvidia delays its quarterly filing",
-     "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/"
-    },
-    {
-     "titolo": "Stock Analysis — Nvidia delays its 10-Q",
-     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
-    },
-    {
-     "titolo": "Yahoo Finance — Nvidia delays its 10-Q",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-03-openai-ricavi",
-   "t": "2026-12-03T23:30:00Z",
-   "categoria": "azionario",
-   "titolo": "OpenAI ferma a 50 miliardi di ricavi annui, il Nasdaq la paga",
-   "sottotitolo": "Secondo il Wall Street Journal è quasi il 20% sotto l'obiettivo interno del trimestre.",
-   "testo": [
-    "A fine novembre i ricavi annualizzati di OpenAI erano intorno ai 50 miliardi di dollari: più o meno come due mesi prima e quasi il 20% sotto l'obiettivo interno del quarto trimestre, secondo il Wall Street Journal. Nel terzo trimestre i ricavi erano cresciuti di circa il 50%.",
-    "La notizia è uscita giovedì sera: i futures sul Nasdaq 100 hanno perso circa l'1,8%, SoftBank è arrivata a cedere il 10% a Tokyo. Venerdì sono scesi soprattutto i titoli legati alla spesa in data center, come CoreWeave e Nebius."
-   ],
-   "perche": "Il mercato legge i ricavi di OpenAI come un termometro della spesa in intelligenza artificiale, che sostiene Nvidia e buona parte del Nasdaq.",
-   "livelli": [],
-   "asset": [
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Dealroom — OpenAI's revenue stalls at a $50B run rate",
-     "url": "https://dealroom.co/news/178766-openai-s-revenue-stalls-at-a-50b-run-rate-about-20-below-its-internal-q4/"
-    },
-    {
-     "titolo": "ValueAdd VC — OpenAI trails its Q4 revenue target",
-     "url": "https://valueaddvc.com/pulse/openai-revenue-50b-run-rate-20-percent-below-target-2026"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-05-reko-diq",
-   "t": "2026-12-05T09:00:00Z",
-   "categoria": "materie",
-   "titolo": "Attacco alla miniera di Reko Diq: il rischio Pakistan entra nel rame",
-   "sottotitolo": "Militanti prendono ostaggi in uno dei più grandi giacimenti di rame e oro non ancora sfruttati.",
-   "testo": [
-    "Sabato militanti hanno attaccato un campo del progetto Reko Diq di Barrick Mining nel Belucistan, in Pakistan, prendendo diversi ostaggi, anche stranieri. Il governo lo attribuisce a gruppi legati all'Esercito di liberazione del Belucistan e ha avviato un'operazione militare.",
-    "Reko Diq è uno dei maggiori giacimenti di rame e oro ancora da sviluppare al mondo. Barrick ne possiede il 50% e aveva già rallentato i lavori, rinviando la revisione del progetto a metà 2027 per la sicurezza. La miniera non è ancora in produzione."
-   ],
-   "perche": "Non toglie rame oggi, ma rende più incerta l'offerta dei prossimi anni: un tema in più a sostegno dei metalli industriali.",
-   "livelli": [],
-   "asset": [
-    "HG",
-    "XAUUSD"
-   ],
-   "fonti": [
-    {
-     "titolo": "CP24 — Militants take hostages at Barrick's project in Pakistan",
-     "url": "https://www.cp24.com/news/world/2026/12/04/militants-take-hostages-at-canadian-miner-barricks-project-in-pakistan/"
-    },
-    {
-     "titolo": "Devdiscourse — Militants take hostages at Barrick mining project",
-     "url": "https://www.devdiscourse.com/article/international/4016881-militants-take-hostages-at-barrick-mining-project-in-pakistan"
-    },
-    {
-     "titolo": "Mining.com — Pakistan separatists unravel Barrick's Reko Diq plans",
-     "url": "https://www.mining.com/pakistan-separatists-unravel-barricks-reko-diq-plans/"
+     "titolo": "WiseVoter (Reuters) — Brent crude rises to $91",
+     "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
     }
    ]
   },
@@ -1192,153 +1348,30 @@
    ]
   },
   {
-   "id": "2026-12-04-bitcoin-sotto-50000",
-   "t": "2026-12-04T15:00:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin perde quota 50.000, la prima volta da agosto 2024",
-   "sottotitolo": "Liquidazioni per oltre un miliardo e ETF in uscita: il minimo tocca circa 47.500.",
+   "id": "2026-12-01-jolts-ism",
+   "t": "2026-12-01T15:00:00Z",
+   "categoria": "macro",
+   "titolo": "Il lavoro americano tiene e le fabbriche accelerano",
+   "sottotitolo": "Posti vacanti a 7,74 milioni, ISM manifatturiero a 55,4",
    "testo": [
-    "Venerdì bitcoin è sceso a circa 49.100 dollari, perdendo per la prima volta quota 50.000 da agosto 2024; nel pomeriggio ha toccato circa 47.560. È intorno al 60% sotto il massimo storico vicino ai 126.000.",
-    "Secondo CoinGlass le liquidazioni sulle crypto hanno superato 1,1 miliardi in 24 ore, quasi l'80% su posizioni long di bitcoin. Giovedì gli ETF spot su bitcoin avevano registrato uscite nette per circa 715 milioni."
+    "A ottobre le offerte di lavoro negli Stati Uniti sono state 7,74 milioni, sopra i 7,46 milioni attesi (BLS). Nello stesso giorno l'indice ISM del settore manifatturiero di novembre è salito a 55,4 contro 55,0 previsto, vicino ai livelli più alti degli ultimi quattro anni.",
+    "Sono dati che, a inizio dicembre, hanno dato forza al dollaro e all'idea che la Fed possa continuare ad alzare i tassi. Il quadro si è poi complicato venerdì 4 con il calo inatteso degli occupati di novembre."
    ],
-   "perche": "La vendita di leva su bitcoin accompagna quella sui titoli AI: è un segnale di avversione al rischio che pesa anche sul Nasdaq.",
-   "livelli": [
-    "BTC: 50.000 da riconquistare; minimo di venerdì circa 47.500"
-   ],
-   "asset": [
-    "BTC",
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "crypto.news — Bitcoin breaks $50,000",
-     "url": "https://crypto.news/bitcoin-below-50000-traders-eye-40000/"
-    },
-    {
-     "titolo": "KuCoin/Coinpedia — Bitcoin falls below $50,000",
-     "url": "https://www.kucoin.com/news/flash/bitcoin-falls-below-50-000-amid-etf-outflows-and-market-weakness"
-    },
-    {
-     "titolo": "Decrypt — Trump Media and Bitcoin liquidation levels",
-     "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?amp=1"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-trump-media-btc",
-   "t": "2026-12-04T20:00:00Z",
-   "categoria": "crypto",
-   "titolo": "Trump Media sotto pressione sul prestito garantito da bitcoin",
-   "sottotitolo": "Bitcoin è sceso dentro la zona di liquidazione stimata: la società ha versato 25 milioni.",
-   "testo": [
-    "Trump Media si è finanziata con prestiti garantiti da bitcoin presso Blockchain.com e Coinbase. Sul prestito da 200 milioni di Blockchain.com, il creditore può vendere il collaterale se il rapporto prestito/garanzia arriva all'87%.",
-    "Secondo stime di CNBC la soglia cadeva fra 49.200 e 51.500 dollari, e venerdì bitcoin è sceso sotto. Una fonte di Reuters riferisce che la società ha trasferito 25 milioni per coprire una richiesta di margine."
-   ],
-   "perche": "Le aziende che hanno messo bitcoin a garanzia possono diventare venditrici forzate proprio sui minimi, accelerando le discese.",
-   "livelli": [
-    "BTC: 49.200–51.500 zona di liquidazione stimata"
-   ],
-   "asset": [
-    "BTC"
-   ],
-   "fonti": [
-    {
-     "titolo": "Decrypt — Trump Media could get rekt",
-     "url": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?amp=1"
-    },
-    {
-     "titolo": "Cointelegraph — Trump Media reveals Bitcoin loan terms",
-     "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12"
-    },
-    {
-     "titolo": "Reuters via GV Wire — Trump Media transfers $25 million",
-     "url": "https://gvwire.com/2026/12/04/trump-media-transfers-25-million-to-cover-blockchain-com-margin-call-source-says/"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-03-cloudflare-quantum",
-   "t": "2026-12-03T16:00:00Z",
-   "categoria": "crypto",
-   "titolo": "Cloudflare anticipa al 2027 la difesa dai computer quantistici",
-   "sottotitolo": "Riguarda anche la crittografia su cui si basano le firme di bitcoin. Saylor: nessun attacco dimostrato.",
-   "testo": [
-    "Cloudflare ha annunciato che porterà tutta la sua rete alla crittografia post-quantistica entro il 2027, due anni prima del previsto, sostituendo i sistemi basati su RSA e curve ellittiche. Le firme di bitcoin usano proprio le curve ellittiche.",
-    "L'annuncio è arrivato dopo un appello di agenzie di sicurezza USA e grandi aziende tech a fare in fretta. Michael Saylor ha ricordato che non è stato dimostrato alcun attacco pratico alla crittografia di bitcoin, e un crittografo di Coinbase ha detto che le debolezze segnalate finora sembrano classiche, non quantistiche."
-   ],
-   "perche": "È uno dei motivi della vendita su bitcoin di questi giorni: il timore non è un furto avvenuto, ma i tempi lenti con cui bitcoin potrebbe aggiornarsi.",
+   "perche": "Domanda di lavoro e industria solide sostengono un dollaro forte e una Fed da falco: è uno dei motivi per cui il rialzo di oggi è quasi certo.",
    "livelli": [],
-   "asset": [
-    "BTC"
-   ],
-   "fonti": [
-    {
-     "titolo": "Bitcoin Magazine — Cloudflare speeds up quantum deadline",
-     "url": "https://bitcoinmagazine.com/news/cloudflare-quantum-deadline-bitcoin"
-    },
-    {
-     "titolo": "EdgeX/Bitcoin Magazine — Cloudflare pulls post-quantum deadline forward",
-     "url": "https://pro.edgex.exchange/en-US/news/article/cloudflare-post-quantum-2027-saylor-bitcoin"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-tesorerie-bitcoin",
-   "t": "2026-12-04T10:00:00Z",
-   "categoria": "crypto",
-   "titolo": "Le aziende-tesoreria di bitcoin passano da compratrici a venditrici",
-   "sottotitolo": "Metaplanet valuta vendite; Strategy ha già venduto sotto il suo prezzo medio di carico.",
-   "testo": [
-    "Bloomberg riporta che Metaplanet, uno dei maggiori detentori societari di bitcoin, sta valutando vendite. Strategy, il primo detentore, aveva già ripreso a vendere bitcoin a circa 63.957 dollari, sotto il costo medio di circa 75.400, per pagare dividendi e riacquistare azioni.",
-    "Queste società hanno comprato a prezzi più alti di quelli attuali: con bitcoin intorno a 50.000, gran parte delle loro riserve è in perdita."
-   ],
-   "perche": "Per anni sono state una fonte costante di domanda; se diventano venditrici, il mercato perde un sostegno importante.",
-   "livelli": [],
-   "asset": [
-    "BTC"
-   ],
-   "fonti": [
-    {
-     "titolo": "Bloomberg Government — Metaplanet weighs crypto sales",
-     "url": "https://news.bgov.com/crypto/second-biggest-bitcoin-hoarder-metaplanet-weighs-crypto-sales"
-    },
-    {
-     "titolo": "Asianet Newsable — Strategy ends four-week pause with Bitcoin sale",
-     "url": "https://newsable.asianetnews.com/markets/mstr-stock-slides-after-strategy-ends-four-week-pause-with-104m-bitcoin-sale-articleshow-l4bphyi"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-06-fed-rialzo",
-   "t": "2026-12-06T12:00:00Z",
-   "categoria": "tassi",
-   "titolo": "Fed, mercoledì il rialzo: decidono i prezzi, non Trump",
-   "sottotitolo": "Il mercato dà per quasi certi 25 punti base il 9 dicembre, nonostante il lavoro debole.",
-   "testo": [
-    "La Fed guidata da Kevin Warsh si riunisce l'8 e 9 dicembre. Il tasso è fra 3,75% e 4% dopo il rialzo di settembre, il primo dal 2023, e la pausa di ottobre. Già prima della riunione di ottobre i futures davano circa l'88% di probabilità a un rialzo di 25 punti base a dicembre.",
-    "La spinta viene dall'inflazione alimentata dalla guerra con l'Iran e dai dazi. Trump chiede tassi più bassi, ma la maggior parte del comitato si aspetta di alzarli o tenerli fermi. Il rapporto sul lavoro di novembre (−6.000 posti) ha abbassato le attese sui rialzi del 2027 più che su quello di dicembre."
-   ],
-   "perche": "Mercoledì sera conterà più il tono di Warsh e la proiezione dei tassi per il 2027 della decisione in sé: è lì che si muovono dollaro, oro e Nasdaq.",
-   "livelli": [
-    "DXY: 104,70 dopo le NFP; 105,17 prima del dato"
-   ],
    "asset": [
     "DXY",
     "XAUUSD",
-    "NQ"
+    "ES"
    ],
    "fonti": [
     {
-     "titolo": "Admiral Markets — Warsh press conference October 2026",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/warsh-press-conference-october-2026"
+     "titolo": "BLS — JOLTS, ottobre 2026",
+     "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
     },
     {
-     "titolo": "investingLive — December rate hike bets barely budge",
-     "url": "https://investinglive.com/central-banks/much-ado-about-nothing-fed-chair-warsh-talks-up-a-storm-but-december-rate-hike-bets-barely-budge/"
-    },
-    {
-     "titolo": "Daily Beast — Fed holds after September hike",
-     "url": "https://www.thedailybeast.com/trump-suffers-blow-as-fed-blows-off-interest-rate-cut"
+     "titolo": "investingLive — US ISM manufacturing PMI for November 55.4 vs 55.0 expected",
+     "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
     }
    ]
   },
@@ -1370,6 +1403,64 @@
     {
      "titolo": "Kurs.com.ua — Inflazione eurozona per paese",
      "url": "https://kurs.com.ua/en/novost/1490703-infljacija-v-evrozoni-spovilnilasja-vpershe-za-p039jat-misjaciv"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-trump-israele-iran",
+   "t": "2026-11-30T23:00:00Z",
+   "categoria": "macro",
+   "titolo": "Trump frena Israele sull'Iran, il petrolio quasi non reagisce",
+   "sottotitolo": "Niente nuovi attacchi finché Israele non avrà un governo con un mandato chiaro.",
+   "testo": [
+    "Domenica 29 novembre Trump ha detto ad Axios che Israele non deve colpire di nuovo l'Iran finché non ci sarà un nuovo governo con un mandato chiaro, e ha negato di aver dato il via libera a nuovi attacchi. Netanyahu guida un governo provvisorio e sta trattando un governo di unità nazionale con Gadi Eisenkot.",
+    "Il petrolio ha reagito poco: martedì 1 dicembre mattina il WTI saliva dello 0,9% a 83,81 dollari e il Brent dell'1% circa a 91,73. Lo stesso giorno il comando americano ha detto di aver distrutto un mezzo iraniano che tentava di posare mine nello Stretto di Hormuz."
+   ],
+   "perche": "Una frenata sull'escalation riduce il premio di rischio sul petrolio, ma gli incidenti a Hormuz lo tengono vivo: è uno dei motivi per cui l'oro resta richiesto.",
+   "livelli": [
+    "Brent: 90 e 95 dollari aree psicologiche"
+   ],
+   "asset": [
+    "USOIL",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo News — Trump tells Netanyahu to hold off on Iran strikes",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-tells-netanyahu-hold-off-104507298.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-11-23-huang-torna-nvidia",
+   "t": "2026-11-23T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Huang torna alla guida di Nvidia con la spinta di Trump",
+   "sottotitolo": "Il titolo +31,5% in un giorno, ma l'indagine interna continua fino ai conti.",
+   "testo": [
+    "Jensen Huang si era dimesso il 12 novembre, tra un'indagine dell'FBI e le audizioni al Congresso legate a una sua relazione personale. Il 23 novembre il consiglio di Nvidia lo ha reintegrato come CEO e il titolo ha chiuso a 165,05 dollari, +31,48%, la sua seduta migliore dal 2003.",
+    "Trump ha detto di aver convinto il consiglio; la Casa Bianca ha confermato che il presidente era collegato alla riunione del 22 novembre. Il consiglio ha scritto alla SEC di aver ricevuto rassicurazioni dal governo sulla sicurezza nazionale, ma l'indagine dei consiglieri indipendenti continua. Da lì è nato il problema dei controlli contabili che ha fatto slittare il 10-Q e ha riportato il titolo a 138,81 dollari venerdì 4 dicembre."
+   ],
+   "perche": "Nvidia è il titolo più pesante del Nasdaq 100: la vicenda Huang è passata dal rischio reputazionale a quello sui conti, e il mercato lo sta prezzando.",
+   "livelli": [
+    "NVDA: 124,50 minimo dell'anno; 138,81 chiusura del 4/12"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — NVDA rose 31% the day Nvidia reinstated Jensen Huang",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-rose-31-day-nvidia-181525034.html"
+    },
+    {
+     "titolo": "Reuters via MarketScreener — Trump's interactions with ex-Nvidia CEO Jensen Huang in the spotlight",
+     "url": "https://www.marketscreener.com/news/trump-s-interactions-with-ex-nvidia-ceo-jensen-huang-in-the-spotlight-ce785edbd08ef727"
+    },
+    {
+     "titolo": "Yahoo Finance — Nvidia delays its 10-Q",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
     }
    ]
   }
