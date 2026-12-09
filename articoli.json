@@ -1,6 +1,114 @@
 {
- "aggiornato": "2026-12-09T08:40:00Z",
+ "aggiornato": "2026-12-09T13:49:00Z",
  "articoli": [
+  {
+   "id": "2026-12-09-dollaro-rendimenti",
+   "t": "2026-12-09T11:14:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro e rendimenti rifiatano prima della Fed",
+   "sottotitolo": "Decennale USA al 4,97%, dollaro sotto il massimo di 21 mesi",
+   "testo": [
+    "Nella mattinata europea il dollaro ha perso un po' di terreno: l'indice DXY era a 104,77 alle 12:14 italiane, sotto il massimo di 21 mesi a 105,31 toccato la settimana scorsa (FinScans). Il rendimento del Treasury a 10 anni è sceso di 5 punti base al 4,97%.",
+    "L'euro valeva 1,0866 dollari e il dollaro 161,2 yen (Economies.com), poco sotto il massimo di quattro mesi di 161,475 che tiene alta l'attenzione su un possibile intervento di Tokyo. La Banca del Giappone si riunisce il 17 e 18 dicembre.",
+    "Le attese sulla Fed sono divise sul 2027: ING si aspetta che il grafico dei tassi indichi un solo rialzo in più, StoneX due (FinScans, piQ Markets)."
+   ],
+   "perche": "Un dollaro che scende già prima della decisione segnala posizioni lunghe affollate: se il grafico dei tassi delude, il calo può accelerare e aiutare l'oro.",
+   "livelli": [
+    "DXY: 104,50 / 104,70 / 104,90 / 105,31",
+    "USD/JPY: 161,475 (massimo di 4 mesi)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinScans — Gold rebounds to $3,781 as markets await Fed rate decision",
+     "url": "https://finscans.com/news/2026/12/09/gold-rebounds-to-3781-as-markets-await-fed-rate-decision-at"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    },
+    {
+     "titolo": "piQ Markets — US equity futures slip as Nvidia drags chips before Fed decision",
+     "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-oro-fed",
+   "t": "2026-12-09T11:14:00Z",
+   "categoria": "materie",
+   "titolo": "L'oro rimbalza verso 3.800 in attesa della Fed",
+   "sottotitolo": "Dal minimo di 3.736 alla zona 3.800 con dollaro e rendimenti in calo",
+   "testo": [
+    "Nella notte l'oro spot era fermo intorno a 3.755 dollari l'oncia (Reuters). In mattinata è risalito: FinScans riporta un rimbalzo a circa 3.781 da un minimo di 3.736, mentre il future si muoveva intorno a 3.798–3.803 con un range del giorno di circa 3.760–3.809 (Economies.com, Yahoo Finance).",
+    "La spinta viene dal dollaro che rifiata (DXY 104,77) e dal rendimento del decennale USA sceso di 5 punti base al 4,97%. L'argento resta debole: −1,1% a 44,57 dollari nella notte (Reuters). Gli ETF sull'oro hanno perso 1,6 miliardi di dollari a novembre.",
+    "Il mercato aspetta il grafico dei tassi della Fed di stasera e l'inflazione americana di domani alle 14:30."
+   ],
+   "perche": "Se la Fed non indica altri rialzi l'oro ha spazio per superare la zona 3.800–3.823; se li indica, il minimo di oggi a 3.736 e i 3.700 diventano il riferimento.",
+   "livelli": [
+    "XAUUSD: 3.700 / 3.736 (minimo di oggi) / 3.800–3.809 / 3.822,83 (spot e future differiscono di circa 20 dollari)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinScans — Gold rebounds to $3,781 as markets await Fed rate decision",
+     "url": "https://finscans.com/news/2026/12/09/gold-rebounds-to-3781-as-markets-await-fed-rate-decision-at"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    },
+    {
+     "titolo": "Yahoo Finance — Gold price today, Wednesday, December 9, 2026",
+     "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html"
+    },
+    {
+     "titolo": "Reuters via Business Recorder — Gold subdued as US Fed rate decision looms",
+     "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-future-chip",
+   "t": "2026-12-09T10:17:00Z",
+   "categoria": "azionario",
+   "titolo": "Future USA in calo, i chip pesano prima della Fed",
+   "sottotitolo": "Nasdaq 100 −1,1% in mattinata, stasera i conti di Broadcom e Adobe",
+   "testo": [
+    "In mattinata i future sugli indici americani sono scesi: alle 11:17 italiane S&P 500 −0,61%, Nasdaq 100 −1,11% e Dow −0,45% (piQ Markets). In pre-mercato Nvidia perdeva l'1%, mentre iux24 indicava AMD −2,1%, Micron −2,6% e Broadcom −2%.",
+    "Fra i singoli titoli Lululemon cedeva l'8,7% e GameStop il 5,4% dopo i conti. Stasera, a mercato chiuso, tocca a Broadcom e Adobe: per Broadcom è il primo test sui chip per l'intelligenza artificiale dopo la settimana difficile di Nvidia.",
+    "Il calo arriva nel giorno della Fed, con un rialzo di 25 punti base quasi certo: il mercato aspetta il grafico dei tassi delle 20:00 per capire quanti altri rialzi arriveranno nel 2027."
+   ],
+   "perche": "Con i chip deboli il Nasdaq 100 parte svantaggiato rispetto all'S&P 500: la Fed delle 20:00 e i conti di Broadcom dopo le 22:00 possono cambiare il quadro in poche ore.",
+   "livelli": [
+    "NQ (Nasdaq 100): 26.454 (chiusura di lunedì) / 26.200 (stima) / 26.800 (stima)",
+    "ES (S&P 500): 7.222 (chiusura di lunedì) / 7.257 (chiusura di martedì) / 7.300"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "piQ Markets — US equity futures slip as Nvidia drags chips before Fed decision",
+     "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
+    },
+    {
+     "titolo": "iux24 — US stock futures dip ahead of Fed decision",
+     "url": "https://www.iux24.com/news/us-stock-futures-dip-as-investors-await-federal-reserve-rate-decision-and-inflation-data-20261209/"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    }
+   ]
+  },
   {
    "id": "2026-12-09-boc",
    "t": "2026-12-09T07:00:00Z",
@@ -66,7 +174,7 @@
    "titolo": "Petrolio intorno a 91: drone sul gas saudita, scorte USA in salita",
    "sottotitolo": "Goldman alza la stima di dicembre sul Brent a 105 dollari",
    "testo": [
-    "Il Brent ha chiuso martedì a 90,75 dollari (+1%) e il WTI a 82,29. Nella notte asiatica il Brent si è mosso fra 90,5 e 91 dollari: fonti diverse riportano un piccolo rialzo e un piccolo calo a orari diversi.",
+    "Il Brent ha chiuso martedì a 90,75 dollari (+1%) e il WTI a 82,29. Nella notte asiatica il Brent si è mosso fra 90,5 e 91 dollari: fonti diverse riportano un piccolo rialzo e un piccolo calo a orari diversi. In mattinata il Brent era a 90,62 e il WTI a 82,26 (Economies.com).",
     "Martedì un drone degli Houthi ha colpito un impianto del gas a Khamis Mushait, nel sud dell'Arabia Saudita, e gli Stati Uniti hanno sanzionato una rete che trasporta petrolio iraniano. Dall'altra parte, l'API ha segnalato scorte di greggio in aumento di 2,23 milioni di barili, più del previsto; oggi alle 16:30 i dati ufficiali EIA.",
     "Goldman Sachs ha alzato la stima di dicembre sul Brent da 90 a 105 dollari (Reuters)."
    ],
@@ -86,6 +194,10 @@
     {
      "titolo": "HDFC Sky — Oil prices today, Dec 9, 2026",
      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
     }
    ]
   },
@@ -93,10 +205,10 @@
    "id": "2026-12-09-bitcoin-fed",
    "t": "2026-12-09T02:41:00Z",
    "categoria": "crypto",
-   "titolo": "Bitcoin fermo sotto 48.000 prima della Fed",
-   "sottotitolo": "Ether intorno a 1.430 dollari",
+   "titolo": "Bitcoin intorno a 48.000 prima della Fed",
+   "sottotitolo": "Risale dai 47.447 della notte",
    "testo": [
-    "Nella notte bitcoin valeva circa 47.447 dollari ed ether 1.428, secondo Reuters, sostanzialmente fermi rispetto a martedì. Bitcoin resta lontano dai 50.000 persi venerdì scorso per la prima volta da agosto 2024.",
+    "Nella notte bitcoin valeva circa 47.447 dollari ed ether 1.428 (Reuters); in mattinata bitcoin era salito a circa 48.375 (Economies.com). Resta lontano dai 50.000 persi venerdì scorso per la prima volta da agosto 2024: la settimana chiusa il 6 dicembre, con un minimo vicino a 40.800, è stata la peggiore da giugno 2022.",
     "Come per l'oro, il mercato crypto aspetta la Fed: un dollaro più debole dopo la decisione sarebbe il caso più favorevole, un dollaro più forte quello più pesante."
    ],
    "perche": "Bitcoin si muove sempre più insieme al Nasdaq: è un termometro dell'appetito per il rischio prima della Fed.",
@@ -108,35 +220,10 @@
     {
      "titolo": "Reuters via Business Recorder — Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
      "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-oro-fed",
-   "t": "2026-12-09T02:41:00Z",
-   "categoria": "materie",
-   "titolo": "L'oro scivola verso 3.750 in attesa della Fed",
-   "sottotitolo": "Dollaro vicino ai massimi di 21 mesi, yen a 160,9",
-   "testo": [
-    "Nella notte l'oro spot era intorno a 3.754 dollari l'oncia, fermo secondo Reuters, sotto il range di 3.770–3.811 di martedì e lontano dal massimo di lunedì a 3.822,83. Il future di febbraio aveva chiuso martedì a 3.780,70.",
-    "Pesa un dollaro che resta vicino ai massimi da marzo 2025, con l'euro a 1,0857 e lo yen a 160,9 per dollaro. Il mercato aspetta il grafico dei tassi della Fed di stasera e l'inflazione americana di domani."
-   ],
-   "perche": "Se la Fed non indica altri rialzi l'oro ha spazio per tornare sopra 3.800; se li indica, la zona 3.730–3.700 diventa il riferimento.",
-   "livelli": [
-    "XAUUSD: 3.700 / 3.730 / 3.800 / 3.822,83 (stime su livelli recenti)"
-   ],
-   "asset": [
-    "XAUUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "Reuters via Business Recorder — Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-     "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
     },
     {
-     "titolo": "Yahoo Finance — Stock market today, Tuesday Dec. 8",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
     }
    ]
   },
@@ -144,10 +231,10 @@
    "id": "2026-12-09-nvidia-10q",
    "t": "2026-12-09T02:00:00Z",
    "categoria": "azionario",
-   "titolo": "Nvidia, oggi scade il termine per il rapporto trimestrale",
+   "titolo": "Nvidia, oggi scade il termine per il rapporto trimestrale: nessun deposito finora",
    "sottotitolo": "L'Asia vende i tecnologici, a Washington un'incriminazione legata a Megaspeed",
    "testo": [
-    "Nvidia deve depositare oggi il modulo 10-Q, rinviato venerdì dopo aver ammesso debolezze nei controlli interni legate a rapporti non dichiarati fra dirigenti e clienti. Secondo Yahoo Finance una parte del consiglio vorrebbe più tempo; un nuovo ritardo, secondo un analista citato da TIKR, potrebbe avviare la procedura di cancellazione dal listino del Nasdaq.",
+    "Nvidia deve depositare oggi il modulo 10-Q, rinviato venerdì dopo aver ammesso debolezze nei controlli interni. Fino al primo pomeriggio europeo non risultava depositato e il titolo perdeva circa l'1% in pre-mercato (piQ Markets). Se il termine passa, il Nasdaq invia un avviso di irregolarità che Nvidia deve rendere pubblico; la società ha poi 60 giorni per presentare un piano e, se accettato, fino a 180 giorni da oggi per depositare (Motley Fool). Secondo Yahoo Finance una parte del consiglio vorrebbe più tempo.",
     "Il Dipartimento di Giustizia americano ha incriminato un dirigente legato a Megaspeed, cliente di Nvidia, con l'accusa di aver dirottato tecnologia per l'intelligenza artificiale verso la Cina. Nella notte Nikkei e Kospi hanno perso l'1%, Tokyo Electron oltre il 7%, Samsung e SK Hynix il 2% (Reuters).",
     "Lunedì il titolo Nvidia aveva chiuso a 130,87 dollari, oltre il 20% sotto il livello del 23 novembre."
    ],
@@ -160,6 +247,14 @@
     "ES"
    ],
    "fonti": [
+    {
+     "titolo": "Motley Fool su Yahoo Finance — Nvidia is supposed to submit its 10-Q by Dec. 9",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-supposed-submit-10-q-174154098.html"
+    },
+    {
+     "titolo": "piQ Markets — US equity futures slip as Nvidia drags chips before Fed decision",
+     "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
+    },
     {
      "titolo": "TIKR su Yahoo Finance — Nvidia's delayed 10-Q is due Wednesday with the Fed",
      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html"
