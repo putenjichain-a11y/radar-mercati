@@ -1,70 +1,70 @@
 {
  "data": "2026-12-09",
  "etichetta": "Mer 09 · FOMC: decisione 20:00, Warsh 20:30",
- "aggiornato": "2026-12-09T13:49:00Z",
- "titolo": "Giorno della Fed: future USA in calo con Nvidia senza bilancio, oro risale verso 3.800 prima del grafico dei tassi delle 20:00.",
- "sintesi": "Alle 14:30 oggi non c'erano dati americani: la giornata resta tutta sulla Fed. In mattinata i future USA sono scesi (S&P 500 −0,6%, Nasdaq 100 −1,1% alle 11:17 italiane, piQ Markets) con i chip sotto pressione: Nvidia −1% prima dell'apertura e, fino a ora, nessuna notizia del deposito del rapporto trimestrale (10-Q) che scade oggi; Lululemon −8,7% dopo i conti, stasera Broadcom e Adobe. Il dollaro ha rifiatato (DXY 104,77, sotto il massimo di 21 mesi a 105,31) con il decennale USA sceso di 5 pb al 4,97% (FinScans): l'oro è risalito da un minimo di 3.736 e il future viaggia intorno a 3.800 (Economies.com, Yahoo Finance); Brent 90,6, bitcoin 48.375. Il rialzo di 25 pb a 4,00–4,25% resta prezzato al 95%: conta il dot plot, con ING che si aspetta un solo rialzo in più nel 2027 e StoneX due. Prossimi appuntamenti: Banca del Canada alle 15:45, scorte EIA alle 16:30, Fed alle 20:00 e Warsh alle 20:30. Calendario verificato su ForexFactory; la pagina news di bedroomtrader risponde ancora con la copia dell'8 dicembre sera (38 titoli, tutti già coperti); nessun resoconto trovato sul discorso di Lagarde delle 10:10.",
+ "aggiornato": "2026-12-09T14:48:48Z",
+ "titolo": "Wall Street apre in calo e recupera subito con i chip, il Canada alza i tassi e si ferma, l'oro tocca 3.819 prima della Fed delle 20:00.",
+ "sintesi": "All'apertura delle 15:30 gli indici sono partiti in calo (S&P 500 7.239,39, −0,24%; Nasdaq −0,44%, iux24) ma in un quarto d'ora hanno girato in positivo trainati dai chip: alle 15:43 S&P 500 7.271 (+0,19%) e Nasdaq 100 26.790 (+0,37%), con Nvidia +2,3% a 132,78 e Micron +6,8%; Microsoft −2,6% e Adobe −4% prima dei conti di stasera (feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43)). Del 10-Q di Nvidia, che scade oggi, ancora nessuna notizia di deposito. Alle 15:45 la Banca del Canada ha alzato i tassi di 25 pb al 2,75% come atteso, ma ha tolto dal comunicato l'idea di altri rialzi (Reuters via BNN Bloomberg): un rialzo 'morbido' che anticipa lo scenario che molti temono o sperano anche per la Fed. Il dollaro resta sui minimi del giorno (DXY 104,59) e l'oro future ha fatto un nuovo massimo a 3.819, sopra la resistenza 3.800–3.809. Ora conta solo la Fed: rialzo di 25 pb prezzato al 95%, alle 20:00 il dot plot, alle 20:30 Warsh. La pagina news di bedroomtrader risponde ancora con la copia dell'8 dicembre (38 titoli, tutti già coperti).",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "neutrale con tono in miglioramento · rimbalzo prima della Fed, sotto la resistenza 3.800–3.823",
-   "nota": "Il rimbalzo della mattina viene da dollaro e rendimenti in calo (decennale 4,97%, −5 pb, FinScans). Spot e future differiscono di circa 20 dollari: controlla lo strumento sulla piattaforma. Un dot plot che non promette altri rialzi (scenario freddo) è il caso favorevole all'oro; un dot plot duro con dollaro sopra 104,90 lo riporta verso 3.730–3.700. Gli ETF sull'oro hanno perso 1,6 miliardi a novembre (Reuters). Fonti: Economies.com, Yahoo Finance, FinScans, Reuters via Business Recorder.",
-   "prezzo": "Future intorno a 3.798–3.803 (Economies.com 12:29, Yahoo Finance 13:58), range del giorno circa 3.760–3.809; FinScans riporta un rimbalzo a circa 3.781 da un minimo di 3.736. Spot 3.755,69 nella notte (Reuters)",
+   "direzione": "neutrale-rialzista · sopra 3.809 prima della Fed, ma sotto il massimo di lunedì 3.822,83",
+   "nota": "Alle 15:30 l'oro ha rotto il massimo della mattina (3.809–3.812) con il dollaro ai minimi del giorno; la Banca del Canada che alza e si ferma è un segnale coerente con lo scenario 'freddo' della Fed. Sotto 3.809 il rialzo si sgonfia. Livelli sul future (lo spot è circa 20 dollari sotto). Fonti: feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43); Economies.com, FinScans e Reuters per la mattina.",
+   "prezzo": "Future 3.817 alle 15:33 italiane, massimo del giorno 3.819,1 subito dopo l'apertura di New York, minimo 3.760,5 nella notte (feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43))",
    "resistenze": [
-    "3.800–3.809 (massimo di oggi sul future)",
+    "3.819 (massimo di oggi sul future)",
     "3.822,83 (massimo di lunedì, il più alto dal 18 novembre)",
     "3.860–3.890"
    ],
    "supporti": [
-    "3.736 (minimo di oggi, FinScans)",
-    "3.700 (tondo)",
-    "3.637–3.645 (minimo di venerdì prima dell'NFP)"
+    "3.809 (vecchio massimo di stamattina, ora supporto)",
+    "3.760–3.736 (minimi della notte)",
+    "3.700 (tondo)"
    ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "ribassista · chip deboli e Nvidia senza 10-Q prima della Fed",
-   "nota": "In pre-mercato Nvidia −1%, Lululemon −8,7%, GameStop −5,4% (piQ Markets); iux24 riporta anche AMD −2,1%, Micron −2,6%, Broadcom −2%. Il 10-Q di Nvidia scade oggi: se manca il termine il Nasdaq invia un avviso e la società ha 60 giorni per presentare un piano (Motley Fool su Yahoo Finance); un deposito pulito toglierebbe un peso. Stasera a mercato chiuso i conti di Broadcom e Adobe. Livelli: chiusura di lunedì del Nasdaq 100 cash (MarketScreener), gli altri sono stime.",
-   "prezzo": "Future circa 26.516 in mattinata (Economies.com), −1,1% alle 11:17 italiane (piQ Markets); Nasdaq Composite 24.026,11 alla chiusura di martedì (Reuters)",
+   "direzione": "neutrale · rimbalzo dei chip all'apertura, ma resta tutto sulla Fed",
+   "nota": "La paura sui chip della mattina è rientrata all'apertura: Nvidia +2,3% (132,78), Micron +6,8%, AMD +1,1%, Broadcom +1,3%; in calo invece Microsoft −2,6% e Adobe −4%. Il 10-Q di Nvidia non risulta ancora depositato: la notizia può arrivare fino a sera. Stasera dopo le 22:00 Broadcom e Adobe. Fonti: feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43); iux24 per l'apertura.",
+   "prezzo": "Future 26.735 alle 15:35 italiane, massimo del giorno 26.773 dopo l'apertura, minimo 26.385,75 alle 06:20; Nasdaq 100 cash 26.790 alle 15:43 (+0,37%, apertura 26.585, minimo 26.574) (feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43))",
    "resistenze": [
-    "26.800 (stima)",
+    "26.773–26.800 (massimo di oggi)",
     "27.000 (tondo)",
     "27.218 (livello pre-NFP)"
    ],
    "supporti": [
-    "26.454 (chiusura di lunedì del Nasdaq 100)",
-    "26.200 (stima)",
-    "26.000 (tondo)"
+    "26.574–26.585 (minimo e apertura del cash di oggi)",
+    "26.386 (minimo della notte sul future)",
+    "26.200 (stima)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale con tono debole · sotto 7.257 fino alla Fed",
-   "nota": "VIX 21,83 martedì; dato di oggi non verificato. Venerdì scade il finanziamento del governo: il Senato ha rinviato il voto (Newscord). Il decennale al 4,97% aiuta un po' gli indici. Fonti: piQ Markets, Economies.com, Reuters, Yahoo Finance.",
-   "prezzo": "Future circa 7.230 in mattinata (Economies.com), −0,6% alle 11:17 italiane (piQ Markets); S&P 500 cash 7.257,08 alla chiusura di martedì (Reuters, Yahoo Finance)",
+   "direzione": "neutrale · tornato sopra la chiusura di martedì 7.257 in attesa della Fed",
+   "nota": "VIX 21,89 alle 15:25 (minimo del giorno 21,78). Il cash e il future hanno basi diverse: controlla lo strumento sulla piattaforma. Venerdì scade il finanziamento del governo USA. Fonti: feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43); iux24; Reuters.",
+   "prezzo": "S&P 500 cash 7.271 alle 15:43 (+0,19%), apertura 7.239,39 (−0,24%, iux24), minimo 7.230,9; future 7.255 alle 15:35, range del giorno 7.212–7.263 (feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43))",
    "resistenze": [
-    "7.257 (chiusura di martedì)",
+    "7.272 (massimo di oggi sul cash)",
     "7.300 (tondo)",
     "7.320 (minimo di giovedì scorso)"
    ],
    "supporti": [
-    "7.222 (chiusura di lunedì)",
-    "7.200 (tondo)",
-    "7.150 (stima)"
+    "7.257 (chiusura di martedì)",
+    "7.231–7.239 (minimo e apertura di oggi sul cash)",
+    "7.212 (minimo della notte sul future)"
    ]
   },
   {
    "asset": "DXY",
-   "direzione": "neutrale · in leggero calo prima della Fed, rischio di 'sell the fact'",
-   "nota": "Dollaro e rendimenti in calo in mattinata (decennale 4,97%, −5 pb). Il dot plot di settembre indicava circa 4,1% a fine 2027, il mercato prezza circa 4,65%: se i nuovi punti restano sotto il prezzo di mercato il dollaro può scendere anche con il rialzo (investingLive su JPMorgan e BNY). USD/JPY a 161,2, poco sotto il massimo di 4 mesi di 161,475: sopra cresce il rischio di intervento del Giappone. Fonti: FinScans, Economies.com, investingLive, Reuters.",
-   "prezzo": "104,77 alle 12:14 italiane (FinScans; 104,76 per Economies.com), sotto il massimo di 21 mesi a 105,31 della settimana scorsa; EUR/USD 1,0866, USD/JPY 161,2 (Economies.com)",
+   "direzione": "neutrale-ribassista · sui minimi del giorno prima della Fed",
+   "nota": "Il dollaro scivola ai minimi del giorno dopo la Banca del Canada, che alza ma toglie la promessa di altri rialzi. Se il dot plot delle 20:00 resta sotto il 4,65% prezzato dal mercato per fine 2027, il rischio è di altre vendite di dollari anche con il rialzo (investingLive su JPMorgan e BNY). Fonti: feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43); investingLive; Reuters via BNN Bloomberg.",
+   "prezzo": "104,59 alle 15:33 italiane, minimo del giorno 104,57, massimo 104,87 alle 07:55 (feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43))",
    "resistenze": [
-    "104,90 (massimo da marzo 2025)",
+    "104,87–104,90 (massimo di oggi)",
     "105,17 (livello pre-NFP)",
     "105,31 (massimo di 21 mesi)"
    ],
    "supporti": [
-    "104,70 (minimo dopo l'NFP)",
+    "104,57 (minimo di oggi)",
     "104,50",
     "104,00 (tondo)"
    ]
@@ -75,32 +75,57 @@
    "casi": [
     {
      "condizione": "+25 pb con dot plot che indica due o più rialzi nel 2027, oppure +50 pb; Warsh non esclude altri rialzi a gennaio",
-     "effetto": "DXY sopra 104,90 verso 105,17; XAU sotto 3.730 verso 3.700; NQ sotto 26.454 verso 26.200; ES sotto 7.222 verso 7.200",
+     "effetto": "DXY sopra 104,90 verso 105,17; XAU sotto 3.800 verso 3.760 e 3.736; NQ sotto 26.574 verso 26.386; ES sotto 7.231 verso 7.212",
      "nome": "Fed da falco",
      "prob": "~25% (stima)",
      "tipo": "caldo"
     },
     {
      "condizione": "+25 pb, dot plot con un solo rialzo in più nel 2027, Warsh senza indicazioni precise sui prossimi mesi",
-     "effetto": "Prima candela a due direzioni, poi range: XAU tra 3.736 e 3.809; NQ tra 26.454 e 26.800; ES tra 7.222 e 7.300; DXY tra 104,50 e 104,90. Il CPI di domani decide la direzione",
+     "effetto": "Prima candela a due direzioni, poi range: XAU tra 3.760 e 3.823; NQ tra 26.574 e 26.800; ES tra 7.231 e 7.300; DXY tra 104,50 e 104,90. Il CPI di domani decide la direzione",
      "nome": "Rialzo come atteso, un altro nel 2027",
      "prob": "~45% (stima)",
      "tipo": "linea"
     },
     {
      "condizione": "+25 pb ma dot plot piatto (nessun rialzo nel 2027) o comunicato che apre a una pausa",
-     "effetto": "DXY sotto 104,50 verso 104,00; XAU sopra 3.800 verso 3.822 e 3.860; NQ verso 26.800–27.000; ES sopra 7.300 verso 7.320",
+     "effetto": "DXY sotto 104,50 verso 104,00; XAU sopra 3.823 verso 3.860–3.890; NQ sopra 26.800 verso 27.000; ES sopra 7.300 verso 7.320",
      "nome": "Rialzo con 'sell the fact' sul dollaro",
      "prob": "~30% (stima)",
      "tipo": "freddo"
     }
    ],
-   "contesto": "Rialzo di 25 pb a 4,00–4,25% prezzato al 95% circa, il 5% su +50 pb (CME FedWatch via Reuters). Il dot plot di settembre indicava circa 4,1% a fine 2027 contro il 4,65% prezzato dal mercato; ING si aspetta un solo rialzo in più nel 2027, StoneX due (FinScans, piQ Markets). Aggiornamento 14:45: nessun dato USA alle 14:30; in mattinata dollaro e rendimenti in calo, oro su verso 3.800, future USA giù per i chip. Livelli: XAU spot (future circa +20), NQ e ES cash. Probabilità stimate, non dati.",
+   "contesto": "Rialzo di 25 pb a 4,00–4,25% prezzato al 95% circa, il 5% su +50 pb (CME FedWatch via Reuters). Il dot plot di settembre indicava circa 4,1% a fine 2027 contro il 4,65% prezzato dal mercato; ING si aspetta un solo rialzo in più nel 2027, StoneX due (FinScans, piQ Markets). Aggiornamento 14:45: nessun dato USA alle 14:30; in mattinata dollaro e rendimenti in calo, oro su verso 3.800, future USA giù per i chip. Aggiornamento 15:45: apertura USA in calo e subito recuperata con i chip (S&P 500 +0,19%, Nasdaq 100 +0,37% alle 15:43), oro future su un nuovo massimo a 3.819, DXY 104,59 sui minimi; la Banca del Canada ha alzato a 2,75% e tolto la promessa di altri rialzi. Gli scenari restano validi; il mercato si sta posizionando un po' verso il caso 'freddo'. Livelli: XAU future, NQ e ES cash. Probabilità stimate, non dati.",
    "quando": "Mer 09 · 20:00 decisione, 20:30 conferenza",
    "titolo": "FOMC: decisione, dot plot e conferenza di Warsh"
   }
  ],
  "news": [
+  {
+   "ora": "15:45",
+   "fonte": "Reuters via BNN Bloomberg",
+   "titolo": "Banca del Canada: tassi al 2,75% (+25 pb, secondo rialzo di fila); tolta la frase su altri rialzi, Macklem vede il tasso ben posizionato"
+  },
+  {
+   "ora": "15:43",
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43)",
+   "titolo": "Dopo l'apertura i chip girano in positivo: Nvidia +2,3% a 132,78, Micron +6,8%, AMD +1,1%, Broadcom +1,3%; Microsoft −2,6%, Adobe −4% prima dei conti"
+  },
+  {
+   "ora": "15:43",
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43)",
+   "titolo": "Indici in recupero: S&P 500 7.271 (+0,19%), Nasdaq 100 26.790 (+0,37%); oro future massimo del giorno a 3.819, DXY 104,59 sui minimi"
+  },
+  {
+   "ora": "15:38",
+   "fonte": "iux24",
+   "titolo": "Wall Street apre in calo: Dow 50.634 (−0,21%), S&P 500 7.239 (−0,24%), Nasdaq 23.920 (−0,44%)"
+  },
+  {
+   "ora": "15:00",
+   "fonte": "StockTitan",
+   "titolo": "Pre-mercato: Chewy +19,6% dopo i conti, Petco −19,4% sul taglio delle stime, Synopsys +4,1%, Lululemon −5,5%; Nvidia ancora senza 10-Q depositato"
+  },
   {
    "fonte": "piQ Markets; iux24",
    "ora": "11:17",
@@ -305,7 +330,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Circa 95% per +25 pb, 5% per +50 pb (CME FedWatch). Conta il dot plot: a settembre 4,1% a fine 2027 contro il 4,65% prezzato dal mercato.",
+   "nota": "Circa 95% per +25 pb, 5% per +50 pb (CME FedWatch). Conta il dot plot: a settembre 4,1% a fine 2027 contro il 4,65% prezzato dal mercato. Oggi la Banca del Canada ha alzato e segnalato una pausa: un modello che il mercato può proiettare sulla Fed.",
    "prossima": "Oggi: decisione 20:00, conferenza 20:30",
    "tasso": "3,75–4,00%",
    "tono": "Da falco: rialzo di 25 pb oggi quasi certo"
@@ -340,10 +365,10 @@
   },
   {
    "nome": "BoC",
-   "nota": "Atteso +25 pb a 2,75%, prezzato all'80% (TD Securities).",
-   "prossima": "Oggi, 15:45",
-   "tasso": "2,50%",
-   "tono": "Verso il rialzo"
+   "nota": "Oggi +25 pb, secondo rialzo di fila; tolta la frase su possibili altri rialzi. Macklem: tasso ben posizionato per gestire i rischi. Inflazione di ottobre 3,1% (Reuters via BNN Bloomberg).",
+   "prossima": "Gennaio 2027",
+   "tasso": "2,75%",
+   "tono": "Rialzo e pausa: tasso a metà della zona neutrale"
   },
   {
    "nome": "RBA",
@@ -368,6 +393,26 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "iux24 — Wall Street opens lower as investors await Fed decision (09/12)",
+   "url": "https://www.iux24.com/news/wall-street-opens-lower-after-tech-recovery-as-investors-await-fed-decision-20261209/"
+  },
+  {
+   "titolo": "Reuters via BNN Bloomberg — Bank of Canada hikes rates, says it is well placed to manage risks (09/12)",
+   "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
+  },
+  {
+   "titolo": "StockTitan — Stock Market Today Live, December 9, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today, Wednesday Dec. 9",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "titolo": "Radar Mercati — feed prezzi (pv.json)",
+   "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+  },
   {
    "titolo": "piQ Markets — US equity futures slip as Nvidia drags chips before Fed decision (09/12)",
    "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"

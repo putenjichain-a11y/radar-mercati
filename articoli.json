@@ -1,6 +1,70 @@
 {
- "aggiornato": "2026-12-09T13:49:00Z",
+ "aggiornato": "2026-12-09T14:48:48Z",
  "articoli": [
+  {
+   "id": "2026-12-09-boc",
+   "t": "2026-12-09T14:45:00Z",
+   "categoria": "tassi",
+   "titolo": "Il Canada alza i tassi al 2,75% e segnala una pausa",
+   "sottotitolo": "Secondo rialzo di fila, ma sparisce la frase su altri aumenti",
+   "testo": [
+    "La Banca del Canada ha alzato il tasso di riferimento di 25 punti base al 2,75%, come si aspettava la maggior parte degli economisti. È il secondo rialzo consecutivo e porta il tasso a metà di quella che la banca considera la zona neutrale (Reuters via BNN Bloomberg).",
+    "Il segnale più importante è cosa manca: il comunicato non dice più che potrebbero servire altri rialzi, come faceva a ottobre. Il governatore Macklem ha detto che il tasso è ora ben posizionato per gestire i rischi. L'inflazione canadese era al 3,1% a ottobre, sopra la fascia obiettivo dell'1–3%; 15 economisti su 28 del sondaggio Reuters vedono comunque almeno un altro rialzo entro metà 2027.",
+    "La decisione arriva poche ore prima della Fed, che oggi dovrebbe fare lo stesso passo da 25 punti."
+   ],
+   "perche": "Un 'rialzo con pausa' è proprio lo scenario che il mercato teme o spera per la Fed delle 20:00: dopo la notizia il dollaro americano è rimasto sui minimi del giorno (DXY 104,59) e l'oro sui massimi.",
+   "livelli": [
+    "DXY: 104,57 (minimo di oggi) / 104,87–104,90 (massimo di oggi)"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters via BNN Bloomberg — Bank of Canada hikes rates, says it is well placed to manage risks",
+     "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
+    },
+    {
+     "titolo": "FXStreet — Bank of Canada: December hike to 2.75% expected (TD Securities)",
+     "url": "https://www.fxstreet.com/news/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-apertura-wall-street",
+   "t": "2026-12-09T14:43:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street apre in calo, poi i chip la riportano su",
+   "sottotitolo": "Nvidia +2,3% e Micron +6,8% dopo l'apertura, Microsoft e Adobe in calo",
+   "testo": [
+    "Alle 15:30 italiane i listini americani sono partiti in rosso: Dow 50.634 (−0,21%), S&P 500 7.239 (−0,24%) e Nasdaq 23.920 (−0,44%), secondo iux24. Il calo è durato poco: alle 15:43 l'S&P 500 era a 7.271 (+0,19%) e il Nasdaq 100 a 26.790 (+0,37%), dopo un minimo a 26.574 nei primi minuti.",
+    "A spingere sono stati i semiconduttori, gli stessi venduti nella notte in Asia: Nvidia +2,3% a 132,78 dollari, Micron +6,8%, Broadcom +1,3% e AMD +1,1%. In calo invece Microsoft (−2,6%) e Adobe (−4%), che come Broadcom pubblica i conti stasera dopo la chiusura. In pre-mercato si erano mossi Chewy (+19,6% dopo i conti) e Petco (−19,4% sul taglio delle stime), secondo StockTitan.",
+    "Il rapporto trimestrale di Nvidia, che va depositato entro oggi, non risultava ancora depositato all'apertura."
+   ],
+   "perche": "Il rimbalzo dei chip toglie un po' di pressione al Nasdaq prima della Fed delle 20:00, ma la direzione della giornata la decidono il grafico dei tassi e la conferenza di Warsh.",
+   "livelli": [
+    "NQ (Nasdaq 100 cash): 26.574 (minimo di oggi) / 26.800 / 27.000",
+    "ES (S&P 500 cash): 7.231 (minimo di oggi) / 7.257 (chiusura di martedì) / 7.300"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "iux24 — Wall Street opens lower as investors await Fed decision",
+     "url": "https://www.iux24.com/news/wall-street-opens-lower-after-tech-recovery-as-investors-await-fed-decision-20261209/"
+    },
+    {
+     "titolo": "StockTitan — Stock Market Today Live, December 9, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
   {
    "id": "2026-12-09-dollaro-rendimenti",
    "t": "2026-12-09T11:14:00Z",
@@ -40,16 +104,16 @@
    "id": "2026-12-09-oro-fed",
    "t": "2026-12-09T11:14:00Z",
    "categoria": "materie",
-   "titolo": "L'oro rimbalza verso 3.800 in attesa della Fed",
-   "sottotitolo": "Dal minimo di 3.736 alla zona 3.800 con dollaro e rendimenti in calo",
+   "titolo": "L'oro supera 3.800 e tocca 3.819 in attesa della Fed",
+   "sottotitolo": "Dal minimo della notte al massimo del giorno con dollaro e rendimenti in calo",
    "testo": [
     "Nella notte l'oro spot era fermo intorno a 3.755 dollari l'oncia (Reuters). In mattinata è risalito: FinScans riporta un rimbalzo a circa 3.781 da un minimo di 3.736, mentre il future si muoveva intorno a 3.798–3.803 con un range del giorno di circa 3.760–3.809 (Economies.com, Yahoo Finance).",
     "La spinta viene dal dollaro che rifiata (DXY 104,77) e dal rendimento del decennale USA sceso di 5 punti base al 4,97%. L'argento resta debole: −1,1% a 44,57 dollari nella notte (Reuters). Gli ETF sull'oro hanno perso 1,6 miliardi di dollari a novembre.",
-    "Il mercato aspetta il grafico dei tassi della Fed di stasera e l'inflazione americana di domani alle 14:30."
+    "All'apertura di New York il future ha rotto il massimo della mattina e ha toccato 3.819,1 dollari, con il dollaro sui minimi del giorno a 104,59 (feed prezzi del sito). Il mercato aspetta il grafico dei tassi della Fed di stasera e l'inflazione americana di domani alle 14:30."
    ],
-   "perche": "Se la Fed non indica altri rialzi l'oro ha spazio per superare la zona 3.800–3.823; se li indica, il minimo di oggi a 3.736 e i 3.700 diventano il riferimento.",
+   "perche": "Se la Fed non indica altri rialzi l'oro ha spazio per superare il massimo di lunedì a 3.822,83; se li indica, il ritorno sotto 3.800 riporta verso i minimi della notte (3.760–3.736).",
    "livelli": [
-    "XAUUSD: 3.700 / 3.736 (minimo di oggi) / 3.800–3.809 / 3.822,83 (spot e future differiscono di circa 20 dollari)"
+    "XAUUSD (future): 3.736–3.760 / 3.800–3.809 / 3.819 (massimo di oggi) / 3.822,83 (spot circa 20 dollari sotto)"
    ],
    "asset": [
     "XAUUSD",
@@ -71,6 +135,10 @@
     {
      "titolo": "Reuters via Business Recorder — Gold subdued as US Fed rate decision looms",
      "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },
@@ -106,28 +174,6 @@
     {
      "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
      "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-boc",
-   "t": "2026-12-09T07:00:00Z",
-   "categoria": "tassi",
-   "titolo": "Canada: oggi atteso il secondo rialzo di fila",
-   "sottotitolo": "Alle 15:45 la Banca del Canada, il mercato prezza 2,75% all'80%",
-   "testo": [
-    "La Banca del Canada annuncia la decisione alle 15:45 italiane. TD Securities si aspetta un rialzo di 25 punti base al 2,75%, il secondo consecutivo dopo la ripartenza delle strette a ottobre, e stima che il mercato lo prezzi all'80%.",
-    "Per i mesi successivi TD vede un'asticella più alta per altri aumenti, con decisioni legate ai dati e senza promettere una pausa."
-   ],
-   "perche": "Arriva un quarto d'ora dopo l'apertura di Wall Street e poche ore prima della Fed: può muovere il dollaro canadese e, di riflesso, il DXY.",
-   "livelli": [],
-   "asset": [
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "FXStreet — Bank of Canada: December hike to 2.75% expected (TD Securities)",
-     "url": "https://www.fxstreet.com/news/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536"
     }
    ]
   },
@@ -236,7 +282,7 @@
    "testo": [
     "Nvidia deve depositare oggi il modulo 10-Q, rinviato venerdì dopo aver ammesso debolezze nei controlli interni. Fino al primo pomeriggio europeo non risultava depositato e il titolo perdeva circa l'1% in pre-mercato (piQ Markets). Se il termine passa, il Nasdaq invia un avviso di irregolarità che Nvidia deve rendere pubblico; la società ha poi 60 giorni per presentare un piano e, se accettato, fino a 180 giorni da oggi per depositare (Motley Fool). Secondo Yahoo Finance una parte del consiglio vorrebbe più tempo.",
     "Il Dipartimento di Giustizia americano ha incriminato un dirigente legato a Megaspeed, cliente di Nvidia, con l'accusa di aver dirottato tecnologia per l'intelligenza artificiale verso la Cina. Nella notte Nikkei e Kospi hanno perso l'1%, Tokyo Electron oltre il 7%, Samsung e SK Hynix il 2% (Reuters).",
-    "Lunedì il titolo Nvidia aveva chiuso a 130,87 dollari, oltre il 20% sotto il livello del 23 novembre."
+    "Lunedì il titolo aveva chiuso a 130,87 dollari, oltre il 20% sotto il livello del 23 novembre. Oggi, dopo l'apertura di Wall Street, saliva del 2,3% a 132,78 (feed prezzi del sito), ancora senza notizie sul deposito."
    ],
    "perche": "Nvidia è il primo peso del Nasdaq 100: la notizia sul deposito può arrivare in qualsiasi momento della giornata e muovere NQ anche prima della Fed.",
    "livelli": [
@@ -270,6 +316,14 @@
     {
      "titolo": "Reuters via Business Recorder — Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
      "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "StockTitan — Stock Market Today Live, December 9, 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
     }
    ]
   },
