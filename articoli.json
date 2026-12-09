@@ -1,6 +1,273 @@
 {
- "aggiornato": "2026-12-09T14:48:48Z",
+ "aggiornato": "2026-12-09T21:52:01Z",
  "articoli": [
+  {
+   "id": "2026-12-09-review",
+   "t": "2026-12-09T21:50:00Z",
+   "tipo": "review",
+   "categoria": "macro",
+   "breaking": false,
+   "titolo": "Market Review: la Fed alza e annuncia altri rialzi, il mercato vende e poi ricompra tutto",
+   "sottotitolo": "S&P 500 piatto, Nasdaq +0,2%, oro a 3.869, dollaro sui minimi. Domani il CPI.",
+   "testo": [
+    "Indici: dopo il rialzo della Fed l'S&P 500 è arrivato a perdere l'1,4%, poi ha recuperato tutto e ha chiuso a 7.258,07 (+0,99 punti); il Dow 50.735,17 (−3,63), il Nasdaq 24.063,38 (+0,2%) e il Russell 2000 2.734,85 (+0,7%) (AP). Il Nasdaq 100 ha chiuso a 26.852 (+0,6%) grazie ai chip: Micron +11%, AMD +4,5%, Nvidia +2,4%; in calo Microsoft (−4%), Tesla (−4,3%) e Adobe (−5,6%) (feed prezzi del sito).",
+    "Dati, dollaro e rendimenti: la Fed ha portato i tassi a 4,00–4,25% all'unanimità e il dot plot prevede due rialzi nel 2027 (4,6% a fine anno). Warsh non ha promesso nulla per gennaio. Il dollaro è salito a 105,25 e poi ha chiuso a 104,61; il decennale è sceso intorno al 4,94%. Le vendite di case esistenti sono crollate a 3,49 milioni, minimo dal 2010 (NAR).",
+    "Oro, petrolio e crypto: il future sull'oro è sceso a 3.740 sulla decisione e ha chiuso a 3.869, con massimo a 3.881 (feed prezzi del sito). Il petrolio è rimasto fermo (WTI 82,3, Brent intorno a 91) nonostante l'attacco Houthi su Riad. Bitcoin è tornato sopra 50.000 (AP via Yahoo Finance). Dopo la chiusura Broadcom ha battuto le stime e Adobe perde circa il 7%."
+   ],
+   "perche": "Domani alle 14:30 il CPI di novembre (core atteso 0,2% sul mese e 2,9% sull'anno): dopo una Fed da falco che il mercato ha ignorato, un dato caldo darebbe ragione alla Fed e rimetterebbe in gioco il rialzo del dollaro; un dato freddo spingerebbe oro e Nasdaq oltre i massimi di oggi. Alle 09:30 decide la Banca nazionale svizzera e venerdì scade il finanziamento del governo USA.",
+   "livelli": [
+    "NQ (future): 26.370 / 26.700 (stima) / 27.000 / 27.218",
+    "ES (future): 7.163 / 7.200 / 7.295 / 7.320",
+    "Oro (future): 3.740 / 3.823 / 3.881 / 3.900",
+    "DXY: 104,00 / 104,56 / 105,25 / 105,31"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY",
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP via Yahoo Finance — How major US stock indexes fared Wednesday 12/9/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+     "titolo": "Yahoo Finance — Fed raises rates by 25 basis points (live)",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+     "titolo": "FatTail — Warsh Press Conference December 2026: No January Promise",
+     "url": "https://fattail.ai/warsh-press-conference-december-2026/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "NAR — Existing-home sales decreased 6.2% in November",
+     "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+    },
+    {
+     "titolo": "Broadcom via PR Newswire — Q4 and fiscal year 2026 results",
+     "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-broadcom-adobe",
+   "t": "2026-12-09T21:05:00Z",
+   "categoria": "azionario",
+   "titolo": "Broadcom corre con l'AI, Adobe delude sul 2027",
+   "sottotitolo": "Ricavi di Broadcom quasi raddoppiati; Adobe perde circa il 7% dopo la chiusura",
+   "testo": [
+    "Broadcom ha chiuso il trimestre con ricavi per 35,4 miliardi di dollari, +97% sull'anno, e 22,3 miliardi dai chip per l'intelligenza artificiale. Per il prossimo trimestre prevede circa 38,7 miliardi di ricavi, di cui 26 dall'AI, e alza il dividendo trimestrale a 0,72 dollari da 0,65 (comunicato Broadcom).",
+    "Adobe ha battuto le stime del trimestre (utile rettificato 6,38 dollari per azione, ricavi 6,87 miliardi) ma per il 2027 prevede ricavi fra 27,9 e 28,1 miliardi, sotto i 29,05 attesi dagli analisti: dopo la chiusura il titolo perdeva circa il 7%, dopo il −5,6% della seduta (Yahoo Finance). È il primo trimestre del nuovo amministratore delegato Anil Chakravarthy."
+   ],
+   "perche": "I due conti raccontano la stessa storia del Nasdaq: chi vende chip per l'AI cresce, il software teme di essere sostituito dall'AI. Per NQ conta soprattutto Broadcom, che pesa molto più di Adobe nell'indice.",
+   "livelli": [
+    "NQ (future): 26.700 (stima) / 27.000"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Broadcom via PR Newswire — Q4 and fiscal year 2026 results",
+     "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html"
+    },
+    {
+     "titolo": "Yahoo Finance — Adobe beats on Q4 earnings, but 2027 forecast disappoints",
+     "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-oro-fed",
+   "t": "2026-12-09T21:00:00Z",
+   "categoria": "materie",
+   "titolo": "La Fed rilancia e l'oro scende a 3.740, poi chiude a 3.869",
+   "sottotitolo": "Dal minimo post-Fed al massimo del giorno in due ore, sopra il massimo di lunedì",
+   "testo": [
+    "Nella notte l'oro spot era fermo intorno a 3.755 dollari l'oncia (Reuters). In mattinata è risalito: FinScans riporta un rimbalzo a circa 3.781 da un minimo di 3.736, mentre il future si muoveva intorno a 3.798–3.803 con un range del giorno di circa 3.760–3.809 (Economies.com, Yahoo Finance).",
+    "Alla notizia del rialzo e del dot plot da falco l'oro ha perso terreno: alle 20:17 italiane lo spot segnava 3.726,48 dollari, −0,8% (Reuters via Kitco), e il future è sceso fino a 3.740 (feed prezzi del sito).",
+    "Durante la conferenza di Warsh, con il dollaro tornato giù da 105,25 a 104,6 e il decennale in calo intorno al 4,94%, il future è risalito senza pause e ha chiuso le 22:00 a 3.869, con un massimo a 3.881,2: circa +2,3% sulla chiusura di ieri e sopra il massimo di lunedì a 3.822,83 (feed prezzi del sito; AP via Yahoo Finance)."
+   ],
+   "perche": "L'oro ha chiuso sopra la resistenza di lunedì nonostante una Fed da falco: se il CPI di domani non sorprende al rialzo, 3.823 diventa il supporto da guardare; un dato caldo può riportarlo sotto.",
+   "livelli": [
+    "XAUUSD (future): 3.740 (minimo post-Fed) / 3.800–3.823 / 3.881 (massimo) / 3.900; lo spot è circa 20 dollari sotto"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Kitco (Reuters) — Gold turns negative as Fed hikes rates, signals more increases in 2027",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-09/gold-turns-negative-fed-hikes-rates-signals-more-increases-2027"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "AP via Yahoo Finance — How major US stock indexes fared Wednesday 12/9/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+     "titolo": "FinScans — Gold rebounds to $3,781 as markets await Fed rate decision",
+     "url": "https://finscans.com/news/2026/12/09/gold-rebounds-to-3781-as-markets-await-fed-rate-decision-at"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    },
+    {
+     "titolo": "Yahoo Finance — Gold price today, Wednesday, December 9, 2026",
+     "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html"
+    },
+    {
+     "titolo": "Reuters via Business Recorder — Gold subdued as US Fed rate decision looms",
+     "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-fed-oggi",
+   "t": "2026-12-09T19:00:00Z",
+   "categoria": "tassi",
+   "breaking": true,
+   "titolo": "La Fed alza i tassi a 4,00–4,25% e prevede altri due rialzi nel 2027",
+   "sottotitolo": "Decisione all'unanimità, Warsh non promette nulla per gennaio: il dollaro sale e poi restituisce tutto",
+   "testo": [
+    "Alle 20:00 italiane la Federal Reserve ha alzato il tasso di riferimento di un quarto di punto, alla forchetta 4,00–4,25%, con un voto di 12 a 0 (Yahoo Finance). È il secondo rialzo del ciclo dopo quello di settembre. Nel comunicato sparisce la frase sull'attesa di nuove informazioni: ora la Fed scrive che la decisione di oggi aiuta il ritorno dell'inflazione al 2%.",
+    "Il grafico dei tassi (dot plot) è più duro di settembre: il partecipante mediano vede il tasso al 4,6% a fine 2027, cioè altri due rialzi, contro nessuno nelle stime precedenti; otto membri ne indicano tre (Eurasia Business News). Le stime sul core PCE 2027 salgono al 2,7% dal 2,3%.",
+    "In conferenza Warsh non ha dato indicazioni sui prossimi passi: nessuna promessa per la riunione di gennaio e l'idea che il dot plot vada cambiato nel nuovo anno (FatTail, Seeking Alpha). Ha detto di non aver ricevuto l'email con cui Trump chiedeva tassi più bassi. Il dollaro è salito fino a 105,25 subito dopo la decisione, poi è tornato a 104,61 in chiusura (feed prezzi del sito)."
+   ],
+   "perche": "Un dot plot da falco che il mercato non ha seguito fino in fondo: dollaro e rendimenti in calo a fine giornata. Domani il CPI dirà se aveva ragione la Fed o il mercato.",
+   "livelli": [
+    "DXY: 104,56 / 105,00–105,25 (massimo post-Fed) / 105,31",
+    "XAUUSD (future): 3.740 / 3.823 / 3.881"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Fed raises rates by 25 basis points (live)",
+     "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+    },
+    {
+     "titolo": "Eurasia Business News — Fed Raises Rates to 4.00%–4.25%",
+     "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
+    },
+    {
+     "titolo": "FatTail — Warsh Press Conference December 2026: No January Promise",
+     "url": "https://fattail.ai/warsh-press-conference-december-2026/"
+    },
+    {
+     "titolo": "Seeking Alpha — The Fed expects to change the dot plot in the new year",
+     "url": "https://seekingalpha.com/news/4680910-the-fed-expects-to-change-the-dot-plot-in-the-new-year-warsh-press-conference"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "investingLive — Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/"
+    },
+    {
+     "titolo": "Admiral Markets — Fed Decision 9 December 2026: preview",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-bitcoin-fed",
+   "t": "2026-12-09T17:49:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin torna sopra 50.000 mentre si sgonfia la paura sulla crittografia",
+   "sottotitolo": "+10% nel giorno della Fed, Strategy e Coinbase salgono del 9%",
+   "testo": [
+    "La settimana scorsa il crollo fino a circa 41.000 dollari era partito dal timore che l'intelligenza artificiale potesse rompere la crittografia: il 5 dicembre Anthropic e OpenAI avevano segnalato vulnerabilità in alcuni algoritmi, pur escludendo una minaccia immediata (oninvest). Martedì Bloomberg ha titolato che Anthropic limita l'uso della sua AI per la crittografia, e secondo altre fonti l'NSA valuta restrizioni sulla ricerca crittografica fatta con l'AI (JournalArta).",
+    "Mercoledì il rimbalzo è diventato netto: nel pomeriggio bitcoin saliva del 10% a 50.800 dollari ed ether dell'8% a 1.517, spinto anche dal piano della Ethereum Foundation di aggiornare la rete nel primo trimestre 2027 contro i rischi quantistici e dell'AI (oninvest). A fine seduta USA bitcoin era intorno a 50.075, +5,6% sulle 24 ore (AP via Yahoo Finance); Strategy ha chiuso a +8,9% (feed prezzi del sito)."
+   ],
+   "perche": "Il ritorno sopra 50.000 nello stesso giorno in cui il Nasdaq recupera tutto il calo post-Fed dice che l'appetito per il rischio regge: è un segnale da tenere d'occhio per NQ.",
+   "livelli": [
+    "BTC: 50.000 (tondo) / 41.000 circa (minimo della settimana scorsa)"
+   ],
+   "asset": [
+    "NQ",
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "oninvest — Bitcoin surpasses $50,000, Strategy shares rise 9%",
+     "url": "https://en.oninvest.com/article/end-of-quant-panic-bitcoin-surpasses-50-000-strategy-shares-rise-9"
+    },
+    {
+     "titolo": "Bloomberg — Bitcoin recovers after Anthropic restricts AI cryptography use",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids"
+    },
+    {
+     "titolo": "JournalArta — Bitcoin rebounds from a near three-year low",
+     "url": "https://journalarta.com/en/2026/12/09/bitcoin-rebounds-from-a-near-three-year-low-as-encryption-fears-rattle-crypto/"
+    },
+    {
+     "titolo": "AP via Yahoo Finance — How major US stock indexes fared Wednesday 12/9/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+     "titolo": "Reuters via Business Recorder — Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+     "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-case-usa",
+   "t": "2026-12-09T15:00:00Z",
+   "categoria": "macro",
+   "titolo": "Le vendite di case USA ai minimi dal 2010, i mutui restano sopra il 7%",
+   "sottotitolo": "3,49 milioni a novembre, −6,2% sul mese",
+   "testo": [
+    "Le vendite di case esistenti negli Stati Uniti sono scese a novembre a un ritmo annuo di 3,49 milioni, −6,2% su ottobre e −14,7% sull'anno: il livello più basso da luglio 2010 (NAR). Il prezzo mediano è 409.400 dollari, in calo dello 0,1% sull'anno per il secondo mese di fila; le case in vendita sono 1,5 milioni, pari a 5,2 mesi di offerta.",
+    "Il freno sono i tassi: secondo NAR il mutuo trentennale medio di Freddie Mac era al 7,20% a novembre (7,33% a ottobre, 6,24% un anno fa). Il capo economista Lawrence Yun dice che i tassi dei mutui potrebbero essere \"vicini a un picco\", ma il rialzo della Fed di stasera e un decennale intorno al 5% non aiutano."
+   ],
+   "perche": "Il mattone è il settore che soffre di più i rendimenti alti: un'economia che rallenta qui è un argomento per chi pensa che la Fed sia vicina alla fine dei rialzi, cioè per un dollaro più debole.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "NAR — Existing-home sales decreased 6.2% in November",
+     "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
+    },
+    {
+     "titolo": "HousingWire — Existing home sales slid again in November",
+     "url": "https://www.housingwire.com/articles/existing-home-sales-november-fall/"
+    }
+   ]
+  },
   {
    "id": "2026-12-09-boc",
    "t": "2026-12-09T14:45:00Z",
@@ -66,6 +333,48 @@
    ]
   },
   {
+   "id": "2026-12-09-petrolio-houthi",
+   "t": "2026-12-09T14:10:00Z",
+   "categoria": "materie",
+   "titolo": "Gli Houthi colpiscono Riad, il petrolio sale appena",
+   "sottotitolo": "Brent intorno a 91: le scorte USA in aumento frenano il rialzo",
+   "testo": [
+    "Dopo il drone di martedì su un impianto del gas a Khamis Mushait, mercoledì un attacco degli Houthi ha colpito la Kingdom Tower di Riad, con 13 feriti. Gli Stati Uniti hanno annunciato nuove sanzioni su una rete che trasporta petrolio iraniano; il segretario al Tesoro Bessent sostiene che l'Iran perderà tutte le entrate petrolifere entro fine dicembre (Reuters via tafs.uz).",
+    "La reazione dei prezzi è stata piccola: alle 15:10 italiane il Brent era a 91,10 dollari (+0,4%) e il WTI a 82,95 (+0,8%). Pesano le scorte americane: greggio +2,23 milioni di barili nella settimana al 4 dicembre contro circa 1,3 attesi, benzina +5,15 milioni e distillati +5,06 milioni. In serata il WTI era intorno a 82,3 (AP via Yahoo Finance).",
+    "Goldman Sachs aveva alzato martedì la stima di dicembre sul Brent da 90 a 105 dollari (Reuters)."
+   ],
+   "perche": "Il mercato tratta gli attacchi nel Golfo come un rischio già nei prezzi: finché le forniture non si fermano davvero il petrolio resta sotto 95, ma un colpo agli impianti di esportazione cambierebbe il quadro per inflazione e Fed.",
+   "livelli": [
+    "Brent: 90 (tondo) / 95"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "tafs.uz (Reuters) — Oil rises amid Middle East tensions, US inventories curb gains",
+     "url": "https://tafs.uz/en/2026/12/09/oil-rises-amid-middle-east-tensions-but-us-inventories-curb-the-gains"
+    },
+    {
+     "titolo": "AP via Yahoo Finance — How major US stock indexes fared Wednesday 12/9/2026",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+    },
+    {
+     "titolo": "WiseVoter (Reuters) — Brent crude rises to $91 as Houthi drone strikes Saudi gas facility",
+     "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
+    },
+    {
+     "titolo": "HDFC Sky — Oil prices today, Dec 9, 2026",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+    },
+    {
+     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
+     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+    }
+   ]
+  },
+  {
    "id": "2026-12-09-dollaro-rendimenti",
    "t": "2026-12-09T11:14:00Z",
    "categoria": "tassi",
@@ -97,48 +406,6 @@
     {
      "titolo": "piQ Markets — US equity futures slip as Nvidia drags chips before Fed decision",
      "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-oro-fed",
-   "t": "2026-12-09T11:14:00Z",
-   "categoria": "materie",
-   "titolo": "L'oro supera 3.800 e tocca 3.819 in attesa della Fed",
-   "sottotitolo": "Dal minimo della notte al massimo del giorno con dollaro e rendimenti in calo",
-   "testo": [
-    "Nella notte l'oro spot era fermo intorno a 3.755 dollari l'oncia (Reuters). In mattinata è risalito: FinScans riporta un rimbalzo a circa 3.781 da un minimo di 3.736, mentre il future si muoveva intorno a 3.798–3.803 con un range del giorno di circa 3.760–3.809 (Economies.com, Yahoo Finance).",
-    "La spinta viene dal dollaro che rifiata (DXY 104,77) e dal rendimento del decennale USA sceso di 5 punti base al 4,97%. L'argento resta debole: −1,1% a 44,57 dollari nella notte (Reuters). Gli ETF sull'oro hanno perso 1,6 miliardi di dollari a novembre.",
-    "All'apertura di New York il future ha rotto il massimo della mattina e ha toccato 3.819,1 dollari, con il dollaro sui minimi del giorno a 104,59 (feed prezzi del sito). Il mercato aspetta il grafico dei tassi della Fed di stasera e l'inflazione americana di domani alle 14:30."
-   ],
-   "perche": "Se la Fed non indica altri rialzi l'oro ha spazio per superare il massimo di lunedì a 3.822,83; se li indica, il ritorno sotto 3.800 riporta verso i minimi della notte (3.760–3.736).",
-   "livelli": [
-    "XAUUSD (future): 3.736–3.760 / 3.800–3.809 / 3.819 (massimo di oggi) / 3.822,83 (spot circa 20 dollari sotto)"
-   ],
-   "asset": [
-    "XAUUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "FinScans — Gold rebounds to $3,781 as markets await Fed rate decision",
-     "url": "https://finscans.com/news/2026/12/09/gold-rebounds-to-3781-as-markets-await-fed-rate-decision-at"
-    },
-    {
-     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
-     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
-    },
-    {
-     "titolo": "Yahoo Finance — Gold price today, Wednesday, December 9, 2026",
-     "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html"
-    },
-    {
-     "titolo": "Reuters via Business Recorder — Gold subdued as US Fed rate decision looms",
-     "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
-    },
-    {
-     "titolo": "Radar Mercati — feed prezzi (pv.json)",
-     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },
@@ -178,98 +445,85 @@
    ]
   },
   {
-   "id": "2026-12-09-fed-oggi",
-   "t": "2026-12-09T03:06:00Z",
-   "categoria": "tassi",
-   "breaking": true,
-   "titolo": "Fed, oggi il rialzo: il mercato guarda al grafico dei tassi",
-   "sottotitolo": "Rialzo di 25 punti base quasi certo alle 20:00, poi la conferenza di Warsh alle 20:30",
-   "testo": [
-    "La Federal Reserve decide oggi alle 20:00 italiane e il mercato dà per scontato, con una probabilità intorno al 95%, un rialzo di un quarto di punto che porterebbe i tassi a 4,00–4,25%. Il restante 5% circa va su un rialzo di mezzo punto. Alle 20:30 parla il presidente Kevin Warsh.",
-    "Poiché il rialzo è già nei prezzi, a muovere il mercato saranno le proiezioni dei membri della Fed. A settembre il loro grafico indicava tassi intorno al 4,1% a fine 2027, mentre i future ne prezzano circa 4,65%: una distanza di mezzo punto. Il consenso si aspetta che il nuovo grafico mostri un altro rialzo nel 2027.",
-    "Secondo investingLive, JPMorgan e BNY avvertono che se le proiezioni resteranno sotto le attese del mercato il dollaro potrebbe scendere anche con il rialzo. Domani alle 14:30 arriva l'inflazione di novembre, il secondo test della settimana."
-   ],
-   "perche": "Il dollaro è vicino ai massimi di 21 mesi: un grafico dei tassi meno duro del previsto può spingere l'oro sopra 3.800 e aiutare gli indici; uno più duro rafforza il dollaro e pesa su oro e Nasdaq. Le due candele delle 20:00 e delle 20:30 sono spesso volatili e a due direzioni.",
-   "livelli": [
-    "DXY: 104,50 / 104,90 / 105,17",
-    "XAUUSD: 3.730 / 3.800 / 3.822,83",
-    "NQ (Nasdaq 100): 26.454 / 27.000",
-    "ES (S&P 500): 7.222 / 7.300"
-   ],
-   "asset": [
-    "DXY",
-    "XAUUSD",
-    "NQ",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "investingLive — Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/"
-    },
-    {
-     "titolo": "Admiral Markets — Fed Decision 9 December 2026: preview",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-petrolio-houthi",
-   "t": "2026-12-09T02:46:00Z",
-   "categoria": "materie",
-   "titolo": "Petrolio intorno a 91: drone sul gas saudita, scorte USA in salita",
-   "sottotitolo": "Goldman alza la stima di dicembre sul Brent a 105 dollari",
-   "testo": [
-    "Il Brent ha chiuso martedì a 90,75 dollari (+1%) e il WTI a 82,29. Nella notte asiatica il Brent si è mosso fra 90,5 e 91 dollari: fonti diverse riportano un piccolo rialzo e un piccolo calo a orari diversi. In mattinata il Brent era a 90,62 e il WTI a 82,26 (Economies.com).",
-    "Martedì un drone degli Houthi ha colpito un impianto del gas a Khamis Mushait, nel sud dell'Arabia Saudita, e gli Stati Uniti hanno sanzionato una rete che trasporta petrolio iraniano. Dall'altra parte, l'API ha segnalato scorte di greggio in aumento di 2,23 milioni di barili, più del previsto; oggi alle 16:30 i dati ufficiali EIA.",
-    "Goldman Sachs ha alzato la stima di dicembre sul Brent da 90 a 105 dollari (Reuters)."
-   ],
-   "perche": "Il petrolio alto tiene vive le attese di inflazione proprio prima di Fed e CPI: più energia cara significa meno spazio per una Fed morbida.",
-   "livelli": [
-    "Brent: 90 (tondo) / 95"
-   ],
-   "asset": [
-    "XAUUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "WiseVoter (Reuters) — Brent crude rises to $91 as Houthi drone strikes Saudi gas facility",
-     "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
-    },
-    {
-     "titolo": "HDFC Sky — Oil prices today, Dec 9, 2026",
-     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
-    },
-    {
-     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
-     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-bitcoin-fed",
-   "t": "2026-12-09T02:41:00Z",
+   "id": "2026-12-09-tesorerie-bitcoin",
+   "t": "2026-12-09T10:00:00Z",
    "categoria": "crypto",
-   "titolo": "Bitcoin intorno a 48.000 prima della Fed",
-   "sottotitolo": "Risale dai 47.447 della notte",
+   "titolo": "Le aziende che compravano bitcoin ora li vendono per pagare i debiti",
+   "sottotitolo": "Smarter Web, Empery Digital e GameStop alleggeriscono in perdita",
    "testo": [
-    "Nella notte bitcoin valeva circa 47.447 dollari ed ether 1.428 (Reuters); in mattinata bitcoin era salito a circa 48.375 (Economies.com). Resta lontano dai 50.000 persi venerdì scorso per la prima volta da agosto 2024: la settimana chiusa il 6 dicembre, con un minimo vicino a 40.800, è stata la peggiore da giugno 2022.",
-    "Come per l'oro, il mercato crypto aspetta la Fed: un dollaro più debole dopo la decisione sarebbe il caso più favorevole, un dollaro più forte quello più pesante."
+    "Il 7 dicembre la britannica Smarter Web Company ha venduto 805 bitcoin a un prezzo medio di 44.400 dollari, circa 27,5 milioni di sterline, per chiudere del tutto la linea di credito con Coinbase: le sue riserve scendono da 2.905 a 2.100 BTC (CryptoSlate). Empery Digital, quotata al Nasdaq, è uscita completamente da bitcoin nella settimana al 4 dicembre, dopo averne già venduti 3.170 nei primi nove mesi con circa 160 milioni di perdite realizzate.",
+    "Anche GameStop ha venduto tutti i bitcoin comprati dall'anno scorso, in perdita (oninvest). Molte di queste aziende avevano comprato vicino ai massimi di ottobre 2025, intorno a 126.000 dollari."
    ],
-   "perche": "Bitcoin si muove sempre più insieme al Nasdaq: è un termometro dell'appetito per il rischio prima della Fed.",
-   "livelli": [],
+   "perche": "Le vendite forzate delle aziende-tesoreria sono state uno dei motori del crollo sotto 50.000: se si esauriscono, il rimbalzo ha più spazio; se tornano, pesano sul sentiment del Nasdaq.",
+   "livelli": [
+    "BTC: 44.400 (prezzo di vendita di Smarter Web) / 50.000"
+   ],
    "asset": [
+    "BTC",
     "NQ"
    ],
    "fonti": [
     {
-     "titolo": "Reuters via Business Recorder — Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-     "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
+     "titolo": "CryptoSlate — Bitcoin treasury firms are selling",
+     "url": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/"
     },
     {
-     "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
-     "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+     "titolo": "oninvest — Bitcoin surpasses $50,000, Strategy shares rise 9%",
+     "url": "https://en.oninvest.com/article/end-of-quant-panic-bitcoin-surpasses-50-000-strategy-shares-rise-9"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-ue-cina",
+   "t": "2026-12-09T09:00:00Z",
+   "categoria": "macro",
+   "titolo": "L'Europa prepara l'interruttore contro la Cina",
+   "sottotitolo": "Dazi mirati, quote e un \"kill switch\" contro la coercizione economica",
+   "testo": [
+    "La Commissione europea presenta mercoledì un pacchetto commerciale pensato per ridurre la dipendenza dalla Cina, anche se non la nomina (Euronews). Dentro ci sono DiversifyEU, uno strumento per imporre dazi, quote e limiti all'export mirati, e readyEU, il cosiddetto interruttore contro la coercizione economica che la Commissione può attivare salvo opposizione di una maggioranza qualificata degli Stati.",
+    "Il pacchetto prevede anche regole per bloccare l'accesso remoto alle auto connesse da paesi non verificabili e indagini antidumping più rapide di due mesi. L'Unione ha con la Cina un deficit commerciale di circa un miliardo di euro al giorno (Euronews)."
+   ],
+   "perche": "Per ora le Borse non reagiscono, ma una guerra commerciale Europa-Cina toccherebbe auto, chip e materie prime: è un rischio in più per euro e indici europei, poco per oro e dollaro nel breve.",
+   "livelli": [],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Euronews — What's in the EU's new China trade package",
+     "url": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package"
+    },
+    {
+     "titolo": "Euronews — Europe is arming itself for a trade fight with China",
+     "url": "https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-spread-btp",
+   "t": "2026-12-09T08:10:00Z",
+   "categoria": "tassi",
+   "titolo": "Lo spread sale a 101 punti anche se il BTP rende meno",
+   "sottotitolo": "Decennale italiano al 4,18%, la Francia litiga sul bilancio",
+   "testo": [
+    "Mercoledì mattina lo spread fra BTP e Bund tedesco ha aperto a 101 punti base, poco sopra i 99 di lunedì, mentre il rendimento del decennale italiano scendeva al 4,18% dal 4,22% (QuiFinanza). Lo spread sale perché il Bund scende più in fretta del BTP, non perché l'Italia paghi di più.",
+    "In Francia lo scontro politico sul bilancio mette alla prova la ripresa dei titoli di Stato (CNBC): da mesi Parigi si finanzia a tassi vicini o superiori a quelli italiani, un fatto raro nella storia dell'euro."
+   ],
+   "perche": "Lo spread è il termometro del rischio Europa: finché resta intorno a 100 punti non disturba l'euro. Un allargamento insieme a una BCE che alza i tassi il 17 dicembre sarebbe un segnale di stress.",
+   "livelli": [
+    "Spread BTP-Bund: 99–101 punti base"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "QuiFinanza — Spread BTP-Bund 9 dicembre 2026",
+     "url": "https://quifinanza.it/economia/finanza/spread-btp-bund-9-dicembre-2026/1027265/"
+    },
+    {
+     "titolo": "CNBC — France budget fight tests bond market recovery",
+     "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
     }
    ]
   },
@@ -277,12 +531,13 @@
    "id": "2026-12-09-nvidia-10q",
    "t": "2026-12-09T02:00:00Z",
    "categoria": "azionario",
-   "titolo": "Nvidia, oggi scade il termine per il rapporto trimestrale: nessun deposito finora",
+   "titolo": "Nvidia, scade il termine per il rapporto trimestrale: nessuna conferma del deposito",
    "sottotitolo": "L'Asia vende i tecnologici, a Washington un'incriminazione legata a Megaspeed",
    "testo": [
     "Nvidia deve depositare oggi il modulo 10-Q, rinviato venerdì dopo aver ammesso debolezze nei controlli interni. Fino al primo pomeriggio europeo non risultava depositato e il titolo perdeva circa l'1% in pre-mercato (piQ Markets). Se il termine passa, il Nasdaq invia un avviso di irregolarità che Nvidia deve rendere pubblico; la società ha poi 60 giorni per presentare un piano e, se accettato, fino a 180 giorni da oggi per depositare (Motley Fool). Secondo Yahoo Finance una parte del consiglio vorrebbe più tempo.",
     "Il Dipartimento di Giustizia americano ha incriminato un dirigente legato a Megaspeed, cliente di Nvidia, con l'accusa di aver dirottato tecnologia per l'intelligenza artificiale verso la Cina. Nella notte Nikkei e Kospi hanno perso l'1%, Tokyo Electron oltre il 7%, Samsung e SK Hynix il 2% (Reuters).",
-    "Lunedì il titolo aveva chiuso a 130,87 dollari, oltre il 20% sotto il livello del 23 novembre. Oggi, dopo l'apertura di Wall Street, saliva del 2,3% a 132,78 (feed prezzi del sito), ancora senza notizie sul deposito."
+    "Lunedì il titolo aveva chiuso a 130,87 dollari, oltre il 20% sotto il livello del 23 novembre. Oggi, dopo l'apertura di Wall Street, saliva del 2,3% a 132,78 (feed prezzi del sito), ancora senza notizie sul deposito.",
+    "A fine giornata non abbiamo trovato conferma pubblica del deposito. Il titolo ha chiuso a 132,82 dollari, +2,4% (feed prezzi del sito)."
    ],
    "perche": "Nvidia è il primo peso del Nasdaq 100: la notizia sul deposito può arrivare in qualsiasi momento della giornata e muovere NQ anche prima della Fed.",
    "livelli": [
