@@ -1,22 +1,23 @@
 {
- "aggiornato": "2026-12-10T13:53:50Z",
+ "aggiornato": "2026-12-10T14:50:09Z",
  "articoli": [
   {
    "id": "2026-12-10-oro-cpi",
-   "t": "2026-12-10T13:35:00Z",
+   "t": "2026-12-10T14:43:00Z",
    "categoria": "materie",
    "breaking": false,
    "titolo": "Oro, scatto a 3.858 sul CPI e subito indietro sotto 3.800",
    "sottotitolo": "Il future guadagna 34 dollari in un minuto, poi li restituisce tutti mentre il dollaro torna a 105",
    "testo": [
     "Alle 14:30 italiane, sull'uscita del CPI, il future sull'oro è salito da 3.824 a 3.858 dollari in un minuto. Nei tre minuti successivi è sceso fino a 3.790, sotto il livello di prima del dato, per poi risalire verso 3.810 alle 14:35 (feed prezzi del sito).",
-    "Nello stesso momento l'indice del dollaro è sceso a 104,44 e poi è risalito a 105,01, il massimo della giornata. Il movimento dice che il mercato ha prima letto il core mensile allo 0,2% come buona notizia, poi ha guardato al dato annuale al 2,9% e alla Fed che prevede altri rialzi."
+    "Nello stesso momento l'indice del dollaro è sceso a 104,44 e poi è risalito a 105,01, il massimo della giornata. Il movimento dice che il mercato ha prima letto il core mensile allo 0,2% come buona notizia, poi ha guardato al dato annuale al 2,9% e alla Fed che prevede altri rialzi.",
+    "Aggiornamento delle 15:45: dopo l'apertura di New York l'oro non ha seguito il recupero degli indici. Il future è rimasto fra 3.795,9 e 3.818,3 ed era a 3.799 alle 15:35, mentre il dollaro saliva a 105,2. Il petrolio WTI era a 82,73 dollari, +0,9% (Yahoo Finance)."
    ],
    "perche": "Il massimo dello sweep a 3.858 e il minimo a 3.790 sono i due estremi da guardare nel pomeriggio: finché il dollaro resta sopra 104,85 l'oro fatica a tornare sopra 3.830.",
    "livelli": [
-    "XAUUSD (future): 3.790 e 3.776 sotto",
-    "XAUUSD (future): 3.830, 3.858 e 3.867–3.881 sopra",
-    "DXY: 105,01 massimo di giornata"
+    "XAUUSD (future): 3.790 e 3.778 sotto",
+    "XAUUSD (future): 3.818, 3.830 e 3.858 sopra",
+    "DXY: 105,2 massimo di giornata"
    ],
    "asset": [
     "XAUUSD",
@@ -30,6 +31,108 @@
     {
      "titolo": "Benzinga — Inflation holds firm at 3.7% in November",
      "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-apertura-wall-street",
+   "t": "2026-12-10T14:43:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street apre in calo dopo il CPI, poi recupera tutto in un quarto d'ora",
+   "sottotitolo": "S&P 500 da 7.206 a 7.266, Nasdaq 100 da 26.620 a 26.991",
+   "testo": [
+    "Alle 15:30 italiane l'S&P 500 ha aperto a 7.206 punti e il Nasdaq 100 a 26.620, sotto le chiusure di ieri (7.258 e 26.852). Nei minuti prima i future avevano toccato i minimi della giornata dopo il CPI: 7.180 per l'S&P 500 e 26.477,5 per il Nasdaq 100, alle 15:18–15:19 (feed prezzi del sito).",
+    "In un quarto d'ora gli acquisti hanno riportato entrambi gli indici sopra i livelli di ieri: alle 15:43 l'S&P 500 segnava 7.266 e il Nasdaq 100 26.991. Prima dell'apertura i future perdevano fra l'1% e l'1,3% (Yahoo Finance).",
+    "Il clima resta nervoso: il VIX è salito sopra 22 e pesano i timori sul finanziamento dei progetti di intelligenza artificiale, dopo lo stop di Nscale a un data center in West Virginia (24/7 Wall St.)."
+   ],
+   "perche": "È il secondo sweep della giornata: dopo quello al rialzo sul CPI, un minimo al ribasso subito prima dell'apertura e poi il recupero. I massimi dello sweep sul CPI sono il primo ostacolo.",
+   "livelli": [
+    "NQ: 26.840 e 27.000–27.058 sopra, 26.580 e 26.477 sotto",
+    "ES: 7.259 e 7.295–7.302 sopra, 7.196 e 7.180 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "24/7 Wall St. — Nasdaq Composite Today: inflation and AI financing jitters",
+     "url": "https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-dollaro-105",
+   "t": "2026-12-10T14:33:00Z",
+   "categoria": "tassi",
+   "titolo": "Il dollaro sale a 105,2 anche con le Borse in recupero",
+   "sottotitolo": "Decennale intorno al 4,96%: il CPI non cambia l'idea di una Fed che alza ancora",
+   "testo": [
+    "L'indice del dollaro ha toccato 105,2 dopo l'apertura di New York, nuovo massimo della giornata, dopo essere sceso fino a 104,44 nel minuto del CPI (feed prezzi del sito). Il rendimento del Treasury a dieci anni era al 4,96%, in rialzo di circa 3 punti base, prima dell'apertura (Yahoo Finance).",
+    "Il core mensile allo 0,2% non è bastato a spostare le attese: dopo il rialzo di mercoledì la Fed prevede almeno altri due aumenti nel 2027 e i trader hanno alzato le scommesse su una mossa già a gennaio (Yahoo Finance)."
+   ],
+   "perche": "Un dollaro forte frena l'oro: finché il DXY resta sopra 105 l'oro fatica a tornare sopra 3.818–3.830.",
+   "livelli": [
+    "DXY: 105,25 e 105,31 (massimo di 21 mesi) sopra, 105,00 e 104,44 sotto",
+    "XAUUSD (future): 3.818 e 3.830 sopra, 3.790 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-bitcoin",
+   "t": "2026-12-10T14:25:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin perde il 4% e scende verso 48.000",
+   "sottotitolo": "La vendita della notte continua anche dopo il CPI",
+   "testo": [
+    "Bitcoin ha perso circa il 2% nella notte, scendendo verso 49.000 dollari; ether cedeva l'1,7% a 1.478 dollari (Bloomberg). Ieri pomeriggio la criptovaluta era tornata sopra 50.000 per la prima volta da giorni.",
+    "Il movimento segue quello del Nasdaq: anche le crypto risentono dei timori su una Fed che potrebbe alzare i tassi tre volte nel 2027 (Bloomberg, Newsquawk).",
+    "Aggiornamento delle 15:45: prima dell'apertura di Wall Street bitcoin valeva 48.362 dollari, in calo del 4,4% in 24 ore (Yahoo Finance). Il dato sull'inflazione non ha fermato le vendite."
+   ],
+   "perche": "Bitcoin si muove da settimane insieme ai titoli tecnologici: è un termometro dell'appetito per il rischio prima del CPI.",
+   "livelli": [
+    "Bitcoin: 48.000 e 50.000 (tondi), minimo di inizio settimana intorno a 41.000"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
+     "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+    },
+    {
+     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
+     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     }
    ]
   },
@@ -109,6 +212,118 @@
    ]
   },
   {
+   "id": "2026-12-10-oracle-cds",
+   "t": "2026-12-10T13:09:00Z",
+   "categoria": "azionario",
+   "titolo": "Il debito di Oracle ormai costa come quello spazzatura",
+   "sottotitolo": "Assicurarsi contro il suo default costa più dello spread medio dei titoli ad alto rendimento",
+   "testo": [
+    "Il costo per proteggersi da un default di Oracle ha superato il premio in più che paga in media un'obbligazione spazzatura (Yahoo Finance). Il 4 dicembre il CDS a 5 anni aveva toccato il record di 384,9 punti base e le obbligazioni 2031 e 2036 rendevano l'8,47% e l'8,91% (Dealroom).",
+    "Oracle ha un rating BBB-, un gradino sopra il livello spazzatura, e si è indebitata molto per costruire data center per l'intelligenza artificiale. Il timore è che i clienti come OpenAI, i cui ricavi sono rimasti sotto le attese, non riescano a pagare quanto promesso."
+   ],
+   "perche": "Il mercato del credito sta dicendo che il finanziamento dell'AI è il punto debole: se si allarga ad altri emittenti tech, è un rischio per NQ.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "Dealroom — Oracle debt insurance hits record 385bp",
+     "url": "https://dealroom.co/news/179191-oracle-debt-insurance-hits-record-385bp-as-openai-growth-stalls/"
+    },
+    {
+     "titolo": "24/7 Wall St. — Nasdaq Composite Today: inflation and AI financing jitters",
+     "url": "https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-huang-intelligence",
+   "t": "2026-12-10T12:55:00Z",
+   "categoria": "azionario",
+   "titolo": "Jensen Huang di nuovo davanti al Congresso, stavolta a porte chiuse",
+   "sottotitolo": "Alle 20:00 italiane la commissione Intelligence della Camera ascolta il capo di Nvidia",
+   "testo": [
+    "Il numero uno di Nvidia, Jensen Huang, è atteso alle 14:00 di New York (le 20:00 in Italia) davanti alla commissione Intelligence della Camera. È la sua terza audizione: l'incontro è a porte chiuse perché tocca informazioni riservate, e le domande le faranno i deputati Rick Crawford e Jim Himes (Yahoo Finance).",
+    "L'audizione era prevista la settimana scorsa ed è stata spostata. Secondo 24/7 Wall St. potrebbe portare novità sugli affari di Nvidia in Cina e sul caso Megaspeed. Arriva dopo il rapporto trimestrale depositato in ritardo, in cui Nvidia ha segnalato debolezze nei controlli interni e il rischio di multe legate all'export."
+   ],
+   "perche": "Nvidia è il titolo che pesa di più sul Nasdaq: indiscrezioni dall'audizione possono muovere NQ nella sessione serale.",
+   "livelli": [
+    "NQ: 26.840 e 27.000 sopra, 26.477 sotto (feed prezzi del sito)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "24/7 Wall St. — Fed, inflation, Nvidia and Jensen Huang (10/12)",
+     "url": "https://247wallst.com/investing/2026/12/10/stock-market-today-the-fed-inflation-nvidia-and-jensen-huang-set-to-make-for-a-volatile-morning/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-08-shutdown",
+   "t": "2026-12-10T10:00:00Z",
+   "categoria": "macro",
+   "titolo": "Shutdown USA: la Camera approva la proroga, il Senato no",
+   "sottotitolo": "Proroga fino al 19 marzo passata 344-74 alla Camera; al Senato voto fallito 45-50, scadenza venerdì notte",
+   "testo": [
+    "Il governo federale americano resta senza fondi da venerdì a mezzanotte se il Congresso non approva una nuova legge di spesa. In entrambe le camere si lavora a una proroga temporanea che coprirebbe la spesa fino all'inizio del 2027, ma un accordo non è ancora stato annunciato.",
+    "Trump ha avvertito sui social che, se i democratici dovessero causare lo shutdown, sposterebbe truppe da Asia, Europa e Africa e non potrebbe garantire altri aiuti esteri, Ucraina compresa. Per ora i mercati trattano la scadenza come una trattativa: oggi indici in rialzo e VIX in calo intorno a 22,4–22,6.",
+    "Aggiornamento del 9 dicembre: il Senato ha rinviato il voto sulla legge di finanziamento H.R. 2913 senza fissare una nuova data. I repubblicani della Camera preparano una proroga più stretta fino al 19 marzo 2027, mentre i democratici chiedono limiti alle operazioni militari contro l'Iran. Sul mercato di previsione Kalshi la probabilità di uno shutdown sabato 12 era intorno al 27%.",
+    "Aggiornamento del 10 dicembre: la Camera ha approvato una proroga, ma il Senato non è riuscito a far avanzare la legge di finanziamento; nella notte i future USA sono scesi anche su questo rischio (Newsquawk). La scadenza resta venerdì alle 23:59 di Washington, le 05:59 di sabato in Italia.",
+    "Aggiornamento del 10 dicembre, pomeriggio: la Camera ha approvato 344-74 la proroga stretta fino al 19 marzo. Al Senato il primo voto procedurale sulla legge più ampia è fallito 45-50, lontano dai 60 voti necessari; il leader Thune ha detto di valutare le opzioni e si è mosso verso il voto del testo della Camera prima di venerdì sera (Eastern Herald, che cita NBC)."
+   ],
+   "perche": "Uno shutdown può rinviare la pubblicazione dei dati ufficiali (lavoro, inflazione) e pesare sul dollaro; in passato l'oro ne ha beneficiato come bene rifugio. Il rischio cade venerdì, dopo Fed e CPI.",
+   "livelli": [
+    "ES: 7.222 (chiusura di lunedì) e 7.300",
+    "XAUUSD: 3.822,83 (massimo di lunedì)",
+    "DXY: 104,70 / 104,90"
+   ],
+   "asset": [
+    "ES",
+    "NQ",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "WAFB — Clock ticks towards federal government shutdown (08/12)",
+     "url": "https://www.wafb.com/2026/12/08/clock-ticks-towards-federal-government-shutdown/"
+    },
+    {
+     "titolo": "Schwab — Stock market update (08/12)",
+     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "titolo": "Finwire (Invezz) — Dow opens 154 points higher as Nvidia leads tech rebound",
+     "url": "https://finwire.io/news/stock-markets-news/dow-opens-154-points-higher-as-nvidia-leads-tech-rebound"
+    },
+    {
+     "titolo": "Newscord — Senate postpones H.R. 2913 funding vote",
+     "url": "https://newscord.org/article/congress-nears-another-shutdown-as-senate-postpones-hr-2913-funding-vote--Story_20261208_50b98053"
+    },
+    {
+     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
+     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
+    },
+    {
+     "titolo": "Eastern Herald — House passes stopgap; Senate stalls before shutdown",
+     "url": "https://easternherald.com/2026/12/10/house-passes-stopgap-senate-shutdown-deadline-friday/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-10-bns",
    "t": "2026-12-10T08:30:00Z",
    "categoria": "tassi",
@@ -164,34 +379,6 @@
     {
      "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
      "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-bitcoin",
-   "t": "2026-12-10T02:20:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin ricade sotto 49.000 con la vendita della notte",
-   "sottotitolo": "Ether a 1.478 dollari, dopo il rimbalzo di ieri sopra 50.000",
-   "testo": [
-    "Bitcoin ha perso circa il 2% nella notte, scendendo verso 49.000 dollari; ether cedeva l'1,7% a 1.478 dollari (Bloomberg). Ieri pomeriggio la criptovaluta era tornata sopra 50.000 per la prima volta da giorni.",
-    "Il movimento segue quello del Nasdaq: anche le crypto risentono dei timori su una Fed che potrebbe alzare i tassi tre volte nel 2027 (Bloomberg, Newsquawk)."
-   ],
-   "perche": "Bitcoin si muove da settimane insieme ai titoli tecnologici: è un termometro dell'appetito per il rischio prima del CPI.",
-   "livelli": [
-    "Bitcoin: 50.000 (tondo) e il minimo di inizio settimana intorno a 41.000"
-   ],
-   "asset": [
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
-     "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
-    },
-    {
-     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
-     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
     }
    ]
   },
@@ -1200,54 +1387,6 @@
     {
      "titolo": "AP via WTOP — China's trade surplus edges closer to last year's record",
      "url": "https://wtop.com/world/2026/12/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar-30-2-from-a-year-earlier"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-08-shutdown",
-   "t": "2026-12-08T01:46:00Z",
-   "categoria": "macro",
-   "breaking": true,
-   "titolo": "Shutdown USA: venerdì scade il finanziamento, Trump alza la posta",
-   "sottotitolo": "Il Congresso lavora a una proroga fino all'inizio del 2027, Trump minaccia truppe e aiuti esteri",
-   "testo": [
-    "Il governo federale americano resta senza fondi da venerdì a mezzanotte se il Congresso non approva una nuova legge di spesa. In entrambe le camere si lavora a una proroga temporanea che coprirebbe la spesa fino all'inizio del 2027, ma un accordo non è ancora stato annunciato.",
-    "Trump ha avvertito sui social che, se i democratici dovessero causare lo shutdown, sposterebbe truppe da Asia, Europa e Africa e non potrebbe garantire altri aiuti esteri, Ucraina compresa. Per ora i mercati trattano la scadenza come una trattativa: oggi indici in rialzo e VIX in calo intorno a 22,4–22,6.",
-    "Aggiornamento del 9 dicembre: il Senato ha rinviato il voto sulla legge di finanziamento H.R. 2913 senza fissare una nuova data. I repubblicani della Camera preparano una proroga più stretta fino al 19 marzo 2027, mentre i democratici chiedono limiti alle operazioni militari contro l'Iran. Sul mercato di previsione Kalshi la probabilità di uno shutdown sabato 12 era intorno al 27%.",
-    "Aggiornamento del 10 dicembre: la Camera ha approvato una proroga, ma il Senato non è riuscito a far avanzare la legge di finanziamento; nella notte i future USA sono scesi anche su questo rischio (Newsquawk). La scadenza resta venerdì alle 23:59 di Washington, le 05:59 di sabato in Italia."
-   ],
-   "perche": "Uno shutdown può rinviare la pubblicazione dei dati ufficiali (lavoro, inflazione) e pesare sul dollaro; in passato l'oro ne ha beneficiato come bene rifugio. Il rischio cade venerdì, dopo Fed e CPI.",
-   "livelli": [
-    "ES: 7.222 (chiusura di lunedì) e 7.300",
-    "XAUUSD: 3.822,83 (massimo di lunedì)",
-    "DXY: 104,70 / 104,90"
-   ],
-   "asset": [
-    "ES",
-    "NQ",
-    "XAUUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "WAFB — Clock ticks towards federal government shutdown (08/12)",
-     "url": "https://www.wafb.com/2026/12/08/clock-ticks-towards-federal-government-shutdown/"
-    },
-    {
-     "titolo": "Schwab — Stock market update (08/12)",
-     "url": "https://www.schwab.com/learn/story/stock-market-update-open"
-    },
-    {
-     "titolo": "Finwire (Invezz) — Dow opens 154 points higher as Nvidia leads tech rebound",
-     "url": "https://finwire.io/news/stock-markets-news/dow-opens-154-points-higher-as-nvidia-leads-tech-rebound"
-    },
-    {
-     "titolo": "Newscord — Senate postpones H.R. 2913 funding vote",
-     "url": "https://newscord.org/article/congress-nears-another-shutdown-as-senate-postpones-hr-2913-funding-vote--Story_20261208_50b98053"
-    },
-    {
-     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
-     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
     }
    ]
   },
