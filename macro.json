@@ -1,406 +1,228 @@
 {
- "data": "2026-12-09",
- "etichetta": "Mer 09 · FOMC: +25 pb, dot plot da falco",
- "aggiornato": "2026-12-09T21:52:01Z",
- "titolo": "La Fed alza a 4,00–4,25% e vede altri due rialzi nel 2027: prima vendite, poi Wall Street chiude in pari, l'oro sale a 3.869 e il dollaro torna sui minimi.",
- "sintesi": "Alle 20:00 la Fed ha alzato i tassi di 25 pb a 4,00–4,25% all'unanimità (12-0) e il dot plot ora indica un tasso al 4,6% a fine 2027, cioè due rialzi in più contro nessuno a settembre (Yahoo Finance, FatTail). La prima reazione è stata da manuale 'falco': DXY a 105,25, oro future a 3.740, S&P 500 giù fino a −1,4%; ma durante e dopo la conferenza di Warsh (nessuna promessa per gennaio, niente indicazioni sui prossimi passi) tutto si è girato: l'S&P 500 ha chiuso a 7.258,07 (+0,01%), il Nasdaq a 24.063,38 (+0,2%), il Dow a 50.735,17 (−3,63 punti) (AP), l'oro future a 3.869 con massimo a 3.881 e il DXY a 104,61 (feed prezzi del sito). Dopo la chiusura Broadcom ha battuto le stime (ricavi 35,4 miliardi, +97%) mentre Adobe perde circa il 7% per una guida 2027 sotto le attese; bitcoin è tornato sopra 50.000. Del 10-Q di Nvidia, che scadeva oggi, non abbiamo trovato conferma di deposito. La pagina news di bedroomtrader risponde (35 titoli distinti, 7 nuovi di oggi, tutti coperti). Per domani: CPI di novembre alle 14:30 (core atteso 0,2% sul mese, 2,9% sull'anno) con il mercato che ha appena ignorato un dot plot da falco; oro sopra 3.823 e NQ vicino a 27.000 vanno confermati dal dato, venerdì scade il finanziamento del governo USA e alle 09:30 di domani c'è la BNS.",
+ "data": "2026-12-10",
+ "etichetta": "Gio 10 · CPI di novembre",
+ "aggiornato": "2026-12-10T07:54:40Z",
+ "titolo": "Oggi alle 14:30 il CPI di novembre decide se il mercato crede alla Fed: nella notte future USA giù fino al −2% e oro sotto 3.800 dopo il massimo post-Fed.",
+ "sintesi": "Dopo il recupero di ieri sera, nella notte il clima è peggiorato: alle 02:45 il future Nasdaq 100 ha toccato 26.324 (circa −2,2% dalla chiusura delle 22:00) e l'oro future 3.776, poi un parziale recupero (NQ 26.630, oro 3.803 alle 08:33, feed prezzi del sito). Pesano tre cose: i timori che la Fed stringa troppo (nel dot plot 8 membri su 18 vedono tre rialzi nel 2027), il 10-Q di Nvidia depositato con controlli contabili non affidabili e possibili multe 'rilevanti' legate a Taiwan, e il Senato che non ha fatto avanzare il finanziamento del governo con la scadenza di venerdì (Newsquawk, Bloomberg). Oggi alle 14:30 il CPI: attesi −0,1% sul mese e 3,7% sull'anno, core 0,3% e 2,9% (sondaggio WSJ, RBC); prima, alle 09:30, la BNS attesa ferma a zero. Il calendario ForexFactory e la pagina news di bedroomtrader non sono stati raggiungibili in questo giro (richiesta di accesso non approvata in tempo): calendario ricostruito da WSJ/Dow Jones, Newsquawk e dal calendario di ieri.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Future 3.869,4 alla chiusura delle 22:00 (3.862,8 alle 22:33); range del giorno 3.740,0 (20:05, subito dopo la Fed) – 3.881,2 (22:00); +2,3% sulle 22:00 di ieri (feed prezzi del sito, dati Yahoo dal PC di Francesco)",
-   "direzione": "rialzista · ha assorbito un dot plot da falco e ha chiuso sopra il massimo di lunedì",
+   "prezzo": "Future 3.802,7 alle 08:33 (−1,7% sulla chiusura di ieri a 3.869); notte 3.776,7 (02:45) – 3.867,1 (00:35). Spot circa 3.760 alle 03:20 (Bloomberg)",
+   "direzione": "neutrale · ha restituito metà del rialzo post-Fed, il CPI decide",
    "supporti": [
-    "3.823 (massimo di lunedì, ora supporto)",
-    "3.800–3.809",
-    "3.740 (minimo post-Fed)"
+    "3.776 (minimo della notte)",
+    "3.740 (minimo post-Fed di ieri)"
    ],
    "resistenze": [
-    "3.881 (massimo di oggi)",
-    "3.900 (tondo)"
+    "3.823 (massimo di lunedì, rotto al ribasso nella notte)",
+    "3.867–3.881 (massimi della notte e di ieri)"
    ],
-   "nota": "Lo sweep è stato netto: −1,3% sui massimi del pomeriggio alla notizia, poi quasi +3,8% dal minimo in due ore con dollaro e decennale in calo (10 anni 4,94% secondo il riquadro AP/Yahoo). Domani il CPI decide se la rottura tiene: un dato caldo riporta il prezzo sotto 3.823. Livelli sul future (lo spot è circa 20 dollari sotto). Fonti: feed prezzi del sito; Kitco/Reuters; AP via Yahoo Finance."
+   "nota": "Livelli sul future (lo spot è circa 20–40 dollari sotto: controlla lo strumento). Il calo è arrivato con dollaro fermo (DXY 104,6–104,7) e decennale USA a 4,94%: è più vendita di rischio che dollaro. Fonti: feed prezzi del sito; Bloomberg via swissinfo."
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "Future 26.919 alle 22:00 (26.856,5 alle 22:33, peso di Adobe dopo la chiusura); minimo 26.370,5 alle 21:20, massimo 27.000 alle 22:00. Nasdaq 100 cash 26.852,44 (+0,59%) (feed prezzi del sito)",
-   "direzione": "neutrale-rialzista · recuperato tutto il calo post-Fed, ma 27.000 non è ancora preso",
+   "prezzo": "Future 26.630,25 alle 08:33 (−1,1% sulle 22:00 di ieri); notte 26.323,75 (02:45) – 27.058 (00:00)",
+   "direzione": "ribassista nel breve · il recupero post-Fed è stato venduto nella notte",
    "supporti": [
-    "26.700 (chiusura di ieri sul future, stima)",
-    "26.574 (minimo del cash di stamattina)",
-    "26.370 (minimo post-Fed)"
+    "26.370–26.324 (minimo post-Fed di ieri e minimo della notte)",
+    "26.000 (tondo, stima)"
    ],
    "resistenze": [
-    "27.000 (tondo e massimo di oggi)",
-    "27.218 (livello pre-NFP)"
+    "26.850 (chiusura del cash di ieri)",
+    "27.000–27.058 (massimo di ieri e della notte)"
    ],
-   "nota": "Micron +11%, AMD +4,5%, Nvidia +2,4%, Broadcom +1,4% hanno tenuto su l'indice; Microsoft −4%, Tesla −4,3%, Adobe −5,6% (feed prezzi del sito). Dopo la chiusura Broadcom batte le stime, Adobe scende di circa il 7% (Yahoo Finance). Nvidia: nessuna conferma del deposito del 10-Q."
+   "nota": "Nvidia −1% nella notte dopo un primo +3% sul 10-Q; Broadcom alza la stima dei ricavi AI 2027 a 125 miliardi ma non basta a tenere su i chip (Newsquawk; Bloomberg via swissinfo; CNBC). Fonte livelli: feed prezzi del sito."
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "S&P 500 cash 7.258,07 alla chiusura (+0,99 punti, AP); future 7.270 alle 22:00 (7.263,75 alle 22:33), range del giorno 7.163,25 (21:20) – 7.295,25 (16:10) (feed prezzi del sito)",
-   "direzione": "neutrale · chiusura piatta dopo un calo dell'1,4% e il recupero completo",
+   "prezzo": "Future 7.223,25 alle 08:33 (−0,6% sulle 22:00 di ieri); notte 7.169 (02:50) – 7.302 (00:45)",
+   "direzione": "neutrale-ribassista · sotto la chiusura di ieri, aspetta CPI e Senato",
    "supporti": [
-    "7.231 (minimo di stamattina sul cash)",
-    "7.200 (tondo)",
-    "7.163 (minimo post-Fed sul future)"
+    "7.169–7.163 (minimo della notte e post-Fed)",
+    "7.100 (tondo, stima)"
    ],
    "resistenze": [
-    "7.295 (massimo di oggi sul future)",
-    "7.320 (minimo di giovedì scorso)"
+    "7.258–7.270 (chiusure di ieri cash e future)",
+    "7.295–7.302 (massimi di ieri e della notte)"
    ],
-   "nota": "VIX a 20,7 in chiusura (−4,8%), dopo un picco a 23,3 durante la conferenza (feed prezzi del sito). Russell 2000 +0,7%. Il cash e il future hanno basi diverse: controlla lo strumento sulla piattaforma. Venerdì scade il finanziamento del governo USA."
+   "nota": "Future Euro Stoxx 50 −0,4/−0,5%. VIX ieri a 20,7. Il rischio shutdown (scadenza venerdì alle 23:59 di Washington, le 05:59 di sabato in Italia) può muovere l'indice in qualsiasi momento. Fonti: feed prezzi del sito; Newsquawk."
   },
   {
    "asset": "DXY",
-   "prezzo": "104,61 alle 22:00, massimo 105,25 alle 20:15, minimo 104,56 alle 22:10 (feed prezzi del sito)",
-   "direzione": "neutrale-ribassista · il rialzo della Fed è stato venduto",
+   "prezzo": "104,72 alle 08:33; notte 104,56 (02:50) – 104,74 (08:25)",
+   "direzione": "neutrale · fermo sui minimi post-Fed in attesa del CPI",
    "supporti": [
-    "104,56 (minimo di oggi)",
+    "104,56 (minimo di ieri e della notte)",
     "104,00 (tondo)"
    ],
    "resistenze": [
     "105,00–105,25 (massimo post-Fed)",
     "105,31 (massimo di 21 mesi)"
    ],
-   "nota": "Lo scenario anticipato da JPMorgan e BNY si è visto a metà: il dot plot è stato più da falco del previsto, ma il dollaro ha restituito tutto il rialzo in due ore. Il CPI di domani è il prossimo test. Fonti: feed prezzi del sito; investingLive."
+   "nota": "EUR/USD 1,0877, USD/JPY 161,0, sempre vicino alla zona in cui il Giappone potrebbe intervenire. Fonti: feed prezzi del sito; Bloomberg via swissinfo; Newsquawk."
   }
  ],
  "scenari": [
   {
+   "titolo": "CPI di novembre",
+   "quando": "Gio 10 · 14:30",
+   "contesto": "Il mercato ha appena ignorato un dot plot da falco ma nella notte ha venduto indici e oro. Il dato generale è falsato dal calo della benzina (attesi −0,1% sul mese): conta il core (0,3% atteso, 2,9% sull'anno; Continuum vede 3,0%). Un core caldo darebbe ragione agli 8 membri della Fed che vedono tre rialzi nel 2027.",
    "casi": [
     {
-     "condizione": "+25 pb con dot plot che indica due o più rialzi nel 2027, oppure +50 pb; Warsh non esclude altri rialzi a gennaio",
-     "effetto": "DXY sopra 104,90 verso 105,17; XAU sotto 3.800 verso 3.760 e 3.736; NQ sotto 26.574 verso 26.386; ES sotto 7.231 verso 7.212",
-     "nome": "Fed da falco",
-     "prob": "~25% (stima)",
-     "tipo": "caldo"
+     "tipo": "caldo",
+     "nome": "Core sopra le attese",
+     "condizione": "Core m/m 0,4% o più, oppure core a/a 3,0% o più",
+     "effetto": "DXY verso 105,00–105,25; oro future sotto 3.776 verso 3.740; NQ sotto 26.324 verso 26.000; ES verso 7.169–7.100",
+     "prob": "~30% (stima)"
     },
     {
-     "condizione": "+25 pb, dot plot con un solo rialzo in più nel 2027, Warsh senza indicazioni precise sui prossimi mesi",
-     "effetto": "Prima candela a due direzioni, poi range: XAU tra 3.760 e 3.823; NQ tra 26.574 e 26.800; ES tra 7.231 e 7.300; DXY tra 104,50 e 104,90. Il CPI di domani decide la direzione",
-     "nome": "Rialzo come atteso, un altro nel 2027",
-     "prob": "~45% (stima)",
-     "tipo": "linea"
+     "tipo": "linea",
+     "nome": "In linea",
+     "condizione": "Core m/m 0,3% e core a/a 2,9%",
+     "effetto": "Prima candela nervosa e poi range: oro 3.776–3.823, NQ 26.400–26.850, ES 7.170–7.260; il resto della giornata lo decidono Senato e shutdown",
+     "prob": "~45% (stima)"
     },
     {
-     "condizione": "+25 pb ma dot plot piatto (nessun rialzo nel 2027) o comunicato che apre a una pausa",
-     "effetto": "DXY sotto 104,50 verso 104,00; XAU sopra 3.823 verso 3.860–3.890; NQ sopra 26.800 verso 27.000; ES sopra 7.300 verso 7.320",
-     "nome": "Rialzo con 'sell the fact' sul dollaro",
-     "prob": "~30% (stima)",
-     "tipo": "freddo"
+     "tipo": "freddo",
+     "nome": "Core sotto le attese",
+     "condizione": "Core m/m 0,2% o meno, core a/a 2,8% o meno",
+     "effetto": "DXY sotto 104,56 verso 104,00; oro sopra 3.823 verso 3.867–3.881; NQ verso 26.850–27.000; ES verso 7.258–7.302",
+     "prob": "~25% (stima)"
     }
-   ],
-   "contesto": "Rialzo di 25 pb a 4,00–4,25% prezzato al 95% circa, il 5% su +50 pb (CME FedWatch via Reuters). Il dot plot di settembre indicava circa 4,1% a fine 2027 contro il 4,65% prezzato dal mercato; ING si aspetta un solo rialzo in più nel 2027, StoneX due (FinScans, piQ Markets). Aggiornamento 14:45: nessun dato USA alle 14:30; in mattinata dollaro e rendimenti in calo, oro su verso 3.800, future USA giù per i chip. Aggiornamento 15:45: apertura USA in calo e subito recuperata con i chip (S&P 500 +0,19%, Nasdaq 100 +0,37% alle 15:43), oro future su un nuovo massimo a 3.819, DXY 104,59 sui minimi; la Banca del Canada ha alzato a 2,75% e tolto la promessa di altri rialzi. Gli scenari restano validi; il mercato si sta posizionando un po' verso il caso 'freddo'. Livelli: XAU future, NQ e ES cash. Probabilità stimate, non dati. Aggiornamento 22:45, a mercato chiuso: è uscito il caso 'caldo' sulla carta (+25 pb, dot plot 2027 al 4,6%, due rialzi) e la prima reazione lo ha seguito (DXY 105,25, XAU 3.740, ES 7.163, NQ 26.370), ma a fine giornata i prezzi hanno chiuso come nel caso 'freddo': XAU 3.869 sopra 3.823, NQ 26.919 vicino a 27.000, DXY 104,61. Ha vinto il 'freddo' sui prezzi, dopo uno sweep del 'caldo'. Nessuno scenario nuovo: domani il CPI.",
-   "quando": "Mer 09 · 20:00 decisione, 20:30 conferenza (chiuso)",
-   "titolo": "FOMC: decisione, dot plot e conferenza di Warsh"
+   ]
   }
  ],
  "news": [
   {
-   "ora": "22:10",
-   "titolo": "Adobe batte le stime del trimestre (ricavi 6,87 miliardi) ma prevede 27,9–28,1 miliardi di ricavi nel 2027 contro 29,05 attesi: circa −7% dopo la chiusura",
-   "fonte": "Yahoo Finance"
+   "ora": "08:33",
+   "titolo": "Future in parziale recupero: NQ 26.630, ES 7.223, oro future 3.803, DXY 104,72",
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 08:33)"
   },
   {
-   "ora": "22:05",
-   "titolo": "Broadcom: ricavi del trimestre 35,4 miliardi (+97%), chip AI 22,3 miliardi; prevede 38,7 miliardi nel prossimo trimestre e alza il dividendo a 0,72",
-   "fonte": "Broadcom via PR Newswire"
+   "ora": "07:31",
+   "titolo": "Senato USA: non passa la mozione per far avanzare il finanziamento del governo; la Camera ha approvato una proroga. Future in calo sul rischio shutdown (scadenza venerdì)",
+   "fonte": "Newsquawk"
   },
   {
-   "ora": "22:00",
-   "titolo": "Chiusura: S&P 500 7.258,07 (+0,99 punti), Dow 50.735,17 (−3,63), Nasdaq 24.063,38 (+0,2%), Russell 2000 2.734,85 (+0,7%); l'S&P era arrivato a −1,4% dopo la Fed",
-   "fonte": "AP via Yahoo Finance"
+   "ora": "07:31",
+   "titolo": "Iran: i Pasdaran dicono che due petroliere 'in violazione' sono esplose a est di Hormuz; Trump torna a minacciare il sito 'Pickaxe Mountain'; gli USA chiedono di far passare più petrolio dallo Stretto (FT)",
+   "fonte": "Newsquawk"
   },
   {
-   "ora": "22:00",
-   "titolo": "Oro future in chiusura a 3.869 (massimo 3.881) dopo il minimo di 3.740 alle 20:05; DXY 104,61 dopo il massimo di 105,25; VIX 20,7",
-   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco)"
+   "ora": "07:31",
+   "titolo": "Hong Kong alza il tasso di base di 25 pb al 4,50%; PBoC fissa lo yuan a 6,7053 (atteso 6,6665)",
+   "fonte": "Newsquawk"
   },
   {
-   "ora": "22:00",
-   "titolo": "Micron +11%, AMD +4,5%, Nvidia +2,4%, Strategy +8,9%; Microsoft −4%, Tesla −4,3%, Adobe −5,6% nella seduta",
-   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco)"
+   "ora": "07:31",
+   "titolo": "Ue: raggiunto l'accordo sull'euro digitale",
+   "fonte": "Newsquawk"
   },
   {
-   "ora": "22:00",
-   "titolo": "Nvidia: a fine giornata nessuna conferma pubblica del deposito del 10-Q, che scadeva oggi",
-   "fonte": "verifica su Yahoo Finance e AP"
+   "ora": "03:20",
+   "titolo": "Future Nasdaq 100 −1,6%, S&P 500 −1%; decennale USA 4,94%; oro spot −1,9% a 3.760; bitcoin −2% a circa 49.000; WTI 81,88",
+   "fonte": "Bloomberg via swissinfo"
   },
   {
-   "ora": "20:30",
-   "titolo": "Warsh: nessuna promessa per gennaio, contrario a dare indicazioni sui prossimi passi; il dot plot cambierà nel nuovo anno; dice di non aver ricevuto l'email di Trump",
-   "fonte": "FatTail; Seeking Alpha; Yahoo Finance"
+   "ora": "03:20",
+   "titolo": "Nscale sospende la costruzione di un data center in West Virginia che serve Anthropic",
+   "fonte": "Bloomberg via swissinfo; Newsquawk"
   },
   {
-   "ora": "20:00",
-   "titolo": "Fed: tassi a 4,00–4,25% (+25 pb) all'unanimità; dot plot 2027 al 4,6%, due rialzi in più contro nessuno a settembre; core PCE 2027 al 2,7%",
-   "fonte": "Yahoo Finance; FatTail; Eurasia Business News"
+   "ora": "02:45",
+   "titolo": "Minimi della notte: NQ 26.324 (circa −2,2% dalla chiusura delle 22:00), ES 7.169, oro future 3.776,7",
+   "fonte": "feed prezzi del sito"
   },
   {
-   "ora": "18:30",
-   "titolo": "Bitcoin torna sopra 50.000 (+10% a 50.800 nel pomeriggio), ether a 1.517; Strategy +9%, Coinbase +9%",
-   "fonte": "oninvest; AP via Yahoo Finance"
+   "ora": "00:50",
+   "titolo": "Giappone: prezzi alla produzione +7,7% sull'anno (attesi 7,2%), indice BSI delle grandi manifatture 7,5 (atteso 8,2)",
+   "fonte": "Newsquawk"
   },
   {
-   "ora": "16:00",
-   "titolo": "Case esistenti USA: 3,49 milioni a novembre (−6,2% sul mese, −14,7% sull'anno), minimo da luglio 2010; prezzo mediano 409.400 dollari",
-   "fonte": "NAR"
-  },
-  {
-   "ora": "15:10",
-   "titolo": "Petrolio: Brent 91,10 (+0,4%), WTI 82,95 dopo l'attacco Houthi alla Kingdom Tower di Riad (13 feriti); scorte USA di greggio +2,23 milioni di barili",
-   "fonte": "Reuters via tafs.uz"
-  },
-  {
-   "ora": "09:10",
-   "titolo": "Spread BTP-Bund a 101 punti, rendimento del BTP decennale sceso al 4,18%; in Francia lo scontro sul bilancio pesa sui titoli di Stato",
-   "fonte": "QuiFinanza; CNBC"
+   "ora": "01:30",
+   "titolo": "Asia: Kospi +3,5% e Nikkei +1,5% in apertura sul sollievo per i chip, poi il Nikkei azzera i guadagni; Topix +0,4%, Hang Seng +0,2%",
+   "fonte": "CNBC; Newsquawk; Bloomberg via swissinfo"
   },
   {
    "ora": "Mer",
-   "titolo": "Ue: la Commissione presenta il pacchetto commerciale con DiversifyEU (dazi e quote mirate) e readyEU, l'interruttore contro la coercizione economica pensato per la Cina",
-   "fonte": "Euronews"
+   "titolo": "Nvidia deposita il 10-Q: nessuna correzione dei conti, ma i giudizi sui controlli interni non sono più affidabili e possibili multe 'rilevanti' legate a Taiwan; titolo prima +3% e poi −1% nella notte",
+   "fonte": "Newsquawk; Bloomberg via swissinfo; CNBC"
   },
   {
-   "ora": "Lun",
-   "titolo": "Aziende-tesoreria vendono bitcoin: Smarter Web cede 805 BTC a 44.400 dollari per chiudere il prestito Coinbase, Empery Digital esce del tutto, GameStop vende in perdita",
-   "fonte": "CryptoSlate; oninvest"
+   "ora": "Mer",
+   "titolo": "Dot plot: 9 membri su 18 vedono due rialzi nel 2027, 8 ne vedono tre, uno vede tagli; Warsh: inflazione 'troppo alta' ma non in peggioramento",
+   "fonte": "Newsquawk"
   },
   {
-   "ora": "Mar",
-   "titolo": "Anthropic limita l'uso della sua AI per la ricerca crittografica e bitcoin riduce le perdite (Bloomberg, titolo); l'NSA valuterebbe restrizioni",
-   "fonte": "Bloomberg; JournalArta"
+   "ora": "Mer",
+   "titolo": "Broadcom alza la stima dei ricavi AI 2027 a 125 miliardi (da 115) e annuncia riacquisti per 20 miliardi",
+   "fonte": "Newsquawk"
   },
   {
-   "fonte": "Reuters via BNN Bloomberg",
-   "ora": "15:45",
-   "titolo": "Banca del Canada: tassi al 2,75% (+25 pb, secondo rialzo di fila); tolta la frase su altri rialzi, Macklem vede il tasso ben posizionato"
+   "ora": "08:30",
+   "titolo": "CPI di novembre: attesi −0,1% sul mese e 3,7% sull'anno, core 0,3% e 2,9%; per RBC la benzina (−12% grezzo sul mese) spinge giù il dato generale",
+   "fonte": "WSJ via Morningstar; RBC"
   },
   {
-   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43)",
-   "ora": "15:43",
-   "titolo": "Dopo l'apertura i chip girano in positivo: Nvidia +2,3% a 132,78, Micron +6,8%, AMD +1,1%, Broadcom +1,3%; Microsoft −2,6%, Adobe −4% prima dei conti"
-  },
-  {
-   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 15:43)",
-   "ora": "15:43",
-   "titolo": "Indici in recupero: S&P 500 7.271 (+0,19%), Nasdaq 100 26.790 (+0,37%); oro future massimo del giorno a 3.819, DXY 104,59 sui minimi"
-  },
-  {
-   "fonte": "iux24",
-   "ora": "15:38",
-   "titolo": "Wall Street apre in calo: Dow 50.634 (−0,21%), S&P 500 7.239 (−0,24%), Nasdaq 23.920 (−0,44%)"
-  },
-  {
-   "fonte": "StockTitan",
-   "ora": "15:00",
-   "titolo": "Pre-mercato: Chewy +19,6% dopo i conti, Petco −19,4% sul taglio delle stime, Synopsys +4,1%, Lululemon −5,5%; Nvidia ancora senza 10-Q depositato"
-  },
-  {
-   "fonte": "piQ Markets; iux24",
-   "ora": "11:17",
-   "titolo": "Future USA in calo: S&P 500 −0,6%, Nasdaq 100 −1,1%, Dow −0,45%; Nvidia −1%, AMD −2,1%, Micron −2,6%, Broadcom −2%, Lululemon −8,7% prima dell'apertura"
-  },
-  {
-   "fonte": "FinScans; Economies.com; Yahoo Finance",
-   "ora": "12:14",
-   "titolo": "Oro in rimbalzo da 3.736: future intorno a 3.800 con dollaro (DXY 104,77) e decennale USA (4,97%, −5 pb) in calo"
-  },
-  {
-   "fonte": "Economies.com",
-   "ora": "12:29",
-   "titolo": "Brent 90,6, WTI 82,3, bitcoin 48.375; EUR/USD 1,0866, USD/JPY 161,2"
-  },
-  {
-   "fonte": "Motley Fool su Yahoo Finance; piQ Markets",
-   "ora": "13:00",
-   "titolo": "Nvidia: nessuna notizia del 10-Q nel giorno della scadenza; se manca il termine scatta l'avviso del Nasdaq e 60 giorni per un piano di rientro"
-  },
-  {
-   "fonte": "piQ Markets; Economies.com",
-   "ora": "13:00",
-   "titolo": "Stasera dopo la chiusura i conti di Broadcom e Adobe, primo test per i chip dopo la Fed"
-  },
-  {
-   "fonte": "FinScans; piQ Markets",
-   "ora": "12:14",
-   "titolo": "Fed: ING vede nel dot plot un solo rialzo in più nel 2027, StoneX due"
-  },
-  {
-   "fonte": "Reuters via Business Recorder; investingLive",
-   "ora": "06:09",
-   "titolo": "Nuova Zelanda: tassi al 3,00% (+25 pb), picco previsto alzato a 3,5%; dollaro neozelandese +0,3% a 0,5430, poi ridimensionato"
-  },
-  {
-   "fonte": "Reuters via WiseVoter; HDFC Sky",
-   "ora": "04:00",
-   "titolo": "Petrolio: Brent 90,5–91 dopo la chiusura a 90,75; scorte API +2,23 milioni di barili; Goldman alza la stima di dicembre sul Brent a 105"
-  },
-  {
-   "fonte": "Reuters via Business Recorder",
-   "ora": "03:41",
-   "titolo": "Asia in calo: Nikkei e Kospi −1%, Taiwan −0,4%, Tokyo Electron oltre −7%, Samsung e SK Hynix −2% sui timori per Nvidia e la Fed"
-  },
-  {
-   "fonte": "Reuters via Business Recorder",
-   "ora": "03:41",
-   "titolo": "Dollaro vicino ai massimi di 21 mesi: USD/JPY 160,9, EUR/USD 1,0857; oro 3.754, bitcoin 47.447, ether 1.428"
-  },
-  {
-   "fonte": "investingLive",
-   "ora": "03:06",
-   "titolo": "Fed: rialzo di 25 pb prezzato al 95% circa; JPMorgan e BNY avvertono che il dot plot può deludere chi è lungo dollaro"
-  },
-  {
-   "fonte": "SMM su dati NBS",
-   "ora": "02:50",
-   "titolo": "Cina: inflazione di novembre allo 0,6% (da 0,7%), −0,2% sul mese; prezzi alla produzione +5,3% da +5,7%"
-  },
-  {
-   "fonte": "TIKR su Yahoo Finance; Yahoo Finance",
-   "ora": "02:00",
-   "titolo": "Nvidia: oggi scade il termine per il 10-Q; parte del consiglio vorrebbe più tempo, un nuovo rinvio può avviare la procedura di delisting"
-  },
-  {
-   "fonte": "Reuters; CBS News",
-   "ora": "Mar",
-   "titolo": "Usa: incriminato un dirigente legato a Megaspeed per aver dirottato tecnologia AI di Nvidia verso la Cina"
-  },
-  {
-   "fonte": "Reuters via WiseVoter; HDFC Sky",
-   "ora": "Mar",
-   "titolo": "Drone degli Houthi colpisce un impianto del gas a Khamis Mushait, in Arabia Saudita; nuove sanzioni USA su una rete che trasporta petrolio iraniano"
-  },
-  {
-   "fonte": "Newscord",
-   "ora": "Mar",
-   "titolo": "Shutdown: il Senato ha rinviato il voto sul finanziamento, scadenza venerdì 11; Kalshi al 27% di probabilità di chiusura sabato"
-  },
-  {
-   "fonte": "FXStreet (TD Securities)",
-   "ora": "Mar",
-   "titolo": "Banca del Canada attesa oggi a 2,75% (+25 pb), probabilità 80% secondo TD"
+   "ora": "08:30",
+   "titolo": "BNS attesa ferma allo 0%: inflazione svizzera all'1,4%, franco più debole del 7% sul dollaro",
+   "fonte": "Continuum Economics; Forex Fundamentals"
   },
   {
    "fonte": "Yahoo Finance",
-   "ora": "Mar",
-   "titolo": "Chiusura: S&P 500 7.257,08 (+0,48%), Nasdaq 24.026,11 (+0,84%), Dow 50.738,80 (+0,63%); Microsoft +4%, Nvidia piatta"
+   "ora": "Mer",
+   "titolo": "Adobe batte le stime del trimestre (ricavi 6,87 miliardi) ma prevede 27,9–28,1 miliardi di ricavi nel 2027 contro 29,05 attesi: circa −7% dopo la chiusura"
   },
   {
-   "fonte": "Helious (dati Treasury)",
-   "ora": "Mar",
-   "titolo": "Asta del decennale USA ben assorbita: 4,977%, bid-to-cover 2,64"
+   "fonte": "Broadcom via PR Newswire",
+   "ora": "Mer",
+   "titolo": "Broadcom: ricavi del trimestre 35,4 miliardi (+97%), chip AI 22,3 miliardi; prevede 38,7 miliardi nel prossimo trimestre e alza il dividendo a 0,72"
   },
   {
-   "fonte": "Oracle via PR Newswire (Finviz)",
-   "ora": "Lun",
-   "titolo": "Oracle pubblica i conti trimestrali lunedì 14 dicembre a mercato chiuso"
+   "fonte": "AP via Yahoo Finance",
+   "ora": "Mer",
+   "titolo": "Chiusura: S&P 500 7.258,07 (+0,99 punti), Dow 50.735,17 (−3,63), Nasdaq 24.063,38 (+0,2%), Russell 2000 2.734,85 (+0,7%); l'S&P era arrivato a −1,4% dopo la Fed"
   },
   {
-   "fonte": "AP; TIKR su Yahoo Finance",
-   "ora": "Lun",
-   "titolo": "Tesla −10,4% dopo la fine dei colloqui di fusione con SpaceX; Nvidia −5,7% a 130,87"
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco)",
+   "ora": "Mer",
+   "titolo": "Oro future in chiusura a 3.869 (massimo 3.881) dopo il minimo di 3.740 alle 20:05; DXY 104,61 dopo il massimo di 105,25; VIX 20,7"
   },
   {
-   "fonte": "BLS via FXEmpire",
-   "ora": "Ven",
-   "titolo": "NFP di novembre −6K contro +92K attesi: dollaro e rendimenti giù, oro su"
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco)",
+   "ora": "Mer",
+   "titolo": "Micron +11%, AMD +4,5%, Nvidia +2,4%, Strategy +8,9%; Microsoft −4%, Tesla −4,3%, Adobe −5,6% nella seduta"
   },
   {
-   "fonte": "Federal Reserve Bank of New York",
-   "ora": "Lun",
-   "titolo": "Fed di New York: attese di inflazione a 1 anno al 3,5% (da 3,9%), timore di perdere il lavoro al 15,4%, massimo da marzo 2025"
+   "fonte": "verifica su Yahoo Finance e AP",
+   "ora": "Mer",
+   "titolo": "Nvidia: a fine giornata nessuna conferma pubblica del deposito del 10-Q, che scadeva oggi"
   },
   {
-   "fonte": "WiseVoter; Reuters via Yahoo Finance",
-   "ora": "Lun",
-   "titolo": "Gas europeo TTF in rialzo dopo l'attacco a una nave GNL, con gli stoccaggi UE ai minimi; petrolio fermo nonostante le petroliere colpite a Hormuz"
+   "fonte": "FatTail; Seeking Alpha; Yahoo Finance",
+   "ora": "Mer",
+   "titolo": "Warsh: nessuna promessa per gennaio, contrario a dare indicazioni sui prossimi passi; il dot plot cambierà nel nuovo anno; dice di non aver ricevuto l'email di Trump"
   },
   {
-   "fonte": "Destatis via Investing.com; AP",
-   "ora": "Lun",
-   "titolo": "Germania: produzione industriale di ottobre −2,8% (auto −12,3%); Cina: export di novembre +30,2%"
+   "fonte": "Yahoo Finance; FatTail; Eurasia Business News",
+   "ora": "Mer",
+   "titolo": "Fed: tassi a 4,00–4,25% (+25 pb) all'unanimità; dot plot 2027 al 4,6%, due rialzi in più contro nessuno a settembre; core PCE 2027 al 2,7%"
   },
   {
-   "fonte": "FXStreet (dati CFTC)",
-   "ora": "Lun",
-   "titolo": "Fondi ancora lunghi di dollari, lo yen netto lungo sceso a circa 90.600 contratti (CFTC)"
+   "fonte": "oninvest; AP via Yahoo Finance",
+   "ora": "Mer",
+   "titolo": "Bitcoin torna sopra 50.000 (+10% a 50.800 nel pomeriggio), ether a 1.517; Strategy +9%, Coinbase +9%"
   },
   {
-   "fonte": "CoinDesk (dati Farside)",
-   "ora": "Lun",
-   "titolo": "ETF bitcoin: +214 milioni lunedì, primo afflusso dopo giorni di uscite"
-  },
-  {
-   "fonte": "AP; Axios",
-   "ora": "Dom",
-   "titolo": "Wall Street apre la sessione notturna: azioni USA scambiabili quasi 23 ore al giorno"
-  },
-  {
-   "fonte": "Bitcoin.com; The Block",
-   "ora": "Dom",
-   "titolo": "Bitcoin rimbalza oltre 46.000 dopo il minimo intorno a 41.000 sulla paura quantistica"
-  },
-  {
-   "fonte": "Reuters via CP24",
-   "ora": "Sab",
-   "titolo": "Attacco con ostaggi alla miniera di rame e oro Reko Diq (Barrick) in Pakistan"
-  },
-  {
-   "fonte": "CNBC; Axios",
-   "ora": "Ven",
-   "titolo": "Nvidia rinvia il 10-Q e ammette debolezze nei controlli contabili; titolo −7,8%"
-  },
-  {
-   "fonte": "crypto.news; Reuters",
-   "ora": "Ven",
-   "titolo": "Bitcoin sotto 50.000 per la prima volta da agosto 2024; Trump Media versa 25 milioni di margine sul prestito in bitcoin; le aziende-tesoreria (Metaplanet) passano a vendere"
-  },
-  {
-   "fonte": "NBC News; CNBC",
-   "ora": "Gio",
-   "titolo": "Huang al Senato per tre ore sul caso Megaspeed: nega di aver passato informazioni riservate; il titolo regge"
-  },
-  {
-   "fonte": "Reuters via Spokesman-Review",
-   "ora": "Gio",
-   "titolo": "Sussidi di disoccupazione a 181.000, minimo dal 1969"
-  },
-  {
-   "fonte": "Wall Street Journal; Bitcoin Magazine",
-   "ora": "Gio",
-   "titolo": "OpenAI ferma a circa 50 miliardi di ricavi annui, sotto l'obiettivo interno; Cloudflare anticipa al 2027 la difesa post-quantistica"
-  },
-  {
-   "fonte": "Stars and Stripes",
-   "ora": "Mer 02",
-   "titolo": "Trump esclude un accordo con l'Iran e punta su blocco navale e sanzioni; Teheran minaccia l'export di petrolio del Golfo"
-  },
-  {
-   "fonte": "BLS; ISM via investingLive",
-   "ora": "Mar 01",
-   "titolo": "JOLTS di ottobre a 7,74 milioni (attesi 7,46); ISM manifatturiero 55,4 (atteso 55,0)"
-  },
-  {
-   "fonte": "Eurostat",
-   "ora": "Mar 01",
-   "titolo": "Inflazione eurozona al 3,7% da 4,0%; BCE comunque verso il rialzo del 17 dicembre"
-  },
-  {
-   "fonte": "Reuters / Rystad; OilPrice",
-   "ora": "Mar 01",
-   "titolo": "Mine a Hormuz e missili su Riad; Rystad vede un surplus di petrolio nel 2027, l'Iraq chiede una quota OPEC+ più alta"
-  },
-  {
-   "fonte": "Yahoo News",
-   "ora": "Lun 30/11",
-   "titolo": "Trump chiede a Israele di non colpire l'Iran; il petrolio quasi non reagisce"
+   "fonte": "NAR",
+   "ora": "Mer",
+   "titolo": "Case esistenti USA: 3,49 milioni a novembre (−6,2% sul mese, −14,7% sull'anno), minimo da luglio 2010; prezzo mediano 409.400 dollari"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Dot plot: 4,6% a fine 2027 (era 4,1% a settembre). Warsh non promette nulla per gennaio e non dà indicazioni sui prossimi passi; il dot plot verrà rivisto nel nuovo anno. Il mercato ha chiuso la giornata con dollaro e rendimenti in calo.",
+   "nota": "Dot plot: 4,6% a fine 2027 (era 4,1%); 9 membri su 18 vedono due rialzi nel 2027, 8 ne vedono tre, uno vede tagli (Newsquawk). Warsh: inflazione troppo alta ma non in peggioramento, condizioni finanziarie più strette. Oggi il CPI è il primo test.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb all'unanimità, due rialzi in più nel 2027 nel dot plot"
@@ -421,7 +243,7 @@
   },
   {
    "nome": "BoJ",
-   "nota": "USD/JPY 160,9: vicino alla zona di intervento (massimo di 4 mesi 161,475 la settimana scorsa).",
+   "nota": "USD/JPY 161,0. Prezzi alla produzione di novembre +7,7% sull'anno (attesi 7,2%): sostiene il rialzo atteso la settimana prossima.",
    "prossima": "17–18 dicembre",
    "tasso": "1,25%",
    "tono": "Da falco, rialzo atteso la settimana prossima"
@@ -449,8 +271,8 @@
   },
   {
    "nome": "BNS (Svizzera)",
-   "nota": "Attesa invariata.",
-   "prossima": "Gio 10, 09:30",
+   "nota": "Attesa invariata (Continuum, consenso 0%): inflazione di novembre 1,4%, core 0,6%, franco circa 7% più debole sul dollaro. Il mercato prezza circa 50 pb di rialzi entro fine 2027 (Continuum).",
+   "prossima": "Oggi, 09:30 (conferenza 10:00)",
    "tasso": "0,00%",
    "tono": "Fermi"
   },
@@ -460,9 +282,60 @@
    "prossima": "Dicembre (LPR)",
    "tasso": "LPR 1 anno 3,0% · 5 anni 3,5%",
    "tono": "Fermi"
+  },
+  {
+   "nome": "HKMA (Hong Kong)",
+   "tasso": "4,50%",
+   "tono": "Segue la Fed",
+   "prossima": "Con la prossima Fed",
+   "nota": "Stanotte +25 pb, in automatico dopo la Fed (cambio agganciato al dollaro)."
   }
  ],
  "fonti": [
+  {
+   "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
+   "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+  },
+  {
+   "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
+   "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
+  },
+  {
+   "titolo": "CNBC via WOL — Stock market today: live updates (09–10/12)",
+   "url": "https://www.wol.com/2026/12/10/stock-market-today-live-updates-html-2/"
+  },
+  {
+   "titolo": "WSJ/Dow Jones via Morningstar — Consumer Price Index seen down 0.1% (data week ahead)",
+   "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+  },
+  {
+   "titolo": "RBC — US week ahead: Fed hike won't solve the inflation problem",
+   "url": "https://www.rbc.com/en/economics/us-week-ahead/us-week-ahead-fed-hike-wont-solve-the-inflation-problem/"
+  },
+  {
+   "titolo": "Continuum Economics — Preview US November CPI",
+   "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+  },
+  {
+   "titolo": "Forex Fundamentals — US Core CPI 10/12/2026",
+   "url": "https://forexfundamentals.com/economic-calendar/us-core-cpi/2026-12-10"
+  },
+  {
+   "titolo": "Continuum Economics — SNB to stay put this week",
+   "url": "https://continuumeconomics.com/a/7997f4da/snb-to-stay-put-this-week-and-acknowledge-recent-chf-weakness"
+  },
+  {
+   "titolo": "Forex Fundamentals — SNB Interest Rate Decision 10/12/2026",
+   "url": "https://forexfundamentals.com/economic-calendar/snb/2026-12-10"
+  },
+  {
+   "titolo": "StockAnalysis — Nvidia delays its 10-Q and reports material weaknesses (04/12)",
+   "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+  },
+  {
+   "titolo": "Radar Mercati — feed prezzi (pv.json)",
+   "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+  },
   {
    "titolo": "AP via Yahoo Finance — How major US stock indexes fared Wednesday 12/9/2026",
    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
@@ -494,182 +367,6 @@
   {
    "titolo": "Yahoo Finance — Adobe beats on Q4 earnings, but 2027 forecast disappoints",
    "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html"
-  },
-  {
-   "titolo": "NAR — Existing-home sales decreased 6.2% in November",
-   "url": "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november"
-  },
-  {
-   "titolo": "tafs.uz (Reuters) — Oil rises amid Middle East tensions, US inventories curb gains (09/12)",
-   "url": "https://tafs.uz/en/2026/12/09/oil-rises-amid-middle-east-tensions-but-us-inventories-curb-the-gains"
-  },
-  {
-   "titolo": "Euronews — What's in the EU's new China trade package (08/12)",
-   "url": "https://www.euronews.com/2026/12/08/kill-switch-diversification-connected-cars-whats-in-the-eus-new-china-trade-package"
-  },
-  {
-   "titolo": "QuiFinanza — Spread BTP-Bund 9 dicembre 2026",
-   "url": "https://quifinanza.it/economia/finanza/spread-btp-bund-9-dicembre-2026/1027265/"
-  },
-  {
-   "titolo": "CNBC — France budget fight tests bond market recovery (09/12)",
-   "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
-  },
-  {
-   "titolo": "CryptoSlate — Bitcoin treasury firms are selling",
-   "url": "https://cryptoslate.com/bitcoin-treasury-firms-are-selling-the-asset-they-spent-millions-accumulating-as-debt-pressures-mount/"
-  },
-  {
-   "titolo": "oninvest — Bitcoin surpasses $50,000, Strategy shares rise 9% (09/12)",
-   "url": "https://en.oninvest.com/article/end-of-quant-panic-bitcoin-surpasses-50-000-strategy-shares-rise-9"
-  },
-  {
-   "titolo": "Bloomberg — Bitcoin recovers after Anthropic restricts AI cryptography use (08/12)",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids"
-  },
-  {
-   "titolo": "JournalArta — Bitcoin rebounds from a near three-year low (09/12)",
-   "url": "https://journalarta.com/en/2026/12/09/bitcoin-rebounds-from-a-near-three-year-low-as-encryption-fears-rattle-crypto/"
-  },
-  {
-   "titolo": "iux24 — Wall Street opens lower as investors await Fed decision (09/12)",
-   "url": "https://www.iux24.com/news/wall-street-opens-lower-after-tech-recovery-as-investors-await-fed-decision-20261209/"
-  },
-  {
-   "titolo": "Reuters via BNN Bloomberg — Bank of Canada hikes rates, says it is well placed to manage risks (09/12)",
-   "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks/"
-  },
-  {
-   "titolo": "StockTitan — Stock Market Today Live, December 9, 2026",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
-  },
-  {
-   "titolo": "Yahoo Finance — Stock market today, Wednesday Dec. 9",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
-  },
-  {
-   "titolo": "Radar Mercati — feed prezzi (pv.json)",
-   "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
-  },
-  {
-   "titolo": "piQ Markets — US equity futures slip as Nvidia drags chips before Fed decision (09/12)",
-   "url": "https://piqmarkets.com/story/us-equity-futures-slip-as-nvidia-drags-chips-before-fed-decision"
-  },
-  {
-   "titolo": "iux24 — US stock futures dip ahead of Fed decision (09/12)",
-   "url": "https://www.iux24.com/news/us-stock-futures-dip-as-investors-await-federal-reserve-rate-decision-and-inflation-data-20261209/"
-  },
-  {
-   "titolo": "FinScans — Gold rebounds to $3,781 as markets await Fed rate decision (09/12)",
-   "url": "https://finscans.com/news/2026/12/09/gold-rebounds-to-3781-as-markets-await-fed-rate-decision-at"
-  },
-  {
-   "titolo": "Economies.com — Gold, Oil and Bitcoin Today (9 December 2026)",
-   "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
-  },
-  {
-   "titolo": "Yahoo Finance — Gold price today, Wednesday, December 9, 2026",
-   "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html"
-  },
-  {
-   "titolo": "Reuters via Business Recorder — Gold subdued as US Fed rate decision looms (09/12)",
-   "url": "https://www.brecorder.com/news/40452763/gold-subdued-as-us-fed-rate-decision-looms"
-  },
-  {
-   "titolo": "Motley Fool su Yahoo Finance — Nvidia is supposed to submit its 10-Q by Dec. 9 (08/12)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-supposed-submit-10-q-174154098.html"
-  },
-  {
-   "titolo": "Reuters via Business Recorder — Asian shares dip on tech losses as Nvidia, Fed jitters weigh (09/12)",
-   "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh"
-  },
-  {
-   "titolo": "Reuters via Business Recorder — New Zealand central bank raises cash rate, flags steeper hiking path (09/12)",
-   "url": "https://www.brecorder.com/news/40452783/new-zealand-central-bank-raises-cash-rate-flags-steeper-hiking-path"
-  },
-  {
-   "titolo": "investingLive — RBNZ's Silk says higher rate track is a projection, not a promise",
-   "url": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/"
-  },
-  {
-   "titolo": "SMM — NBS: November CPI up 0.6% YoY, PPI up 5.3% YoY",
-   "url": "https://news.metal.com/newscontent/RBKUETTKJRHNKO4DPFFZP2OJBHGZ4VZ53KMIHRY-nbs-november-cpi-up-06-yoy-ppi-up-53-yoy"
-  },
-  {
-   "titolo": "investingLive — Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-   "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/"
-  },
-  {
-   "titolo": "Admiral Markets — Fed Decision 9 December 2026: Warsh Press Conference Preview",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-december-2026-preview"
-  },
-  {
-   "titolo": "TIKR su Yahoo Finance — Nvidia's delayed 10-Q is due Wednesday with the Fed",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delayed-10-q-due-113652241.html"
-  },
-  {
-   "titolo": "Yahoo Finance — Nvidia 10-Q delay: some board members reportedly seek more time",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-board-052603867.html"
-  },
-  {
-   "titolo": "CBS News — Executive who worked with Megaspeed charged with diverting Nvidia tech to China",
-   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/"
-  },
-  {
-   "titolo": "WiseVoter (Reuters) — Brent crude rises to $91 as Houthi drone strikes Saudi gas facility",
-   "url": "https://wisevoter.com/world/2026/12/09/brent-crude-rises-houthi-drone-saudi-gas"
-  },
-  {
-   "titolo": "HDFC Sky — Oil prices today, Dec 9, 2026",
-   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
-  },
-  {
-   "titolo": "Newscord — Senate postpones H.R. 2913 funding vote",
-   "url": "https://newscord.org/article/congress-nears-another-shutdown-as-senate-postpones-hr-2913-funding-vote--Story_20261208_50b98053"
-  },
-  {
-   "titolo": "FXStreet — Bank of Canada: December hike to 2.75% expected (TD Securities)",
-   "url": "https://www.fxstreet.com/news/bank-of-canada-december-hike-to-275-expected-td-securities-202612071536"
-  },
-  {
-   "titolo": "Oracle via Finviz — Oracle sets the date for its Q2 FY2027 earnings announcement",
-   "url": "https://finviz.com/news/430577/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement"
-  },
-  {
-   "titolo": "Yahoo Finance — Stock market today, Tuesday Dec. 8 (chiusure)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-  },
-  {
-   "titolo": "The Library — Forex New York Afternoon Update (08/12)",
-   "url": "https://thelibraryestate.com/forex-new-york-afternoon-update-dollar-holds-its-gain-into-the-fed-dec-8-2026/"
-  },
-  {
-   "titolo": "Helious — 10-Year Note Auction, Dec 8, 2026",
-   "url": "https://helious.io/news/auc-91282CRX1-2026-12-08/10-year-note-auction-in-line"
-  },
-  {
-   "titolo": "ForexFactory — calendario della settimana",
-   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
-  },
-  {
-   "titolo": "BLS — JOLTS, ottobre 2026",
-   "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
-  },
-  {
-   "titolo": "investingLive — US ISM manufacturing PMI for November 55.4 vs 55.0 expected",
-   "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/"
-  },
-  {
-   "titolo": "Stars and Stripes — Trump: economic pressure, not diplomacy, on Iran (02/12)",
-   "url": "https://www.stripes.com/theaters/middle_east/2026-12-02/iran-blockade-trump-diplomacy-economic-pressure-23640543.html"
-  },
-  {
-   "titolo": "NBC News — Senators grill Nvidia CEO Jensen Huang (03/12)",
-   "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
-  },
-  {
-   "titolo": "FXStreet — CFTC report: euro short covering gains momentum (05/12)",
-   "url": "https://www.fxstreet.com/analysis/cftc-report-euro-short-covering-gains-momentum-202612051631"
   }
  ]
 }
