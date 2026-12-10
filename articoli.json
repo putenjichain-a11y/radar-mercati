@@ -1,24 +1,87 @@
 {
- "aggiornato": "2026-12-10T07:54:40Z",
+ "aggiornato": "2026-12-10T13:53:50Z",
  "articoli": [
   {
+   "id": "2026-12-10-oro-cpi",
+   "t": "2026-12-10T13:35:00Z",
+   "categoria": "materie",
+   "breaking": false,
+   "titolo": "Oro, scatto a 3.858 sul CPI e subito indietro sotto 3.800",
+   "sottotitolo": "Il future guadagna 34 dollari in un minuto, poi li restituisce tutti mentre il dollaro torna a 105",
+   "testo": [
+    "Alle 14:30 italiane, sull'uscita del CPI, il future sull'oro è salito da 3.824 a 3.858 dollari in un minuto. Nei tre minuti successivi è sceso fino a 3.790, sotto il livello di prima del dato, per poi risalire verso 3.810 alle 14:35 (feed prezzi del sito).",
+    "Nello stesso momento l'indice del dollaro è sceso a 104,44 e poi è risalito a 105,01, il massimo della giornata. Il movimento dice che il mercato ha prima letto il core mensile allo 0,2% come buona notizia, poi ha guardato al dato annuale al 2,9% e alla Fed che prevede altri rialzi."
+   ],
+   "perche": "Il massimo dello sweep a 3.858 e il minimo a 3.790 sono i due estremi da guardare nel pomeriggio: finché il dollaro resta sopra 104,85 l'oro fatica a tornare sopra 3.830.",
+   "livelli": [
+    "XAUUSD (future): 3.790 e 3.776 sotto",
+    "XAUUSD (future): 3.830, 3.858 e 3.867–3.881 sopra",
+    "DXY: 105,01 massimo di giornata"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Benzinga — Inflation holds firm at 3.7% in November",
+     "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-future-cpi",
+   "t": "2026-12-10T13:35:00Z",
+   "categoria": "azionario",
+   "breaking": false,
+   "titolo": "Future USA giù dopo il CPI: il rimbalzo dura un minuto",
+   "sottotitolo": "Nasdaq 100 da 26.840 a 26.556 in tre minuti, S&P 500 sotto 7.200",
+   "testo": [
+    "Il future sul Nasdaq 100 è salito fino a 26.840 sull'uscita del dato, poi è sceso a 26.556 entro le 14:33; quello sull'S&P 500 è passato da 7.259 a 7.197,5 (feed prezzi del sito). Nel pre-mercato l'ETF SPY perdeva lo 0,46% e il QQQ lo 0,63% (Benzinga).",
+    "Gli indici erano già deboli dalla notte, quando il future Nasdaq era sceso fino a 26.324 sul rapporto trimestrale di Nvidia e sul rischio shutdown. Il dato sull'inflazione non ha cambiato l'umore: l'apertura del mercato a contanti è alle 15:30 italiane."
+   ],
+   "perche": "Il rimbalzo rivenduto sul dato lascia gli indici nella parte bassa del range di oggi, vicino ai minimi della notte. Il prossimo motore è il voto del Senato sul finanziamento del governo, che scade venerdì.",
+   "livelli": [
+    "NQ: 26.556 e 26.324 sotto, 26.747 e 26.840 sopra",
+    "ES: 7.197 e 7.169 sotto, 7.238 e 7.259 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Benzinga — Inflation holds firm at 3.7% in November",
+     "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+    }
+   ]
+  },
+  {
    "id": "2026-12-10-cpi",
-   "t": "2026-12-10T07:45:00Z",
+   "t": "2026-12-10T13:30:00Z",
    "categoria": "macro",
    "breaking": true,
-   "titolo": "Oggi il CPI di novembre: la benzina spinge giù i prezzi, conta il core",
-   "sottotitolo": "Attesi −0,1% sul mese e 3,7% sull'anno; core 0,3% e 2,9%. Esce alle 14:30 italiane",
+   "titolo": "Inflazione USA ferma al 3,7%, il core mensile rallenta allo 0,2%",
+   "sottotitolo": "La benzina spinge giù i prezzi del mese; affitti e cibo restano caldi. Sussidi a 193.000",
    "testo": [
-    "Alle 14:30 italiane il Dipartimento del Lavoro americano pubblica l'inflazione di novembre. Il consenso raccolto dal Wall Street Journal indica prezzi in calo dello 0,1% sul mese e in crescita del 3,7% sull'anno; l'inflazione core, senza cibo ed energia, è attesa a +0,3% sul mese e al 2,9% sull'anno, contro il 2,6% di settembre (ottobre non è stato rilevato per lo shutdown dell'anno scorso).",
-    "Il dato generale è schiacciato dalla benzina: secondo RBC i prezzi alla pompa sono scesi di quasi il 12% nel mese prima della correzione stagionale. Il core invece resta appiccicoso: Continuum Economics lo vede al 3,0% sull'anno, il livello più alto da settembre 2025, con tariffe aeree e beni importati come rischio al rialzo.",
-    "Il dato arriva il giorno dopo il rialzo della Fed a 4,00–4,25%. Nel nuovo dot plot nove membri su diciotto vedono due rialzi nel 2027 e otto ne vedono tre: un core caldo darebbe ragione ai secondi."
+    "A novembre i prezzi al consumo americani sono scesi dello 0,1% sul mese e sono saliti del 3,7% sull'anno, esattamente come atteso. L'inflazione core, senza cibo ed energia, è salita dello 0,2% sul mese, un decimo sotto il consenso raccolto dal Wall Street Journal, e del 2,9% sull'anno, in linea con le stime e sopra il 2,6% di settembre.",
+    "Il calo del mese viene quasi tutto dall'energia (−4,6%) e in particolare dalla benzina (−8,6%). Il resto non rallenta: le spese per la casa salgono dello 0,4% e il cibo dello 0,5%, con la spesa al supermercato a +0,6% (dati del Bureau of Labor Statistics riportati da StockAnalysis e Benzinga).",
+    "Insieme al CPI sono uscite le richieste di sussidi di disoccupazione: 193.000, 12.000 in più della settimana prima ma ancora vicine ai minimi dal 1969 (piQ Markets). Il prossimo CPI esce il 13 gennaio, prima della Fed del 26–27 gennaio."
    ],
-   "perche": "È il primo dato dopo una Fed da falco: un core sopra lo 0,3% riporta su dollaro e rendimenti e pesa su oro e Nasdaq; un core allo 0,2% o meno riapre il recupero di ieri sera. La prima candela sul dato spesso va nel verso sbagliato.",
+   "perche": "Il dato non è abbastanza freddo da mettere in dubbio i due o tre rialzi della Fed previsti per il 2027: per questo il primo scatto di indici e oro è stato subito rivenduto e il dollaro è tornato a 105. La prossima conferma arriva con il PCE del 23 dicembre.",
    "livelli": [
-    "XAUUSD (future): 3.776 e 3.740 sotto, 3.823 e 3.867–3.881 sopra",
-    "NQ: 26.324 sotto, 26.850 e 27.000 sopra",
-    "ES: 7.169 sotto, 7.258–7.302 sopra",
-    "DXY: 104,56 sotto, 105,00–105,25 sopra"
+    "XAUUSD (future): 3.790 e 3.776 sotto, 3.830 e 3.858 sopra",
+    "NQ: 26.556 e 26.324 sotto, 26.747 e 26.840 sopra",
+    "ES: 7.197 e 7.169 sotto, 7.238 e 7.259–7.270 sopra",
+    "DXY: 104,85 e 104,44 sotto, 105,01–105,25 sopra"
    ],
    "asset": [
     "XAUUSD",
@@ -28,40 +91,36 @@
    ],
    "fonti": [
     {
-     "titolo": "WSJ/Dow Jones via Morningstar — Consumer Price Index seen down 0.1% (data week ahead)",
-     "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
+     "titolo": "StockAnalysis — US inflation holds at 3.7% in November",
+     "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
     },
     {
-     "titolo": "RBC — US week ahead: Fed hike won't solve the inflation problem",
-     "url": "https://www.rbc.com/en/economics/us-week-ahead/us-week-ahead-fed-hike-wont-solve-the-inflation-problem/"
+     "titolo": "Benzinga — Inflation holds firm at 3.7% in November",
+     "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
     },
     {
-     "titolo": "Continuum Economics — Preview US November CPI",
-     "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+     "titolo": "Yahoo Finance — November CPI report",
+     "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html"
     },
     {
-     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
-     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
-    },
-    {
-     "titolo": "Radar Mercati — feed prezzi (pv.json)",
-     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+     "titolo": "piQ Markets — US consumer prices fall 0.1% in November",
+     "url": "https://piqmarkets.com/story/us-consumer-prices-fall-0-1-in-november-as-gasoline-retreats"
     }
    ]
   },
   {
    "id": "2026-12-10-bns",
-   "t": "2026-12-10T07:00:00Z",
+   "t": "2026-12-10T08:30:00Z",
    "categoria": "tassi",
-   "titolo": "Banca nazionale svizzera, oggi attesa ferma a zero",
-   "sottotitolo": "Decisione alle 09:30, conferenza di Schlegel alle 10:00",
+   "titolo": "La Banca nazionale svizzera resta a zero ma vede più inflazione",
+   "sottotitolo": "Tasso fermo allo 0% per la sesta volta, stime 2027 e 2028 alzate allo 0,9%",
    "testo": [
-    "La BNS è l'ultima di una settimana piena di banche centrali. Il consenso è tasso fermo allo 0% (Forex Fundamentals) e Continuum Economics non vede motivi per un rialzo, né oggi né nel 2027, anche se il mercato ne prezza circa 50 punti base entro fine 2027.",
-    "L'inflazione svizzera è all'1,4% a novembre (core 0,6%), con l'energia in forte rialzo e il franco circa il 7% più debole sul dollaro, che rende più care le importazioni (Continuum)."
+    "La Banca nazionale svizzera ha lasciato il tasso di riferimento allo 0%, come atteso. Ha però alzato le stime d'inflazione: 0,7% nel 2026 e 0,9% sia nel 2027 sia nel 2028, contro lo 0,8% previsto a settembre. A novembre i prezzi svizzeri sono saliti dell'1,4% sull'anno.",
+    "La banca ripete di essere pronta a intervenire sul mercato dei cambi 'se necessario', senza indicare in che direzione. Secondo ING il franco si è indebolito un po' dopo l'annuncio e la probabilità di un rialzo a marzo è scesa."
    ],
-   "perche": "Una sorpresa della BNS muove il franco e, di riflesso, il dollaro: è un evento da evitare con ordini aperti su DXY e oro nella mezz'ora attorno alle 09:30.",
+   "perche": "Una BNS ferma mentre Fed, Canada e Nuova Zelanda alzano allarga la differenza di tassi a favore del dollaro: sostiene USD/CHF e toglie un po' di appoggio all'oro come rifugio in franchi.",
    "livelli": [
-    "DXY: 104,56 / 105,00"
+    "DXY: 104,44 sotto, 105,01–105,25 sopra (feed prezzi del sito)"
    ],
    "asset": [
     "DXY",
@@ -69,12 +128,12 @@
    ],
    "fonti": [
     {
-     "titolo": "Continuum Economics — SNB to stay put this week",
-     "url": "https://continuumeconomics.com/a/7997f4da/snb-to-stay-put-this-week-and-acknowledge-recent-chf-weakness"
+     "titolo": "BNS — Monetary policy assessment of 10 December 2026",
+     "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
     },
     {
-     "titolo": "Forex Fundamentals — SNB Interest Rate Decision 10/12/2026",
-     "url": "https://forexfundamentals.com/economic-calendar/snb/2026-12-10"
+     "titolo": "ING — SNB more cautious, but no rate hike in sight",
+     "url": "https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight"
     }
    ]
   },
@@ -878,6 +937,33 @@
     {
      "titolo": "investingLive — RBNZ's Silk says higher rate track is a projection, not a promise",
      "url": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-bitcoin-401k",
+   "t": "2026-12-08T17:00:00Z",
+   "categoria": "crypto",
+   "breaking": false,
+   "titolo": "Bitcoin entra nelle regole dei fondi pensione americani",
+   "sottotitolo": "Il Dipartimento del Lavoro dà un 'porto sicuro' ai piani 401(k) che offrono crypto, la SEC apre ai titoli tokenizzati",
+   "testo": [
+    "Martedì 8 dicembre il Dipartimento del Lavoro americano ha reso definitiva la regola sulla scelta degli investimenti nei piani pensione 401(k). La regola indica sei criteri (rendimento, costi, liquidità, valutazione, indici di confronto e complessità): chi li segue gode di una protezione legale anche se offre fondi con crypto, private equity, credito privato o immobili. Non obbliga nessuno a offrire bitcoin.",
+    "I piani 401(k) valevano 10.800 miliardi di dollari a fine giugno (dati ICI citati da Cointelegraph). La regola entra in vigore 65 giorni dopo la pubblicazione nel registro federale. Lo stesso giorno la SEC ha proposto di portare i titoli tokenizzati sotto le regole già in vigore per i broker (cryptonews)."
+   ],
+   "perche": "È una porta aperta, non un flusso immediato: i primi prodotti sono attesi nel 2027. Nel breve bitcoin resta legato agli indici tecnologici e ai rendimenti, sotto quota 50.000.",
+   "livelli": [],
+   "asset": [
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "Cointelegraph — US Labor Department finalizes rule on crypto in 401(k)s",
+     "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
+    },
+    {
+     "titolo": "cryptonews — SEC proposal and Labor Department rule",
+     "url": "https://cryptonews.net/news/legal/33877009/"
     }
    ]
   },

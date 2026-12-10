@@ -1,172 +1,218 @@
 {
  "data": "2026-12-10",
  "etichetta": "Gio 10 · CPI di novembre",
- "aggiornato": "2026-12-10T07:54:40Z",
- "titolo": "Oggi alle 14:30 il CPI di novembre decide se il mercato crede alla Fed: nella notte future USA giù fino al −2% e oro sotto 3.800 dopo il massimo post-Fed.",
- "sintesi": "Dopo il recupero di ieri sera, nella notte il clima è peggiorato: alle 02:45 il future Nasdaq 100 ha toccato 26.324 (circa −2,2% dalla chiusura delle 22:00) e l'oro future 3.776, poi un parziale recupero (NQ 26.630, oro 3.803 alle 08:33, feed prezzi del sito). Pesano tre cose: i timori che la Fed stringa troppo (nel dot plot 8 membri su 18 vedono tre rialzi nel 2027), il 10-Q di Nvidia depositato con controlli contabili non affidabili e possibili multe 'rilevanti' legate a Taiwan, e il Senato che non ha fatto avanzare il finanziamento del governo con la scadenza di venerdì (Newsquawk, Bloomberg). Oggi alle 14:30 il CPI: attesi −0,1% sul mese e 3,7% sull'anno, core 0,3% e 2,9% (sondaggio WSJ, RBC); prima, alle 09:30, la BNS attesa ferma a zero. Il calendario ForexFactory e la pagina news di bedroomtrader non sono stati raggiungibili in questo giro (richiesta di accesso non approvata in tempo): calendario ricostruito da WSJ/Dow Jones, Newsquawk e dal calendario di ieri.",
+ "aggiornato": "2026-12-10T13:53:50Z",
+ "titolo": "CPI misto alle 14:30: core 0,2% sul mese (sotto il 0,3% atteso) ma 2,9% sull'anno; primo scatto al rialzo e poi vendite su indici e oro, dollaro a 105.",
+ "sintesi": "Alle 14:30 il CPI di novembre: prezzi −0,1% sul mese e 3,7% sull'anno come atteso, core +0,2% sul mese (consenso WSJ 0,3%, ForexFactory 0,2%) e 2,9% sull'anno, in linea; pesa la benzina (−8,6%), mentre affitti (+0,4%) e cibo (+0,5%) restano caldi (BLS via StockAnalysis, Benzinga). La prima candela è stata uno sweep: NQ fino a 26.840, oro future a 3.858 ed ES a 7.259, poi vendite fino a 26.556, 3.790 e 7.197 entro le 14:33; il DXY è passato da 104,51 a 105,01 (feed prezzi del sito). Il mercato legge il dato come non abbastanza freddo da mettere in dubbio i rialzi della Fed del 2027; sussidi a 193.000 (+12.000). In mattinata la BNS ha lasciato il tasso a 0% alzando le stime d'inflazione 2027–2028 allo 0,9%. Resta aperto il rischio shutdown, con la scadenza venerdì alle 23:59 di Washington. Calendario ForexFactory raggiunto (copia delle 13:01); pagina news di bedroomtrader raggiunta come copia del 09/12 alle 22:46.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Future 3.802,7 alle 08:33 (−1,7% sulla chiusura di ieri a 3.869); notte 3.776,7 (02:45) – 3.867,1 (00:35). Spot circa 3.760 alle 03:20 (Bloomberg)",
-   "direzione": "neutrale · ha restituito metà del rialzo post-Fed, il CPI decide",
-   "supporti": [
-    "3.776 (minimo della notte)",
-    "3.740 (minimo post-Fed di ieri)"
-   ],
+   "direzione": "neutrale-ribassista · sweep sopra 3.850 sul CPI e subito rivenduto, dollaro di nuovo a 105",
+   "nota": "Livelli sul future (lo spot è circa 20–40 dollari sotto: controlla lo strumento). La prima candela sul CPI è salita di 34 dollari e poi ha chiuso sotto l'apertura: classico sweep. Fonte: feed prezzi del sito (Yahoo dal PC di Francesco).",
+   "prezzo": "Future 3.810,2 alle 14:35 dopo il CPI; oggi 3.776,7 – 3.867,1. Sul dato: 3.858 alle 14:30, poi 3.790 alle 14:33",
    "resistenze": [
-    "3.823 (massimo di lunedì, rotto al ribasso nella notte)",
+    "3.830 (massimo prima del dato)",
+    "3.858 (massimo dello sweep sul CPI)",
     "3.867–3.881 (massimi della notte e di ieri)"
    ],
-   "nota": "Livelli sul future (lo spot è circa 20–40 dollari sotto: controlla lo strumento). Il calo è arrivato con dollaro fermo (DXY 104,6–104,7) e decennale USA a 4,94%: è più vendita di rischio che dollaro. Fonti: feed prezzi del sito; Bloomberg via swissinfo."
+   "supporti": [
+    "3.790 (minimo post-CPI)",
+    "3.776 (minimo della notte)",
+    "3.740 (minimo post-Fed di mercoledì)"
+   ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "Future 26.630,25 alle 08:33 (−1,1% sulle 22:00 di ieri); notte 26.323,75 (02:45) – 27.058 (00:00)",
-   "direzione": "ribassista nel breve · il recupero post-Fed è stato venduto nella notte",
-   "supporti": [
-    "26.370–26.324 (minimo post-Fed di ieri e minimo della notte)",
-    "26.000 (tondo, stima)"
-   ],
+   "direzione": "ribassista nel breve · il rimbalzo sul core a 0,2% è stato venduto in tre minuti",
+   "nota": "Benzinga: QQQ −0,63% nel pre-mercato dopo il dato. Il cash apre alle 15:30. Fonte livelli: feed prezzi del sito.",
+   "prezzo": "Future 26.616,75 alle 14:35; oggi 26.323,75 – 27.058. Sul dato: 26.840 alle 14:30, poi 26.556 alle 14:33",
    "resistenze": [
-    "26.850 (chiusura del cash di ieri)",
+    "26.747 (massimo prima del dato)",
+    "26.840 (massimo dello sweep sul CPI)",
     "27.000–27.058 (massimo di ieri e della notte)"
    ],
-   "nota": "Nvidia −1% nella notte dopo un primo +3% sul 10-Q; Broadcom alza la stima dei ricavi AI 2027 a 125 miliardi ma non basta a tenere su i chip (Newsquawk; Bloomberg via swissinfo; CNBC). Fonte livelli: feed prezzi del sito."
+   "supporti": [
+    "26.556 (minimo post-CPI)",
+    "26.324 (minimo della notte)",
+    "26.000 (tondo, stima)"
+   ]
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "Future 7.223,25 alle 08:33 (−0,6% sulle 22:00 di ieri); notte 7.169 (02:50) – 7.302 (00:45)",
-   "direzione": "neutrale-ribassista · sotto la chiusura di ieri, aspetta CPI e Senato",
-   "supporti": [
-    "7.169–7.163 (minimo della notte e post-Fed)",
-    "7.100 (tondo, stima)"
-   ],
+   "direzione": "neutrale-ribassista · sotto 7.235 dopo lo sweep, shutdown in sottofondo",
+   "nota": "Benzinga: SPY −0,46% nel pre-mercato dopo il dato. VIX 21,0 prima del dato. Fonti: feed prezzi del sito; Benzinga.",
+   "prezzo": "Future 7.204 alle 14:35; oggi 7.169 – 7.302. Sul dato: 7.259 alle 14:30, poi 7.197,5 alle 14:33",
    "resistenze": [
-    "7.258–7.270 (chiusure di ieri cash e future)",
+    "7.238 (massimo prima del dato)",
+    "7.258–7.270 (chiusure di ieri e massimo dello sweep)",
     "7.295–7.302 (massimi di ieri e della notte)"
    ],
-   "nota": "Future Euro Stoxx 50 −0,4/−0,5%. VIX ieri a 20,7. Il rischio shutdown (scadenza venerdì alle 23:59 di Washington, le 05:59 di sabato in Italia) può muovere l'indice in qualsiasi momento. Fonti: feed prezzi del sito; Newsquawk."
+   "supporti": [
+    "7.197 (minimo post-CPI)",
+    "7.169 (minimo della notte)",
+    "7.100 (tondo, stima)"
+   ]
   },
   {
    "asset": "DXY",
-   "prezzo": "104,72 alle 08:33; notte 104,56 (02:50) – 104,74 (08:25)",
-   "direzione": "neutrale · fermo sui minimi post-Fed in attesa del CPI",
-   "supporti": [
-    "104,56 (minimo di ieri e della notte)",
-    "104,00 (tondo)"
-   ],
+   "direzione": "rialzista nel breve · dal minimo di 104,44 sul dato al massimo di giornata 105,01",
+   "nota": "Il dollaro ha prima perso e poi recuperato tutto: il core mensile più basso non basta a cambiare l'idea di una Fed che alza ancora. Fonte: feed prezzi del sito.",
+   "prezzo": "104,99 alle 14:33; oggi 104,44 – 105,01",
    "resistenze": [
-    "105,00–105,25 (massimo post-Fed)",
+    "105,00–105,25 (massimo di oggi e post-Fed)",
     "105,31 (massimo di 21 mesi)"
    ],
-   "nota": "EUR/USD 1,0877, USD/JPY 161,0, sempre vicino alla zona in cui il Giappone potrebbe intervenire. Fonti: feed prezzi del sito; Bloomberg via swissinfo; Newsquawk."
+   "supporti": [
+    "104,85–104,90 (zona di stamattina)",
+    "104,44–104,51 (minimo sul dato)"
+   ]
   }
  ],
  "scenari": [
   {
-   "titolo": "CPI di novembre",
-   "quando": "Gio 10 · 14:30",
-   "contesto": "Il mercato ha appena ignorato un dot plot da falco ma nella notte ha venduto indici e oro. Il dato generale è falsato dal calo della benzina (attesi −0,1% sul mese): conta il core (0,3% atteso, 2,9% sull'anno; Continuum vede 3,0%). Un core caldo darebbe ragione agli 8 membri della Fed che vedono tre rialzi nel 2027.",
    "casi": [
     {
-     "tipo": "caldo",
-     "nome": "Core sopra le attese",
      "condizione": "Core m/m 0,4% o più, oppure core a/a 3,0% o più",
      "effetto": "DXY verso 105,00–105,25; oro future sotto 3.776 verso 3.740; NQ sotto 26.324 verso 26.000; ES verso 7.169–7.100",
-     "prob": "~30% (stima)"
+     "nome": "Core sopra le attese",
+     "prob": "non uscito (dato non caldo), ma è la direzione presa dai prezzi dopo il primo minuto",
+     "tipo": "caldo"
     },
     {
-     "tipo": "linea",
-     "nome": "In linea",
      "condizione": "Core m/m 0,3% e core a/a 2,9%",
      "effetto": "Prima candela nervosa e poi range: oro 3.776–3.823, NQ 26.400–26.850, ES 7.170–7.260; il resto della giornata lo decidono Senato e shutdown",
-     "prob": "~45% (stima)"
+     "nome": "In linea",
+     "prob": "uscito a metà: core a/a 2,9% in linea",
+     "tipo": "linea"
     },
     {
-     "tipo": "freddo",
-     "nome": "Core sotto le attese",
      "condizione": "Core m/m 0,2% o meno, core a/a 2,8% o meno",
      "effetto": "DXY sotto 104,56 verso 104,00; oro sopra 3.823 verso 3.867–3.881; NQ verso 26.850–27.000; ES verso 7.258–7.302",
-     "prob": "~25% (stima)"
+     "nome": "Core sotto le attese",
+     "prob": "uscito a metà: core m/m 0,2%; reazione rialzista durata un minuto",
+     "tipo": "freddo"
     }
-   ]
+   ],
+   "contesto": "Il mercato ha appena ignorato un dot plot da falco ma nella notte ha venduto indici e oro. Il dato generale è falsato dal calo della benzina (attesi −0,1% sul mese): conta il core (0,3% atteso, 2,9% sull'anno; Continuum vede 3,0%). Un core caldo darebbe ragione agli 8 membri della Fed che vedono tre rialzi nel 2027. ESITO (14:30): core 0,2% sul mese e 2,9% sull'anno, a metà fra 'in linea' e 'sotto le attese'. Il primo minuto ha seguito il caso freddo (NQ 26.840, oro 3.858, DXY 104,44), poi in tre minuti il mercato ha girato verso il caso caldo per prezzi (NQ 26.556, oro 3.790, DXY 105,01). Da qui vale lo scenario 'in linea' con gli indici nella parte bassa del range; il caso freddo è stato tentato e respinto.",
+   "quando": "Gio 10 · 14:30",
+   "titolo": "CPI di novembre"
   }
  ],
  "news": [
   {
-   "ora": "08:33",
-   "titolo": "Future in parziale recupero: NQ 26.630, ES 7.223, oro future 3.803, DXY 104,72",
-   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 08:33)"
+   "ora": "14:35",
+   "titolo": "Dopo il CPI: NQ 26.617, ES 7.204, oro future 3.810, DXY 104,99 (minimi post-dato NQ 26.556, ES 7.197, oro 3.790 alle 14:33)",
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco)"
   },
   {
-   "ora": "07:31",
-   "titolo": "Senato USA: non passa la mozione per far avanzare il finanziamento del governo; la Camera ha approvato una proroga. Future in calo sul rischio shutdown (scadenza venerdì)",
-   "fonte": "Newsquawk"
+   "ora": "14:30",
+   "titolo": "CPI di novembre: −0,1% sul mese e 3,7% sull'anno come atteso; core +0,2% sul mese (attesi 0,3%) e 2,9% sull'anno; benzina −8,6%, affitti +0,4%, cibo +0,5%",
+   "fonte": "BLS via StockAnalysis; Benzinga; Yahoo Finance"
   },
   {
-   "ora": "07:31",
-   "titolo": "Iran: i Pasdaran dicono che due petroliere 'in violazione' sono esplose a est di Hormuz; Trump torna a minacciare il sito 'Pickaxe Mountain'; gli USA chiedono di far passare più petrolio dallo Stretto (FT)",
-   "fonte": "Newsquawk"
-  },
-  {
-   "ora": "07:31",
-   "titolo": "Hong Kong alza il tasso di base di 25 pb al 4,50%; PBoC fissa lo yuan a 6,7053 (atteso 6,6665)",
-   "fonte": "Newsquawk"
-  },
-  {
-   "ora": "07:31",
-   "titolo": "Ue: raggiunto l'accordo sull'euro digitale",
-   "fonte": "Newsquawk"
-  },
-  {
-   "ora": "03:20",
-   "titolo": "Future Nasdaq 100 −1,6%, S&P 500 −1%; decennale USA 4,94%; oro spot −1,9% a 3.760; bitcoin −2% a circa 49.000; WTI 81,88",
-   "fonte": "Bloomberg via swissinfo"
-  },
-  {
-   "ora": "03:20",
-   "titolo": "Nscale sospende la costruzione di un data center in West Virginia che serve Anthropic",
-   "fonte": "Bloomberg via swissinfo; Newsquawk"
-  },
-  {
-   "ora": "02:45",
-   "titolo": "Minimi della notte: NQ 26.324 (circa −2,2% dalla chiusura delle 22:00), ES 7.169, oro future 3.776,7",
+   "ora": "14:30",
+   "titolo": "Prima candela sul CPI al rialzo (NQ 26.840, oro 3.858, ES 7.259), poi rivenduta in tre minuti; dollaro da 104,44 a 105,01",
    "fonte": "feed prezzi del sito"
   },
   {
+   "ora": "14:30",
+   "titolo": "Sussidi di disoccupazione a 193.000 (+12.000), vicino ai minimi dal 1969",
+   "fonte": "piQ Markets"
+  },
+  {
+   "ora": "14:46",
+   "titolo": "Future in calo dopo il dato: SPY −0,46%, QQQ −0,63% nel pre-mercato",
+   "fonte": "Benzinga"
+  },
+  {
+   "ora": "09:30",
+   "titolo": "BNS ferma allo 0% per la sesta volta; inflazione attesa allo 0,9% nel 2027 e nel 2028 (era 0,8%); pronta a intervenire sul cambio 'se necessario'",
+   "fonte": "BNS; ING"
+  },
+  {
+   "ora": "10:00",
+   "titolo": "ING: dopo la BNS il franco un po' più debole, scende la probabilità di un rialzo svizzero a marzo",
+   "fonte": "ING Think"
+  },
+  {
+   "ora": "Mar",
+   "titolo": "Usa: il Dipartimento del Lavoro rende definitiva la regola che dà un 'porto sicuro' ai piani 401(k) che offrono crypto e altri investimenti alternativi; la SEC propone di portare i titoli tokenizzati sotto le regole dei broker",
+   "fonte": "Cointelegraph; cryptonews"
+  },
+  {
+   "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco, 08:33)",
+   "ora": "08:33",
+   "titolo": "Future in parziale recupero: NQ 26.630, ES 7.223, oro future 3.803, DXY 104,72"
+  },
+  {
+   "fonte": "Newsquawk",
+   "ora": "07:31",
+   "titolo": "Senato USA: non passa la mozione per far avanzare il finanziamento del governo; la Camera ha approvato una proroga. Future in calo sul rischio shutdown (scadenza venerdì)"
+  },
+  {
+   "fonte": "Newsquawk",
+   "ora": "07:31",
+   "titolo": "Iran: i Pasdaran dicono che due petroliere 'in violazione' sono esplose a est di Hormuz; Trump torna a minacciare il sito 'Pickaxe Mountain'; gli USA chiedono di far passare più petrolio dallo Stretto (FT)"
+  },
+  {
+   "fonte": "Newsquawk",
+   "ora": "07:31",
+   "titolo": "Hong Kong alza il tasso di base di 25 pb al 4,50%; PBoC fissa lo yuan a 6,7053 (atteso 6,6665)"
+  },
+  {
+   "fonte": "Newsquawk",
+   "ora": "07:31",
+   "titolo": "Ue: raggiunto l'accordo sull'euro digitale"
+  },
+  {
+   "fonte": "Bloomberg via swissinfo",
+   "ora": "03:20",
+   "titolo": "Future Nasdaq 100 −1,6%, S&P 500 −1%; decennale USA 4,94%; oro spot −1,9% a 3.760; bitcoin −2% a circa 49.000; WTI 81,88"
+  },
+  {
+   "fonte": "Bloomberg via swissinfo; Newsquawk",
+   "ora": "03:20",
+   "titolo": "Nscale sospende la costruzione di un data center in West Virginia che serve Anthropic"
+  },
+  {
+   "fonte": "feed prezzi del sito",
+   "ora": "02:45",
+   "titolo": "Minimi della notte: NQ 26.324 (circa −2,2% dalla chiusura delle 22:00), ES 7.169, oro future 3.776,7"
+  },
+  {
+   "fonte": "Newsquawk",
    "ora": "00:50",
-   "titolo": "Giappone: prezzi alla produzione +7,7% sull'anno (attesi 7,2%), indice BSI delle grandi manifatture 7,5 (atteso 8,2)",
-   "fonte": "Newsquawk"
+   "titolo": "Giappone: prezzi alla produzione +7,7% sull'anno (attesi 7,2%), indice BSI delle grandi manifatture 7,5 (atteso 8,2)"
   },
   {
+   "fonte": "CNBC; Newsquawk; Bloomberg via swissinfo",
    "ora": "01:30",
-   "titolo": "Asia: Kospi +3,5% e Nikkei +1,5% in apertura sul sollievo per i chip, poi il Nikkei azzera i guadagni; Topix +0,4%, Hang Seng +0,2%",
-   "fonte": "CNBC; Newsquawk; Bloomberg via swissinfo"
+   "titolo": "Asia: Kospi +3,5% e Nikkei +1,5% in apertura sul sollievo per i chip, poi il Nikkei azzera i guadagni; Topix +0,4%, Hang Seng +0,2%"
   },
   {
+   "fonte": "Newsquawk; Bloomberg via swissinfo; CNBC",
    "ora": "Mer",
-   "titolo": "Nvidia deposita il 10-Q: nessuna correzione dei conti, ma i giudizi sui controlli interni non sono più affidabili e possibili multe 'rilevanti' legate a Taiwan; titolo prima +3% e poi −1% nella notte",
-   "fonte": "Newsquawk; Bloomberg via swissinfo; CNBC"
+   "titolo": "Nvidia deposita il 10-Q: nessuna correzione dei conti, ma i giudizi sui controlli interni non sono più affidabili e possibili multe 'rilevanti' legate a Taiwan; titolo prima +3% e poi −1% nella notte"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "Mer",
-   "titolo": "Dot plot: 9 membri su 18 vedono due rialzi nel 2027, 8 ne vedono tre, uno vede tagli; Warsh: inflazione 'troppo alta' ma non in peggioramento",
-   "fonte": "Newsquawk"
+   "titolo": "Dot plot: 9 membri su 18 vedono due rialzi nel 2027, 8 ne vedono tre, uno vede tagli; Warsh: inflazione 'troppo alta' ma non in peggioramento"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "Mer",
-   "titolo": "Broadcom alza la stima dei ricavi AI 2027 a 125 miliardi (da 115) e annuncia riacquisti per 20 miliardi",
-   "fonte": "Newsquawk"
+   "titolo": "Broadcom alza la stima dei ricavi AI 2027 a 125 miliardi (da 115) e annuncia riacquisti per 20 miliardi"
   },
   {
+   "fonte": "WSJ via Morningstar; RBC",
    "ora": "08:30",
-   "titolo": "CPI di novembre: attesi −0,1% sul mese e 3,7% sull'anno, core 0,3% e 2,9%; per RBC la benzina (−12% grezzo sul mese) spinge giù il dato generale",
-   "fonte": "WSJ via Morningstar; RBC"
+   "titolo": "CPI di novembre: attesi −0,1% sul mese e 3,7% sull'anno, core 0,3% e 2,9%; per RBC la benzina (−12% grezzo sul mese) spinge giù il dato generale"
   },
   {
+   "fonte": "Continuum Economics; Forex Fundamentals",
    "ora": "08:30",
-   "titolo": "BNS attesa ferma allo 0%: inflazione svizzera all'1,4%, franco più debole del 7% sul dollaro",
-   "fonte": "Continuum Economics; Forex Fundamentals"
+   "titolo": "BNS attesa ferma allo 0%: inflazione svizzera all'1,4%, franco più debole del 7% sul dollaro"
   },
   {
    "fonte": "Yahoo Finance",
@@ -222,7 +268,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Dot plot: 4,6% a fine 2027 (era 4,1%); 9 membri su 18 vedono due rialzi nel 2027, 8 ne vedono tre, uno vede tagli (Newsquawk). Warsh: inflazione troppo alta ma non in peggioramento, condizioni finanziarie più strette. Oggi il CPI è il primo test.",
+   "nota": "Dot plot: 4,6% a fine 2027; 9 membri su 18 vedono due rialzi nel 2027, 8 ne vedono tre (Newsquawk). CPI di oggi: core 0,2% sul mese e 2,9% sull'anno, non cambia il quadro. Prossimo CPI il 13 gennaio, PCE il 23 dicembre.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb all'unanimità, due rialzi in più nel 2027 nel dot plot"
@@ -271,10 +317,10 @@
   },
   {
    "nome": "BNS (Svizzera)",
-   "nota": "Attesa invariata (Continuum, consenso 0%): inflazione di novembre 1,4%, core 0,6%, franco circa 7% più debole sul dollaro. Il mercato prezza circa 50 pb di rialzi entro fine 2027 (Continuum).",
-   "prossima": "Oggi, 09:30 (conferenza 10:00)",
+   "nota": "Oggi tasso fermo allo 0% (sesta volta). Inflazione attesa 0,7% nel 2026, 0,9% nel 2027 e 2028; a novembre 1,4%. Pronta a intervenire sul franco 'se necessario', senza dire in che verso (BNS, ING).",
+   "prossima": "Marzo 2027",
    "tasso": "0,00%",
-   "tono": "Fermi"
+   "tono": "Ferma, più prudente sull'inflazione"
   },
   {
    "nome": "PBoC",
@@ -285,13 +331,49 @@
   },
   {
    "nome": "HKMA (Hong Kong)",
-   "tasso": "4,50%",
-   "tono": "Segue la Fed",
+   "nota": "Stanotte +25 pb, in automatico dopo la Fed (cambio agganciato al dollaro).",
    "prossima": "Con la prossima Fed",
-   "nota": "Stanotte +25 pb, in automatico dopo la Fed (cambio agganciato al dollaro)."
+   "tasso": "4,50%",
+   "tono": "Segue la Fed"
   }
  ],
  "fonti": [
+  {
+   "titolo": "StockAnalysis — US inflation holds at 3.7% in November as gasoline prices fall",
+   "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
+  },
+  {
+   "titolo": "Benzinga — Inflation holds firm at 3.7% in November",
+   "url": "https://www.benzinga.com/markets/economic-data/26/12/64028873/november-inflation-cpi-data"
+  },
+  {
+   "titolo": "Yahoo Finance — November CPI report: gas got cheaper but prices still broadly rising",
+   "url": "https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html"
+  },
+  {
+   "titolo": "piQ Markets — US consumer prices fall 0.1% in November",
+   "url": "https://piqmarkets.com/story/us-consumer-prices-fall-0-1-in-november-as-gasoline-retreats"
+  },
+  {
+   "titolo": "BNS — Monetary policy assessment of 10 December 2026",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+  },
+  {
+   "titolo": "ING — SNB more cautious, but no rate hike in sight",
+   "url": "https://think.ing.com/articles/snb-more-cautious-but-no-rate-hike-in-sight"
+  },
+  {
+   "titolo": "Cointelegraph — US Labor Department finalizes rule on crypto in 401(k)s",
+   "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks"
+  },
+  {
+   "titolo": "cryptonews — SEC proposal and Labor Department rule",
+   "url": "https://cryptonews.net/news/legal/33877009/"
+  },
+  {
+   "titolo": "ForexFactory — calendario della settimana (JSON)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
   {
    "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
    "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
