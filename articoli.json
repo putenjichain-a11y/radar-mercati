@@ -1,23 +1,24 @@
 {
- "aggiornato": "2026-12-10T14:50:09Z",
+ "aggiornato": "2026-12-10T21:54:34Z",
  "articoli": [
   {
    "id": "2026-12-10-oro-cpi",
-   "t": "2026-12-10T14:43:00Z",
+   "t": "2026-12-10T21:54:34Z",
    "categoria": "materie",
    "breaking": false,
-   "titolo": "Oro, scatto a 3.858 sul CPI e subito indietro sotto 3.800",
-   "sottotitolo": "Il future guadagna 34 dollari in un minuto, poi li restituisce tutti mentre il dollaro torna a 105",
+   "titolo": "Oro giù del 4%: dopo lo scatto sul CPI rompe 3.740 e chiude vicino a 3.700",
+   "sottotitolo": "Il future scende fino a 3.707 con il dollaro a 105,76; l'argento perde circa il 6%",
    "testo": [
     "Alle 14:30 italiane, sull'uscita del CPI, il future sull'oro è salito da 3.824 a 3.858 dollari in un minuto. Nei tre minuti successivi è sceso fino a 3.790, sotto il livello di prima del dato, per poi risalire verso 3.810 alle 14:35 (feed prezzi del sito).",
     "Nello stesso momento l'indice del dollaro è sceso a 104,44 e poi è risalito a 105,01, il massimo della giornata. Il movimento dice che il mercato ha prima letto il core mensile allo 0,2% come buona notizia, poi ha guardato al dato annuale al 2,9% e alla Fed che prevede altri rialzi.",
-    "Aggiornamento delle 15:45: dopo l'apertura di New York l'oro non ha seguito il recupero degli indici. Il future è rimasto fra 3.795,9 e 3.818,3 ed era a 3.799 alle 15:35, mentre il dollaro saliva a 105,2. Il petrolio WTI era a 82,73 dollari, +0,9% (Yahoo Finance)."
+    "Aggiornamento delle 15:45: dopo l'apertura di New York l'oro non ha seguito il recupero degli indici. Il future è rimasto fra 3.795,9 e 3.818,3 ed era a 3.799 alle 15:35, mentre il dollaro saliva a 105,2. Il petrolio WTI era a 82,73 dollari, +0,9% (Yahoo Finance).",
+    "Aggiornamento delle 22:45: nel pomeriggio l'oro ha ceduto di schianto. Il future ha chiuso le 22:00 a 3.714,9 dollari e ha toccato 3.707 alle 22:25, circa il 4% sotto i 3.869 di mercoledì sera, rompendo il minimo post-Fed di 3.740. L'argento ha perso circa il 6% scendendo verso 44 dollari (TokenPost, Finscans). A spingere giù i metalli è stato il dollaro, salito a 105,76, sopra il massimo di 21 mesi (feed prezzi del sito)."
    ],
-   "perche": "Il massimo dello sweep a 3.858 e il minimo a 3.790 sono i due estremi da guardare nel pomeriggio: finché il dollaro resta sopra 104,85 l'oro fatica a tornare sopra 3.830.",
+   "perche": "Con il dollaro ai massimi e la Fed che prevede altri rialzi l'oro ha perso il supporto di 3.740: ora quel livello è una resistenza e il tondo di 3.700 è il primo appoggio.",
    "livelli": [
-    "XAUUSD (future): 3.790 e 3.778 sotto",
-    "XAUUSD (future): 3.818, 3.830 e 3.858 sopra",
-    "DXY: 105,2 massimo di giornata"
+    "XAUUSD (future): 3.707 minimo, 3.700 tondo",
+    "XAUUSD (future): 3.740, 3.790 e 3.818 sopra",
+    "DXY: 105,76 massimo di giornata"
    ],
    "asset": [
     "XAUUSD",
@@ -35,6 +36,247 @@
     {
      "titolo": "Yahoo Finance — Stock market today (10/12)",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "TokenPost — Gold falls more than $100 intraday as spot silver drops 6%",
+     "url": "https://www.tokenpost.com/news/investing/72289"
+    },
+    {
+     "titolo": "Finscans — Silver slips as dollar hits 21-month high",
+     "url": "https://finscans.com/news/2026/12/10/silver-slips-580-to-4450-as-fed-hawkishness-drives-dollar"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-dollaro-105",
+   "t": "2026-12-10T21:54:34Z",
+   "categoria": "tassi",
+   "titolo": "Il dollaro chiude a 105,76, sopra il massimo di 21 mesi",
+   "sottotitolo": "Decennale intorno al 4,96%: il CPI non cambia l'idea di una Fed che alza ancora",
+   "testo": [
+    "L'indice del dollaro ha toccato 105,2 dopo l'apertura di New York, nuovo massimo della giornata, dopo essere sceso fino a 104,44 nel minuto del CPI (feed prezzi del sito). Il rendimento del Treasury a dieci anni era al 4,96%, in rialzo di circa 3 punti base, prima dell'apertura (Yahoo Finance).",
+    "Il core mensile allo 0,2% non è bastato a spostare le attese: dopo il rialzo di mercoledì la Fed prevede almeno altri due aumenti nel 2027 e i trader hanno alzato le scommesse su una mossa già a gennaio (Yahoo Finance).",
+    "Aggiornamento delle 22:45: il dollaro ha continuato a salire per tutta la seduta americana e ha chiuso al massimo di giornata, 105,76 sull'indice DXY (+1,1%), oltre il precedente massimo di 21 mesi a 105,31. L'euro è sceso a 1,0754 (−1,3%), il dollaro/yen a 161,7. Il rendimento del decennale americano, salito al 4,99% dopo il CPI, è tornato al 4,92% (FXNX; AP; feed prezzi del sito)."
+   ],
+   "perche": "Un dollaro che sale anche quando le Borse crollano dice che il mercato crede alla Fed dei rialzi: pesa su oro ed euro.",
+   "livelli": [
+    "DXY: 105,76 massimo, 105,31 e 105,00 sotto",
+    "EUR/USD: 1,0754"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "FXNX — Market notes, 10 Dec 2026",
+     "url": "https://fxnx.com/en/analysis/archive/2026-12-10"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-bitcoin",
+   "t": "2026-12-10T21:54:34Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin scende sotto 48.000 e perde il 5%",
+   "sottotitolo": "La vendita della notte continua anche dopo il CPI",
+   "testo": [
+    "Bitcoin ha perso circa il 2% nella notte, scendendo verso 49.000 dollari; ether cedeva l'1,7% a 1.478 dollari (Bloomberg). Ieri pomeriggio la criptovaluta era tornata sopra 50.000 per la prima volta da giorni.",
+    "Il movimento segue quello del Nasdaq: anche le crypto risentono dei timori su una Fed che potrebbe alzare i tassi tre volte nel 2027 (Bloomberg, Newsquawk).",
+    "Aggiornamento delle 15:45: prima dell'apertura di Wall Street bitcoin valeva 48.362 dollari, in calo del 4,4% in 24 ore (Yahoo Finance). Il dato sull'inflazione non ha fermato le vendite.",
+    "Aggiornamento delle 22:45: con il crollo di Wall Street il bitcoin è sceso sotto 48.000 dollari, intorno a 47.400 (circa −5% in giornata), dopo essere tornato sopra 50.000 mercoledì. Strategy, la società che detiene bitcoin in bilancio, ha perso circa l'8% (AP; Yahoo Finance; feed prezzi del sito)."
+   ],
+   "perche": "Bitcoin si muove da settimane insieme ai titoli tecnologici: è un termometro dell'appetito per il rischio prima del CPI.",
+   "livelli": [
+    "Bitcoin: 48.000 e 50.000 (tondi), minimo di inizio settimana intorno a 41.000"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
+     "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
+    },
+    {
+     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
+     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "AP via 96.1 BBB — The S&P 500 sinks 2.9%, and the Dow drops 1,500",
+     "url": "https://www.961bbb.com/2026/12/10/19866/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock Market Midday, Dec. 10",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-10-173445175.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-huang-intelligence",
+   "t": "2026-12-10T21:54:34Z",
+   "categoria": "azionario",
+   "titolo": "Huang si scusa davanti al Congresso: chip Nvidia finiti in Cina",
+   "sottotitolo": "Nell'audizione a porte chiuse il capo di Nvidia cambia tono; il titolo chiude a −5,5%",
+   "testo": [
+    "Il numero uno di Nvidia, Jensen Huang, è atteso alle 14:00 di New York (le 20:00 in Italia) davanti alla commissione Intelligence della Camera. È la sua terza audizione: l'incontro è a porte chiuse perché tocca informazioni riservate, e le domande le faranno i deputati Rick Crawford e Jim Himes (Yahoo Finance).",
+    "L'audizione era prevista la settimana scorsa ed è stata spostata. Secondo 24/7 Wall St. potrebbe portare novità sugli affari di Nvidia in Cina e sul caso Megaspeed. Arriva dopo il rapporto trimestrale depositato in ritardo, in cui Nvidia ha segnalato debolezze nei controlli interni e il rischio di multe legate all'export.",
+    "Aggiornamento delle 22:45: secondo il testo preparato e ottenuto dalla CNN, Huang ha chiesto scusa per uno \"scarso giudizio sulla sicurezza\" e ha riconosciuto che, secondo le notizie uscite, chip Nvidia sono stati deviati in Cina. Nelle audizioni precedenti diceva di non crederlo. Ha annunciato che Nvidia manterrà la proprietà dei sistemi che fornisce per tutta la loro vita utile, con ispezioni fisiche periodiche, e che i fornitori cloud dovranno dichiarare chi li usa. Nvidia ha chiuso a 125,5 dollari, −5,5% (CNN via Yahoo News; feed prezzi del sito)."
+   ],
+   "perche": "Nvidia è il titolo che pesa di più sul Nasdaq 100: il rischio di regole più dure sulle vendite di chip e di sanzioni resta un freno per NQ.",
+   "livelli": [
+    "NQ: 26.840 e 27.000 sopra, 26.477 sotto (feed prezzi del sito)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today (10/12)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+    },
+    {
+     "titolo": "24/7 Wall St. — Fed, inflation, Nvidia and Jensen Huang (10/12)",
+     "url": "https://247wallst.com/investing/2026/12/10/stock-market-today-the-fed-inflation-nvidia-and-jensen-huang-set-to-make-for-a-volatile-morning/"
+    },
+    {
+     "titolo": "CNN via Yahoo News — Huang strikes a different tone in closed-door interview",
+     "url": "https://www.yahoo.com/news/politics/articles/huang-strikes-different-tone-closed-192948097.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-review",
+   "tipo": "review",
+   "t": "2026-12-10T21:50:00Z",
+   "categoria": "macro",
+   "breaking": false,
+   "titolo": "Market Review: CPI in linea, ma Wall Street perde quasi il 3% e l'oro il 4%",
+   "sottotitolo": "Dollaro sopra il massimo di 21 mesi, VIX a 26, bitcoin sotto 48.000",
+   "testo": [
+    "Indici: S&P 500 7.046,6 (−2,9%), Nasdaq 100 25.980 (−3,25%), Nasdaq −3,0%, Dow −3,1%. Dopo un'apertura in calo e un recupero fino a 7.266 e 26.991 nel primo quarto d'ora, le vendite hanno preso il sopravvento fino alla chiusura sui minimi. Hanno pesato i titoli dell'AI (Nvidia −5,5% nel giorno delle scuse di Huang al Congresso, AMD −7%, Micron −4%), Caterpillar (circa −7%) dopo lo stop di Nscale a un data center e Ciena (−13%); in controtendenza Broadcom, ancora spinta dai conti. Dopo la chiusura Costco ha riportato ricavi in crescita del 12,7% (AP; feed prezzi del sito; Costco).",
+    "Dati e tassi: il CPI di novembre è uscito in linea (−0,1% sul mese, 3,7% sull'anno; core 0,2% e 2,9%) e i sussidi di disoccupazione sono saliti a 193.000. Il mercato però ha guardato alla Fed, che prevede altri due rialzi nel 2027: il dollaro è salito a 105,76 (+1,1%), oltre il massimo di 21 mesi, e il decennale ha toccato il 4,99% prima di tornare al 4,92% (BLS; AP; feed prezzi del sito).",
+    "Oro, petrolio e crypto: il future sull'oro ha chiuso le 22:00 a 3.714,9 e ha toccato 3.707 dopo la chiusura, circa −4% da mercoledì sera; l'argento ha perso intorno al 6%. Il Brent ha chiuso a 90,18 dollari (+0,5%), con le tensioni a Hormuz sullo sfondo. Il bitcoin è sceso sotto 48.000 (circa −5%) e il VIX è salito a 26,3 (AP; TokenPost; feed prezzi del sito)."
+   ],
+   "perche": "Venerdì conta lo shutdown: il Senato vota la proroga della Camera poche ore prima della scadenza (le 05:59 italiane di sabato). In agenda anche il PIL britannico alle 08:00 e Waller della Fed alle 20:00. Dopo una chiusura sui minimi e con il VIX sopra 26 la volatilità resta alta.",
+   "livelli": [
+    "NQ (future): 25.921 minimo; 26.324 e 26.477 sopra",
+    "ES (future): 7.038 minimo, 7.000 tondo; 7.169–7.180 sopra",
+    "Oro (future): 3.707 minimo, 3.700 tondo; 3.740 e 3.790 sopra",
+    "DXY: 105,76 massimo; 105,31 e 105,00 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP via 96.1 BBB — The S&P 500 sinks 2.9%, and the Dow drops 1,500",
+     "url": "https://www.961bbb.com/2026/12/10/19866/"
+    },
+    {
+     "titolo": "AP via BNN Bloomberg — near wipeout on Wall Street",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+    },
+    {
+     "titolo": "FXNX — Market notes, 10 Dec 2026",
+     "url": "https://fxnx.com/en/analysis/archive/2026-12-10"
+    },
+    {
+     "titolo": "TokenPost — Gold falls more than $100 intraday as spot silver drops 6%",
+     "url": "https://www.tokenpost.com/news/investing/72289"
+    },
+    {
+     "titolo": "CNN via Yahoo News — Huang strikes a different tone in closed-door interview",
+     "url": "https://www.yahoo.com/news/politics/articles/huang-strikes-different-tone-closed-192948097.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-costco",
+   "t": "2026-12-10T21:15:00Z",
+   "categoria": "azionario",
+   "titolo": "Costco: ricavi +12,7% e utile per azione a 5,66 dollari",
+   "sottotitolo": "Vendite comparabili +11%, ma senza benzina e cambi la crescita è del 7,7%",
+   "testo": [
+    "Costco ha chiuso il primo trimestre dell'anno fiscale 2027 (12 settimane al 22 novembre) con ricavi netti di 74,36 miliardi di dollari, +12,7%, e un utile di 5,66 dollari per azione contro 4,50 un anno fa.",
+    "Le vendite a parità di negozi sono salite dell'11% (+7,7% togliendo benzina e cambi), negli Stati Uniti del 12,2%. Le quote associative hanno reso 1,41 miliardi, contro 1,33. Nell'utile ci sono voci una tantum: 26 centesimi dai rimborsi dei dazi e 34 dalla deducibilità del dividendo straordinario.",
+    "Il titolo aveva chiuso la seduta a 1.066 dollari, −1,4% (feed prezzi del sito)."
+   ],
+   "perche": "Costco è uno dei termometri dei consumi americani e pesa nel Nasdaq 100: conti solidi possono limitare i danni sul settore consumi in una giornata di vendite.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Costco via StockTitan — Q1 fiscal 2027 operating results",
+     "url": "https://www.stocktitan.net/news/COST/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-4f3ih522jjab.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-crollo-wall-street",
+   "t": "2026-12-10T21:00:00Z",
+   "categoria": "azionario",
+   "breaking": true,
+   "titolo": "Wall Street crolla quasi del 3%: S&P 500 a 7.046, Nasdaq 100 sotto 26.000",
+   "sottotitolo": "Il CPI in linea non basta: dopo il recupero dell'apertura vendite per tutto il pomeriggio, peggior seduta da settimane",
+   "testo": [
+    "Giovedì l'S&P 500 ha chiuso a 7.046,6 punti, −2,9%, il Dow ha perso il 3,1% (circa 1.500 punti) e il Nasdaq il 3,0%. Il Nasdaq 100 ha chiuso a 25.980, −3,25%. Circa il 94% dei titoli dell'S&P 500 è sceso e l'indice ora è a circa il 9,9% dal massimo storico (AP; feed prezzi del sito).",
+    "La giornata era partita con un recupero: dopo l'apertura delle 15:30 l'S&P era tornato a 7.266 e il Nasdaq 100 a 26.991, sopra le chiusure di mercoledì. Da lì le vendite non si sono più fermate. Hanno pesato la Fed, che mercoledì ha alzato i tassi e ne prevede altri due nel 2027, e i titoli legati all'intelligenza artificiale: Nvidia −5,5%, AMD −7%, Micron −4%, Microsoft −3,6%. Caterpillar ha perso circa il 7% dopo che Nscale ha sospeso la costruzione di un data center in West Virginia; Ciena −13% su utili deboli (AP; feed prezzi del sito).",
+    "Il VIX, l'indice della paura, è salito a 26,3 da 20,7. Dopo la chiusura i future hanno toccato nuovi minimi alle 22:20: NQ 25.921,75 ed ES 7.038."
+   ],
+   "perche": "Il mercato ha smesso di comprare i ribassi: la chiusura sui minimi e il VIX sopra 26 dicono che venerdì si parte deboli e con volatilità alta, con lo shutdown ancora aperto.",
+   "livelli": [
+    "NQ: 25.921 minimo, 26.324 e 26.477 sopra",
+    "ES: 7.038 minimo, 7.000 tondo; 7.169–7.180 sopra",
+    "VIX: 26,5 massimo di oggi"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP via 96.1 BBB — The S&P 500 sinks 2.9%, and the Dow drops 1,500",
+     "url": "https://www.961bbb.com/2026/12/10/19866/"
+    },
+    {
+     "titolo": "AP via BNN Bloomberg — near wipeout on Wall Street",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock Market Midday, Dec. 10",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-10-173445175.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },
@@ -74,65 +316,30 @@
    ]
   },
   {
-   "id": "2026-12-10-dollaro-105",
-   "t": "2026-12-10T14:33:00Z",
-   "categoria": "tassi",
-   "titolo": "Il dollaro sale a 105,2 anche con le Borse in recupero",
-   "sottotitolo": "Decennale intorno al 4,96%: il CPI non cambia l'idea di una Fed che alza ancora",
+   "id": "2026-12-10-shutdown-senato",
+   "t": "2026-12-10T14:40:00Z",
+   "categoria": "macro",
+   "titolo": "Shutdown, tutto si decide venerdì al Senato",
+   "sottotitolo": "La Camera ha approvato la proroga fino al 19 marzo; il Senato la vota a poche ore dalla scadenza",
    "testo": [
-    "L'indice del dollaro ha toccato 105,2 dopo l'apertura di New York, nuovo massimo della giornata, dopo essere sceso fino a 104,44 nel minuto del CPI (feed prezzi del sito). Il rendimento del Treasury a dieci anni era al 4,96%, in rialzo di circa 3 punti base, prima dell'apertura (Yahoo Finance).",
-    "Il core mensile allo 0,2% non è bastato a spostare le attese: dopo il rialzo di mercoledì la Fed prevede almeno altri due aumenti nel 2027 e i trader hanno alzato le scommesse su una mossa già a gennaio (Yahoo Finance)."
+    "La Camera ha approvato 344 a 74 una legge che finanzia il governo federale fino al 19 marzo. Al Senato il pacchetto più ampio del leader repubblicano Thune è stato bocciato 45 a 50, lontano dai 60 voti necessari.",
+    "Thune ha avviato la procedura per votare il testo della Camera così com'è: il voto è atteso venerdì, poche ore prima che i fondi finiscano a mezzanotte di New York (le 05:59 di sabato in Italia). Se i senatori non si accordano per accelerare, il voto finale può slittare al weekend (The Boston Report; Fox News)."
    ],
-   "perche": "Un dollaro forte frena l'oro: finché il DXY resta sopra 105 l'oro fatica a tornare sopra 3.818–3.830.",
-   "livelli": [
-    "DXY: 105,25 e 105,31 (massimo di 21 mesi) sopra, 105,00 e 104,44 sotto",
-    "XAUUSD (future): 3.818 e 3.830 sopra, 3.790 sotto"
-   ],
+   "perche": "Uno shutdown ferma anche la pubblicazione di alcuni dati economici e aggiunge incertezza in un mercato già in calo: notizie dal Senato possono muovere indici e dollaro fino a venerdì notte.",
+   "livelli": [],
    "asset": [
-    "DXY",
-    "XAUUSD"
+    "ES",
+    "NQ",
+    "DXY"
    ],
    "fonti": [
     {
-     "titolo": "Radar Mercati — feed prezzi",
-     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+     "titolo": "The Boston Report — Senate turns to House stopgap",
+     "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
     },
     {
-     "titolo": "Yahoo Finance — Stock market today (10/12)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-bitcoin",
-   "t": "2026-12-10T14:25:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin perde il 4% e scende verso 48.000",
-   "sottotitolo": "La vendita della notte continua anche dopo il CPI",
-   "testo": [
-    "Bitcoin ha perso circa il 2% nella notte, scendendo verso 49.000 dollari; ether cedeva l'1,7% a 1.478 dollari (Bloomberg). Ieri pomeriggio la criptovaluta era tornata sopra 50.000 per la prima volta da giorni.",
-    "Il movimento segue quello del Nasdaq: anche le crypto risentono dei timori su una Fed che potrebbe alzare i tassi tre volte nel 2027 (Bloomberg, Newsquawk).",
-    "Aggiornamento delle 15:45: prima dell'apertura di Wall Street bitcoin valeva 48.362 dollari, in calo del 4,4% in 24 ore (Yahoo Finance). Il dato sull'inflazione non ha fermato le vendite."
-   ],
-   "perche": "Bitcoin si muove da settimane insieme ai titoli tecnologici: è un termometro dell'appetito per il rischio prima del CPI.",
-   "livelli": [
-    "Bitcoin: 48.000 e 50.000 (tondi), minimo di inizio settimana intorno a 41.000"
-   ],
-   "asset": [
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Bloomberg via swissinfo — US Stock Futures Decline, Treasuries Extend Gains (10/12)",
-     "url": "https://www.swissinfo.ch/eng/us-stock-futures-decline,-treasuries-extend-gains:-markets-wrap/92516573"
-    },
-    {
-     "titolo": "Newsquawk via stocknow — Daily European Opening News, 10th December 2026",
-     "url": "https://stocknow.ai/en/breaking-news/n774ghs3a5wkene9zjaqtrv9/newsquawk-daily-european-opening-news-10th-december-2026"
-    },
-    {
-     "titolo": "Yahoo Finance — Stock market today (10/12)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "titolo": "Fox News — Congress shutdown now hinges on Senate vote",
+     "url": "https://www.foxnews.com/politics/reporters-notebook-congress-shutdown-nightmare-before-christmas-now-hinges-senate-vote"
     }
    ]
   },
@@ -171,7 +378,7 @@
    "id": "2026-12-10-cpi",
    "t": "2026-12-10T13:30:00Z",
    "categoria": "macro",
-   "breaking": true,
+   "breaking": false,
    "titolo": "Inflazione USA ferma al 3,7%, il core mensile rallenta allo 0,2%",
    "sottotitolo": "La benzina spinge giù i prezzi del mese; affitti e cibo restano caldi. Sussidi a 193.000",
    "testo": [
@@ -239,35 +446,6 @@
     {
      "titolo": "24/7 Wall St. — Nasdaq Composite Today: inflation and AI financing jitters",
      "url": "https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-huang-intelligence",
-   "t": "2026-12-10T12:55:00Z",
-   "categoria": "azionario",
-   "titolo": "Jensen Huang di nuovo davanti al Congresso, stavolta a porte chiuse",
-   "sottotitolo": "Alle 20:00 italiane la commissione Intelligence della Camera ascolta il capo di Nvidia",
-   "testo": [
-    "Il numero uno di Nvidia, Jensen Huang, è atteso alle 14:00 di New York (le 20:00 in Italia) davanti alla commissione Intelligence della Camera. È la sua terza audizione: l'incontro è a porte chiuse perché tocca informazioni riservate, e le domande le faranno i deputati Rick Crawford e Jim Himes (Yahoo Finance).",
-    "L'audizione era prevista la settimana scorsa ed è stata spostata. Secondo 24/7 Wall St. potrebbe portare novità sugli affari di Nvidia in Cina e sul caso Megaspeed. Arriva dopo il rapporto trimestrale depositato in ritardo, in cui Nvidia ha segnalato debolezze nei controlli interni e il rischio di multe legate all'export."
-   ],
-   "perche": "Nvidia è il titolo che pesa di più sul Nasdaq: indiscrezioni dall'audizione possono muovere NQ nella sessione serale.",
-   "livelli": [
-    "NQ: 26.840 e 27.000 sopra, 26.477 sotto (feed prezzi del sito)"
-   ],
-   "asset": [
-    "NQ",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "Yahoo Finance — Stock market today (10/12)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-    },
-    {
-     "titolo": "24/7 Wall St. — Fed, inflation, Nvidia and Jensen Huang (10/12)",
-     "url": "https://247wallst.com/investing/2026/12/10/stock-market-today-the-fed-inflation-nvidia-and-jensen-huang-set-to-make-for-a-volatile-morning/"
     }
    ]
   },
