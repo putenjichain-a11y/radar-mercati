@@ -1,6 +1,328 @@
 {
- "aggiornato": "2026-12-10T21:54:34Z",
+ "aggiornato": "2026-12-11T07:55:28Z",
  "articoli": [
+  {
+   "id": "2026-12-11-pil-uk",
+   "t": "2026-12-11T07:00:00Z",
+   "categoria": "macro",
+   "titolo": "Regno Unito, economia ferma a ottobre",
+   "sottotitolo": "PIL mensile a 0,0% contro lo 0,1% atteso; servizi in calo",
+   "testo": [
+    "Secondo l'istituto di statistica britannico (ONS) il PIL di ottobre è rimasto invariato rispetto a settembre, quando era cresciuto dello 0,2%. Le attese erano per un +0,1%. Nei tre mesi fino a ottobre la crescita è dello 0,6%, in leggero rallentamento dallo 0,7% del periodo precedente.",
+    "I servizi, la parte più grande dell'economia, sono scesi dello 0,1% nel mese; la produzione è salita dello 0,3% e le costruzioni dello 0,7%. L'ONS ha segnalato un errore nei dati delle costruzioni da settembre 2025 a giugno 2026, che verrà corretto il 22 dicembre senza effetti sul PIL complessivo alla prima cifra decimale."
+   ],
+   "perche": "Il dato arriva a sei giorni dalla riunione della Banca d'Inghilterra del 17 dicembre, con la sterlina già vicino a 1,29, il minimo da 20 mesi contro un dollaro forte.",
+   "livelli": [
+    "GBP/USD: 1,29 minimo di 20 mesi (Newsquawk)"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — UK economy flatlines in October",
+     "url": "https://mlq.ai/news/uk-economy-flatlines-in-october-as-services-dip-offsets-construction-and-production-gains/"
+    },
+    {
+     "titolo": "TMGM — UK GDP arrives at 0% MoM in October",
+     "url": "https://www.tmgm.com/eng/analysis/market-news/article/united-kingdom-gdp-arrives-at-0-mom-in-october-misses-01-expected-202612110702"
+    },
+    {
+     "titolo": "ONS — GDP monthly estimate, UK: October 2026",
+     "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-shutdown-senato",
+   "t": "2026-12-11T06:20:00Z",
+   "categoria": "macro",
+   "titolo": "Shutdown, oggi il voto del Senato",
+   "sottotitolo": "In votazione la proroga della Camera fino al 19 marzo; i fondi scadono alle 06:00 italiane di sabato",
+   "testo": [
+    "La Camera ha approvato 344 a 74 una legge che finanzia il governo federale fino al 19 marzo 2027. Al Senato il pacchetto più ampio del leader repubblicano Thune era stato bocciato 45 a 50.",
+    "Thune ha confermato che il Senato vota oggi il testo della Camera e il leader democratico Schumer lo sostiene: le fonti lo danno per probabile. L'orario non è stato fissato e la legge va firmata da Trump prima della mezzanotte di New York (le 06:00 di sabato in Italia). Il testo non contiene i fondi per la guerra in Iran, per cui la Casa Bianca chiedeva oltre 200 miliardi (TLDR Daily News)."
+   ],
+   "perche": "Uno shutdown ferma anche la pubblicazione di alcuni dati economici e aggiunge incertezza in un mercato già in calo: notizie dal Senato possono muovere indici e dollaro fino a venerdì notte.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Boston Report — Senate turns to House stopgap",
+     "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
+    },
+    {
+     "titolo": "Fox News — Congress shutdown now hinges on Senate vote",
+     "url": "https://www.foxnews.com/politics/reporters-notebook-congress-shutdown-nightmare-before-christmas-now-hinges-senate-vote"
+    },
+    {
+     "titolo": "TLDR Daily News — Schumer endorses House stopgap as Senate sets Friday vote",
+     "url": "https://tldrdailynews.com/news/nation/politics/schumer-endorses-house-stopgap-as-senate-sets-friday-vote-to-avert-shutdown-xsxxx2d5ym"
+    },
+    {
+     "titolo": "GOV.HOUSE — Government shutdown December 11, 2026",
+     "url": "https://gov.house/government-shutdown/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-asia-crollo",
+   "t": "2026-12-11T06:15:00Z",
+   "categoria": "azionario",
+   "breaking": true,
+   "titolo": "Le vendite arrivano in Asia: Kospi −4%, Nikkei −3%, Taiwan −5%",
+   "sottotitolo": "Dopo il −3% di Wall Street i future USA fanno nuovi minimi nella notte",
+   "testo": [
+    "Il crollo di giovedì a Wall Street si è trasferito sulle borse asiatiche. In Corea il Kospi ha perso circa il 4,4%, scendendo verso 5.114 punti, e la borsa ha fatto scattare la pausa automatica di cinque minuti sulle vendite dei programmi: SK Hynix ha ceduto oltre il 7% e Samsung circa il 5%. A Tokyo il Nikkei è sceso di circa il 3,1% sotto quota 58.000, mentre Taiwan ha perso il 5%; Hong Kong e Shanghai hanno contenuto il calo a circa l'1%.",
+    "I future americani hanno continuato a scendere: secondo il feed prezzi del sito il Nasdaq 100 future ha toccato 25.724,75 alle 02:50 italiane e l'S&P 500 future 7.015,5 alle 04:15, sotto i minimi della sera prima. FinancialJuice segnalava i future Nasdaq in calo di circa lo 0,8% e quelli S&P di circa lo 0,4%.",
+    "Giovedì l'S&P 500 aveva chiuso a 7.046,57 (−2,91%), il Nasdaq 100 a 25.980 (−3,25%) e il Dow a 49.148,59 (−3,13%), con 474 titoli su 503 dell'S&P in calo (Saxo). A pesare sono la Fed che prevede altri rialzi nel 2027 e le vendite sui titoli legati all'intelligenza artificiale."
+   ],
+   "perche": "Quando il calo si estende all'Asia e i future fanno nuovi minimi, l'apertura europea e quella di New York partono deboli e la volatilità resta alta: il VIX ha chiuso giovedì sopra 26.",
+   "livelli": [
+    "NQ: 25.725 minimo della notte, sopra 26.012 e 26.324",
+    "ES: 7.015 minimo della notte, poi 7.000; sopra 7.056 e 7.169"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+     "titolo": "HDFC Sky — Global Markets Today, 11 dicembre",
+     "url": "https://hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher"
+    },
+    {
+     "titolo": "FinancialJuice — Asia Market Wrap, 11 dicembre",
+     "url": "https://features.financialjuice.com/2026/12/11/stocks-slump-bonds-rally-asia-market-wrap/"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 11 dicembre",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-titoli-notte",
+   "t": "2026-12-11T05:30:00Z",
+   "categoria": "azionario",
+   "titolo": "GameStop, Micron, Nscale e Nvidia: i titoli da seguire",
+   "sottotitolo": "Le notizie sulle singole aziende uscite dopo la chiusura di giovedì",
+   "testo": [
+    "GameStop ha chiesto di poter vendere fino a 600 milioni di azioni e dopo la chiusura ha perso circa il 14%. Deutsche Bank ha tagliato del 35% il prezzo obiettivo di Micron, a 1.000 dollari, confermando il giudizio positivo; i conti di Micron sono attesi giovedì prossimo (investingLive).",
+    "Nscale, che ha fermato la costruzione di un grande data center per Anthropic, valuta come ultima soluzione la vendita del sito in West Virginia, fino a 8 gigawatt. Dopo l'audizione di Jensen Huang, Nvidia ha detto di passare informazioni al Dipartimento di Giustizia sul contrabbando di chip, mentre il segretario al Commercio Lutnick ha parlato di verifiche sull'uso finale cresciute del 40% quest'anno (Newsquawk, investingLive)."
+   ],
+   "perche": "I titoli dei chip e dell'AI guidano il Nasdaq 100: notizie su data center e controlli all'export pesano direttamente su NQ.",
+   "livelli": [
+    "NQ: 25.725 minimo della notte"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-yen-boj",
+   "t": "2026-12-11T05:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Yen a 161,7, Tokyo alza la voce sul cambio",
+   "sottotitolo": "Il dollaro resta vicino ai massimi; la BoJ decide venerdì prossimo",
+   "testo": [
+    "Il dollaro ha toccato 161,70 yen, lo yen più debole da oltre quattro mesi, e il ministro delle Finanze giapponese Katayama e il suo vice Mimura hanno lanciato nuovi avvertimenti sul cambio (FinancialJuice, Newsquawk). Il rendimento del titolo di Stato giapponese a dieci anni è sceso di circa 8 punti base verso il 2,56%.",
+    "Goldman Sachs si aspetta che la Banca del Giappone alzi i tassi all'1,5% alla riunione che si chiude venerdì prossimo (investingLive). Intanto il dollaro americano tiene i guadagni: euro sotto 1,08, sterlina verso 1,29; giovedì il decennale USA aveva toccato il 4,99% prima di chiudere intorno al 4,915% (Saxo)."
+   ],
+   "perche": "Un intervento del Giappone sul cambio o un rialzo della BoJ possono indebolire il dollaro di colpo: è un rischio da tenere presente per chi opera su DXY e oro.",
+   "livelli": [
+    "DXY: 105,76 massimo di giovedì, supporti 105,31 e 105,00",
+    "USD/JPY: 161,7 (FinancialJuice)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinancialJuice — Asia Market Wrap, 11 dicembre",
+     "url": "https://features.financialjuice.com/2026/12/11/stocks-slump-bonds-rally-asia-market-wrap/"
+    },
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 11 dicembre",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-israele-hormuz",
+   "t": "2026-12-11T05:00:00Z",
+   "categoria": "macro",
+   "titolo": "Israele cambia premier, l'Iran stringe su Hormuz",
+   "sottotitolo": "Netanyahu sfiduciato, Eisenkot alla guida; nuove regole iraniane sullo Stretto",
+   "testo": [
+    "La Knesset ha sfiduciato Benjamin Netanyahu con 58 voti contro 50 e Gadi Eisenkot è il nuovo primo ministro israeliano; Trump lo ha già sentito al telefono (Saxo, Newsquawk, NBC News).",
+    "L'autorità iraniana dello Stretto di Hormuz ha annunciato che dall'inizio del 2027, per 24 mesi, non lascerà passare le navi che fanno scalo in porti israeliani; una petroliera ha urtato una mina a est dello Stretto (Newsquawk). A Washington la Camera ha approvato 213 a 208 una misura per limitare la campagna militare di Trump in Iran (investingLive)."
+   ],
+   "perche": "Hormuz è il passaggio di una parte decisiva del petrolio mondiale: nuove restrizioni possono far salire il greggio e cercare rifugio nell'oro anche in giorni di dollaro forte.",
+   "livelli": [],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 11 dicembre",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    },
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+     "titolo": "NBC News — Netanyahu pushed out in razor-thin vote",
+     "url": "https://www.nbcnews.com/nightly-news/video/netanyahu-pushed-out-in-razor-thin-vote-114752069564"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-cina-tregua",
+   "t": "2026-12-11T04:00:00Z",
+   "categoria": "macro",
+   "titolo": "Cina: tregua sui dazi prorogata e politica monetaria più morbida",
+   "sottotitolo": "Trump rinvia le decisioni su terre rare e dazi prima di vedere Xi",
+   "testo": [
+    "Secondo Saxo, Trump ha prorogato la tregua commerciale con la Cina e rinviato le decisioni su terre rare e dazi in vista di un incontro con Xi Jinping. Domenica Xi incontra anche i vertici dell'Unione europea, von der Leyen e Costa (Newsquawk).",
+    "La conferenza economica di fine anno del governo cinese ha promesso una crescita 'in un intervallo ragionevole' e una politica monetaria 'adeguatamente accomodante'. La banca centrale ha fissato lo yuan a 6,7088 per dollaro, più debole dei 6,6902 attesi (Newsquawk)."
+   ],
+   "perche": "Una tregua che regge toglie un rischio ai titoli tecnologici e ai metalli industriali; uno yuan lasciato indebolire rafforza ancora il dollaro.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 11 dicembre",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-bitcoin-47000",
+   "t": "2026-12-11T03:45:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin scende sotto 47.000 dollari",
+   "sottotitolo": "Circa −4% nella notte insieme alle borse asiatiche",
+   "testo": [
+    "Il bitcoin ha perso circa il 4% nella notte, scendendo verso 46.900 dollari (investingLive, FinancialJuice). Mercoledì era tornato sopra 50.000 dopo la Fed, ma da giovedì si muove insieme ai titoli tecnologici in calo.",
+    "La debolezza delle crypto segue quella dei titoli legati al settore: giovedì Strategy aveva perso circa l'8% a Wall Street (feed prezzi del sito)."
+   ],
+   "perche": "Il bitcoin si muove come un titolo tech ad alto rischio: è un indicatore in tempo reale della voglia di rischio anche quando la borsa americana è chiusa.",
+   "livelli": [
+    "Bitcoin: 47.000 e 50.000 come riferimenti (stima)"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+     "titolo": "FinancialJuice — Asia Market Wrap, 11 dicembre",
+     "url": "https://features.financialjuice.com/2026/12/11/stocks-slump-bonds-rally-asia-market-wrap/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-oro-petrolio",
+   "t": "2026-12-11T03:00:00Z",
+   "categoria": "materie",
+   "titolo": "Oro sotto 3.700 dollari, petrolio sotto 80",
+   "sottotitolo": "Dopo il calo più forte da settembre l'oro scende ancora nella notte",
+   "testo": [
+    "Giovedì l'oro ha perso circa il 4%, il calo giornaliero più forte da settembre secondo Saxo, schiacciato dal dollaro ai massimi di 21 mesi e da una Fed che prevede altri rialzi. Nella notte lo spot è sceso ancora verso 3.650–3.670 dollari; il future ha toccato 3.663,1 alle 04:00 italiane (feed prezzi del sito).",
+    "Il petrolio è in calo: il WTI è tornato sotto 80–81 dollari e il Brent verso 88, con una perdita di circa il 3% nella settimana (HDFC Sky, Saxo). Anche il rame è sceso. Fra le notizie di contorno, secondo investingLive lo stato del Texas ha comprato circa 500 milioni di dollari di oro."
+   ],
+   "perche": "Per l'oro conta il dollaro: finché il DXY resta sopra 105,3 i rimbalzi rischiano di fermarsi sotto i vecchi supporti diventati resistenze.",
+   "livelli": [
+    "Oro future: 3.663 minimo della notte, 3.650 tondo (stima); resistenze 3.700–3.707 e 3.740"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 11 dicembre",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    },
+    {
+     "titolo": "FinancialJuice — Asia Market Wrap, 11 dicembre",
+     "url": "https://features.financialjuice.com/2026/12/11/stocks-slump-bonds-rally-asia-market-wrap/"
+    },
+    {
+     "titolo": "HDFC Sky — Global Markets Today, 11 dicembre",
+     "url": "https://hdfcsky.com/news/global-markets-today-december-11-2026-asia-slides-after-wall-street-rout-indian-equities-seen-opening-higher"
+    },
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
   {
    "id": "2026-12-10-oro-cpi",
    "t": "2026-12-10T21:54:34Z",
@@ -220,7 +542,7 @@
    "testo": [
     "Costco ha chiuso il primo trimestre dell'anno fiscale 2027 (12 settimane al 22 novembre) con ricavi netti di 74,36 miliardi di dollari, +12,7%, e un utile di 5,66 dollari per azione contro 4,50 un anno fa.",
     "Le vendite a parità di negozi sono salite dell'11% (+7,7% togliendo benzina e cambi), negli Stati Uniti del 12,2%. Le quote associative hanno reso 1,41 miliardi, contro 1,33. Nell'utile ci sono voci una tantum: 26 centesimi dai rimborsi dei dazi e 34 dalla deducibilità del dividendo straordinario.",
-    "Il titolo aveva chiuso la seduta a 1.066 dollari, −1,4% (feed prezzi del sito)."
+    "Il titolo aveva chiuso la seduta a 1.066 dollari, −1,4% (feed prezzi del sito), e dopo la chiusura è salito: gli analisti si aspettavano un utile di 4,96 dollari per azione (Saxo). Secondo investingLive circa 0,73 dollari dell'utile vengono da voci una tantum."
    ],
    "perche": "Costco è uno dei termometri dei consumi americani e pesa nel Nasdaq 100: conti solidi possono limitare i danni sul settore consumi in una giornata di vendite.",
    "livelli": [],
@@ -236,6 +558,14 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 11 dicembre",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--11-december-2026-11122026"
+    },
+    {
+     "titolo": "investingLive — Asia catches Wall Street's perfect storm",
+     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
     }
    ]
   },
@@ -312,34 +642,6 @@
     {
      "titolo": "24/7 Wall St. — Nasdaq Composite Today: inflation and AI financing jitters",
      "url": "https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-shutdown-senato",
-   "t": "2026-12-10T14:40:00Z",
-   "categoria": "macro",
-   "titolo": "Shutdown, tutto si decide venerdì al Senato",
-   "sottotitolo": "La Camera ha approvato la proroga fino al 19 marzo; il Senato la vota a poche ore dalla scadenza",
-   "testo": [
-    "La Camera ha approvato 344 a 74 una legge che finanzia il governo federale fino al 19 marzo. Al Senato il pacchetto più ampio del leader repubblicano Thune è stato bocciato 45 a 50, lontano dai 60 voti necessari.",
-    "Thune ha avviato la procedura per votare il testo della Camera così com'è: il voto è atteso venerdì, poche ore prima che i fondi finiscano a mezzanotte di New York (le 05:59 di sabato in Italia). Se i senatori non si accordano per accelerare, il voto finale può slittare al weekend (The Boston Report; Fox News)."
-   ],
-   "perche": "Uno shutdown ferma anche la pubblicazione di alcuni dati economici e aggiunge incertezza in un mercato già in calo: notizie dal Senato possono muovere indici e dollaro fino a venerdì notte.",
-   "livelli": [],
-   "asset": [
-    "ES",
-    "NQ",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "The Boston Report — Senate turns to House stopgap",
-     "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
-    },
-    {
-     "titolo": "Fox News — Congress shutdown now hinges on Senate vote",
-     "url": "https://www.foxnews.com/politics/reporters-notebook-congress-shutdown-nightmare-before-christmas-now-hinges-senate-vote"
     }
    ]
   },
