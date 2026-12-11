@@ -1,6 +1,118 @@
 {
- "aggiornato": "2026-12-11T07:55:28Z",
+ "aggiornato": "2026-12-11T13:58:00Z",
  "articoli": [
+  {
+   "id": "2026-12-11-future-rimbalzo",
+   "t": "2026-12-11T13:18:00Z",
+   "categoria": "azionario",
+   "titolo": "Future USA in rimbalzo dai minimi del mattino, i chip guidano",
+   "sottotitolo": "NQ risale da 25.638 a circa 26.100, ES torna sopra 7.050; l'Europa resta in rosso.",
+   "testo": [
+    "Dopo il −3% di giovedì, i future USA hanno fatto un nuovo minimo alle 09:25 italiane (Nasdaq 100 25.638,25, S&P 500 6.990,5, VIX 27,95) e poi sono risaliti: massimi alle 12:55 a 26.198,75 e 7.083,25, alle 14:18 NQ era a 26.108 ed ES a 7.058 (feed prezzi del sito).",
+    "In pre-mercato recuperano i semiconduttori: Micron circa +2%, Nvidia +0,9%, AMD +1%, Intel +1,1%, Broadcom +0,8% (TradingKey). Costco sale dopo conti sopra le attese (utile per azione 5,66 dollari contro 4,95), mentre Planet Labs perde oltre il 12% dopo aver tagliato la stima dei ricavi 2027 (KuCoin, Invezz).",
+    "L'Europa resta debole: Dax circa −1,8%, Euro Stoxx 50 −1,8%, Ftse 100 −1,2% (KuCoin). A pesare sul tono restano il voto del Senato sui fondi federali, con scadenza a mezzanotte di New York, e i timori sul finanziamento delle infrastrutture AI."
+   ],
+   "perche": "Un rimbalzo il giorno dopo un crollo può essere solo una ricopertura: conta se regge sopra i minimi del mattino dopo l'apertura cash delle 15:30 e dopo il voto sullo shutdown.",
+   "livelli": [
+    "NQ: 26.199 (massimo di oggi), 26.324 sopra; 25.638 sotto",
+    "ES: 7.083 sopra, 7.000 e 6.990 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "TradingKey — US stock futures rebound as chip sectors recover",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+    },
+    {
+     "titolo": "KuCoin (Zhitong) — Stock futures rise, oil drops sharply",
+     "url": "https://www.kucoin.com/news/flash/u-s-stock-futures-rise-oil-prices-drop-sharply-ahead-of-fed-officials-speeches"
+    },
+    {
+     "titolo": "Invezz — US stock futures jump today",
+     "url": "https://invezz.com/news/2026/12/11/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-petrolio-hormuz",
+   "t": "2026-12-11T08:52:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio giù del 5% sulla proposta iraniana per Hormuz",
+   "sottotitolo": "Il WTI scende verso 78 dollari, minimo di quattro mesi; il Brent verso 85,5–86.",
+   "testo": [
+    "Venerdì mattina il petrolio perde circa il 5%: il WTI scende verso 78 dollari, il livello più basso da quattro mesi, e il Brent verso 85,5–86 dollari (Invezz e KuCoin, dati di metà mattina europea).",
+    "La spinta arriva dall'Iran: il ministro degli Esteri dice di aver mandato agli Stati Uniti, tramite mediatori, una proposta per riaprire lo Stretto di Hormuz. Pesano anche il voto della Camera USA che limita le azioni militari contro l'Iran senza il via libera del Congresso (213 a 208) e le attese di un mercato in eccesso di offerta nel 2027 (TradingKey).",
+    "Gli analisti citati dalle fonti avvertono che il mercato sta anticipando un accordo che ancora non c'è: un passo indietro di Teheran o un nuovo incidente nello Stretto può riportare su il prezzo in fretta."
+   ],
+   "perche": "Petrolio più basso vuol dire meno pressione sull'inflazione e sui rendimenti: aiuta l'oro (che rimbalza) e dà respiro agli indici. Un titolo contrario su Hormuz può invertire tutto in pochi minuti.",
+   "livelli": [
+    "WTI: 80 dollari è il livello rotto oggi (TradingKey)",
+    "Brent: 86 dollari, rotto al ribasso (TradingKey)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Invezz — US stock futures jump today",
+     "url": "https://invezz.com/news/2026/12/11/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens/"
+    },
+    {
+     "titolo": "KuCoin (Zhitong) — Stock futures rise, oil drops sharply",
+     "url": "https://www.kucoin.com/news/flash/u-s-stock-futures-rise-oil-prices-drop-sharply-ahead-of-fed-officials-speeches"
+    },
+    {
+     "titolo": "TradingKey — US stock futures rebound as chip sectors recover",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262345796-stock-cpi-fomc-avgo-mu-nvda-amd-ai-iran-tradingkey"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-11-rendimenti-dollaro",
+   "t": "2026-12-11T08:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Rendimenti in calo e dollaro in pausa, oggi parlano quattro membri Fed",
+   "sottotitolo": "Decennale USA verso 4,87%, euro a 1,0825; Goolsbee, Barkin, Waller e Cook in agenda.",
+   "testo": [
+    "All'apertura europea il Treasury decennale scende di circa 5,5 punti base verso 4,87% e il Bund tedesco verso 3,11%; l'euro sale dello 0,6% a 1,0825 e il dollaro/yen scende a 161,05 (FXBrokerTrust). Nella settimana, però, il Bloomberg Dollar Index va verso il settimo rialzo di fila, ai massimi da aprile 2025 (KuCoin).",
+    "Dopo il rialzo dei tassi di mercoledì al 4,00–4,25%, oggi parlano Goolsbee e Barkin verso le 15:40 italiane, Waller alle 20:00 (sui pagamenti, all'Atlantic Council) e Cook alle 20:15 (Invezz, KuCoin; orari convertiti in ora italiana)."
+   ],
+   "perche": "Il calo dei rendimenti è quello che sostiene il rimbalzo dell'oro; un tono duro da Waller o Cook può riportare su dollaro e rendimenti in chiusura di settimana.",
+   "livelli": [
+    "Decennale USA: 4,99% massimo toccato giovedì, 4,87% stamattina",
+    "DXY: 105,76 massimo di ieri, 105,31 supporto (feed del sito, stima)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXBrokerTrust — Dollar slips, gold rebounds",
+     "url": "https://www.fxbrokertrust.com/insights/european-morning-selloff-continues-as-dollar-slips-gold-rebounds"
+    },
+    {
+     "titolo": "KuCoin (Zhitong) — Stock futures rise, oil drops sharply",
+     "url": "https://www.kucoin.com/news/flash/u-s-stock-futures-rise-oil-prices-drop-sharply-ahead-of-fed-officials-speeches"
+    },
+    {
+     "titolo": "Invezz — US stock futures jump today",
+     "url": "https://invezz.com/news/2026/12/11/us-stock-futures-jump-today-5-things-to-know-before-wall-street-opens/"
+    }
+   ]
+  },
   {
    "id": "2026-12-11-pil-uk",
    "t": "2026-12-11T07:00:00Z",
@@ -290,7 +402,8 @@
    "sottotitolo": "Dopo il calo più forte da settembre l'oro scende ancora nella notte",
    "testo": [
     "Giovedì l'oro ha perso circa il 4%, il calo giornaliero più forte da settembre secondo Saxo, schiacciato dal dollaro ai massimi di 21 mesi e da una Fed che prevede altri rialzi. Nella notte lo spot è sceso ancora verso 3.650–3.670 dollari; il future ha toccato 3.663,1 alle 04:00 italiane (feed prezzi del sito).",
-    "Il petrolio è in calo: il WTI è tornato sotto 80–81 dollari e il Brent verso 88, con una perdita di circa il 3% nella settimana (HDFC Sky, Saxo). Anche il rame è sceso. Fra le notizie di contorno, secondo investingLive lo stato del Texas ha comprato circa 500 milioni di dollari di oro."
+    "Il petrolio è in calo: il WTI è tornato sotto 80–81 dollari e il Brent verso 88, con una perdita di circa il 3% nella settimana (HDFC Sky, Saxo). Anche il rame è sceso. Fra le notizie di contorno, secondo investingLive lo stato del Texas ha comprato circa 500 milioni di dollari di oro.",
+    "Aggiornamento delle 14:45: dopo il minimo di 3.662,3 alle 05:05 l'oro future è risalito fino a 3.763,1 alle 12:45 ed era a 3.746,5 alle 14:18, aiutato dal calo dei rendimenti; il petrolio è sceso ancora di circa il 5% (vedi articolo dedicato)."
    ],
    "perche": "Per l'oro conta il dollaro: finché il DXY resta sopra 105,3 i rimbalzi rischiano di fermarsi sotto i vecchi supporti diventati resistenze.",
    "livelli": [
@@ -319,6 +432,10 @@
     },
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
