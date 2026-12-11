@@ -1,133 +1,160 @@
 {
  "data": "2026-12-11",
  "etichetta": "Ven 11 · Voto sullo shutdown e Waller",
- "aggiornato": "2026-12-11T13:55:00Z",
- "titolo": "I future rimbalzano dai minimi della notte e il petrolio crolla del 5% sulla proposta iraniana per Hormuz: oggi niente dati USA, contano il voto del Senato sullo shutdown e i discorsi Fed (Waller alle 20:00).",
- "sintesi": "Dopo il crollo di ieri (S&P 500 −2,9%, Nasdaq 100 −3,25%) i future hanno toccato i minimi alle 09:25 (NQ 25.638,25, ES 6.990,5, VIX 27,95) e poi sono risaliti fino a NQ 26.198,75 ed ES 7.083,25 alle 12:55; alle 14:18 NQ 26.108 ed ES 7.058 (feed prezzi del sito). Il petrolio perde circa il 5% (WTI verso 78 dollari, Brent verso 85,5–86) perché l'Iran dice di aver mandato agli USA una proposta per riaprire lo Stretto di Hormuz; l'oro future rimbalza da 3.662,3 a 3.763,1 e il decennale USA scende verso 4,87% (Invezz, KuCoin, TradingKey, FXBrokerTrust). Europa in calo (Dax circa −1,8%) e alle 14:30 non c'erano dati USA: contano il voto del Senato sulla proroga dei fondi (scadenza alle 06:00 di sabato in Italia), Goolsbee e Barkin verso le 15:40, Waller alle 20:00 e Cook alle 20:15. Calendario ForexFactory e pagina news di bedroomtrader non raggiunti anche in questo giro (richiesta di accesso non approvata); il feed del sito non ha un livello aggiornato del DXY.",
+ "aggiornato": "2026-12-11T14:54:20Z",
+ "titolo": "Wall Street apre quasi piatta e il rimbalzo dei future si spegne: NQ torna sotto 26.000, oro fermo sotto 3.763; contano il voto del Senato sullo shutdown e i discorsi Fed (Waller alle 20:00).",
+ "sintesi": "Dopo il crollo di ieri (S&P 500 −2,9%, Nasdaq 100 −3,25%) i future hanno toccato i minimi alle 09:25 (NQ 25.638,25, ES 6.990,5) e sono risaliti fino a NQ 26.198,75 ed ES 7.083,25 alle 12:55. All'apertura delle 15:30 l'indice cash Nasdaq 100 ha fatto 26.136,7 e poi è sceso a 25.956 in cinque minuti; alle 15:43 era a 25.998, l'S&P 500 a 7.045,7, praticamente sulla chiusura di ieri (feed prezzi del sito). Il petrolio perde oltre il 5% (Brent 84,72, minimo da agosto, secondo Reuters) dopo la proposta iraniana per riaprire Hormuz; il decennale USA è sceso fino a 4,87% e poi è risalito verso 4,91%; il dollaro (DXY) ha toccato 104,95 alle 11:05 ed è a 105,33; l'oro future è fermo fra 3.737 e 3.753 dopo l'apertura. Il mercato prezza circa il 70% di un altro rialzo Fed a gennaio (CME FedWatch via Reuters). Contano il voto del Senato sulla proroga dei fondi (scadenza alle 06:00 di sabato in Italia), Goolsbee alle 15:40, Waller alle 20:00 e Cook alle 20:15. Calendario ForexFactory e pagina news di bedroomtrader non raggiunti anche in questo giro (richiesta di accesso non approvata in tempo).",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "neutrale · rimbalzo dentro un trend ribassista, sotto 3.778–3.790",
-   "nota": "Livelli sul future (lo spot è circa 10–25 dollari sotto: controlla lo strumento). Rimbalzo con il calo dei rendimenti e del dollaro all'apertura europea (FXBrokerTrust: +0,8%). Fonte livelli: feed prezzi del sito (Yahoo dal PC di Francesco), ultimo dato 14:18.",
-   "prezzo": "Future 3.746,5 alle 14:18; oggi 3.662,3 (05:05) – 3.763,1 (12:45)",
+   "direzione": "neutrale · rimbalzo fermo sotto 3.763, trend ribassista finché resta sotto 3.778–3.790",
+   "nota": "Livelli sul future (lo spot è circa 10–25 dollari sotto: controlla lo strumento). L'apertura di New York non ha dato spinta: il calo del petrolio e dei rendimenti è già nel prezzo. Fonte livelli: feed prezzi del sito (Yahoo dal PC di Francesco), ultimo dato 15:38.",
+   "prezzo": "Future 3.741,1 alle 15:38; oggi 3.662,3 (05:07) – 3.763,1 (12:49); dopo l'apertura 3.736,9–3.752,7",
    "resistenze": [
+    "3.753 (massimo dopo l'apertura)",
     "3.763 (massimo di oggi)",
     "3.778–3.790"
    ],
    "supporti": [
-    "3.740 (vecchio minimo post-Fed)",
+    "3.737 (minimo dopo l'apertura)",
     "3.700–3.707",
     "3.662 (minimo di oggi)"
    ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale · rimbalzo dai minimi, sotto 26.324 resta debole",
-   "nota": "Rimbalzo guidato dai chip: in pre-mercato Micron circa +2%, Nvidia +0,9%, AMD +1% (TradingKey). Fonte livelli: feed prezzi del sito, ultimo dato 14:18.",
-   "prezzo": "Future 26.108,25 alle 14:18; oggi 25.638,25 (09:25) – 26.198,75 (12:55)",
+   "direzione": "neutrale con tono debole · rimbalzo respinto all'apertura, di nuovo sotto 26.000",
+   "nota": "Il cash Nasdaq 100 ha aperto a 26.136,7 (sopra la chiusura di ieri a 25.980) ed è sceso a 25.956 in cinque minuti: la prima spinta all'apertura è stata venduta. Fonte livelli: feed prezzi del sito, ultimo dato future 15:38, cash 15:43.",
+   "prezzo": "Future 25.985,75 alle 15:38; oggi 25.638,25 (09:25) – 26.198,75 (12:55); dopo l'apertura 25.966,25–26.164,25",
    "resistenze": [
-    "26.199 (massimo di oggi)",
-    "26.324 (minimo della notte di ieri)",
-    "26.477–26.580"
+    "26.000 (tondo)",
+    "26.164–26.199 (massimo dell'apertura e di oggi)",
+    "26.324"
    ],
    "supporti": [
-    "26.000 (tondo)",
+    "25.966 (minimo dopo l'apertura)",
     "25.725 (minimo della notte)",
     "25.638 (minimo di oggi)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale · rimbalzo sopra 7.000, sotto 7.169 resta debole",
-   "nota": "Il minimo di oggi ha bucato di poco il tondo 7.000 e il prezzo è rientrato sopra. VIX da 27,95 a 26,1. Fonte livelli: feed prezzi del sito, ultimo dato 14:18.",
-   "prezzo": "Future 7.058,25 alle 14:18; oggi 6.990,5 (09:25) – 7.083,25 (12:55)",
+   "direzione": "neutrale · sopra 7.000 ma sotto i massimi del mattino",
+   "nota": "Il cash S&P 500 è a 7.045,7 alle 15:43, sulla chiusura di ieri (7.046,57). VIX 26,06 alle 15:25, minimo di oggi 24,95. Fonte livelli: feed prezzi del sito.",
+   "prezzo": "Future 7.050,25 alle 15:38; oggi 6.990,5 (09:25) – 7.083,25 (12:55); dopo l'apertura 7.041,75–7.076,5",
    "resistenze": [
-    "7.083 (massimo di oggi)",
+    "7.076–7.083 (massimo dell'apertura e di oggi)",
     "7.169–7.180"
    ],
    "supporti": [
+    "7.042 (minimo dopo l'apertura)",
     "7.000 (tondo)",
     "6.990 (minimo di oggi)"
    ]
   },
   {
    "asset": "DXY",
-   "direzione": "neutrale · pausa sotto il massimo di ieri, settimana comunque in rialzo",
-   "nota": "All'apertura europea euro/dollaro +0,6% a 1,0825 e dollaro/yen 161,05 (FXBrokerTrust); il Bloomberg Dollar Index va verso la settima settimana di rialzo di fila (KuCoin). Il feed del sito non ha un livello aggiornato del DXY: ultimo dato 105,65 alle 04:33.",
-   "prezzo": "Circa 105,65 alle 04:33 (feed del sito); poi in calo con l'euro a 1,0825",
+   "direzione": "neutrale · rimbalzo dal minimo di 104,95, settimana comunque in rialzo",
+   "nota": "Reuters (via Euronext) dava il DXY a 105,1 (−0,5%) in mattinata; ora risale con il rimbalzo del decennale verso 4,91%. Fonte livelli: feed prezzi del sito (DX-Y.NYB), ultimo dato 15:33.",
+   "prezzo": "105,33 alle 15:33; oggi 104,95 (11:05) – 105,70 (00:00)",
    "resistenze": [
-    "105,76 (massimo di ieri)",
+    "105,70–105,76 (massimi di ieri e di stanotte)",
     "106,00 (tondo, stima)"
    ],
    "supporti": [
     "105,31 (vecchio massimo di 21 mesi)",
-    "105,00"
+    "104,95 (minimo di oggi)"
    ]
   }
  ],
  "scenari": [
   {
-   "titolo": "Shutdown: voto del Senato",
-   "quando": "Ven 11 · in giornata (scadenza 06:00 di sabato)",
-   "contesto": "Alle 14:30 non ci sono stati dati USA. Il fatto del giorno resta il voto del Senato sulla proroga già approvata dalla Camera (344 a 74, fondi fino al 19 marzo). Thune ha tolto i fondi per difesa, agricoltura e guerra con l'Iran e i democratici la sostengono (New York Times via GV Wire), ma l'orario non è fissato e un solo senatore può allungare i tempi. Rispetto al mattino il mercato arriva in rimbalzo: NQ da 25.638 a circa 26.100, ES da 6.990 a circa 7.058, oro da 3.662 a circa 3.746.",
    "casi": [
     {
-     "tipo": "linea",
-     "nome": "Proroga approvata in giornata",
      "condizione": "Il Senato approva il testo della Camera e Trump firma prima della mezzanotte di New York",
-     "effetto": "Il rimbalzo può continuare: NQ verso 26.199 e poi 26.324, ES verso 7.083 e poi 7.169; dollaro stabile; oro senza spinta nuova, fra 3.700 e 3.763–3.790",
-     "prob": "~75% (stima)"
+     "effetto": "Il rimbalzo può ripartire: NQ di nuovo sopra 26.000 verso 26.164–26.199 e poi 26.324, ES verso 7.076–7.083 e poi 7.169; dollaro stabile; oro senza spinta nuova, fra 3.700 e 3.763–3.790",
+     "nome": "Proroga approvata in giornata",
+     "prob": "~75% (stima)",
+     "tipo": "linea"
     },
     {
-     "tipo": "caldo",
-     "nome": "Voto che slitta o shutdown breve",
      "condizione": "Il voto slitta al weekend o i fondi scadono prima della firma",
-     "effetto": "Il rimbalzo si spegne: NQ sotto 26.000 verso 25.725–25.638, ES verso 7.000–6.990; dollaro più debole; oro sopra 3.763 verso 3.778–3.790",
-     "prob": "~25% (stima)"
+     "effetto": "Il rimbalzo si spegne del tutto: NQ verso 25.725–25.638, ES verso 7.000–6.990; dollaro più debole; oro sopra 3.763 verso 3.778–3.790",
+     "nome": "Voto che slitta o shutdown breve",
+     "prob": "~25% (stima)",
+     "tipo": "caldo"
     }
-   ]
+   ],
+   "contesto": "Oggi non ci sono dati USA. Il fatto del giorno resta il voto del Senato sulla proroga già approvata dalla Camera (344 a 74, fondi fino al 19 marzo): Thune ha tolto i fondi per difesa, agricoltura e guerra con l'Iran e i democratici la sostengono (New York Times via GV Wire), ma l'orario non è fissato. Aggiornamento delle 15:45: l'apertura di New York ha venduto il rimbalzo. NQ ha toccato 26.164 alle 15:34 e poi è sceso a 25.966, ES 7.076,5 poi 7.050, oro fermo intorno a 3.740. Lo scenario di base resta valido, ma finché NQ sta sotto 26.000 il rimbalzo del mattino è a rischio.",
+   "quando": "Ven 11 · in giornata (scadenza 06:00 di sabato)",
+   "titolo": "Shutdown: voto del Senato"
   }
  ],
  "news": [
   {
-   "ora": "14:18",
-   "titolo": "Future in rimbalzo dai minimi: NQ 26.108 (minimo 25.638,25 alle 09:25, massimo 26.198,75 alle 12:55), ES 7.058 (6.990,5–7.083,25); oro future 3.746,5 (3.662,3–3.763,1); VIX da 27,95 a 26,1",
+   "ora": "15:43",
+   "titolo": "Apertura di Wall Street quasi piatta: il Nasdaq 100 cash fa 26.136,7 alle 15:30 e scende a 25.956 in cinque minuti (25.998 alle 15:43); S&P 500 7.045,7. Future NQ di nuovo sotto 26.000 (25.986), ES 7.050",
    "fonte": "feed prezzi del sito (dati Yahoo dal PC di Francesco)"
   },
   {
+   "ora": "15:38",
+   "titolo": "Oro future fermo fra 3.736,9 e 3.752,7 dopo l'apertura (3.741 alle 15:38); DXY 105,33 alle 15:33 dopo il minimo di 104,95 delle 11:05",
+   "fonte": "feed prezzi del sito"
+  },
+  {
+   "ora": "15:40",
+   "titolo": "Goolsbee (Fed di Chicago) in diretta al simposio sulle prospettive economiche, intervista con Kai Ryssdal",
+   "fonte": "Fed di Chicago"
+  },
+  {
+   "ora": "13:12",
+   "titolo": "Brent −5% a 84,72 dollari, minimo da agosto; decennale USA giù fino a 4,87% (minimo di due settimane) e poi 4,91%; DXY 105,1; FedWatch vede circa il 70% di un rialzo a gennaio",
+   "fonte": "Reuters via Euronext"
+  },
+  {
+   "ora": "12:40",
+   "titolo": "Pre-mercato: Stitch Fix +15,8% dopo i conti, GameStop −13% (vendita fino a 600 milioni di azioni), Planet Labs −11%, RH −10% (corregge un errore nella stima dei margini), BP −4%",
+   "fonte": "StockTitan"
+  },
+  {
    "ora": "13:00",
-   "titolo": "Pre-mercato USA: Micron circa +2%, Nvidia +0,9%, AMD +1%, Intel +1,1%, Broadcom +0,8%; Planet Labs oltre −12% dopo aver tagliato la stima dei ricavi 2027",
-   "fonte": "TradingKey; KuCoin; Invezz"
+   "titolo": "Yahoo: per l'S&P 500 è il peggior inizio di dicembre dal 1980 (circa −4% in otto sedute); Bitcoin 46.606 (−3,2%)",
+   "fonte": "Yahoo Finance"
   },
   {
+   "fonte": "TradingKey; KuCoin; Invezz",
+   "ora": "13:00",
+   "titolo": "Pre-mercato USA: Micron circa +2%, Nvidia +0,9%, AMD +1%, Intel +1,1%, Broadcom +0,8%; Planet Labs oltre −12% dopo aver tagliato la stima dei ricavi 2027"
+  },
+  {
+   "fonte": "Invezz; KuCoin; TradingKey",
    "ora": "09:52",
-   "titolo": "Petrolio −5%: WTI verso 78 dollari (minimo di quattro mesi), Brent verso 85,5–86. L'Iran dice di aver mandato agli USA, tramite mediatori, una proposta per riaprire lo Stretto di Hormuz",
-   "fonte": "Invezz; KuCoin; TradingKey"
+   "titolo": "Petrolio −5%: WTI verso 78 dollari (minimo di quattro mesi), Brent verso 85,5–86. L'Iran dice di aver mandato agli USA, tramite mediatori, una proposta per riaprire lo Stretto di Hormuz"
   },
   {
+   "fonte": "KuCoin",
    "ora": "12:00",
-   "titolo": "Europa in calo: Dax circa −1,8%, Euro Stoxx 50 −1,8%, Cac 40 −1,3%, Ftse 100 −1,2%",
-   "fonte": "KuCoin"
+   "titolo": "Europa in calo: Dax circa −1,8%, Euro Stoxx 50 −1,8%, Cac 40 −1,3%, Ftse 100 −1,2%"
   },
   {
+   "fonte": "FXBrokerTrust; KuCoin",
    "ora": "09:00",
-   "titolo": "Treasury decennale −5,5 pb verso 4,87%, Bund 3,11%; euro/dollaro 1,0825, dollaro/yen 161,05. Il Bloomberg Dollar Index va verso la settima settimana di rialzo di fila",
-   "fonte": "FXBrokerTrust; KuCoin"
+   "titolo": "Treasury decennale −5,5 pb verso 4,87%, Bund 3,11%; euro/dollaro 1,0825, dollaro/yen 161,05. Il Bloomberg Dollar Index va verso la settima settimana di rialzo di fila"
   },
   {
+   "fonte": "KuCoin; Invezz",
    "ora": "12:00",
-   "titolo": "Fed: Goolsbee e Barkin verso le 15:40, Waller alle 20:00 (sui pagamenti, Atlantic Council), Cook alle 20:15",
-   "fonte": "KuCoin; Invezz"
+   "titolo": "Fed: Goolsbee e Barkin verso le 15:40, Waller alle 20:00 (sui pagamenti, Atlantic Council), Cook alle 20:15"
   },
   {
+   "fonte": "KuCoin",
    "ora": "12:00",
-   "titolo": "Broadcom: lavorerà con nuovi fornitori cloud solo se la domanda arriva dai suoi cinque grandi clienti di chip; Musk avverte che il credito per le infrastrutture AI si sta stringendo",
-   "fonte": "KuCoin"
+   "titolo": "Broadcom: lavorerà con nuovi fornitori cloud solo se la domanda arriva dai suoi cinque grandi clienti di chip; Musk avverte che il credito per le infrastrutture AI si sta stringendo"
   },
   {
+   "fonte": "New York Times via GV Wire",
    "ora": "12:00",
-   "titolo": "Shutdown: Thune toglie i fondi per difesa, agricoltura e Iran e porta in aula il testo della Camera; i democratici lo sostengono. Voto oggi, orario non fissato",
-   "fonte": "New York Times via GV Wire"
+   "titolo": "Shutdown: Thune toglie i fondi per difesa, agricoltura e Iran e porta in aula il testo della Camera; i democratici lo sostengono. Voto oggi, orario non fissato"
   },
   {
    "fonte": "ONS via MLQ; TMGM",
@@ -243,7 +270,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Oggi parlano Goolsbee e Barkin (verso le 15:40), Waller alle 20:00 e Cook alle 20:15. Trump ha definito 'folle' la politica dei tassi. Prossimo PCE il 23 dicembre, CPI il 13 gennaio.",
+   "nota": "Oggi parlano Goolsbee (15:40, Fed di Chicago), Barkin, Waller alle 20:00 e Cook alle 20:15. FedWatch: circa 70% di un altro rialzo a gennaio (Reuters). Trump ha criticato il rialzo. Prossimo PCE il 23 dicembre, CPI il 13 gennaio.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb mercoledì, due rialzi in più nel 2027 nel dot plot"
@@ -392,6 +419,22 @@
   {
    "titolo": "Radar Mercati — feed prezzi (pv.json)",
    "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+  },
+  {
+   "titolo": "Reuters via Euronext — US futures bounce but AI selloff knocks Asia and Europe",
+   "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe"
+  },
+  {
+   "titolo": "StockTitan — Stock Market Today Live, December 11, 2026",
+   "url": "https://stocktitan.net/articles/stock-market-today-live-december-11-2026"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today, Friday December 11",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+  },
+  {
+   "titolo": "Fed di Chicago — Economic Outlook Symposium, 11 dicembre",
+   "url": "https://www.chicagofed.org/publications/speeches/2026/dec-11-chicago-economic-outlook-symposium"
   },
   {
    "titolo": "ForexFactory — calendario della settimana (JSON, non raggiunto in questo giro)",
