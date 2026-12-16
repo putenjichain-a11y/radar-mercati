@@ -1,6 +1,229 @@
 {
- "aggiornato": "2026-12-16T14:51:23Z",
+ "aggiornato": "2026-12-16T21:58:27Z",
  "articoli": [
+  {
+   "id": "2026-12-16-review",
+   "tipo": "review",
+   "t": "2026-12-16T21:50:00Z",
+   "categoria": "macro",
+   "breaking": false,
+   "titolo": "Market Review: i chip riportano su Wall Street, ma il dollaro non molla",
+   "sottotitolo": "S&P 500 +1,2% e Nasdaq 100 circa +2%; petrolio oltre +3%, bitcoin sotto 43.000",
+   "testo": [
+    "Indici: S&P 500 6.974,08 (+1,2%), Nasdaq 23.448,50 (+1,5%), Dow 47.916,42 (+0,4%), Russell 2000 2.606,77 (+0,8%). Il Nasdaq 100 ha chiuso a 26.252,68, circa +2%. Il motore sono stati i chip, con l'indice di settore a +6%: AMD circa +9%, Micron +7,9% dopo l'accordo con Apple, Nvidia +3,4% a 123,28. Jabil è salita di circa il 18% durante la seduta, dopo i conti. Il resto del listino ha seguito poco: fra i fondi settoriali solo la tecnologia ha guadagnato più dell'1% (The Company Chronicle; CBNC; Benzinga; feed prezzi del sito).",
+    "Dati, dollaro e rendimenti: le vendite al dettaglio di novembre sono rimaste ferme, ma il gruppo di controllo è salito dello 0,7%. I PMI di dicembre hanno deluso: composito a 51,3 da 53,7, il minimo da nove mesi. I tassi non sono scesi: il decennale ha chiuso al 4,90% (+6 punti base) e il biennale al 4,71%. Il DXY ha toccato 106,65, nuovo massimo da 21 mesi, ed è rimasto a 106,6 (StockAnalysis; The Company Chronicle; feed prezzi del sito).",
+    "Oro, petrolio e crypto: il future sull'oro ha avuto la chiusura ufficiale a 3.638,8 (−2,7%), poi in serata è risalito a circa 3.679. Il WTI ha chiuso a 78,34 (+3,0%) e il Brent a 86,18 (+3,6%), con le scorte USA in calo e nuove petroliere colpite. Bitcoin è sceso fino a 42.450 dollari, minimo di dicembre. Il VIX è calato a 23,77 (Investrade; ETHNews; The Company Chronicle)."
+   ],
+   "perche": "Giovedì decidono la Bank of England alle 13:00, con esito incerto, e la BCE alle 14:15, con rialzo atteso al 2,75%; Lagarde parla alle 14:45. Alle 14:30 arrivano sussidi USA e Philly Fed, dopo la chiusura i conti di Micron. La domanda è se il rimbalzo si allarga oltre i chip con dollaro e rendimenti così alti.",
+   "livelli": [
+    "NQ (future): 26.451 e 26.062 sotto; 26.646 e 26.717 sopra",
+    "ES (future): 7.019 e 6.949 sotto; 7.058–7.063 sopra",
+    "Oro (future): 3.633 e 3.613 sotto; 3.679 e 3.727 sopra",
+    "DXY: 106,41 e 106,00 sotto; 106,65 e 107,00 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Stocks close higher, chip stocks jump 6%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+    },
+    {
+     "titolo": "CBNC — Dow gains 203 points on China chip talk",
+     "url": "https://cbnc.com/dow-gains-203-points-47916-china-chip-talk-oil-jumps-10-year-yield-4-90/"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    },
+    {
+     "titolo": "StockAnalysis — S&P Global flash US PMI, dicembre",
+     "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+    },
+    {
+     "titolo": "ETHNews — Bitcoin again below $43,000",
+     "url": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
+    },
+    {
+     "titolo": "Benzinga — Jabil stock jumps on Q1 earnings beat",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64225618/jabil-stock-jumps-on-q1-earnings-beat-raised-guidance"
+    },
+    {
+     "titolo": "Newsquawk — Week in Focus, 14–18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-lennar",
+   "t": "2026-12-16T21:30:00Z",
+   "categoria": "macro",
+   "titolo": "Lennar, utile quasi azzerato: la casa americana soffre i mutui cari",
+   "sottotitolo": "Ordini −20% e margine al 12,2%; per il prossimo trimestre l'azienda prevede ancora meno.",
+   "testo": [
+    "Il costruttore Lennar ha chiuso il quarto trimestre con 14 milioni di dollari di utile, 0,06 per azione, contro 490 milioni e 1,93 dollari di un anno prima. Senza svalutazioni e perdite sugli investimenti sarebbero 0,79 dollari. I ricavi sono scesi a circa 7,6 miliardi.",
+    "Gli ordini sono calati del 20% a 15.954 case e le consegne del 16% a 19.448. Il margine lordo sulle vendite è al 12,2%, dal 17,0%. Per il trimestre in corso Lennar indica un margine intorno all'11% e un prezzo medio di circa 350.000 dollari, contro i 378.000 delle ultime consegne.",
+    "Il quadro è coerente con l'indice di fiducia dei costruttori NAHB, sceso a 24 a dicembre, un punto sotto le attese (Investrade)."
+   ],
+   "perche": "La casa è il settore che sente per primo i tassi alti. Domani alle 14:30 escono permessi e nuovi cantieri: dati deboli metterebbero in dubbio altri rialzi della Fed e potrebbero frenare il dollaro.",
+   "livelli": [
+    "Permessi di costruzione: attesi 1,31 milioni",
+    "Nuovi cantieri: attesi circa 1,25 milioni"
+   ],
+   "asset": [
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Lennar — Risultati Q4 fiscale 2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    },
+    {
+     "titolo": "Helious — US Economic Calendar, settimana del 14 dicembre",
+     "url": "https://helious.io/calendar/2026-w51"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-wall-street",
+   "t": "2026-12-16T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street chiude in rialzo: i chip guadagnano il 6%, gli altri poco",
+   "sottotitolo": "Il Dow interrompe cinque cali di fila; la spinta arriva nel tardo pomeriggio italiano.",
+   "testo": [
+    "L'S&P 500 ha chiuso a 6.974,08 (+1,2%), il Nasdaq a 23.448,50 (+1,5%) e il Dow a 47.916,42 (+0,4%). L'indice dei chip ha guadagnato il 6%: AMD circa +9%, SanDisk circa +12%, Micron +7,9%, Nvidia +3,4% (The Company Chronicle; feed prezzi del sito).",
+    "La spiegazione più citata è la cena fra Trump e Xi. Secondo la versione cinese, Trump si è detto disposto a esportare più chip. Non c'è però un elenco di prodotti, né un cambio di regole, né una conferma della Casa Bianca (CBNC). Il segretario al Tesoro Bessent ha indicato come limite il chip H200 di Nvidia (Investrade): è la stessa linea che aveva espresso a novembre, quindi non una vera apertura.",
+    "La giornata non è stata lineare. Dopo i PMI deboli il future sul Nasdaq è sceso fino a 26.062 alle 17:10, poi fra le 19:35 e le 20:00 è salito di circa 250 punti. Nelle fonti lette non ho trovato una causa certa per quello scatto."
+   ],
+   "perche": "Un rialzo tenuto in piedi da un solo settore dipende da poche notizie. Domani sera i conti di Micron dicono se la domanda di memorie giustifica il rimbalzo.",
+   "livelli": [
+    "NQ: 26.451 e 26.062 sotto, 26.646 e 26.717 sopra",
+    "ES: 7.019 e 6.949 sotto, 7.058–7.063 sopra",
+    "Livelli dal feed del sito alle 22:33"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "NVDA"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Stocks close higher, chip stocks jump 6%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+    },
+    {
+     "titolo": "CBNC — Dow gains 203 points on China chip talk",
+     "url": "https://cbnc.com/dow-gains-203-points-47916-china-chip-talk-oil-jumps-10-year-yield-4-90/"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    },
+    {
+     "titolo": "Global Eye 24 — Bessent: US will sell H200 and lower chips to China",
+     "url": "https://globaleye24.com/news/bessent-us-will-sell-h200-and-lower-chips-to-china-5728"
+    },
+    {
+     "titolo": "Yahoo Finance — Bessent sulla politica H200, 20 novembre",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-says-trump-xi-163213778.html"
+    },
+    {
+     "titolo": "Yahoo Finance — Dow, S&P 500, Nasdaq rebound",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-iran-blocco",
+   "t": "2026-12-16T20:20:00Z",
+   "categoria": "macro",
+   "titolo": "Iran contro il blocco navale USA, una petroliera affonda vicino a Gibuti",
+   "sottotitolo": "Navi colpite dal Golfo al Mar Rosso; molte rivendicazioni non sono verificate.",
+   "testo": [
+    "L'agenzia britannica per la sicurezza marittima UKMTO riferisce che una petroliera è affondata al largo di Gibuti, vicino allo stretto di Bab al-Mandeb, dopo essere stata colpita da un proiettile. Altre navi sono state colpite al largo di Iraq e Arabia Saudita (Al Jazeera).",
+    "Teheran dice di aver dato ordine alle forze armate di rompere il blocco americano, con passi già programmati, e minaccia le navi da guerra USA che si avvicinano troppo. Sostiene anche che quattro petroliere siano esplose nello stretto di Hormuz: è una versione iraniana, senza conferme. Gli Houthi avrebbero colpito una centrale elettrica saudita.",
+    "Il comando militare USA afferma di aver deviato 170 navi commerciali dall'inizio del blocco, a luglio."
+   ],
+   "perche": "Finora la tensione ha spinto il petrolio, non l'oro, che risente di più di dollaro e tassi. Uno scontro diretto fra marine cambierebbe il quadro: petrolio in forte rialzo, indici sotto pressione e possibile ritorno degli acquisti di protezione sull'oro.",
+   "livelli": [
+    "Brent: 86,18 chiusura di oggi",
+    "WTI: 78,34 chiusura di oggi"
+   ],
+   "asset": [
+    "USOIL",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Al Jazeera — Iran war live, 16 dicembre",
+     "url": "https://aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    },
+    {
+     "titolo": "Al Jazeera — Iran says it has begun to break the US naval blockade",
+     "url": "https://aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-pmi-usa",
+   "t": "2026-12-16T14:45:00Z",
+   "categoria": "macro",
+   "titolo": "L'economia USA rallenta: PMI ai minimi da nove mesi",
+   "sottotitolo": "Servizi e manifattura sotto le attese; la produzione delle fabbriche scende.",
+   "testo": [
+    "La stima preliminare di S&P Global per dicembre porta l'indice composito a 51,3, dal 53,7 di novembre. I servizi scendono a 51,7 contro 54,5 atteso, la manifattura a 52,2 contro 54,0. Sopra 50 l'attività cresce ancora, ma è il ritmo più lento degli ultimi nove mesi (StockAnalysis).",
+    "Secondo S&P pesano i prezzi alti e l'incertezza sui dazi, che frenano domanda e nuovi ordini. La produzione delle fabbriche cala per la prima volta in oltre un anno e mezzo.",
+    "Il dato contrasta con le vendite al dettaglio, dove il gruppo di controllo è salito dello 0,7%. Dopo l'uscita gli indici sono scesi fino alle 17:10, mentre dollaro e rendimenti hanno continuato a salire."
+   ],
+   "perche": "Di solito un dato debole frena il dollaro. Oggi non è successo: il mercato guarda di più all'inflazione e ai prossimi rialzi della Fed. È una combinazione difficile sia per gli indici sia per l'oro.",
+   "livelli": [
+    "NQ: 26.062, minimo dopo il dato",
+    "Oro future: 3.633, minimo dopo il dato",
+    "DXY: 106,65, massimo di oggi"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "StockAnalysis — S&P Global flash US PMI, dicembre",
+     "url": "https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/"
+    },
+    {
+     "titolo": "The Company Chronicle — Stocks close higher, chip stocks jump 6%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
   {
    "id": "2026-12-16-apertura-wall-street",
    "t": "2026-12-16T14:43:00Z",
@@ -143,19 +366,20 @@
    "id": "2026-12-16-oro-range",
    "t": "2026-12-16T13:35:00Z",
    "categoria": "materie",
-   "titolo": "Oro debole: minimo a 3.645, il rimbalzo si ferma sotto 3.673",
-   "sottotitolo": "Spot a 3.631 dopo i dati USA, quasi −2%; il dollaro resta vicino ai massimi.",
+   "titolo": "Oro, minimo a 3.633 e recupero serale verso 3.679",
+   "sottotitolo": "Chiusura ufficiale −2,7%; il dollaro resta ai massimi da 21 mesi.",
    "testo": [
     "Il future di febbraio è passato da 3.727 a mezzanotte a 3.645 alle 14:30, dopo le vendite al dettaglio USA. Ha perso sia il minimo di martedì (3.673) sia quello di venerdì (3.662), secondo il feed del sito. In tarda mattinata lo spot era a 3.654,76 dollari, −1,4% (MLQ).",
     "Dopo il minimo a 3.644,6 delle 14:35 il future è risalito fino a 3.669,5 nei primi minuti di New York, senza riprendere il minimo di martedì. Lo spot era a 3.631 dollari nell'articolo di Kitco delle 14:47, quasi −2%: il metallo non trova compratori in cerca di protezione.",
     "Pesano il dollaro ai massimi da 21 mesi e l'attesa di altri rialzi della Fed, con il biennale americano al 4,68%. Anche il petrolio in recupero non aiuta: l'energia più cara tiene alta l'inflazione, e quindi i tassi. La tensione in Medio Oriente oggi non basta a sostenere il metallo.",
-    "Dal lato dell'offerta, la banca centrale australiana ha comunicato di aver venduto circa 36 tonnellate a partire da fine settembre, a un prezzo medio di 4.140 dollari l'oncia."
+    "Dal lato dell'offerta, la banca centrale australiana ha comunicato di aver venduto circa 36 tonnellate a partire da fine settembre, a un prezzo medio di 4.140 dollari l'oncia.",
+    "In chiusura: il future è sceso fino a 3.632,7 alle 17:35 e la chiusura ufficiale è a 3.638,8 (−2,7%); l'argento ha perso il 3,6% a 41,77 (Investrade). In serata, con le borse in ripresa, il future è risalito a circa 3.679, di nuovo sopra il minimo di martedì (feed del sito)."
    ],
-   "perche": "L'oro non paga interessi: con tassi e dollaro in salita ha un freno in più. Un ritorno sopra 3.673 direbbe che la rottura era falsa; sotto 3.645 i riferimenti sono i minimi di inizio mese.",
+   "perche": "L'oro non paga interessi: con tassi e dollaro in salita ha un freno in più. Il ritorno sopra 3.673 mette in dubbio la rottura; sotto 3.633 i riferimenti sono i minimi di inizio mese.",
    "livelli": [
-    "Oro future: 3.645, poi 3.613 e 3.595 (minimi dell'1 e 2 dicembre)",
-    "Sopra: 3.673 e 3.727",
-    "Livelli dal feed del sito alle 15:35"
+    "Oro future: 3.633, poi 3.613 e 3.595 (minimi dell'1 e 2 dicembre)",
+    "Sopra: 3.679 e 3.727",
+    "Livelli dal feed del sito alle 22:33"
    ],
    "asset": [
     "XAUUSD",
@@ -182,6 +406,14 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    },
+    {
+     "titolo": "USAGOLD — Daily report, 16 dicembre",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/"
     }
    ]
   },
@@ -235,20 +467,51 @@
    ]
   },
   {
+   "id": "2026-12-16-jabil",
+   "t": "2026-12-16T13:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Jabil vola di circa il 18%: l'AI spinge ricavi e previsioni",
+   "sottotitolo": "Ricavi a 12,5 miliardi e stima annua alzata a 50,4 miliardi.",
+   "testo": [
+    "Jabil, che produce componenti e server per altre aziende, ha chiuso il primo trimestre fiscale con ricavi per 12,55 miliardi di dollari, contro 8,3 di un anno prima. L'utile per azione rettificato è di 4,96 dollari, sopra i 4,05 attesi dagli analisti (Jabil; Benzinga).",
+    "La previsione sull'anno fiscale 2027 sale a 50,4 miliardi di ricavi, da 44,5, e a 22,25 dollari di utile per azione, da 17,55. La parte legata all'intelligenza artificiale vale circa 27,6 miliardi, il 92% in più.",
+    "Il titolo guadagnava circa il 18% nel pomeriggio di New York."
+   ],
+   "perche": "È un segnale concreto sulla spesa per l'AI dopo settimane di dubbi sul settore. Ha aiutato il rimbalzo dei titoli tecnologici, in attesa di Micron.",
+   "livelli": [
+    "NQ: 26.646, massimo di oggi"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Jabil — Risultati Q1 fiscale 2027 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm"
+    },
+    {
+     "titolo": "Benzinga — Jabil stock jumps on Q1 earnings beat",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64225618/jabil-stock-jumps-on-q1-earnings-beat-raised-guidance"
+    }
+   ]
+  },
+  {
    "id": "2026-12-16-petrolio-rimbalzo",
    "t": "2026-12-16T12:30:00Z",
    "categoria": "materie",
-   "titolo": "Petrolio in recupero dai minimi di quattro mesi",
-   "sottotitolo": "WTI oltre 78 dollari dopo l'apertura di New York; alle 16:30 le scorte ufficiali.",
+   "titolo": "Petrolio su di oltre il 3%: scorte USA in calo e petroliere colpite",
+   "sottotitolo": "WTI a 78,34 e Brent a 86,18 dopo i minimi di quattro mesi di martedì.",
    "testo": [
     "Il Brent sale dell'1,25% a 84,21 dollari e il WTI dello 0,85% a 76,73, dopo le chiusure di martedì, le più basse da circa quattro mesi. Le scorte private di greggio sono scese di 1,43 milioni di barili, mentre gli analisti ne aspettavano circa 0,9 in più (EnergyNow). Pesa anche l'attacco a una petroliera vicino a Bassora, in Iraq.",
     "Il quadro di fondo resta abbondante. L'Agenzia internazionale dell'energia vede per il 2027 un eccesso di 2,5 milioni di barili al giorno, meno dei 3,8 stimati prima (TipRanks). In Cina la lavorazione delle raffinerie è calata anche a novembre.",
-    "Nel pomeriggio il recupero accelera: poco dopo l'apertura USA il WTI è a 78,16 dollari, +2,7% (Benzinga). Per le scorte ufficiali gli analisti si aspettano circa 0,9 milioni di barili in più (Kalkine), ma le previsioni variano molto da fonte a fonte."
+    "Nel pomeriggio il recupero accelera: poco dopo l'apertura USA il WTI è a 78,16 dollari, +2,7% (Benzinga). Per le scorte ufficiali gli analisti si aspettano circa 0,9 milioni di barili in più (Kalkine), ma le previsioni variano molto da fonte a fonte.",
+    "In chiusura: WTI a 78,34 dollari (+3,0%) e Brent a 86,18 (+3,6%). Le scorte ufficiali sono scese di 2,1 milioni di barili a 422,5 milioni, contro un aumento atteso di circa 0,9; la benzina è invece salita di 3,1 milioni. Hanno contato anche gli attacchi alle petroliere a Hormuz, vicino a Bassora e in acque saudite (The Korea Times, Reuters; Investrade)."
    ],
-   "perche": "Un petrolio che risale tiene viva la paura dell'inflazione e dei tassi alti. Se le scorte ufficiali confermano il calo, il rimbalzo ha una base in più; se smentiscono, i minimi di martedì tornano vicini.",
+   "perche": "Un petrolio che risale tiene viva la paura dell'inflazione e dei tassi alti. Il calo delle scorte dà una base in più al rimbalzo, ma l'eccesso di offerta previsto per il 2027 resta un freno.",
    "livelli": [
-    "Brent: 83,17 chiusura di martedì",
-    "WTI: 76,08 chiusura di martedì"
+    "Brent: 83,17 chiusura di martedì, 86,18 chiusura di oggi",
+    "WTI: 76,08 chiusura di martedì, 78,34 chiusura di oggi"
    ],
    "asset": [
     "USOIL",
@@ -271,6 +534,18 @@
     {
      "titolo": "TipRanks — Stock Market Today, 16 dicembre",
      "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+    },
+    {
+     "titolo": "The Korea Times (Reuters) — Oil climbs over 3%",
+     "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks"
+    },
+    {
+     "titolo": "US News America — US crude stocks fall 2.1 million barrels",
+     "url": "https://usnewsamerica.com/us-crude-stocks-fall-2-1-million-barrels-to-422-5-million-as-gasoline-stocks-rise-3-1-million-eia-says/"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
     }
    ]
   },
@@ -395,18 +670,19 @@
    "t": "2026-12-16T06:30:00Z",
    "categoria": "azionario",
    "breaking": true,
-   "titolo": "Nvidia sotto 120 dollari: avrebbe fermato alcune spedizioni di chip in Cina",
-   "sottotitolo": "Il titolo chiude a 119,22, minimo da maggio 2025; Pechino parla di cooperazione sui chip.",
+   "titolo": "Nvidia rimbalza a 123 dollari dopo i minimi, resta il nodo dei chip in Cina",
+   "sottotitolo": "Martedì aveva chiuso a 119,22, minimo da maggio 2025; avrebbe fermato alcune spedizioni in Cina.",
    "testo": [
     "Nvidia ha perso il 3,6% martedì e ha chiuso a 119,22 dollari, circa la metà del record di 239,24 del 6 ottobre. Secondo Reuters, che cita due persone informate, la società ha sospeso verso clienti cinesi le spedizioni di alcuni chip AI che rispettano già le regole USA sull'export. Nelle fonti lette non c'è una conferma dell'azienda.",
     "Restano i problemi di governo societario: il New York Times riferisce di nuove ammissioni dell'amministratore delegato Huang al Congresso sulla sua condotta personale, e il Wall Street Journal di un'indagine della procura di New York (entrambi ripresi da Newsquawk).",
     "In direzione opposta, l'agenzia cinese Xinhua scrive che Trump e Xi vogliono collaborare sui semiconduttori e che Trump è disposto ad aumentare le vendite. È la versione di Pechino: non ho trovato conferme americane.",
-    "Aggiornamento dopo l'apertura: il titolo recupera e alle 15:43 vale 123,52 dollari, circa +3,6% (feed del sito). Aiutano il sostegno pubblico di Trump a Huang e le notizie su Nscale, che starebbe trattando con Nvidia una garanzia finanziaria per un data center in West Virginia (PreMarket Daily)."
+    "Aggiornamento dopo l'apertura: il titolo recupera e alle 15:43 vale 123,52 dollari, circa +3,6% (feed del sito). Aiutano il sostegno pubblico di Trump a Huang e le notizie su Nscale, che starebbe trattando con Nvidia una garanzia finanziaria per un data center in West Virginia (PreMarket Daily).",
+    "In chiusura: Nvidia a 123,28 dollari, +3,4%. Bessent ha indicato il chip H200 come limite per le vendite alla Cina (Investrade; Global Eye 24). È la posizione già espressa a novembre, e Washington non ha confermato le aperture riferite da Pechino."
    ],
    "perche": "Nvidia pesa molto sul Nasdaq 100: finché resta sui minimi, i rimbalzi di NQ hanno un freno. Un annuncio ufficiale sui chip, in un senso o nell'altro, può muovere l'indice di colpo.",
    "livelli": [
-    "Nvidia: 119,11 minimo di martedì, 123,66 massimo dei primi minuti di oggi",
-    "NQ: 26.319 sotto, 26.424 massimo di oggi"
+    "Nvidia: 119,11 minimo di martedì, 123,28 chiusura di oggi",
+    "NQ: 26.451 sotto, 26.646 massimo di oggi"
    ],
    "asset": [
     "NQ",
@@ -449,6 +725,22 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "The Company Chronicle — Stocks close higher, chip stocks jump 6%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+    },
+    {
+     "titolo": "Investrade — Market Review, 16 dicembre",
+     "url": "https://investrade.com/market-review-december-16-2026/"
+    },
+    {
+     "titolo": "Global Eye 24 — Bessent: US will sell H200 and lower chips to China",
+     "url": "https://globaleye24.com/news/bessent-us-will-sell-h200-and-lower-chips-to-china-5728"
+    },
+    {
+     "titolo": "Yahoo Finance — Bessent sulla politica H200, 20 novembre",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/scott-bessent-says-trump-xi-163213778.html"
     }
    ]
   },
@@ -457,16 +749,17 @@
    "t": "2026-12-16T06:20:00Z",
    "categoria": "tassi",
    "titolo": "Dollaro oltre 106 e yen oltre 162: cresce il rischio di un intervento",
-   "sottotitolo": "Il DXY tocca 106,41, nuovo massimo da 21 mesi; l'euro scende verso 1,071.",
+   "sottotitolo": "Il DXY tocca 106,65, nuovo massimo da 21 mesi; l'euro scende verso 1,066.",
    "testo": [
     "L'indice del dollaro ha toccato 106,11 martedì, il livello più alto da marzo 2025, e stamattina è poco sopra 106 (FXStreet). L'euro è sceso fino a circa 1,0730 prima dei PMI europei.",
     "Il dollaro/yen ha superato 162 per la prima volta dall'intervento congiunto di USA e Giappone a luglio (Saxo). Tokyo ha ripetuto gli avvertimenti sul cambio. A pesare sullo yen anche i conti con l'estero: a novembre il deficit commerciale è stato di 1.216,6 miliardi di yen, il doppio del previsto.",
-    "In mattinata i PMI europei deboli hanno spinto il DXY fino a 106,41. Dopo le vendite al dettaglio USA è rimasto quasi fermo, a 106,3 (feed del sito)."
+    "In mattinata i PMI europei deboli hanno spinto il DXY fino a 106,41. Dopo le vendite al dettaglio USA è rimasto quasi fermo, a 106,3 (feed del sito).",
+    "In serata: il DXY ha toccato 106,65 alle 19:00 ed è rimasto a 106,6. L'euro è sceso intorno a 1,0660, la sterlina sotto 1,2730, il dollaro/yen vale circa 162,30 (FXStreet). Salgono anche i rendimenti: decennale al 4,90%, biennale al 4,71% (The Company Chronicle)."
    ],
    "perche": "Un dollaro forte frena l'oro. Un intervento giapponese farebbe l'opposto in pochi minuti, con il DXY in caduta e movimenti bruschi anche sugli indici.",
    "livelli": [
-    "DXY: 106,41 massimo di oggi, 106,11 e 106,00 sotto",
-    "USD/JPY: 162,15 resistenza e 161,49 supporto (ATFX)"
+    "DXY: 106,65 massimo di oggi, 106,41 e 106,00 sotto",
+    "USD/JPY: 162,15 resistenza superata, 161,49 supporto (ATFX)"
    ],
    "asset": [
     "DXY",
@@ -497,6 +790,14 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "FXStreet — Forex Today: the ECB will hike rates. Will the BoE?",
+     "url": "https://www.fxstreet.com/news/forex-today-the-ecb-will-hike-rates-will-the-boe-202612161825"
+    },
+    {
+     "titolo": "The Company Chronicle — Stocks close higher, chip stocks jump 6%",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
     }
    ]
   },
@@ -504,15 +805,16 @@
    "id": "2026-12-16-banche-centrali-settimana",
    "t": "2026-12-16T06:10:00Z",
    "categoria": "tassi",
-   "titolo": "BCE, Londra e Tokyo: tre rialzi dei tassi attesi in due giorni",
+   "titolo": "BCE, Londra e Tokyo: due rialzi quasi certi, uno in dubbio",
    "sottotitolo": "Giovedì Bank of England alle 13:00 e BCE alle 14:15, venerdì Bank of Japan.",
    "testo": [
-    "Il mercato si aspetta un quarto di punto da tutte e tre. La Bank of England passerebbe dal 4,00% al 4,25%, la BCE porterebbe il tasso sui depositi dal 2,50% al 2,75%, la Bank of Japan salirebbe dall'1,25% all'1,50%, il livello più alto dal 1995.",
-    "Per la BCE il sondaggio Reuters è unanime: tutti i 73 economisti prevedono il rialzo, ma si dividono su quello che viene dopo. Lagarde parla alle 14:45. Per Tokyo non c'è un orario fisso."
+    "Il mercato si aspetta un quarto di punto da BCE e Bank of Japan, mentre per la Bank of England l'esito è più incerto. La Bank of England passerebbe dal 4,00% al 4,25%, la BCE porterebbe il tasso sui depositi dal 2,50% al 2,75%, la Bank of Japan salirebbe dall'1,25% all'1,50%, il livello più alto dal 1995.",
+    "Per la BCE il sondaggio Reuters è unanime: tutti i 73 economisti prevedono il rialzo, ma si dividono su quello che viene dopo. Lagarde parla alle 14:45. Per Tokyo non c'è un orario fisso.",
+    "Aggiornamento della sera: su Londra il quadro è meno netto. Newsquawk segnala analisti divisi fra un rialzo al 4,25% e tassi fermi al 4,00%, dopo l'inflazione e i PMI sotto le attese. Giovedì decide anche la Norges Bank, attesa ferma al 4,50%. Per Tokyo tutti i 70 economisti del sondaggio Reuters prevedono l'1,50%."
    ],
    "perche": "Se il rialzo è già nei prezzi, a muovere il mercato sono le parole sul 2027. Un tono più duro del previsto da BCE o Bank of Japan può togliere forza al dollaro e aiutare l'oro.",
    "livelli": [
-    "DXY: 106,11 sopra, 105,67 e 105,44 sotto"
+    "DXY: 106,65 sopra, 106,41 e 106,00 sotto"
    ],
    "asset": [
     "DXY",
@@ -530,6 +832,14 @@
     {
      "titolo": "investingLive — US retail sales and three big central bank decisions",
      "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+     "titolo": "Newsquawk — Week in Focus, 14–18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    },
+    {
+     "titolo": "FXStreet — Forex Today: the ECB will hike rates. Will the BoE?",
+     "url": "https://www.fxstreet.com/news/forex-today-the-ecb-will-hike-rates-will-the-boe-202612161825"
     }
    ]
   },
@@ -537,16 +847,17 @@
    "id": "2026-12-16-bitcoin-etf",
    "t": "2026-12-16T05:45:00Z",
    "categoria": "crypto",
-   "titolo": "Bitcoin sotto 44.000: dagli ETF quattro giorni di uscite",
+   "titolo": "Bitcoin sotto 43.000: nuovo minimo di dicembre, ETF in uscita",
    "sottotitolo": "Via 777,8 milioni fra il 10 e il 15 dicembre, quasi quanto era entrato nei tre giorni prima.",
    "testo": [
     "Bitcoin è sceso a 43.957 dollari alle 12:45 italiane, quasi il 3% in meno di 24 ore prima (Fortune), e dopo i dati USA vale circa 43.800 (CoinDesk). Non segue il rimbalzo dei future sul Nasdaq.",
     "Gli ETF americani hanno perso 250,8 milioni martedì, con BlackRock a −140,7 e Fidelity a −111,4. È la quarta seduta negativa di fila, per 777,8 milioni in tutto. Fra il 7 e il 9 dicembre ne erano entrati circa 809 (The Coin Republic), in gran parte nel fondo di Fidelity: lo stesso che poi ha guidato le uscite di venerdì con −121,4 milioni (BTC-Pulse).",
-    "In mattinata il prezzo è sceso fino a 43.360 dollari. L'indice Fear & Greed, che misura l'umore del mercato crypto da 0 a 100, è a 6: paura estrema (CryptoTicker)."
+    "In mattinata il prezzo è sceso fino a 43.360 dollari. L'indice Fear & Greed, che misura l'umore del mercato crypto da 0 a 100, è a 6: paura estrema (CryptoTicker).",
+    "In serata: bitcoin è sceso fino a 42.450 dollari, minimo di dicembre, e alle 19:35 valeva circa 42.660. L'indice Fear & Greed è a 4. Le liquidazioni di posizioni a leva sono fra 373 e 485 milioni di dollari a seconda della fonte (ETHNews; BBN Times). Il rimbalzo del Nasdaq non ha aiutato le crypto: Strategy ha perso oltre il 5%."
    ],
    "perche": "Bitcoin e Nasdaq stanno soffrendo per gli stessi motivi: tassi in salita e meno voglia di rischio. Un nuovo minimo di bitcoin è spesso un segnale di nervosismo anche per i future sugli indici.",
    "livelli": [
-    "Bitcoin: 43.000–44.000 supporto, 45.000–45.200 resistenza, 40.800 minimo di inizio dicembre (The Coin Republic)"
+    "Bitcoin: 42.450 minimo di oggi, 40.800 minimo indicato da The Coin Republic per inizio dicembre, 45.000–45.200 resistenza"
    ],
    "asset": [
     "BTCUSD",
@@ -584,6 +895,14 @@
     {
      "titolo": "KuCoin — Crypto Daily Market Report, 16 dicembre",
      "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+    },
+    {
+     "titolo": "ETHNews — Bitcoin again below $43,000",
+     "url": "https://ethnews.com/bitcoin-again-below-43000-as-etf-outflows-and-fear-mount/"
+    },
+    {
+     "titolo": "BBN Times — Bitcoin slides toward $42,500",
+     "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-slides-toward-42-500-as-etf-outflows-near-780-million-and-liquidations-top-480-million"
     }
    ]
   },
