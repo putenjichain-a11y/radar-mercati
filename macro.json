@@ -1,160 +1,195 @@
 {
  "data": "2026-12-16",
  "etichetta": "Mer 16 · Vendite al dettaglio USA",
- "aggiornato": "2026-12-16T14:00:29Z",
- "titolo": "Vendite al dettaglio USA ferme, ma la parte che conta per il PIL sale dello 0,7%: oro al minimo di giornata, Nasdaq ancora in rimbalzo.",
- "sintesi": "Alle 14:30 le vendite al dettaglio USA di novembre sono uscite a 0,0% come previsto, 0,0% senza auto (atteso −0,1%) e +0,7% per il gruppo di controllo (atteso +0,4%): il totale è frenato dai distributori di benzina (−5,3%), mentre i consumi di fondo tengono. La reazione nei primi minuti è stata contenuta: oro future da 3.660 a 3.645 (minimo di giornata), NQ da circa 26.395 a 26.350, ES da 7.004 a 6.996, DXY fermo a 106,3. Prima del dato gli swap prezzavano già oltre l'80% di un rialzo Fed a gennaio; il dollaro era salito fino a 106,41 in mattinata dopo i PMI europei deludenti, con l'euro ai minimi da 21 mesi. Ora contano l'apertura di New York alle 15:30 e i PMI flash USA alle 15:45; domani Bank of England e BCE. Limiti di questo giro: i livelli vengono dal feed del sito e arrivano fino alle 14:35; il sito del Census non era raggiungibile, quindi i dati vengono dalle testate citate, e sulla revisione di ottobre del gruppo di controllo le fonti non concordano (0,4% o 0,3%, da 0,6%).",
+ "aggiornato": "2026-12-16T14:51:23Z",
+ "titolo": "New York apre con i chip in rialzo: Nasdaq 100 a +1,3%, ma il resto del listino non segue e l'oro resta debole.",
+ "sintesi": "Alle 15:30 il Nasdaq 100 ha aperto a 26.117 (+1,5% sulla chiusura di ieri) e alle 15:43 era a 26.067 (+1,3%); l'S&P 500 era a 6.927 (+0,5%), mentre il Dow è partito in lieve calo. Guidano i chip: Nvidia circa +3,6% e Micron circa +5,6%, dopo l'accordo da 8,5 miliardi con Apple. Le vendite al dettaglio delle 14:30 (0,0%, gruppo di controllo +0,7%) non hanno cambiato il quadro: l'oro future ha toccato 3.644,6 e poi ha recuperato verso 3.660–3.669, il DXY è fermo a 106,3. La produzione industriale è scesa dello 0,1% e Bowman (Fed) si è detta più attenta ai rischi di inflazione, quindi nessun aiuto dai tassi. Fino alla chiusura conta se NQ supera 26.424; domani decidono Bank of England e BCE. Limiti di questo giro: al momento della raccolta non ho trovato i valori dei PMI flash USA delle 15:45; gli indici sono aggiornati alle 15:43, i future e il DXY a circa 15:33–15:35 (feed del sito).",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Future 3.650 alle 14:35; oggi 3.645,3 (14:30) – 3.727,2 (00:00). Spot circa 3.655 in tarda mattinata (MLQ)",
-   "direzione": "ribassista di breve · sotto i minimi di ieri e di venerdì",
+   "direzione": "ribassista di breve · rimbalzo debole dal minimo",
+   "nota": "Livelli sul future: lo spot è più basso di diversi dollari. Il recupero dal minimo si è fermato a 3.669,5, sotto il minimo di ieri. Sopra 3.673 l'idea ribassista si indebolisce. Fonti: feed prezzi del sito, Kitco.",
+   "prezzo": "Future 3.661,5 alle 15:35; oggi 3.644,6 (14:35) – 3.727,2 (00:00). Spot 3.631 nell'articolo Kitco delle 14:47",
+   "resistenze": [
+    "3.669 (massimo dopo l'apertura USA)",
+    "3.673 (minimo di ieri)",
+    "3.727 (massimo di oggi)"
+   ],
    "supporti": [
     "3.645 (minimo di oggi)",
     "3.613 (minimo dell'1 dicembre)",
     "3.595 (minimo del 2 dicembre)"
-   ],
-   "resistenze": [
-    "3.662 (minimo di venerdì, appena perso)",
-    "3.673 (minimo di ieri)",
-    "3.727 (massimo di oggi)"
-   ],
-   "nota": "Livelli sul future: lo spot può differire di diversi dollari. Dollaro sui massimi e consumi di fondo forti pesano. Un ritorno sopra 3.673 indebolisce l'idea ribassista. Fonte: feed prezzi del sito (Yahoo)."
+   ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "Future 26.352 alle 14:35; oggi 25.811,5 (02:40) – 26.402,5 (13:40)",
-   "direzione": "neutrale · rimbalzo forte dentro una tendenza ancora debole",
-   "supporti": [
-    "26.138 (massimo della notte)",
-    "26.001 (minimo di ieri in seduta)",
-    "25.811 (minimo di oggi)"
-   ],
+   "direzione": "neutrale, con rimbalzo in corso · i chip guidano",
+   "nota": "La prima candela ha fatto 95 punti nei due sensi, poi il prezzo è rimasto dentro quel range. Micron pubblica i conti domani dopo la chiusura. Fonte: feed prezzi del sito.",
+   "prezzo": "Future 26.374 alle 15:35; oggi 25.811,5 (02:40) – 26.424,25 (15:15). Dopo l'apertura: 26.319 – 26.418. Indice Nasdaq 100: 26.067 alle 15:43",
    "resistenze": [
-    "26.402 (massimo di oggi)",
+    "26.424 (massimo di oggi)",
     "26.579 (massimo di ieri in seduta)",
     "26.717 (massimo di lunedì)"
    ],
-   "nota": "Nvidia in rialzo prima dell'apertura: da +1,5% a circa +6% a seconda della fonte e dell'ora. Il dato ha tolto solo una cinquantina di punti. Fonte livelli: feed prezzi del sito."
+   "supporti": [
+    "26.319 (minimo dopo l'apertura)",
+    "26.138 (massimo della notte)",
+    "26.001 (minimo di ieri in seduta)"
+   ]
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "Future 6.995,5 alle 14:35; oggi 6.922,25 (02:40) – 7.017,75 (10:35)",
-   "direzione": "neutrale · si gioca quota 7.000",
-   "supporti": [
-    "6.981 (massimo della notte)",
-    "6.957 (minimo di ieri in seduta)",
-    "6.922 (minimo di oggi)"
-   ],
+   "direzione": "neutrale · sotto 7.000, più debole di NQ",
+   "nota": "VIX 24,6, in calo da 25,40 di ieri sera. Tecnologia a +2% ma sanità a −1,2%: il rialzo è di pochi settori. Fonti: feed prezzi del sito, Benzinga.",
+   "prezzo": "Future 6.985,5 alle 15:35; oggi 6.922,25 (02:40) – 7.017,75 (10:35). Dopo l'apertura: 6.980,25 – 6.995,25. Indice S&P 500: 6.927 alle 15:43",
    "resistenze": [
-    "7.007 (massimo attorno al dato)",
+    "7.005 (massimo prima dell'apertura)",
     "7.018 (massimo di oggi)",
     "7.063 (massimo di ieri)"
    ],
-   "nota": "VIX 24,3, in calo da 25,40 di ieri sera. Serve una tenuta sopra 7.018 per dare forza al rimbalzo. Fonte: feed prezzi del sito."
+   "supporti": [
+    "6.980 (minimo dopo l'apertura, vicino al massimo della notte)",
+    "6.957 (minimo di ieri in seduta)",
+    "6.922 (minimo di oggi)"
+   ]
   },
   {
    "asset": "DXY",
-   "prezzo": "106,31 alle 14:33; oggi 105,79 (00:00) – 106,41 (13:20)",
    "direzione": "rialzista · nuovi massimi da 21 mesi",
-   "supporti": [
-    "106,11 (massimo di ieri)",
-    "106,00 (tondo)",
-    "105,79 (minimo di oggi)"
-   ],
+   "nota": "Fermo fra 106,24 e 106,36 nell'ultima ora prima dell'apertura. Dollaro/yen sopra 162 in mattinata: un intervento di Tokyo farebbe scendere il DXY di colpo. Fonte: feed prezzi del sito.",
+   "prezzo": "106,26 alle 15:33; oggi 105,79 (00:00) – 106,41 (13:20)",
    "resistenze": [
     "106,41 (massimo di oggi)",
     "106,50 (stima)",
     "107,00 (tondo)"
    ],
-   "nota": "Quasi fermo sul dato. Euro a circa 1,071 dopo i PMI. Dollaro/yen sopra 162 in mattinata: un intervento di Tokyo farebbe scendere il DXY di colpo. Fonti: feed del sito, FXStreet."
+   "supporti": [
+    "106,11 (massimo di ieri)",
+    "106,00 (tondo)",
+    "105,79 (minimo di oggi)"
+   ]
   }
  ],
  "scenari": [
   {
    "casi": [
     {
-     "tipo": "caldo",
+     "condizione": "DXY sopra 106,41, NQ sotto 26.319 e ES sotto 6.980",
+     "effetto": "Oro sotto 3.645 verso 3.613; NQ verso 26.138 e 26.001, ES verso 6.957",
      "nome": "Il mercato si concentra sui consumi forti",
-     "condizione": "DXY sopra 106,41 e rendimenti in salita dopo l'apertura, magari con PMI sopra le attese (servizi oltre 54,5)",
-     "effetto": "Oro sotto 3.645 verso 3.613; NQ torna verso 26.138 e 26.001, ES verso 6.957",
-     "prob": "~40% (stima)"
+     "prob": "~30% (stima)",
+     "tipo": "caldo"
     },
     {
-     "tipo": "linea",
+     "condizione": "DXY fra 106,00 e 106,41, indici dentro il range dell'apertura (il percorso in corso)",
+     "effetto": "Oro fra 3.645 e 3.673; NQ fra 26.319 e 26.424, ES fra 6.980 e 7.018",
      "nome": "Il dato viene assorbito",
-     "condizione": "DXY fra 106,00 e 106,41, PMI vicini alle attese",
-     "effetto": "Oro fra 3.645 e 3.673; NQ fra 26.138 e 26.402, ES fra 6.981 e 7.018",
-     "prob": "~40% (stima)"
+     "prob": "~45% (stima)",
+     "tipo": "linea"
     },
     {
-     "tipo": "freddo",
-     "nome": "Contano la benzina in calo e meno inflazione",
-     "condizione": "DXY sotto 106,00 o PMI deboli",
-     "effetto": "Oro di nuovo sopra 3.673 verso 3.727; NQ sopra 26.402 verso 26.579, ES sopra 7.018 verso 7.063",
-     "prob": "~20% (stima)"
+     "condizione": "DXY sotto 106,00, NQ stabile sopra 26.424",
+     "effetto": "Oro di nuovo sopra 3.673, con spazio verso 3.727; NQ verso 26.579, ES sopra 7.018 verso 7.063",
+     "nome": "Il rimbalzo si allarga oltre i chip",
+     "prob": "~25% (stima)",
+     "tipo": "freddo"
     }
    ],
-   "contesto": "ESITO: totale 0,0% (atteso 0,0%), senza auto 0,0% (atteso −0,1%), gruppo di controllo +0,7% (atteso +0,4%). È un dato misto che pende verso il caso caldo: la soglia sul controllo (+0,6%) è superata, quella sul dato senza auto (+0,2%) no, perché la benzina è scesa di prezzo. L'oro ha reagito come nel caso caldo, gli indici quasi per niente. Sotto, i tre percorsi da qui con i livelli aggiornati alle 14:35.",
+   "contesto": "ESITO: totale 0,0% (atteso 0,0%), senza auto 0,0% (atteso −0,1%), gruppo di controllo +0,7% (atteso +0,4%). Finora ha vinto il caso di mezzo: il dato è stato assorbito. L'oro ha fatto il minimo a 3.644,6 e ha recuperato senza tornare sopra 3.673, il DXY è rimasto fra 106,00 e 106,41, NQ ha superato 26.402 solo per poco. Il caso caldo resta possibile sotto i minimi dell'apertura. Livelli aggiornati alle 15:35.",
    "quando": "Mer 16 · 14:30",
    "titolo": "Vendite al dettaglio USA (novembre)"
   }
  ],
  "news": [
   {
-   "ora": "14:35",
-   "titolo": "Reazione al dato: oro future al minimo di giornata a 3.645, NQ da circa 26.395 a 26.350, ES intorno a 6.996, DXY fermo a 106,3",
+   "ora": "15:43",
+   "titolo": "Apertura di New York: Nasdaq 100 26.067 (+1,3%), S&P 500 6.927 (+0,5%); Nvidia 123,52 (+3,6%), Micron 784,81 (+5,6%), Intel 53,80 (+4,8%), Apple 325,25 (−0,7%)",
    "fonte": "feed prezzi del sito"
   },
   {
-   "ora": "14:30",
-   "titolo": "Vendite al dettaglio USA di novembre: 0,0% (atteso 0,0%), senza auto 0,0% (atteso −0,1%), gruppo di controllo +0,7% (atteso +0,4%); distributori di benzina −5,3%",
-   "fonte": "The Standard (Reuters); FXStreet; ZeroHedge"
+   "ora": "15:40",
+   "titolo": "Dow a 47.643 (−0,15%); tecnologia +2%, sanità −1,2%. Petrolio WTI 78,16 (+2,7%), argento 42,17 (−2,7%). Stoxx 600 −0,6%",
+   "fonte": "Benzinga"
   },
   {
-   "ora": "14:30",
-   "titolo": "Bitcoin intorno a 43.800 dollari, vicino ai minimi, mentre i future sugli indici salgono",
-   "fonte": "CoinDesk"
+   "ora": "15:15",
+   "titolo": "Produzione industriale USA di novembre −0,1% (attesa +0,1%), manifattura −0,2%; utilizzo degli impianti al 76,7%",
+   "fonte": "Federal Reserve; Benzinga"
   },
   {
+   "ora": "15:00",
+   "titolo": "Bowman (Fed): inflazione più persistente del previsto, più attenzione ai rischi al rialzo; le prossime mosse dipendono dai dati di dicembre",
+   "fonte": "Federal Reserve"
+  },
+  {
+   "ora": "14:47",
+   "titolo": "Oro spot a 3.631 dollari, quasi −2%: pesa il dollaro forte, nessuna richiesta di bene rifugio",
+   "fonte": "Kitco"
+  },
+  {
+   "fonte": "feed prezzi del sito",
+   "ora": "14:35",
+   "titolo": "Reazione al dato: oro future al minimo di giornata a 3.645, NQ da circa 26.395 a 26.350, ES intorno a 6.996, DXY fermo a 106,3"
+  },
+  {
+   "fonte": "The Standard (Reuters); FXStreet; ZeroHedge",
+   "ora": "14:30",
+   "titolo": "Vendite al dettaglio USA di novembre: 0,0% (atteso 0,0%), senza auto 0,0% (atteso −0,1%), gruppo di controllo +0,7% (atteso +0,4%); distributori di benzina −5,3%"
+  },
+  {
+   "fonte": "CoinDesk",
+   "ora": "14:30",
+   "titolo": "Bitcoin intorno a 43.800 dollari, vicino ai minimi, mentre i future sugli indici salgono"
+  },
+  {
+   "ora": "14:21",
+   "titolo": "Apple si impegna ad acquistare da Micron memorie prodotte in Virginia per circa 8,5 miliardi di dollari; produzione dal 2028",
+   "fonte": "Apple"
+  },
+  {
+   "fonte": "EnergyNow",
    "ora": "13:30",
-   "titolo": "Petrolio in recupero dai minimi di quattro mesi: Brent 84,21 (+1,25%), WTI 76,73 (+0,85%); petroliera attaccata vicino a Bassora",
-   "fonte": "EnergyNow"
+   "titolo": "Petrolio in recupero dai minimi di quattro mesi: Brent 84,21 (+1,25%), WTI 76,73 (+0,85%); petroliera attaccata vicino a Bassora"
   },
   {
+   "fonte": "MLQ",
    "ora": "12:26",
-   "titolo": "Dollaro a nuovi massimi da 21 mesi: DXY 106,33; oro spot 3.654,76 (−1,4%); biennale USA al 4,68%",
-   "fonte": "MLQ"
+   "titolo": "Dollaro a nuovi massimi da 21 mesi: DXY 106,33; oro spot 3.654,76 (−1,4%); biennale USA al 4,68%"
   },
   {
+   "fonte": "TipRanks; EnergyNow",
    "ora": "11:38",
-   "titolo": "L'AIE riduce l'eccesso di petrolio previsto per il 2027 a 2,5 milioni di barili al giorno, da 3,8",
-   "fonte": "TipRanks; EnergyNow"
+   "titolo": "L'AIE riduce l'eccesso di petrolio previsto per il 2027 a 2,5 milioni di barili al giorno, da 3,8"
   },
   {
+   "fonte": "PreMarket Daily; TipRanks",
    "ora": "11:33",
-   "titolo": "Nvidia rimbalza prima dell'apertura (da +1,5% a circa +6% secondo la fonte): Trump difende Huang, Nscale tratta una garanzia finanziaria",
-   "fonte": "PreMarket Daily; TipRanks"
+   "titolo": "Nvidia rimbalza prima dell'apertura (da +1,5% a circa +6% secondo la fonte): Trump difende Huang, Nscale tratta una garanzia finanziaria"
   },
   {
+   "ora": "11:00",
+   "titolo": "Bitcoin scende fino a 43.360 dollari; indice Fear & Greed a 6, paura estrema",
+   "fonte": "CryptoTicker"
+  },
+  {
+   "fonte": "FXStreet",
    "ora": "10:48",
-   "titolo": "Euro a 1,0712, minimo da 21 mesi, alla vigilia del rialzo atteso della BCE",
-   "fonte": "FXStreet"
+   "titolo": "Euro a 1,0712, minimo da 21 mesi, alla vigilia del rialzo atteso della BCE"
   },
   {
+   "fonte": "MLQ",
    "ora": "10:30",
-   "titolo": "PMI flash Regno Unito: composito 50,5 (atteso 52,7), servizi 50,5, minimo da sei mesi; domani la Bank of England",
-   "fonte": "MLQ"
+   "titolo": "PMI flash Regno Unito: composito 50,5 (atteso 52,7), servizi 50,5, minimo da sei mesi; domani la Bank of England"
   },
   {
+   "fonte": "MLQ; ActionForex",
    "ora": "10:00",
-   "titolo": "PMI flash Eurozona: composito 51,3 (atteso 52,0), Germania 53,1 (55,4), Francia 46,0 (47,7)",
-   "fonte": "MLQ; ActionForex"
+   "titolo": "PMI flash Eurozona: composito 51,3 (atteso 52,0), Germania 53,1 (55,4), Francia 46,0 (47,7)"
   },
   {
+   "fonte": "Forex Fundamentals",
    "ora": "09:30",
-   "titolo": "La Riksbank lascia il tasso al 2,00%, come previsto",
-   "fonte": "Forex Fundamentals"
+   "titolo": "La Riksbank lascia il tasso al 2,00%, come previsto"
   },
   {
    "fonte": "Newsquawk",
@@ -217,14 +252,14 @@
    "titolo": "Giappone: export di novembre +11,5% (atteso +15,1%), deficit commerciale di 1.216,6 miliardi di yen, il doppio del previsto"
   },
   {
+   "fonte": "Yahoo Finance",
    "ora": "Mar",
-   "titolo": "Nvidia concede ad Amazon 364 giorni per pagare i chip e a Meta 90 (Financial Times)",
-   "fonte": "Yahoo Finance"
+   "titolo": "Nvidia concede ad Amazon 364 giorni per pagare i chip e a Meta 90 (Financial Times)"
   },
   {
+   "fonte": "FinanceFeeds; Yahoo Finance",
    "ora": "Mar",
-   "titolo": "Anthropic: sbloccabili da martedì fino a 303 milioni di azioni; entra nel Nasdaq 100 il 21 dicembre, esce CoreWeave",
-   "fonte": "FinanceFeeds; Yahoo Finance"
+   "titolo": "Anthropic: sbloccabili da martedì fino a 303 milioni di azioni; entra nel Nasdaq 100 il 21 dicembre, esce CoreWeave"
   },
   {
    "fonte": "Yahoo Finance",
@@ -272,19 +307,19 @@
    "titolo": "Cina, dati di novembre deboli: produzione industriale +4,6% (attesa +5,0%), vendite al dettaglio +0,5% (attese +0,7%)"
   },
   {
+   "fonte": "The Company Chronicle; MLQ",
    "ora": "Lun",
-   "titolo": "Trump propone di mandare petrolio USA in Cina per la raffinazione, al G20 di Miami; nessun volume, nessuna conferma da Pechino",
-   "fonte": "The Company Chronicle; MLQ"
+   "titolo": "Trump propone di mandare petrolio USA in Cina per la raffinazione, al G20 di Miami; nessun volume, nessuna conferma da Pechino"
   },
   {
+   "fonte": "TokenPost; TipRanks",
    "ora": "Lun",
-   "titolo": "Strategy vende azioni per 364,9 milioni e ne usa 307,2 per ricomprare le proprie privilegiate STRC; solo 23,8 in bitcoin",
-   "fonte": "TokenPost; TipRanks"
+   "titolo": "Strategy vende azioni per 364,9 milioni e ne usa 307,2 per ricomprare le proprie privilegiate STRC; solo 23,8 in bitcoin"
   },
   {
+   "fonte": "Euronews; Al Jazeera",
    "ora": "Lun",
-   "titolo": "Mosca conferma tre tregue brevi in Ucraina: 24–26 dicembre, 31 dicembre–2 gennaio, 6–8 gennaio",
-   "fonte": "Euronews; Al Jazeera"
+   "titolo": "Mosca conferma tre tregue brevi in Ucraina: 24–26 dicembre, 31 dicembre–2 gennaio, 6–8 gennaio"
   },
   {
    "fonte": "Business Recorder (Reuters)",
@@ -297,14 +332,14 @@
    "titolo": "Arabia Saudita: produzione di novembre a 9,30 milioni di barili al giorno (−12%), ma le forniture al mercato salgono a 9,53"
   },
   {
+   "fonte": "Oracle; Saxo",
    "ora": "Lun",
-   "titolo": "Oracle, ricavi +38% e titolo in forte rialzo, ma la cassa resta in rosso",
-   "fonte": "Oracle; Saxo"
+   "titolo": "Oracle, ricavi +38% e titolo in forte rialzo, ma la cassa resta in rosso"
   },
   {
+   "fonte": "Yahoo Finance",
    "ora": "Ven",
-   "titolo": "StoneX: circa 31 miliardi di ricavi annui di Nvidia passerebbero dalla vendita al noleggio; obiettivo di prezzo a 200 dollari da 270",
-   "fonte": "Yahoo Finance"
+   "titolo": "StoneX: circa 31 miliardi di ricavi annui di Nvidia passerebbero dalla vendita al noleggio; obiettivo di prezzo a 200 dollari da 270"
   },
   {
    "fonte": "Courthouse News",
@@ -312,90 +347,90 @@
    "titolo": "Shutdown evitato: il Senato approva 82 a 14 la proroga dei fondi fino al 19 marzo 2027"
   },
   {
+   "fonte": "Reuters via Euronext; StockTitan",
    "ora": "Ven",
-   "titolo": "Petrolio giù del 5%: Brent sotto 85 dollari, minimo da agosto",
-   "fonte": "Reuters via Euronext; StockTitan"
+   "titolo": "Petrolio giù del 5%: Brent sotto 85 dollari, minimo da agosto"
   },
   {
+   "fonte": "Reuters via Euronext; Radar Mercati",
    "ora": "Ven",
-   "titolo": "Rendimenti e dollaro rimbalzano dai minimi, il mercato vede un altro rialzo Fed a gennaio",
-   "fonte": "Reuters via Euronext; Radar Mercati"
+   "titolo": "Rendimenti e dollaro rimbalzano dai minimi, il mercato vede un altro rialzo Fed a gennaio"
   },
   {
+   "fonte": "investingLive; HDFC Sky",
    "ora": "Ven",
-   "titolo": "Le vendite arrivano in Asia: Kospi −4%, Nikkei −3%, Taiwan −5%",
-   "fonte": "investingLive; HDFC Sky"
+   "titolo": "Le vendite arrivano in Asia: Kospi −4%, Nikkei −3%, Taiwan −5%"
   },
   {
+   "fonte": "World Gold Council",
    "ora": "10/12",
-   "titolo": "World Gold Council sul 2027: oro in una fascia di ±5% nello scenario base, +10–20% se l'economia rallenta, −10% con dollaro e inflazione forti",
-   "fonte": "World Gold Council"
+   "titolo": "World Gold Council sul 2027: oro in una fascia di ±5% nello scenario base, +10–20% se l'economia rallenta, −10% con dollaro e inflazione forti"
   },
   {
+   "fonte": "StockAnalysis; Benzinga",
    "ora": "10/12",
-   "titolo": "Inflazione USA ferma al 3,7%, il core mensile rallenta allo 0,2%",
-   "fonte": "StockAnalysis; Benzinga"
+   "titolo": "Inflazione USA ferma al 3,7%, il core mensile rallenta allo 0,2%"
   },
   {
+   "fonte": "Cointelegraph; cryptonews",
    "ora": "10/12",
-   "titolo": "Bitcoin entra nelle regole dei fondi pensione americani",
-   "fonte": "Cointelegraph; cryptonews"
+   "titolo": "Bitcoin entra nelle regole dei fondi pensione americani"
   },
   {
+   "fonte": "Yahoo Finance; Eurasia Business News",
    "ora": "09/12",
-   "titolo": "La Fed alza i tassi a 4,00–4,25% e prevede altri due rialzi nel 2027",
-   "fonte": "Yahoo Finance; Eurasia Business News"
+   "titolo": "La Fed alza i tassi a 4,00–4,25% e prevede altri due rialzi nel 2027"
   },
   {
+   "fonte": "tafs.uz (Reuters); AP via Yahoo Finance",
    "ora": "09/12",
-   "titolo": "Gli Houthi colpiscono Riad, il petrolio sale appena",
-   "fonte": "tafs.uz (Reuters); AP via Yahoo Finance"
+   "titolo": "Gli Houthi colpiscono Riad, il petrolio sale appena"
   },
   {
+   "fonte": "oninvest; Bloomberg",
    "ora": "09/12",
-   "titolo": "Bitcoin torna sopra 50.000 mentre si sgonfia la paura sulla crittografia",
-   "fonte": "oninvest; Bloomberg"
+   "titolo": "Bitcoin torna sopra 50.000 mentre si sgonfia la paura sulla crittografia"
   },
   {
+   "fonte": "CryptoSlate; oninvest",
    "ora": "09/12",
-   "titolo": "Le aziende che compravano bitcoin ora li vendono per pagare i debiti",
-   "fonte": "CryptoSlate; oninvest"
+   "titolo": "Le aziende che compravano bitcoin ora li vendono per pagare i debiti"
   },
   {
+   "fonte": "NAR; HousingWire",
    "ora": "09/12",
-   "titolo": "Le vendite di case USA ai minimi dal 2010, i mutui restano sopra il 7%",
-   "fonte": "NAR; HousingWire"
+   "titolo": "Le vendite di case USA ai minimi dal 2010, i mutui restano sopra il 7%"
   },
   {
+   "fonte": "QuiFinanza; CNBC",
    "ora": "09/12",
-   "titolo": "Lo spread sale a 101 punti anche se il BTP rende meno",
-   "fonte": "QuiFinanza; CNBC"
+   "titolo": "Lo spread sale a 101 punti anche se il BTP rende meno"
   },
   {
+   "fonte": "Euronews; Euronews",
    "ora": "09/12",
-   "titolo": "L'Europa prepara l'interruttore contro la Cina",
-   "fonte": "Euronews; Euronews"
+   "titolo": "L'Europa prepara l'interruttore contro la Cina"
   },
   {
+   "fonte": "OilPrice; AP via Pittsburgh Post-Gazette",
    "ora": "08/12",
-   "titolo": "Petrolio fermo intorno a 90 nonostante le petroliere colpite, il gas europeo sale",
-   "fonte": "OilPrice; AP via Pittsburgh Post-Gazette"
+   "titolo": "Petrolio fermo intorno a 90 nonostante le petroliere colpite, il gas europeo sale"
   },
   {
+   "fonte": "Federal Reserve Bank of New York",
    "ora": "08/12",
-   "titolo": "Gli americani temono meno l'inflazione e più di perdere il lavoro",
-   "fonte": "Federal Reserve Bank of New York"
+   "titolo": "Gli americani temono meno l'inflazione e più di perdere il lavoro"
   },
   {
+   "fonte": "Investing.com; AP via WTOP",
    "ora": "08/12",
-   "titolo": "La Germania produce meno, la Cina esporta di più",
-   "fonte": "Investing.com; AP via WTOP"
+   "titolo": "La Germania produce meno, la Cina esporta di più"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Oltre 80% di un rialzo a gennaio negli swap prima del dato (ZeroHedge). Oggi Bowman alle 15:00, dopo la raccolta di questo giro.",
+   "nota": "Bowman oggi: inflazione più persistente del previsto, più attenzione ai rischi al rialzo, ma politica non decisa in anticipo. Prima delle vendite al dettaglio gli swap davano oltre 80% a un rialzo a gennaio (ZeroHedge).",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri due rialzi nel 2027 nelle proiezioni"
@@ -444,6 +479,46 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "Benzinga — US Stocks Mixed; Retail Sales Unchanged",
+   "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november"
+  },
+  {
+   "titolo": "Invezz — Nasdaq opens higher as Nvidia, Micron lead",
+   "url": "https://invezz.com/news/2026/12/16/nasdaq-opens-higher-as-nvidia-micron-lead-tech-stock-recovery-on-wall-street/"
+  },
+  {
+   "titolo": "Federal Reserve — Discorso di Bowman, 16 dicembre",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+  },
+  {
+   "titolo": "Federal Reserve — Produzione industriale (G.17)",
+   "url": "https://www.federalreserve.gov/feeds/g17.html"
+  },
+  {
+   "titolo": "Apple — Micron and Apple expand partnership",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+  },
+  {
+   "titolo": "Benzinga — What's going on with Micron stock",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64198809/micron-technology-stock-is-surging-wednesday-whats-going-on"
+  },
+  {
+   "titolo": "Kitco — Gold sees solid selling pressure after flat retail sales",
+   "url": "https://www.kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers"
+  },
+  {
+   "titolo": "CryptoTicker — Crypto market, 16 dicembre",
+   "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+  },
+  {
+   "titolo": "Kalkine — EIA crude inventories preview",
+   "url": "https://kalkine.com/news/energy/what-will-eia-crude-inventories-show-on-december-16-with-wti-near-usd-76-and-a-09-million-barrel-build-expected"
+  },
+  {
+   "titolo": "Rio Times — US industrial output slips 0.1%",
+   "url": "https://www.riotimesonline.com/united-states-industrial-production-november-2026/"
+  },
   {
    "titolo": "ActionForex — US Retail Sales flat in November",
    "url": "https://www.actionforex.com/live-comments/664375-us-retail-sales-flat-in-november-but-ex-autos-and-gasoline-sales-rise-0-7/"
