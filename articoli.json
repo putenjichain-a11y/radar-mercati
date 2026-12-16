@@ -1,22 +1,65 @@
 {
- "aggiornato": "2026-12-16T08:05:09Z",
+ "aggiornato": "2026-12-16T14:00:29Z",
  "articoli": [
   {
-   "id": "2026-12-16-vendite-dettaglio-attesa",
-   "t": "2026-12-16T07:50:00Z",
-   "categoria": "macro",
-   "titolo": "Vendite al dettaglio USA alle 14:30: il mercato si aspetta consumi fermi",
-   "sottotitolo": "Attese a 0,0% sul mese, −0,1% senza auto; subito dopo arrivano Bowman, l'apertura di New York e i PMI.",
+   "id": "2026-12-16-oro-range",
+   "t": "2026-12-16T13:35:00Z",
+   "categoria": "materie",
+   "titolo": "Oro a 3.645: il dollaro sui massimi rompe il supporto",
+   "sottotitolo": "Sotto i minimi di martedì e di venerdì; spot −1,4% già prima dei dati USA.",
    "testo": [
-    "Alle 14:30 italiane esce il dato sulle vendite al dettaglio di novembre. Le attese raccolte da Investing.com sono 0,0% per il totale (ottobre +0,2%), −0,1% senza le auto (ottobre +0,6%) e +0,4% per il gruppo di controllo, la parte che entra nel calcolo del PIL (ottobre +0,6%).",
-    "Il resto del pomeriggio è fitto: Bowman della Fed alle 15:00, produzione industriale alle 15:15 (attesa +0,1%), PMI flash alle 15:45 (servizi attesi a 54,4, manifattura a 54,0) e scorte di petrolio alle 16:30."
+    "Il future di febbraio è passato da 3.727 a mezzanotte a 3.645 alle 14:30, dopo le vendite al dettaglio USA. Ha perso sia il minimo di martedì (3.673) sia quello di venerdì (3.662), secondo il feed del sito. In tarda mattinata lo spot era a 3.654,76 dollari, −1,4% (MLQ).",
+    "Pesano il dollaro ai massimi da 21 mesi e l'attesa di altri rialzi della Fed, con il biennale americano al 4,68%. Anche il petrolio in recupero non aiuta: l'energia più cara tiene alta l'inflazione, e quindi i tassi. La tensione in Medio Oriente oggi non basta a sostenere il metallo.",
+    "Dal lato dell'offerta, la banca centrale australiana ha comunicato di aver venduto circa 36 tonnellate a partire da fine settembre, a un prezzo medio di 4.140 dollari l'oncia."
    ],
-   "perche": "Con la Fed che sta alzando i tassi, un dato forte può far salire dollaro e rendimenti e pesare su oro e indici. Uno molto debole tende ad aiutare l'oro, mentre per gli indici l'effetto è meno chiaro.",
+   "perche": "L'oro non paga interessi: con tassi e dollaro in salita ha un freno in più. Un ritorno sopra 3.673 direbbe che la rottura era falsa; sotto 3.645 i riferimenti sono i minimi di inizio mese.",
    "livelli": [
-    "NQ: 25.811 minimo della notte, 26.138 massimo",
-    "ES: 6.922 e 6.981",
-    "Oro future: 3.690 e 3.727",
-    "Livelli dal feed del sito, fermo alle 03:48"
+    "Oro future: 3.645, poi 3.613 e 3.595 (minimi dell'1 e 2 dicembre)",
+    "Sopra: 3.673 e 3.727",
+    "Livelli dal feed del sito alle 14:35"
+   ],
+   "asset": [
+    "XAUUSD",
+    "XAGUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — US futures rise as Nvidia steadies; gold falls",
+     "url": "https://mlq.ai/news/us-futures-rise-05-as-nvidia-steadies-gold-falls-14-on-a-firm-dollar/"
+    },
+    {
+     "titolo": "Guardian Gold — Overnight summary, 16 dicembre",
+     "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-16-12-2026/"
+    },
+    {
+     "titolo": "Kitco — Gold and silver rebound despite hotter core PPI",
+     "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-vendite-dettaglio-attesa",
+   "t": "2026-12-16T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Vendite al dettaglio USA ferme, ma i consumi di fondo accelerano",
+   "sottotitolo": "Totale 0,0% come previsto; il gruppo di controllo sale dello 0,7%, quasi il doppio delle attese.",
+   "testo": [
+    "A novembre le vendite al dettaglio americane sono rimaste ferme a 748,7 miliardi di dollari, come si aspettava il mercato. Ottobre è stato rivisto a +0,3% da +0,2%. Senza le auto il dato è 0,0%, contro −0,1% previsto (FXStreet).",
+    "Il totale inganna, perché gli incassi dei distributori di benzina sono scesi del 5,3%. Il gruppo di controllo, la parte che entra nel calcolo del PIL, è salito dello 0,7% contro lo 0,4% atteso. La lettura di ottobre però è stata abbassata: da +0,6% a +0,4% secondo The Standard, a +0,3% secondo ActionForex.",
+    "Nei primi cinque minuti l'oro future è sceso da 3.660 a 3.645, minimo di giornata. Il Nasdaq ha perso una cinquantina di punti, il dollaro è rimasto fermo a 106,3 (feed del sito)."
+   ],
+   "perche": "Consumi solidi danno alla Fed meno motivi per fermarsi: prima del dato un rialzo a gennaio era già prezzato oltre l'80%. Questo pesa sull'oro. Gli indici per ora guardano di più al rimbalzo dei chip.",
+   "livelli": [
+    "Oro future: 3.645 minimo di oggi, 3.673 sopra",
+    "NQ: 26.138 e 26.402",
+    "ES: 6.981 e 7.018",
+    "DXY: 106,41 massimo di oggi",
+    "Livelli dal feed del sito alle 14:35"
    ],
    "asset": [
     "XAUUSD",
@@ -26,12 +69,20 @@
    ],
    "fonti": [
     {
-     "titolo": "Investing.com — Retail sales, PMIs and oil inventories due Wednesday",
-     "url": "https://ca.investing.com/news/stock-market-news/retail-sales-pmis-and-oil-inventories-among-key-economic-data-due-wednesday-93CH-5014848"
+     "titolo": "The Standard (Reuters) — US retail sales unchanged in November",
+     "url": "https://www.thestandard.com.hk/finance/article/351616/US-retail-sales-unchanged-in-November-as-expected"
     },
     {
-     "titolo": "investingLive — US retail sales and three big central bank decisions",
-     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+     "titolo": "FXStreet — US Retail Sales virtually unchanged at $748.7 billion",
+     "url": "https://www.fxstreet.com/news/united-states-retail-sales-virtually-unchanged-at-7487-billion-in-november-202612161336"
+    },
+    {
+     "titolo": "ActionForex — US Retail Sales flat in November",
+     "url": "https://www.actionforex.com/live-comments/664375-us-retail-sales-flat-in-november-but-ex-autos-and-gasoline-sales-rise-0-7/"
+    },
+    {
+     "titolo": "ZeroHedge — Gas-price plunge masks control group growth",
+     "url": "https://www.zerohedge.com/personal-finance/gas-price-plunge-masks-strongest-control-group-growth-2022-us-retail-sales"
     },
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
@@ -40,14 +91,81 @@
    ]
   },
   {
+   "id": "2026-12-16-petrolio-rimbalzo",
+   "t": "2026-12-16T12:30:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio in recupero dai minimi di quattro mesi",
+   "sottotitolo": "Brent oltre 84 dollari dopo il calo delle scorte private USA; alle 16:30 i dati ufficiali.",
+   "testo": [
+    "Il Brent sale dell'1,25% a 84,21 dollari e il WTI dello 0,85% a 76,73, dopo le chiusure di martedì, le più basse da circa quattro mesi. Le scorte private di greggio sono scese di 1,43 milioni di barili, mentre gli analisti ne aspettavano circa 0,9 in più (EnergyNow). Pesa anche l'attacco a una petroliera vicino a Bassora, in Iraq.",
+    "Il quadro di fondo resta abbondante. L'Agenzia internazionale dell'energia vede per il 2027 un eccesso di 2,5 milioni di barili al giorno, meno dei 3,8 stimati prima (TipRanks). In Cina la lavorazione delle raffinerie è calata anche a novembre."
+   ],
+   "perche": "Un petrolio che risale tiene viva la paura dell'inflazione e dei tassi alti. Se le scorte ufficiali confermano il calo, il rimbalzo ha una base in più; se smentiscono, i minimi di martedì tornano vicini.",
+   "livelli": [
+    "Brent: 83,17 chiusura di martedì",
+    "WTI: 76,08 chiusura di martedì"
+   ],
+   "asset": [
+    "USOIL",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "EnergyNow — Oil prices rebound from four-month lows",
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-from-four-month-lows-as-unexpected-u-s-crude-inventory-draw-offsets-oversupply-concerns/"
+    },
+    {
+     "titolo": "TipRanks — Stock Market Today, 16 dicembre",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-pmi-europa-bce",
+   "t": "2026-12-16T09:00:00Z",
+   "categoria": "tassi",
+   "titolo": "L'Europa rallenta alla vigilia della BCE, euro ai minimi da 21 mesi",
+   "sottotitolo": "PMI dell'eurozona a 51,3; Germania e Francia sotto le attese.",
+   "testo": [
+    "Il PMI flash composito dell'eurozona è sceso a dicembre a 51,3 da 51,9, contro 52,0 atteso. La Germania cala a 53,1 da 55,9, la Francia a 46,0, il minimo da sette mesi. Sopra 50 l'attività cresce, sotto si contrae (MLQ, ActionForex).",
+    "L'euro è scivolato a 1,0712 dollari, il livello più basso da 21 mesi (FXStreet). Domani la BCE dovrebbe comunque alzare di un quarto di punto, ma i dati fanno dubitare dei passi successivi. Non tutto è negativo: i nuovi ordini crescono e i prezzi di vendita rallentano."
+   ],
+   "perche": "Se la BCE alza ma lascia capire che si ferma, l'euro può restare debole e il DXY forte, un freno per l'oro. Un tono più deciso di Lagarde alle 14:45 farebbe l'opposto.",
+   "livelli": [
+    "EUR/USD: 1,0712 minimo citato da FXStreet",
+    "DXY: 106,41 sopra, 106,00 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "EURUSD",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — German and French flash PMIs miss forecasts",
+     "url": "https://mlq.ai/news/german-and-french-flash-pmis-miss-forecasts-as-france-shrinks-faster"
+    },
+    {
+     "titolo": "ActionForex — Eurozone PMI Composite falls to 51.3",
+     "url": "https://www.actionforex.com/live-comments/664349-eurozone-pmi-composite-falls-to-51-3-as-cooling-inflation-tempers-ecb-hike-expectations/"
+    },
+    {
+     "titolo": "FXStreet — Euro dives to fresh 21-month lows",
+     "url": "https://www.fxstreet.com/news/euro-dives-to-fresh-21-month-lows-following-soft-eurozone-flash-pmi-data-202612160948"
+    }
+   ]
+  },
+  {
    "id": "2026-12-16-inflazione-uk",
    "t": "2026-12-16T07:00:00Z",
    "categoria": "macro",
    "titolo": "Regno Unito, inflazione ferma al 3,6%: meno del previsto",
-   "sottotitolo": "Core al 2,8% e servizi al 3,7%, alla vigilia della Bank of England.",
+   "sottotitolo": "Core al 2,8%, ma i PMI di dicembre crollano a 50,5 alla vigilia della Bank of England.",
    "testo": [
     "I prezzi al consumo britannici sono saliti del 3,6% nell'anno fino a novembre, come a ottobre. Gli economisti si aspettavano il 3,7% (Investing.com). Sul mese i prezzi sono scesi dello 0,3%.",
-    "Il dato core, senza energia, cibo, alcol e tabacco, resta al 2,8% e i servizi al 3,7%. Domani alle 13:00 italiane decide la Bank of England: è atteso un rialzo dal 4,00% al 4,25%."
+    "Il dato core, senza energia, cibo, alcol e tabacco, resta al 2,8% e i servizi al 3,7%. Domani alle 13:00 italiane decide la Bank of England: è atteso un rialzo dal 4,00% al 4,25%.",
+    "Alle 10:30 è arrivato un segnale debole dall'economia: il PMI flash composito di dicembre è sceso a 50,5 da 53,4, contro 52,7 atteso. I servizi, a 50,5, sono al minimo da sei mesi (MLQ). Londra si prepara quindi ad alzare i tassi mentre la crescita quasi si ferma."
    ],
    "perche": "Un'inflazione sotto le attese toglie un po' di spinta alla sterlina, e una sterlina debole sostiene il dollaro. Conta soprattutto cosa dirà domani la banca centrale sui prossimi passi.",
    "livelli": [
@@ -58,6 +176,10 @@
     "GBPUSD"
    ],
    "fonti": [
+    {
+     "titolo": "MLQ — German and French flash PMIs miss forecasts",
+     "url": "https://mlq.ai/news/german-and-french-flash-pmis-miss-forecasts-as-france-shrinks-faster"
+    },
     {
      "titolo": "Financial Reporter — UK inflation holds at 3.6%",
      "url": "https://www.financialreporter.co.uk/uk-inflation-holds-at-36-ahead-of-rate-decision.html"
@@ -125,12 +247,13 @@
    "testo": [
     "Nvidia ha perso il 3,6% martedì e ha chiuso a 119,22 dollari, circa la metà del record di 239,24 del 6 ottobre. Secondo Reuters, che cita due persone informate, la società ha sospeso verso clienti cinesi le spedizioni di alcuni chip AI che rispettano già le regole USA sull'export. Nelle fonti lette non c'è una conferma dell'azienda.",
     "Restano i problemi di governo societario: il New York Times riferisce di nuove ammissioni dell'amministratore delegato Huang al Congresso sulla sua condotta personale, e il Wall Street Journal di un'indagine della procura di New York (entrambi ripresi da Newsquawk).",
-    "In direzione opposta, l'agenzia cinese Xinhua scrive che Trump e Xi vogliono collaborare sui semiconduttori e che Trump è disposto ad aumentare le vendite. È la versione di Pechino: non ho trovato conferme americane."
+    "In direzione opposta, l'agenzia cinese Xinhua scrive che Trump e Xi vogliono collaborare sui semiconduttori e che Trump è disposto ad aumentare le vendite. È la versione di Pechino: non ho trovato conferme americane.",
+    "Aggiornamento del pomeriggio: il titolo rimbalza prima dell'apertura, fra +1,5% (TipRanks) e circa +6% (PreMarket Daily) a seconda dell'ora. Aiutano il sostegno pubblico di Trump a Huang e le notizie su Nscale, che starebbe trattando con Nvidia una garanzia finanziaria per un data center in West Virginia."
    ],
    "perche": "Nvidia pesa molto sul Nasdaq 100: finché resta sui minimi, i rimbalzi di NQ hanno un freno. Un annuncio ufficiale sui chip, in un senso o nell'altro, può muovere l'indice di colpo.",
    "livelli": [
     "Nvidia: 119,12 minimo di martedì, 123,55 chiusura di lunedì",
-    "NQ: 25.811 e 26.375"
+    "NQ: 26.138 sotto, 26.402 massimo di oggi"
    ],
    "asset": [
     "NQ",
@@ -138,6 +261,14 @@
     "NVDA"
    ],
    "fonti": [
+    {
+     "titolo": "TipRanks — Stock Market Today, 16 dicembre",
+     "url": "https://www.tipranks.com/news/stock-market-today-dec-16-futures-rise-as-chip-stocks-rally-ahead-of-retail-sales"
+    },
+    {
+     "titolo": "PreMarket Daily — Nvidia rebounds premarket",
+     "url": "https://premarketdaily.com/2026/12/16/nvidia-rebounds-6-premarket-as-nscale-deal-talks-offset-chip-ban-fears/"
+    },
     {
      "titolo": "Business Recorder (Reuters) — South Korea shares edge up",
      "url": "https://www.brecorder.com/news/40453894/south-korea-shares-edge-up-after-losses-on-fed-tightening-prospects"
@@ -168,15 +299,16 @@
    "id": "2026-12-16-dollaro-yen-162",
    "t": "2026-12-16T06:20:00Z",
    "categoria": "tassi",
-   "titolo": "Dollaro vicino a 106 e yen oltre 162: cresce il rischio di un intervento",
-   "sottotitolo": "Il DXY è sui massimi da marzo 2025, l'euro scende verso 1,073.",
+   "titolo": "Dollaro oltre 106 e yen oltre 162: cresce il rischio di un intervento",
+   "sottotitolo": "Il DXY tocca 106,41, nuovo massimo da 21 mesi; l'euro scende verso 1,071.",
    "testo": [
     "L'indice del dollaro ha toccato 106,11 martedì, il livello più alto da marzo 2025, e stamattina è poco sopra 106 (FXStreet). L'euro è sceso fino a circa 1,0730 prima dei PMI europei.",
-    "Il dollaro/yen ha superato 162 per la prima volta dall'intervento congiunto di USA e Giappone a luglio (Saxo). Tokyo ha ripetuto gli avvertimenti sul cambio. A pesare sullo yen anche i conti con l'estero: a novembre il deficit commerciale è stato di 1.216,6 miliardi di yen, il doppio del previsto."
+    "Il dollaro/yen ha superato 162 per la prima volta dall'intervento congiunto di USA e Giappone a luglio (Saxo). Tokyo ha ripetuto gli avvertimenti sul cambio. A pesare sullo yen anche i conti con l'estero: a novembre il deficit commerciale è stato di 1.216,6 miliardi di yen, il doppio del previsto.",
+    "In mattinata i PMI europei deboli hanno spinto il DXY fino a 106,41. Dopo le vendite al dettaglio USA è rimasto quasi fermo, a 106,3 (feed del sito)."
    ],
    "perche": "Un dollaro forte frena l'oro. Un intervento giapponese farebbe l'opposto in pochi minuti, con il DXY in caduta e movimenti bruschi anche sugli indici.",
    "livelli": [
-    "DXY: 106,11 massimo di martedì, 105,67 minimo",
+    "DXY: 106,41 massimo di oggi, 106,11 e 106,00 sotto",
     "USD/JPY: 162,15 resistenza e 161,49 supporto (ATFX)"
    ],
    "asset": [
@@ -185,6 +317,10 @@
     "USDJPY"
    ],
    "fonti": [
+    {
+     "titolo": "FXStreet — Euro dives to fresh 21-month lows",
+     "url": "https://www.fxstreet.com/news/euro-dives-to-fresh-21-month-lows-following-soft-eurozone-flash-pmi-data-202612160948"
+    },
     {
      "titolo": "FXStreet — Euro finds interim support ahead of PMI releases",
      "url": "https://www.fxstreet.com/news/euro-finds-interim-support-ahead-of-pmi-releases-outlook-remains-bearish-202612160743"
@@ -244,21 +380,37 @@
    "id": "2026-12-16-bitcoin-etf",
    "t": "2026-12-16T05:45:00Z",
    "categoria": "crypto",
-   "titolo": "Bitcoin torna verso 45.000, ma dagli ETF escono altri 250 milioni",
-   "sottotitolo": "Minimo a circa 43.629 dollari, liquidazioni per 795 milioni in 24 ore.",
+   "titolo": "Bitcoin sotto 44.000: dagli ETF quattro giorni di uscite",
+   "sottotitolo": "Via 777,8 milioni fra il 10 e il 15 dicembre, quasi quanto era entrato nei tre giorni prima.",
    "testo": [
-    "Bitcoin è sceso martedì fino a 43.628,88 dollari, poi è risalito verso 45.000 (Digital Today). Le posizioni chiuse in modo forzato in 24 ore valgono circa 795 milioni di dollari, per il 78% al rialzo.",
-    "Gli ETF USA hanno perso 250,8 milioni martedì, con BlackRock a −140,7 e Fidelity a −111,4 (dati Farside via KuCoin), dopo i 289 milioni di lunedì. L'indice Fear and Greed è a 6, cioè paura estrema."
+    "Bitcoin è sceso a 43.957 dollari alle 12:45 italiane, quasi il 3% in meno di 24 ore prima (Fortune), e dopo i dati USA vale circa 43.800 (CoinDesk). Non segue il rimbalzo dei future sul Nasdaq.",
+    "Gli ETF americani hanno perso 250,8 milioni martedì, con BlackRock a −140,7 e Fidelity a −111,4. È la quarta seduta negativa di fila, per 777,8 milioni in tutto. Fra il 7 e il 9 dicembre ne erano entrati circa 809 (The Coin Republic), in gran parte nel fondo di Fidelity: lo stesso che poi ha guidato le uscite di venerdì con −121,4 milioni (BTC-Pulse)."
    ],
    "perche": "Bitcoin e Nasdaq stanno soffrendo per gli stessi motivi: tassi in salita e meno voglia di rischio. Un nuovo minimo di bitcoin è spesso un segnale di nervosismo anche per i future sugli indici.",
    "livelli": [
-    "Bitcoin: 43.629 minimo di martedì, 45.200–45.800 resistenza (KuCoin)"
+    "Bitcoin: 43.000–44.000 supporto, 45.000–45.200 resistenza, 40.800 minimo di inizio dicembre (The Coin Republic)"
    ],
    "asset": [
     "BTCUSD",
     "NQ"
    ],
    "fonti": [
+    {
+     "titolo": "The Coin Republic — Bitcoin, ETF e livelli",
+     "url": "https://www.thecoinrepublic.com/2026/12/16/bitcoin-price-risks-408k-as-spot-etfs-see-2508m-in-outflows/"
+    },
+    {
+     "titolo": "Fortune — Current price of Bitcoin, 16 dicembre",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026"
+    },
+    {
+     "titolo": "CoinDesk — Live updates, 16 dicembre",
+     "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+    },
+    {
+     "titolo": "BTC-Pulse (dati Farside) — Bitcoin ETF flows, dicembre",
+     "url": "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/"
+    },
     {
      "titolo": "Digital Today — Bitcoin ETF outflows, volatility surges",
      "url": "https://www.digitaltoday.co.kr/en/view/140081/blackrock-fidelity-etfs-see-heavy-outflows-bitcoin-volatility-surges"
@@ -270,41 +422,6 @@
     {
      "titolo": "KuCoin — Crypto Daily Market Report, 16 dicembre",
      "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-16-oro-range",
-   "t": "2026-12-16T05:30:00Z",
-   "categoria": "materie",
-   "titolo": "Oro intorno a 3.700: il dollaro forte ferma il rimbalzo",
-   "sottotitolo": "Future fra 3.673 e 3.748 martedì, stanotte fino a 3.690.",
-   "testo": [
-    "Martedì il future di febbraio ha chiuso ufficialmente a 3.738,1 dollari, +1,3%, aiutato dalle ricoperture e dal calo dei rendimenti (Guardian Gold). Nella notte è tornato verso 3.700, con un minimo a 3.690,5 alle 03:10 (feed del sito).",
-    "Dal lato dell'offerta, la banca centrale australiana ha comunicato di aver venduto circa 36 tonnellate a partire da fine settembre, a un prezzo medio di 4.140 dollari l'oncia. L'argento è intorno a 42,8 dollari."
-   ],
-   "perche": "L'oro è chiuso fra due forze: i rendimenti in calo lo aiutano, il dollaro a 106 lo frena. Le vendite al dettaglio delle 14:30 sono il primo evento della giornata capace di spostare entrambi.",
-   "livelli": [
-    "Oro future: 3.690 e 3.673 sotto, 3.727 e 3.748 sopra",
-    "Livelli dal feed del sito, fermo alle 03:48"
-   ],
-   "asset": [
-    "XAUUSD",
-    "XAGUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "Guardian Gold — Overnight summary, 16 dicembre",
-     "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-16-12-2026/"
-    },
-    {
-     "titolo": "Kitco — Gold and silver rebound despite hotter core PPI",
-     "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
-    },
-    {
-     "titolo": "Radar Mercati — feed prezzi (pv.json)",
-     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },
@@ -421,6 +538,36 @@
    ]
   },
   {
+   "id": "2026-12-15-anthropic-nasdaq100",
+   "t": "2026-12-15T14:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Anthropic entra nel Nasdaq 100 mentre si sbloccano 303 milioni di azioni",
+   "sottotitolo": "Ingresso il 21 dicembre, esce CoreWeave; da martedì possibili vendite dei vecchi soci.",
+   "testo": [
+    "Dal 21 dicembre, prima dell'apertura, entrano nel Nasdaq 100 Anthropic, General Motors, Hilton, Kimberly-Clark e Medline. Escono CoreWeave, Alnylam, DexCom, Microchip e Old Dominion (Yahoo Finance). JPMorgan stima che i fondi che copiano gli indici dovranno comprare circa 12,7 miliardi di dollari di azioni Anthropic (FinanceFeeds).",
+    "Nel verso opposto, martedì 15 è scaduto il primo blocco alle vendite: fino a 303 milioni di azioni, circa 37 miliardi al prezzo di venerdì (121,64 dollari). Altri sblocchi sono previsti il 5 e il 19 gennaio e il 2 febbraio. Non ho trovato dati verificati su quante azioni siano state vendute davvero."
+   ],
+   "perche": "Il ribilanciamento muove volumi grandi nella seduta di venerdì 18, che coincide con la decisione della Bank of Japan. Su NQ si possono vedere scambi anomali verso la chiusura.",
+   "livelli": [
+    "Anthropic: 83 dollari prezzo di collocamento, 126 record di chiusura (FinanceFeeds)"
+   ],
+   "asset": [
+    "NQ",
+    "ANT",
+    "CRWV"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Anthropic to join Nasdaq 100",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html"
+    },
+    {
+     "titolo": "FinanceFeeds — Anthropic lock-up expiration",
+     "url": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+    }
+   ]
+  },
+  {
    "id": "2026-12-15-ppi",
    "t": "2026-12-15T13:30:00Z",
    "categoria": "macro",
@@ -445,6 +592,44 @@
     {
      "titolo": "Babypips — U.S. PPI Nov. 2026",
      "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-nvidia-pagamenti-noleggio",
+   "t": "2026-12-15T10:52:00Z",
+   "categoria": "azionario",
+   "titolo": "Nvidia, un anno per pagare ad Amazon e chip a noleggio: cambia la cassa",
+   "sottotitolo": "Amazon ha 364 giorni, Meta 90; StoneX stima 31 miliardi di ricavi spostati sul noleggio.",
+   "testo": [
+    "Secondo il Financial Times, Nvidia ha dato ad Amazon 364 giorni per pagare i chip di un contratto firmato quest'anno, e a Meta 90 giorni. Di solito il saldo arriva poco dopo la consegna. I tempi medi di incasso sono passati da 51 a 64 giorni fra gennaio e ottobre, e i crediti verso clienti sono più che raddoppiati (Yahoo Finance), fino a 81 miliardi di dollari (Longbridge).",
+    "C'è poi il piano per noleggiare i nuovi sistemi, descritto da Huang in un testo per la commissione Intelligence della Camera. L'analista di StoneX calcola che circa 31 miliardi di ricavi annui passerebbero dalla vendita immediata a incassi distribuiti nel tempo. Ha abbassato l'obiettivo di prezzo da 270 a 200 dollari, mantenendo il giudizio positivo (Yahoo Finance)."
+   ],
+   "perche": "Vendere a credito o a noleggio tiene alta la domanda oggi, ma sposta i soldi più avanti. È uno dei motivi per cui il titolo vale circa metà del record di ottobre, e Nvidia pesa molto sul Nasdaq 100.",
+   "livelli": [
+    "Nvidia: 119,22 chiusura di martedì",
+    "NQ: 26.138 e 26.402 (feed del sito, 14:35)"
+   ],
+   "asset": [
+    "NQ",
+    "NVDA"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Nvidia extends payment terms, FT reports",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-extends-ai-chip-payment-105237085.html"
+    },
+    {
+     "titolo": "Longbridge — Nvidia extends payment terms to one year",
+     "url": "https://longbridge.com/en/news/308878749"
+    },
+    {
+     "titolo": "Yahoo Finance — Nvidia faces $31B revenue shift, StoneX says",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-31b-revenue-shift-150215006.html"
     },
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
@@ -515,6 +700,97 @@
     {
      "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
      "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-tregua-ucraina",
+   "t": "2026-12-14T18:11:00Z",
+   "categoria": "macro",
+   "titolo": "Russia e Ucraina, tre tregue brevi per le feste",
+   "sottotitolo": "Stop ai combattimenti a Natale, Capodanno e Natale ortodosso; i precedenti non sono buoni.",
+   "testo": [
+    "Il ministero della Difesa russo ha confermato tre pause: 24–26 dicembre, 31 dicembre–2 gennaio e 6–8 gennaio, sempre dalla mezzanotte e un minuto di Mosca. Prevedono lo stop ad artiglieria, missili, attacchi aerei e droni. Kiev ha dato segnali di sostegno (Euronews).",
+    "L'intesa è arrivata dopo le telefonate di Trump con Putin e Zelensky dell'11 dicembre. Nei mesi scorsi tregue simili sono state in gran parte violate, con accuse da entrambe le parti (Al Jazeera)."
+   ],
+   "perche": "Due giorni di pausa non cambiano l'offerta di energia. Se però le tregue reggono e aprono un negoziato, possono togliere un po' di premio al rischio da petrolio e oro. Una violazione pesante farebbe il contrario.",
+   "livelli": [
+    "Nessun livello specifico: date da seguire 24 e 31 dicembre, 6 gennaio"
+   ],
+   "asset": [
+    "USOIL",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Euronews — Russian defence ministry confirms holiday ceasefires",
+     "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
+    },
+    {
+     "titolo": "Al Jazeera — Russia, Ukraine agree holiday ceasefire",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-trump-cina-petrolio",
+   "t": "2026-12-14T18:00:00Z",
+   "categoria": "materie",
+   "titolo": "Trump offre petrolio alla Cina, ma un accordo ancora non c'è",
+   "sottotitolo": "L'idea arriva al G20 di Miami: greggio americano raffinato in Cina. Nessun volume, nessuna conferma da Pechino.",
+   "testo": [
+    "Al G20 di Miami, con Xi seduto accanto, Trump ha detto di sperare in un accordo per mandare greggio americano nelle raffinerie cinesi. Non ha dato quantità né tempi, e Pechino non ha confermato trattative (MLQ, che cita Bloomberg). La Casa Bianca non si aspettava annunci formali dalla cena di martedì. Nelle pagine lette non ho trovato un esito del vertice.",
+    "Si parte da zero: secondo i dati EIA gli Stati Uniti non hanno venduto greggio alla Cina da marzo 2025 a settembre 2026, mentre nel 2023 erano 459.000 barili al giorno (The Company Chronicle). Gli impianti americani hanno lavorato da maggio a settembre oltre il 95% della capacità; quelli cinesi possono trattare fra 18,5 e 18,8 milioni di barili al giorno."
+   ],
+   "perche": "Il prezzo non ci ha creduto: martedì il Brent ha chiuso ai minimi da quattro mesi. Un accordo vero sarebbe un segnale di distensione, utile agli indici. Da ricordare anche la tregua sui dazi: una fonte indica il 10 gennaio come scadenza, ma l'11 dicembre ne era stata riportata la proroga.",
+   "livelli": [
+    "Brent: 83,17 chiusura di martedì"
+   ],
+   "asset": [
+    "USOIL",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Trump floats US oil for China's refineries",
+     "url": "https://thecompanychronicle.com/story/g20-trump-china-oil-refining-us-crude-exports-december-14-2026"
+    },
+    {
+     "titolo": "MLQ — Trump hopes to send US oil to China for refining",
+     "url": "https://mlq.ai/news/trump-says-he-hopes-to-send-us-oil-to-china-for-refining-in-a-xi-deal/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-strategy-strc",
+   "t": "2026-12-14T16:11:00Z",
+   "categoria": "crypto",
+   "titolo": "Strategy ricompra le proprie azioni privilegiate, pochi bitcoin",
+   "sottotitolo": "In una settimana 307 milioni per le STRC e solo 24 per bitcoin.",
+   "testo": [
+    "Fra il 7 e il 13 dicembre Strategy ha venduto 5,55 milioni di nuove azioni ordinarie, incassando 364,9 milioni di dollari. Ne ha spesi 307,2 per ricomprare 3,34 milioni di privilegiate STRC, pagate in media 91,93 dollari contro un valore nominale di 100. Solo 23,8 milioni sono andati in bitcoin: 500 monete a circa 47.590 dollari (TokenPost).",
+    "È la seconda settimana di fila con lo stesso schema. Il programma di riacquisto è salito da 4 a 5 miliardi, con 1,29 ancora disponibili. La società possiede 853.500 bitcoin, costati in media 75.392 dollari, e ha 3,68 miliardi di riserva in contanti (TipRanks, TokenPost)."
+   ],
+   "perche": "Strategy è stata a lungo uno dei compratori più regolari di bitcoin. Se i soldi raccolti servono a sistemare il proprio debito verso gli azionisti privilegiati, al mercato manca una parte della domanda, mentre anche gli ETF vedono uscite.",
+   "livelli": [
+    "Bitcoin: 43.000–44.000 supporto (The Coin Republic)"
+   ],
+   "asset": [
+    "BTCUSD",
+    "MSTR"
+   ],
+   "fonti": [
+    {
+     "titolo": "TokenPost — Strategy repurchases 3.34 million STRC shares",
+     "url": "https://www.tokenpost.com/news/business/74636"
+    },
+    {
+     "titolo": "TipRanks — Strategy, bitcoin e programma di riacquisto",
+     "url": "https://www.tipranks.com/news/company-announcements/strategy-reports-bitcoin-purchases-and-expanded-repurchase-authorization-2"
+    },
+    {
+     "titolo": "The Coin Republic — Bitcoin, ETF e livelli",
+     "url": "https://www.thecoinrepublic.com/2026/12/16/bitcoin-price-risks-408k-as-spot-etfs-see-2508m-in-outflows/"
     }
    ]
   },
@@ -1454,6 +1730,34 @@
     {
      "titolo": "24/7 Wall St. — Nasdaq Composite Today: inflation and AI financing jitters",
      "url": "https://247wallst.com/investing/2026/12/10/nasdaq-composite-today-inflation-and-ai-financing-jitters-raising-tech-fears"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-oro-2027-wgc",
+   "t": "2026-12-10T12:00:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, il World Gold Council vede un 2027 piatto ma con più spazio in alto",
+   "sottotitolo": "Scenario base entro il 5% dai prezzi di fine novembre, dopo un 2026 a −16%.",
+   "testo": [
+    "L'oro aveva superato 5.500 dollari a fine gennaio e ha chiuso novembre in calo del 16% da inizio anno. Con i prezzi di oggi, intorno a 3.650, è circa un terzo sotto quel massimo. Se finisse così sarebbe l'anno peggiore dal 2013.",
+    "Per il 2027 il World Gold Council descrive tre strade, che chiama ipotesi e non previsioni: prezzi entro ±5% nel caso base; fino a −10% se inflazione e dollaro restano forti; +10–20% se l'economia rallenta o i mercati correggono. Le banche centrali hanno comprato 675 tonnellate in nove mesi e gli ETF sull'oro hanno raccolto quasi 40 miliardi di dollari."
+   ],
+   "perche": "Il caso negativo, con dollaro e inflazione forti, somiglia molto a quello che il mercato vive in questi giorni. Va ricordato che il World Gold Council rappresenta le società minerarie dell'oro.",
+   "livelli": [
+    "Oro future: 3.645 minimo di oggi, 3.595 minimo di inizio dicembre (feed del sito)"
+   ],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "World Gold Council — Gold's 2027 Outlook",
+     "url": "https://www.gold.org/news-and-events/press-releases/golds-2027-outlook-upside-potential-outweighs-downside-risks"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },
