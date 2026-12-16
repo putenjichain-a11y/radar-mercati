@@ -1,6 +1,576 @@
 {
- "aggiornato": "2026-12-11T14:54:20Z",
+ "aggiornato": "2026-12-16T08:05:09Z",
  "articoli": [
+  {
+   "id": "2026-12-16-vendite-dettaglio-attesa",
+   "t": "2026-12-16T07:50:00Z",
+   "categoria": "macro",
+   "titolo": "Vendite al dettaglio USA alle 14:30: il mercato si aspetta consumi fermi",
+   "sottotitolo": "Attese a 0,0% sul mese, −0,1% senza auto; subito dopo arrivano Bowman, l'apertura di New York e i PMI.",
+   "testo": [
+    "Alle 14:30 italiane esce il dato sulle vendite al dettaglio di novembre. Le attese raccolte da Investing.com sono 0,0% per il totale (ottobre +0,2%), −0,1% senza le auto (ottobre +0,6%) e +0,4% per il gruppo di controllo, la parte che entra nel calcolo del PIL (ottobre +0,6%).",
+    "Il resto del pomeriggio è fitto: Bowman della Fed alle 15:00, produzione industriale alle 15:15 (attesa +0,1%), PMI flash alle 15:45 (servizi attesi a 54,4, manifattura a 54,0) e scorte di petrolio alle 16:30."
+   ],
+   "perche": "Con la Fed che sta alzando i tassi, un dato forte può far salire dollaro e rendimenti e pesare su oro e indici. Uno molto debole tende ad aiutare l'oro, mentre per gli indici l'effetto è meno chiaro.",
+   "livelli": [
+    "NQ: 25.811 minimo della notte, 26.138 massimo",
+    "ES: 6.922 e 6.981",
+    "Oro future: 3.690 e 3.727",
+    "Livelli dal feed del sito, fermo alle 03:48"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — Retail sales, PMIs and oil inventories due Wednesday",
+     "url": "https://ca.investing.com/news/stock-market-news/retail-sales-pmis-and-oil-inventories-among-key-economic-data-due-wednesday-93CH-5014848"
+    },
+    {
+     "titolo": "investingLive — US retail sales and three big central bank decisions",
+     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-inflazione-uk",
+   "t": "2026-12-16T07:00:00Z",
+   "categoria": "macro",
+   "titolo": "Regno Unito, inflazione ferma al 3,6%: meno del previsto",
+   "sottotitolo": "Core al 2,8% e servizi al 3,7%, alla vigilia della Bank of England.",
+   "testo": [
+    "I prezzi al consumo britannici sono saliti del 3,6% nell'anno fino a novembre, come a ottobre. Gli economisti si aspettavano il 3,7% (Investing.com). Sul mese i prezzi sono scesi dello 0,3%.",
+    "Il dato core, senza energia, cibo, alcol e tabacco, resta al 2,8% e i servizi al 3,7%. Domani alle 13:00 italiane decide la Bank of England: è atteso un rialzo dal 4,00% al 4,25%."
+   ],
+   "perche": "Un'inflazione sotto le attese toglie un po' di spinta alla sterlina, e una sterlina debole sostiene il dollaro. Conta soprattutto cosa dirà domani la banca centrale sui prossimi passi.",
+   "livelli": [
+    "GBP/USD: 1,2812 e 1,2795 sotto, 1,2863 sopra (livelli ATFX)"
+   ],
+   "asset": [
+    "DXY",
+    "GBPUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Financial Reporter — UK inflation holds at 3.6%",
+     "url": "https://www.financialreporter.co.uk/uk-inflation-holds-at-36-ahead-of-rate-decision.html"
+    },
+    {
+     "titolo": "Investing.com — UK inflation holds at 3.6% ahead of BoE",
+     "url": "https://ca.investing.com/news/economic-indicators/uk-inflation-holds-at-36-ahead-of-bank-of-england-decision-5015737"
+    },
+    {
+     "titolo": "Pomegra — BoE, ECB and BoJ hikes due this week",
+     "url": "https://pomegra.io/news/ecb-policy-rate-boe-ecb-and-boj-hikes-due-this-week"
+    },
+    {
+     "titolo": "ATFX — Daily Market Highlight, 16 dicembre",
+     "url": "https://www.atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-asia-recupero",
+   "t": "2026-12-16T06:55:00Z",
+   "categoria": "azionario",
+   "titolo": "Asia, dal crollo al recupero: Seul e Taiwan chiudono in rialzo",
+   "sottotitolo": "Il Kospi passa da circa −3% a +0,8%, Taiwan guadagna il 2,1%; Sydney resta indietro.",
+   "testo": [
+    "La seduta è partita male dopo il calo di Nvidia. Il Kospi è sceso fino a 4.862, poi ha chiuso a 5.050,59 (+0,8%) con SK Hynix a +2,6%. Taiwan ha finito a +2,1%, mentre il Nikkei ha limitato la perdita allo 0,3%, a 58.033 punti (MLQ).",
+    "Male Sydney, −1,3%, con le banche in forte calo. In Australia il PMI flash composito di dicembre è sceso a 45,7, quindi in contrazione (Newsquawk)."
+   ],
+   "perche": "Il recupero dei chip asiatici ha accompagnato quello dei future USA dai minimi delle 02:40. Se regge anche con l'apertura europea, il minimo della notte diventa il primo riferimento per il pomeriggio.",
+   "livelli": [
+    "NQ: 25.811,5 minimo delle 02:40, 26.097 alle 03:48",
+    "ES: 6.922,25 e 6.970,25",
+    "Livelli dal feed del sito, fermo alle 03:48"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — Asia, seduta del 16 dicembre",
+     "url": "https://mlq.ai/news/nikkei-falls-19-and-kospi-24-as-nvidias-slide-hits-asian-chip-stocks/"
+    },
+    {
+     "titolo": "Investing.com — Asia stocks dip as AI concerns weigh",
+     "url": "https://za.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-4630465"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-nvidia-cina",
+   "t": "2026-12-16T06:30:00Z",
+   "categoria": "azionario",
+   "breaking": true,
+   "titolo": "Nvidia sotto 120 dollari: avrebbe fermato alcune spedizioni di chip in Cina",
+   "sottotitolo": "Il titolo chiude a 119,22, minimo da maggio 2025; Pechino parla di cooperazione sui chip.",
+   "testo": [
+    "Nvidia ha perso il 3,6% martedì e ha chiuso a 119,22 dollari, circa la metà del record di 239,24 del 6 ottobre. Secondo Reuters, che cita due persone informate, la società ha sospeso verso clienti cinesi le spedizioni di alcuni chip AI che rispettano già le regole USA sull'export. Nelle fonti lette non c'è una conferma dell'azienda.",
+    "Restano i problemi di governo societario: il New York Times riferisce di nuove ammissioni dell'amministratore delegato Huang al Congresso sulla sua condotta personale, e il Wall Street Journal di un'indagine della procura di New York (entrambi ripresi da Newsquawk).",
+    "In direzione opposta, l'agenzia cinese Xinhua scrive che Trump e Xi vogliono collaborare sui semiconduttori e che Trump è disposto ad aumentare le vendite. È la versione di Pechino: non ho trovato conferme americane."
+   ],
+   "perche": "Nvidia pesa molto sul Nasdaq 100: finché resta sui minimi, i rimbalzi di NQ hanno un freno. Un annuncio ufficiale sui chip, in un senso o nell'altro, può muovere l'indice di colpo.",
+   "livelli": [
+    "Nvidia: 119,12 minimo di martedì, 123,55 chiusura di lunedì",
+    "NQ: 25.811 e 26.375"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "NVDA"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — South Korea shares edge up",
+     "url": "https://www.brecorder.com/news/40453894/south-korea-shares-edge-up-after-losses-on-fed-tightening-prospects"
+    },
+    {
+     "titolo": "Saxo — Morning Brew, 16 dicembre 2026",
+     "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    },
+    {
+     "titolo": "Unbiased Headlines — Nvidia closes 50% below October record",
+     "url": "https://unbiasedheadlines.com/article/nvidia-closes-50-below-october-record-as-nyt-reports-huang-told-lawmakers"
+    },
+    {
+     "titolo": "Investing.com — Asia stocks dip as AI concerns weigh",
+     "url": "https://za.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-4630465"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-dollaro-yen-162",
+   "t": "2026-12-16T06:20:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro vicino a 106 e yen oltre 162: cresce il rischio di un intervento",
+   "sottotitolo": "Il DXY è sui massimi da marzo 2025, l'euro scende verso 1,073.",
+   "testo": [
+    "L'indice del dollaro ha toccato 106,11 martedì, il livello più alto da marzo 2025, e stamattina è poco sopra 106 (FXStreet). L'euro è sceso fino a circa 1,0730 prima dei PMI europei.",
+    "Il dollaro/yen ha superato 162 per la prima volta dall'intervento congiunto di USA e Giappone a luglio (Saxo). Tokyo ha ripetuto gli avvertimenti sul cambio. A pesare sullo yen anche i conti con l'estero: a novembre il deficit commerciale è stato di 1.216,6 miliardi di yen, il doppio del previsto."
+   ],
+   "perche": "Un dollaro forte frena l'oro. Un intervento giapponese farebbe l'opposto in pochi minuti, con il DXY in caduta e movimenti bruschi anche sugli indici.",
+   "livelli": [
+    "DXY: 106,11 massimo di martedì, 105,67 minimo",
+    "USD/JPY: 162,15 resistenza e 161,49 supporto (ATFX)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "USDJPY"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXStreet — Euro finds interim support ahead of PMI releases",
+     "url": "https://www.fxstreet.com/news/euro-finds-interim-support-ahead-of-pmi-releases-outlook-remains-bearish-202612160743"
+    },
+    {
+     "titolo": "Saxo — Morning Brew, 16 dicembre 2026",
+     "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    },
+    {
+     "titolo": "ATFX — Daily Market Highlight, 16 dicembre",
+     "url": "https://www.atfxcapital.com/en/analysis/market-news/20261216-daily-market-highlight"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-banche-centrali-settimana",
+   "t": "2026-12-16T06:10:00Z",
+   "categoria": "tassi",
+   "titolo": "BCE, Londra e Tokyo: tre rialzi dei tassi attesi in due giorni",
+   "sottotitolo": "Giovedì Bank of England alle 13:00 e BCE alle 14:15, venerdì Bank of Japan.",
+   "testo": [
+    "Il mercato si aspetta un quarto di punto da tutte e tre. La Bank of England passerebbe dal 4,00% al 4,25%, la BCE porterebbe il tasso sui depositi dal 2,50% al 2,75%, la Bank of Japan salirebbe dall'1,25% all'1,50%, il livello più alto dal 1995.",
+    "Per la BCE il sondaggio Reuters è unanime: tutti i 73 economisti prevedono il rialzo, ma si dividono su quello che viene dopo. Lagarde parla alle 14:45. Per Tokyo non c'è un orario fisso."
+   ],
+   "perche": "Se il rialzo è già nei prezzi, a muovere il mercato sono le parole sul 2027. Un tono più duro del previsto da BCE o Bank of Japan può togliere forza al dollaro e aiutare l'oro.",
+   "livelli": [
+    "DXY: 106,11 sopra, 105,67 e 105,44 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Pomegra — BoE, ECB and BoJ hikes due this week",
+     "url": "https://pomegra.io/news/ecb-policy-rate-boe-ecb-and-boj-hikes-due-this-week"
+    },
+    {
+     "titolo": "Political.org — Bank of Japan poised to lift rates",
+     "url": "https://political.org/2026/12/15/bank-of-japan-poised-to-lift-rates-to-31-year-high-on-friday-and-signal-more-hikes-in-2027/"
+    },
+    {
+     "titolo": "investingLive — US retail sales and three big central bank decisions",
+     "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-bitcoin-etf",
+   "t": "2026-12-16T05:45:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin torna verso 45.000, ma dagli ETF escono altri 250 milioni",
+   "sottotitolo": "Minimo a circa 43.629 dollari, liquidazioni per 795 milioni in 24 ore.",
+   "testo": [
+    "Bitcoin è sceso martedì fino a 43.628,88 dollari, poi è risalito verso 45.000 (Digital Today). Le posizioni chiuse in modo forzato in 24 ore valgono circa 795 milioni di dollari, per il 78% al rialzo.",
+    "Gli ETF USA hanno perso 250,8 milioni martedì, con BlackRock a −140,7 e Fidelity a −111,4 (dati Farside via KuCoin), dopo i 289 milioni di lunedì. L'indice Fear and Greed è a 6, cioè paura estrema."
+   ],
+   "perche": "Bitcoin e Nasdaq stanno soffrendo per gli stessi motivi: tassi in salita e meno voglia di rischio. Un nuovo minimo di bitcoin è spesso un segnale di nervosismo anche per i future sugli indici.",
+   "livelli": [
+    "Bitcoin: 43.629 minimo di martedì, 45.200–45.800 resistenza (KuCoin)"
+   ],
+   "asset": [
+    "BTCUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Digital Today — Bitcoin ETF outflows, volatility surges",
+     "url": "https://www.digitaltoday.co.kr/en/view/140081/blackrock-fidelity-etfs-see-heavy-outflows-bitcoin-volatility-surges"
+    },
+    {
+     "titolo": "KuCoin (dati Farside) — Bitcoin ETF, deflussi per 250,8 milioni",
+     "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-250-8m-net-outflow-ethereum-etfs-record-14m-net-inflow"
+    },
+    {
+     "titolo": "KuCoin — Crypto Daily Market Report, 16 dicembre",
+     "url": "https://kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-oro-range",
+   "t": "2026-12-16T05:30:00Z",
+   "categoria": "materie",
+   "titolo": "Oro intorno a 3.700: il dollaro forte ferma il rimbalzo",
+   "sottotitolo": "Future fra 3.673 e 3.748 martedì, stanotte fino a 3.690.",
+   "testo": [
+    "Martedì il future di febbraio ha chiuso ufficialmente a 3.738,1 dollari, +1,3%, aiutato dalle ricoperture e dal calo dei rendimenti (Guardian Gold). Nella notte è tornato verso 3.700, con un minimo a 3.690,5 alle 03:10 (feed del sito).",
+    "Dal lato dell'offerta, la banca centrale australiana ha comunicato di aver venduto circa 36 tonnellate a partire da fine settembre, a un prezzo medio di 4.140 dollari l'oncia. L'argento è intorno a 42,8 dollari."
+   ],
+   "perche": "L'oro è chiuso fra due forze: i rendimenti in calo lo aiutano, il dollaro a 106 lo frena. Le vendite al dettaglio delle 14:30 sono il primo evento della giornata capace di spostare entrambi.",
+   "livelli": [
+    "Oro future: 3.690 e 3.673 sotto, 3.727 e 3.748 sopra",
+    "Livelli dal feed del sito, fermo alle 03:48"
+   ],
+   "asset": [
+    "XAUUSD",
+    "XAGUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Guardian Gold — Overnight summary, 16 dicembre",
+     "url": "https://guardian-gold.com.au/market-updates/overnight-summary-precious-metals-prices-16-12-2026/"
+    },
+    {
+     "titolo": "Kitco — Gold and silver rebound despite hotter core PPI",
+     "url": "https://www.kitco.com/news/article/2026-12-15/gold-and-silver-prices-rebound-despite-hotter-expected-core-ppi-kitco-am"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-wall-street",
+   "t": "2026-12-15T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street giù ancora: il Dow cancella i guadagni del 2026",
+   "sottotitolo": "S&P 500 −1,3% a 6.893, Dow −1,6%, VIX a 25,4.",
+   "testo": [
+    "Martedì l'S&P 500 ha chiuso a 6.893,46 (−1,3%), dopo essere sceso sotto 7.000 già lunedì. Il Nasdaq Composite ha perso lo 0,87% a 23.106,43 e il Dow l'1,62% a 47.713,51, ora sotto il livello di fine 2025 (Yahoo Finance).",
+    "Hanno pesato i prezzi alla produzione core più alti del previsto, il nuovo calo di Nvidia e il petrolio debole, che ha trascinato i titoli dell'energia. Tutti i settori hanno chiuso in rosso (Newsquawk). Anche l'Europa è scesa: Stoxx 600 −1,2%, con le banche a −2,6%."
+   ],
+   "perche": "La debolezza non riguarda più solo la tecnologia: banche, energia e industria scendono insieme. Con il VIX sopra 25 i movimenti restano ampi in entrambe le direzioni.",
+   "livelli": [
+    "S&P 500: 6.893 chiusura, 7.000 resistenza",
+    "ES: 6.922 minimo della notte"
+   ],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Dow erases 2026 gains",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Europe's STOXX 600 drops over 1%",
+     "url": "https://www.brecorder.com/news/40453818/europes-stoxx-600-drop-over-1pc-on-bank-sector-losses"
+    },
+    {
+     "titolo": "Eurasia Business News — Stock Market Today, 15 dicembre",
+     "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-williams-goldman",
+   "t": "2026-12-15T20:30:00Z",
+   "categoria": "tassi",
+   "titolo": "Fed, Williams vede altri rialzi nel 2027 e Goldman li anticipa a gennaio",
+   "sottotitolo": "Il mercato dà circa l'81% a un rialzo a fine gennaio.",
+   "testo": [
+    "John Williams, presidente della Fed di New York, ha detto che l'anno prossimo servirà probabilmente altra stretta. Vede l'inflazione vicino al 2,5% nel 2027 e al 2% nel 2029, con un'economia forte.",
+    "Goldman Sachs ha spostato da marzo a gennaio la sua previsione per il prossimo rialzo da un quarto di punto (Newsquawk). Il FedWatch di CME indica circa l'81% per la riunione del 26–27 gennaio. Il rendimento del decennale è comunque sceso a circa 4,84%, per la ricerca di sicurezza."
+   ],
+   "perche": "Tassi attesi più alti sostengono il dollaro e pesano su oro e titoli tecnologici. Il calo del decennale dice però che il mercato comincia a pensare anche al rallentamento.",
+   "livelli": [
+    "Decennale USA: circa 4,84%",
+    "Due anni: circa 4,69%"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    },
+    {
+     "titolo": "Saxo — Morning Brew, 16 dicembre 2026",
+     "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    },
+    {
+     "titolo": "Investing.com — Asia stocks dip as AI concerns weigh",
+     "url": "https://za.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-4630465"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-petrolio-minimi",
+   "t": "2026-12-15T19:30:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio ai minimi da agosto, anche con le navi colpite a Hormuz",
+   "sottotitolo": "Brent a 83,17 e WTI a 76,08: prevale il timore di troppa offerta nel 2027.",
+   "testo": [
+    "Martedì il Brent ha chiuso a 83,17 dollari e il WTI a 76,08, entrambi in calo di circa l'1,9%. Secondo Reuters pesano la domanda debole, soprattutto in Cina, e l'idea che le scorte mondiali cresceranno l'anno prossimo.",
+    "Le tensioni non mancano. Lunedì una metaniera in uscita dallo Stretto di Hormuz è stata colpita da un proiettile non identificato, e i Pasdaran iraniani parlano di due petroliere finite su mine. Stanotte il Brent è risalito di circa lo 0,5%: le scorte private USA sono calate di 1,4 milioni di barili, contro un aumento atteso di 0,5."
+   ],
+   "perche": "Petrolio più basso vuol dire meno inflazione in arrivo e può frenare i rendimenti. Un blocco vero del traffico a Hormuz ribalterebbe il quadro in fretta. Alle 16:30 escono le scorte ufficiali.",
+   "livelli": [
+    "Brent: 83,17 chiusura di martedì",
+    "WTI: 76,08"
+   ],
+   "asset": [
+    "WTI",
+    "BRENT",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters via WTBX — Oil prices fall to four-month low",
+     "url": "https://wtbx.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — LNG tanker hit in Strait of Hormuz",
+     "url": "https://www.brecorder.com/news/40453741/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+    },
+    {
+     "titolo": "Saxo — Morning Brew, 16 dicembre 2026",
+     "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-ppi",
+   "t": "2026-12-15T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Prezzi alla produzione USA: totale in calo, ma il core è il doppio del previsto",
+   "sottotitolo": "Indice −0,1% sul mese, core +0,4% contro +0,2% atteso.",
+   "testo": [
+    "A novembre i prezzi alla produzione sono scesi dello 0,1%, grazie alla benzina (−15,6%). Senza cibo ed energia sono invece saliti dello 0,4%, il doppio delle attese. Ottobre è stato rivisto al ribasso: +0,1% il totale, 0,0% il core (Babypips).",
+    "Sull'anno il totale rallenta al 5,7%, il core è al 4,9%. Dopo l'uscita il future NQ è sceso da 26.554 a 26.438 in dieci minuti, e l'oro da 3.730 a circa 3.716 (feed del sito)."
+   ],
+   "perche": "L'energia abbassa il dato generale, ma i servizi continuano a rincarare. È il tipo di inflazione che preoccupa la Fed e che tiene vive le attese di un rialzo a gennaio.",
+   "livelli": [
+    "NQ: 26.579 massimo prima del dato",
+    "Oro future: 3.748 massimo di martedì"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Babypips — U.S. PPI Nov. 2026",
+     "url": "https://www.babypips.com/news/headline-us-ppi-november-2026-core-rises-headline-falls"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-15-rame-minimo",
+   "t": "2026-12-15T10:00:00Z",
+   "categoria": "materie",
+   "titolo": "Rame al minimo da un anno, oltre il 20% sotto il record",
+   "sottotitolo": "A Londra fino a 11.490,5 dollari la tonnellata.",
+   "testo": [
+    "Il rame sul mercato di Londra è sceso martedì fino a 11.490,5 dollari la tonnellata, il livello più basso dal 12 dicembre dell'anno scorso. A settembre aveva toccato il record di 14.694 (The National).",
+    "Pesano i dubbi sugli investimenti nei data center, i tassi in salita e il dollaro forte. A Shanghai le scorte sono cresciute di oltre un terzo in una settimana (Seoul Economic Daily). Deboli anche i dati cinesi di novembre: produzione industriale +4,6%, sotto il 5,0% previsto."
+   ],
+   "perche": "Il rame è un termometro della crescita e della spesa per l'intelligenza artificiale. Se continua a scendere, conferma la stessa paura che pesa sul Nasdaq.",
+   "livelli": [
+    "Rame LME: 11.490,5 minimo di martedì"
+   ],
+   "asset": [
+    "COPPER",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "The National — Copper falls to lowest in a year",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/15/copper-falls-to-lowest-in-a-year-as-tech-sell-off-and-rate-fears-weigh/"
+    },
+    {
+     "titolo": "Seoul Economic Daily — Copper falls to one-year low",
+     "url": "https://en.sedaily.com/world/2026/12/15/copper-falls-to-one-year-low-on-ai-doubts-stronger-dollar"
+    },
+    {
+     "titolo": "Peter Lewis — Asian Business and Finance Briefing",
+     "url": "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-ec8"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-oracle-conti",
+   "t": "2026-12-14T21:05:00Z",
+   "categoria": "azionario",
+   "titolo": "Oracle, ricavi +38% e titolo in forte rialzo, ma la cassa resta in rosso",
+   "sottotitolo": "Cloud +80%; flusso di cassa libero negativo per 24,4 miliardi nel trimestre.",
+   "testo": [
+    "Nel trimestre chiuso a novembre Oracle ha incassato 22,1 miliardi di dollari, il 38% in più. Il cloud sale dell'80% a 14,3 miliardi. Per il trimestre in corso la società prevede ricavi in crescita fra il 36% e il 40% in dollari. Martedì il titolo ha guadagnato poco meno del 10%.",
+    "Il rovescio sono gli investimenti: fra 90 e 95 miliardi nell'anno fiscale, con un flusso di cassa libero di −24,4 miliardi nel solo trimestre. Nella notte il Financial Times ha scritto che Oracle dovrà restituire circa 13,3 miliardi a clienti per contratti saltati con le nuove regole sui chip (via Newsquawk)."
+   ],
+   "perche": "La domanda di cloud per l'AI c'è, ma il mercato guarda a chi la paga. Il rialzo di Oracle non è bastato a tenere su gli indici. Giovedì tocca a Micron.",
+   "livelli": [
+    "NQ: 26.579 massimo di martedì, 25.811 minimo della notte"
+   ],
+   "asset": [
+    "ORCL",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Oracle — Risultati Q2 fiscale 2027",
+     "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx"
+    },
+    {
+     "titolo": "Saxo — Morning Brew, 16 dicembre 2026",
+     "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    },
+    {
+     "titolo": "Newsquawk via StockNow — Daily European Opening News, 16 dicembre",
+     "url": "https://stocknow.ai/en/breaking-news/c2muggnzbbe5a05zncr8ypr4/newsquawk-daily-european-opening-news-16th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-arabia-opec",
+   "t": "2026-12-14T13:54:00Z",
+   "categoria": "materie",
+   "titolo": "Arabia Saudita, produzione giù del 12% a novembre ma più petrolio sul mercato",
+   "sottotitolo": "Riad dichiara 9,30 milioni di barili al giorno; i conti dell'OPEC dicono altro.",
+   "testo": [
+    "L'Arabia Saudita ha comunicato all'OPEC una produzione di 9,30 milioni di barili al giorno a novembre, contro 10,56 di ottobre. Le forniture al mercato sarebbero però salite da 9,20 a 9,53 milioni (The Company Chronicle).",
+    "Le fonti secondarie usate dall'OPEC indicano 9,50 milioni, in aumento. Il cartello ha anche abbassato la stima sulla crescita della domanda nel 2026 a poco più di 100 mila barili al giorno."
+   ],
+   "perche": "Il taglio sembra grande, ma al mercato è arrivato più greggio, non meno. Aiuta a capire perché il prezzo non è salito nemmeno con gli attacchi nel Golfo.",
+   "livelli": [
+    "Brent: 83,17 chiusura di martedì"
+   ],
+   "asset": [
+    "WTI",
+    "BRENT"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Saudi oil output down 12%",
+     "url": "https://thecompanychronicle.com/story/saudi-oil-output-down-12-percent-opec-report-supply-up-december-14-2026"
+    },
+    {
+     "titolo": "Saxo — Morning Brew, 16 dicembre 2026",
+     "url": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-december-16-2026-16122026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-10-shutdown-senato",
+   "t": "2026-12-11T23:48:00Z",
+   "categoria": "macro",
+   "titolo": "Shutdown evitato: il Senato approva la proroga dei fondi",
+   "sottotitolo": "Voto 82 a 14, governo finanziato fino al 19 marzo 2027.",
+   "testo": [
+    "Venerdì 11 dicembre il Senato ha approvato con 82 voti a 14 la proroga dei fondi già passata alla Camera (344 a 74). Il governo americano è finanziato fino al 19 marzo 2027 (Courthouse News).",
+    "Restano fuori i temi più discussi, fra cui i fondi per la guerra con l'Iran. Il prossimo scontro sul bilancio è quindi rimandato a marzo."
+   ],
+   "perche": "Il rischio di una chiusura a dicembre non c'è più. Il mercato è tornato a guardare Fed, inflazione e titoli dell'AI.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Courthouse News — Senate passes stopgap funding",
+     "url": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown"
+    }
+   ]
+  },
   {
    "id": "2026-12-11-rendimenti-dollaro",
    "t": "2026-12-11T14:50:00Z",
@@ -201,42 +771,6 @@
     {
      "titolo": "Newsquawk via StockNow — Daily European Opening News, 11 dicembre",
      "url": "https://stocknow.ai/en/breaking-news/g4jn31vjxhobpqk0hcikt2np/newsquawk-daily-european-opening-news-11th-december-2026"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-10-shutdown-senato",
-   "t": "2026-12-11T06:20:00Z",
-   "categoria": "macro",
-   "titolo": "Shutdown, oggi il voto del Senato",
-   "sottotitolo": "In votazione la proroga della Camera fino al 19 marzo; i fondi scadono alle 06:00 italiane di sabato",
-   "testo": [
-    "La Camera ha approvato 344 a 74 una legge che finanzia il governo federale fino al 19 marzo 2027. Al Senato il pacchetto più ampio del leader repubblicano Thune era stato bocciato 45 a 50.",
-    "Thune ha confermato che il Senato vota oggi il testo della Camera e il leader democratico Schumer lo sostiene: le fonti lo danno per probabile. L'orario non è stato fissato e la legge va firmata da Trump prima della mezzanotte di New York (le 06:00 di sabato in Italia). Il testo non contiene i fondi per la guerra in Iran, per cui la Casa Bianca chiedeva oltre 200 miliardi (TLDR Daily News)."
-   ],
-   "perche": "Uno shutdown ferma anche la pubblicazione di alcuni dati economici e aggiunge incertezza in un mercato già in calo: notizie dal Senato possono muovere indici e dollaro fino a venerdì notte.",
-   "livelli": [],
-   "asset": [
-    "ES",
-    "NQ",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "The Boston Report — Senate turns to House stopgap",
-     "url": "https://thebostonreport.com/2026/12/10/government-shutdown-update-senate-house-stopgap"
-    },
-    {
-     "titolo": "Fox News — Congress shutdown now hinges on Senate vote",
-     "url": "https://www.foxnews.com/politics/reporters-notebook-congress-shutdown-nightmare-before-christmas-now-hinges-senate-vote"
-    },
-    {
-     "titolo": "TLDR Daily News — Schumer endorses House stopgap as Senate sets Friday vote",
-     "url": "https://tldrdailynews.com/news/nation/politics/schumer-endorses-house-stopgap-as-senate-sets-friday-vote-to-avert-shutdown-xsxxx2d5ym"
-    },
-    {
-     "titolo": "GOV.HOUSE — Government shutdown December 11, 2026",
-     "url": "https://gov.house/government-shutdown/"
     }
    ]
   },
