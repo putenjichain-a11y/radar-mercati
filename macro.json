@@ -1,70 +1,71 @@
 {
  "data": "2026-12-17",
- "etichetta": "Gio 17 · Londra ferma, BCE al 2,75%, stasera Micron",
- "aggiornato": "2026-12-17T13:54:43Z",
- "titolo": "Londra non alza a sorpresa, la BCE sì: il dollaro scende, ma i future USA restituiscono parte del rialzo.",
- "sintesi": "La Bank of England ha lasciato i tassi al 4,00% con un voto di 5 a 4, mentre il mercato dava circa il 75% a un rialzo; la BCE ha alzato i depositi al 2,75% come previsto e ha portato la stima d'inflazione 2027 dal 2,5% al 3,1%. Alle 14:30 dati USA contrastanti: sussidi scesi a 181.000 (attesi 194.000–195.000), ma Philly Fed a 2,3 contro circa 12 atteso e cantieri in calo del 7,1%. Il DXY è sceso a 106,14, l'oro è intorno a 3.704 dopo un massimo a 3.718 e NQ è tornato a 26.915 da un massimo di 27.064,5: resta in rialzo di circa l'1,5% rispetto alle 22:00 di ieri. Ora contano le parole di Lagarde (dalle 14:45), l'audizione di Lutnick al Senato (15:00), l'apertura di New York (15:30) e i conti di Micron dopo le 22:00. Limiti di questo giro: prezzi del feed fermi alle 14:37 (DXY alle 14:33), quindi la reazione a Lagarde non c'è ancora; nessuna fonte letta riporta i rendimenti USA dopo i dati.",
+ "etichetta": "Gio 17 · New York apre forte, stasera Micron",
+ "aggiornato": "2026-12-17T14:58:08Z",
+ "titolo": "New York apre in forte rialzo con Nvidia, mentre l'oro perde quota 3.700.",
+ "sintesi": "Wall Street ha aperto in rialzo: alla campana S&P 500 +1,17%, Nasdaq +1,85% e Dow +0,65% (Reuters), poi gli indici sono saliti ancora. Il future NQ ha superato il massimo del mattino ed è arrivato a 27.134,75; ES ha toccato 7.146,5, sopra il massimo di lunedì. Guida Nvidia, intorno a 134 dollari (circa +8,6%), anche mentre Lutnick risponde al Senato sui chip finiti in Cina: finora nessuna nuova restrizione nelle fonti lette. L'oro invece è sceso fino a 3.680 sul future e il DXY è risalito a 106,28: Lagarde non si è impegnata su altri rialzi e il decennale USA è al 4,95% (TheStreet). Ora contano le case in corso di vendita (16:00), il resto dell'audizione e i conti di Micron dopo le 22:00. Limiti di questo giro: prezzi del feed fermi fra le 15:34 e le 15:44, quindi solo i primi minuti di seduta; il dato delle 16:00 non era ancora uscito; nessun rendimento USA a due anni e nessun prezzo del petrolio con orario certo dopo l'apertura.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Future 3.703,9 alle 14:37. Giornata sul future: 3.671,0 – 3.718,2 (14:06)",
-   "direzione": "neutrale · prova a rialzare la testa, manca la conferma",
+   "direzione": "neutrale · debole, sotto 3.700 mentre gli indici salgono",
+   "nota": "Ha perso il 3.696 indicato nel giro precedente e il rimbalzo si è indebolito. Pesano rendimenti più alti e denaro che torna sulle azioni. Sotto 3.680 torna in vista 3.671. Livelli sul future: lo spot è circa 15–20 dollari più basso. Fonti: feed prezzi del sito, TheStreet.",
+   "prezzo": "Future 3.690,0 alle 15:38. Giornata sul future: 3.671,0 – 3.718,2 (14:06)",
+   "resistenze": [
+    "3.699 (massimo fra le 14:45 e le 15:30)",
+    "3.718 (massimo di oggi)",
+    "3.727 (massimo di mercoledì)"
+   ],
    "supporti": [
-    "3.696 (minimo dopo i dati delle 14:30)",
+    "3.680 (minimo del pomeriggio, 15:11)",
     "3.671 (minimo della notte)",
     "3.633 (minimo di mercoledì)"
-   ],
-   "resistenze": [
-    "3.718 (massimo di oggi)",
-    "3.727 (massimo di mercoledì)",
-    "3.748 (massimo di martedì)"
-   ],
-   "nota": "Il dollaro più debole aiuta, ma sopra 3.710 finora il prezzo non ha tenuto e i sussidi forti frenano. Sotto 3.696 il recupero perde forza. Livelli sul future: lo spot è circa 15–20 dollari più basso. Fonte: feed prezzi del sito."
+   ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "Future 26.915 alle 14:37. Giornata: 26.500,5 – 27.064,5 (13:25)",
-   "direzione": "rialzista di breve · respinto sopra 27.000",
-   "supporti": [
-    "26.904 (minimo dopo i dati delle 14:30)",
-    "26.717 (massimo di lunedì)",
-    "26.646 (massimo di mercoledì)"
-   ],
+   "direzione": "rialzista di breve · sopra 27.000, serve tenuta",
+   "nota": "Il movimento dipende molto da Nvidia e dai chip: Arm circa +11%, AMD e Intel circa +6%. Micron sale meno, circa +1,8%, in attesa dei conti di stasera. Rischio: un titolo negativo dal Senato. Fonte: feed prezzi del sito.",
+   "prezzo": "Future 27.127,5 alle 15:38 (circa +2,3% dalle 22:00 di ieri). Giornata: 26.500,5 – 27.134,75 (15:36)",
    "resistenze": [
-    "27.000 (tondo)",
-    "27.064 (massimo di oggi, vicino al 27.058 del 10 dicembre)"
+    "27.134 (massimo di oggi)",
+    "27.200 (tondo, stima)"
    ],
-   "nota": "Ha toccato la zona del massimo del 10 dicembre ed è tornato giù. Nvidia era a circa +5% prima dell'apertura. Rischi: Lutnick al Senato alle 15:00 e Micron stasera. Fonti: feed prezzi del sito, The Company Chronicle."
+   "supporti": [
+    "27.064 (massimo del mattino, ora superato)",
+    "26.985 (minimo dopo l'apertura)",
+    "26.902 (minimo fra le 14:45 e le 15:30)"
+   ]
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "Future 7.105,25 alle 14:37. Giornata: 7.029,25 – 7.129,5 (13:25)",
-   "direzione": "rialzista di breve, da confermare all'apertura",
-   "supporti": [
-    "7.100 (tondo)",
-    "7.063 (massimo di martedì)",
-    "7.029 (minimo della notte)"
-   ],
+   "direzione": "rialzista di breve · sopra il massimo di lunedì",
+   "nota": "Indice S&P 500 a 7.094,6 alle 15:44, dopo l'apertura a 7.055,47. VIX a 22,02 alle 15:25, da 23,77 della chiusura di ieri. Decennale USA al 4,95% verso le 15:05: se sale ancora può frenare. Fonti: feed prezzi del sito, Reuters, TheStreet.",
+   "prezzo": "Future 7.144,5 alle 15:38 (circa +1,6% dalle 22:00 di ieri). Giornata: 7.029,25 – 7.146,5 (15:38)",
    "resistenze": [
-    "7.129 (massimo di oggi)",
-    "7.134 (massimo di lunedì)"
+    "7.146 (massimo di oggi)",
+    "7.200 (tondo, stima)"
    ],
-   "nota": "Si è fermato poco sotto il massimo di lunedì. VIX sceso a 22,04 da 23,77 della chiusura di ieri. Decennale USA al 4,93% in mattinata (Tradeweb, via Eurasia Business News). Fonte dei livelli: feed prezzi del sito."
+   "supporti": [
+    "7.134 (massimo di lunedì, appena superato)",
+    "7.120 (apertura di New York)",
+    "7.100 (minimo fra le 14:45 e le 15:30)"
+   ]
   },
   {
    "asset": "DXY",
-   "prezzo": "106,14 alle 14:33. Giornata: 106,09 – 106,59",
-   "direzione": "neutrale · in calo dai massimi da 21 mesi",
-   "supporti": [
-    "106,09 (minimo di oggi)",
-    "106,00 (tondo)"
-   ],
+   "direzione": "neutrale · recupera dal minimo, resta sotto i massimi",
+   "nota": "Con Lagarde è salito fino a 106,37, poi si è fermato. Resta circa lo 0,3% sotto la sera di ieri. Fonti: feed prezzi del sito, Reuters.",
+   "prezzo": "106,28 alle 15:34. Giornata: 106,09 (14:00) – 106,59",
    "resistenze": [
-    "106,24 (minimo USA di ieri, ora superato al ribasso)",
-    "106,35 (massimo dopo la Bank of England)",
+    "106,37 (massimo dopo Lagarde)",
+    "106,59 (massimo di oggi)",
     "106,65 (massimo di ieri)"
    ],
-   "nota": "Non ha reagito ai sussidi molto forti: segno di debolezza di breve. L'euro era a 1,0714 dopo la BCE (Reuters). Fonti: feed prezzi del sito, FXStreet, Reuters."
+   "supporti": [
+    "106,17 (minimo fra le 14:45 e le 15:30)",
+    "106,09 (minimo di oggi)",
+    "106,00 (tondo)"
+   ]
   }
  ],
  "scenari": [
@@ -99,155 +100,225 @@
   {
    "casi": [
     {
-     "tipo": "caldo",
-     "nome": "Il dollaro recupera",
      "condizione": "Lagarde fa capire che i rialzi possono essere finiti e il mercato guarda ai sussidi forti",
      "effetto": "DXY sopra 106,35 verso 106,65; oro sotto 3.696 verso 3.671; NQ rischia 26.717, ES 7.063",
-     "prob": "~35% (stima)"
+     "nome": "Il dollaro recupera",
+     "prob": "~35% (stima)",
+     "tipo": "caldo"
     },
     {
-     "tipo": "linea",
-     "nome": "Si resta nel range di oggi",
      "condizione": "Lagarde non si impegna, nessuna novità",
      "effetto": "DXY 106,09–106,35; oro 3.696–3.718; NQ 26.717–27.064, ES 7.063–7.129, in attesa di Micron",
-     "prob": "~40% (stima)"
+     "nome": "Si resta nel range di oggi",
+     "prob": "~40% (stima)",
+     "tipo": "linea"
     },
     {
-     "tipo": "freddo",
-     "nome": "Dollaro ancora giù",
      "condizione": "Lagarde insiste sull'inflazione al 3,1% nel 2027 e pesa il Philly Fed debole",
      "effetto": "DXY sotto 106,09 verso 106,00; oro sopra 3.718 verso 3.727 e 3.748; NQ di nuovo a 27.000–27.064",
-     "prob": "~25% (stima)"
+     "nome": "Dollaro ancora giù",
+     "prob": "~25% (stima)",
+     "tipo": "freddo"
     }
    ],
-   "contesto": "PRIMO ESITO (14:37): BCE al 2,75% senza impegni sul futuro e con rischi sull'inflazione più equilibrati; sussidi USA forti, Philly Fed molto debole. Il DXY è sotto 106,24 come nel caso \"Dollaro più debole\", ma l'oro non tiene sopra 3.718 e gli indici scendono dai massimi. Manca ancora la reazione a Lagarde.",
-   "quando": "Gio 17 · 14:15–14:45",
+   "contesto": "ESITO (15:45): risultato misto. Il DXY è salito poco oltre 106,35 (massimo 106,37) e l'oro è sceso sotto 3.696 fino a 3.680, come nel caso \"Il dollaro recupera\", ma senza arrivare a 3.671. Gli indici hanno fatto il contrario: NQ ed ES ai massimi di giornata grazie a Nvidia. Su NQ ed ES ora comandano i chip, non i tassi.",
+   "quando": "Gio 17 · 14:15–15:30",
    "titolo": "BCE, dati USA e Lagarde"
   },
   {
-   "titolo": "Micron, conti dopo la chiusura",
-   "quando": "Gio 17 · dopo le 22:00",
-   "contesto": "Attesi ricavi per circa 62 miliardi e un utile intorno a 38,3 dollari. Le opzioni indicano un movimento del titolo fra l'8,4% e il 9,8%. Contano soprattutto le previsioni sul prossimo trimestre.",
    "casi": [
     {
-     "tipo": "caldo",
-     "nome": "Previsioni sopra le attese",
      "condizione": "Ricavi e previsioni oltre il consenso",
-     "effetto": "NQ sopra 27.064; ES verso 7.134; oro poco toccato",
-     "prob": "~40% (stima)"
+     "effetto": "NQ sopra 27.134 e ES sopra 7.146; oro poco toccato o debole",
+     "nome": "Previsioni sopra le attese",
+     "prob": "~40% (stima)",
+     "tipo": "caldo"
     },
     {
-     "tipo": "linea",
-     "nome": "Conti in linea",
      "condizione": "Numeri vicini al consenso, previsioni senza sorprese",
-     "effetto": "NQ fra 26.717 e 27.064, movimenti rapidi ma senza direzione",
-     "prob": "~30% (stima)"
+     "effetto": "NQ fra 26.902 e 27.134, movimenti rapidi ma senza direzione",
+     "nome": "Conti in linea",
+     "prob": "~30% (stima)",
+     "tipo": "linea"
     },
     {
-     "tipo": "freddo",
-     "nome": "Delusione",
      "condizione": "Previsioni o margini sotto le attese dopo due giorni di rialzo",
-     "effetto": "NQ verso 26.717 e 26.646; ES verso 7.063; i chip restituiscono il rimbalzo",
-     "prob": "~30% (stima)"
+     "effetto": "NQ sotto 26.902 verso 26.717; ES verso 7.100 e 7.063; i chip restituiscono parte del rimbalzo",
+     "nome": "Delusione",
+     "prob": "~30% (stima)",
+     "tipo": "freddo"
     }
-   ]
+   ],
+   "contesto": "AGGIORNATO ALLE 15:45: dopo l'apertura i livelli sono più alti di quelli del mattino. Attesi ricavi per circa 62 miliardi e un utile fra 38,3 e 38,5 dollari. Le opzioni indicano un movimento del titolo fra l'8,4% e il 9,8%. Più NQ sale prima dei conti, più pesa una delusione.",
+   "quando": "Gio 17 · dopo le 22:00",
+   "titolo": "Micron, conti dopo la chiusura"
   }
  ],
  "news": [
   {
-   "ora": "14:37",
-   "titolo": "Dopo i dati i future arretrano: NQ 26.915 da 26.975 prima dell'uscita, ES 7.105,25; massimi di oggi 27.064,5 e 7.129,5",
+   "ora": "15:44",
+   "titolo": "Nvidia a 133,86 dollari (circa +8,6%), Arm circa +11%, AMD e Intel circa +6%, Microsoft circa +3,5%; Micron solo +1,8% circa",
    "fonte": "Feed prezzi del sito"
   },
   {
+   "ora": "15:38",
+   "titolo": "Nuovi massimi di giornata: NQ 27.134,75 ed ES 7.146,5. L'oro resta indietro a 3.690 (future)",
+   "fonte": "Feed prezzi del sito"
+  },
+  {
+   "ora": "15:30",
+   "titolo": "Wall Street apre in rialzo: S&P 500 7.055,47 (+1,17%), Nasdaq 23.881,12 (+1,85%), Dow 48.230,27 (+0,65%)",
+   "fonte": "Reuters via WTBX"
+  },
+  {
+   "ora": "15:20",
+   "titolo": "Lutnick al Senato: secondo lui Huang si lamentò di 40 miliardi di vendite perse per le licenze USA; consegnerà i messaggi alla commissione",
+   "fonte": "CBS News"
+  },
+  {
+   "ora": "15:12",
+   "titolo": "Lutnick si aspetta \"molto presto\" incriminazioni per due persone legate al caso Megaspeed; respinge le accuse di ritardi",
+   "fonte": "CBS News; TechCrunch"
+  },
+  {
+   "ora": "15:12",
+   "titolo": "Moderna e Merck: risultati iniziali incoraggianti per il vaccino contro il tumore alla vescica, ma senza dati pubblicati. Moderna +22% prima dell'apertura, poi circa +11,5%",
+   "fonte": "Reuters via CP24; feed prezzi del sito"
+  },
+  {
+   "ora": "15:11",
+   "titolo": "Oro fino a 3.680 sul future, minimo del pomeriggio, con il DXY salito a 106,37",
+   "fonte": "Feed prezzi del sito"
+  },
+  {
+   "ora": "15:05",
+   "titolo": "Decennale USA al 4,95% (+4 punti base); rame a New York +2,8% a 5,44 dollari la libbra; WTI 80,49",
+   "fonte": "TheStreet"
+  },
+  {
+   "ora": "14:45",
+   "titolo": "Lagarde: nessun percorso deciso, siamo \"sotto una nuvola di incertezza\"; il lavoro resta solido ma mostra segni di rallentamento",
+   "fonte": "Reuters via Yahoo Finance"
+  },
+  {
+   "fonte": "Feed prezzi del sito",
+   "ora": "14:37",
+   "titolo": "Dopo i dati i future arretrano: NQ 26.915 da 26.975 prima dell'uscita, ES 7.105,25; massimi di oggi 27.064,5 e 7.129,5"
+  },
+  {
+   "fonte": "FXStreet; feed prezzi del sito",
    "ora": "14:33",
-   "titolo": "Il dollaro non sfrutta i sussidi forti: DXY intorno a 106,14, −0,4% sul giorno",
-   "fonte": "FXStreet; feed prezzi del sito"
+   "titolo": "Il dollaro non sfrutta i sussidi forti: DXY intorno a 106,14, −0,4% sul giorno"
   },
   {
+   "fonte": "investingLive; Investing.com (Reuters)",
    "ora": "14:30",
-   "titolo": "Sussidi USA a 181.000 (attesi 194.000–195.000), il minimo da oltre 57 anni; chi già li riceve sale a 1,683 milioni",
-   "fonte": "investingLive; Investing.com (Reuters)"
+   "titolo": "Sussidi USA a 181.000 (attesi 194.000–195.000), il minimo da oltre 57 anni; chi già li riceve sale a 1,683 milioni"
   },
   {
+   "fonte": "investingLive",
    "ora": "14:30",
-   "titolo": "Philly Fed a 2,3 contro circa 12 atteso e 6,3 prima; i nuovi ordini però salgono a 21,5 e i prezzi pagati scendono a 51,3",
-   "fonte": "investingLive"
+   "titolo": "Philly Fed a 2,3 contro circa 12 atteso e 6,3 prima; i nuovi ordini però salgono a 21,5 e i prezzi pagati scendono a 51,3"
   },
   {
+   "fonte": "TokenPost; Finviz",
    "ora": "14:30",
-   "titolo": "Case USA: cantieri a 1,191 milioni (−7,1%) e permessi a 1,191 milioni (−8,2%), entrambi sotto le attese",
-   "fonte": "TokenPost; Finviz"
+   "titolo": "Case USA: cantieri a 1,191 milioni (−7,1%) e permessi a 1,191 milioni (−8,2%), entrambi sotto le attese"
   },
   {
+   "fonte": "Reuters; Euronews; StockAnalysis",
    "ora": "14:15",
-   "titolo": "BCE: terzo rialzo dell'anno, depositi al 2,75%. Inflazione 2027 vista al 3,1% (da 2,5%); nessun impegno sui prossimi passi",
-   "fonte": "Reuters; Euronews; StockAnalysis"
+   "titolo": "BCE: terzo rialzo dell'anno, depositi al 2,75%. Inflazione 2027 vista al 3,1% (da 2,5%); nessun impegno sui prossimi passi"
   },
   {
+   "fonte": "Yahoo Finance (Reuters)",
    "ora": "14:15",
-   "titolo": "Euro a 1,0714, biennale tedesco al 3,04% (da 3,02%), Stoxx 600 oltre +1% dopo la BCE",
-   "fonte": "Yahoo Finance (Reuters)"
+   "titolo": "Euro a 1,0714, biennale tedesco al 3,04% (da 3,02%), Stoxx 600 oltre +1% dopo la BCE"
   },
   {
+   "ora": "13:46",
+   "titolo": "Bitcoin a 45.623 dollari, dopo un massimo a 45.889",
+   "fonte": "Invezz"
+  },
+  {
+   "fonte": "Reuters; FXStreet",
    "ora": "13:43",
-   "titolo": "Hammack (Fed di Cleveland): i tassi dovranno salire \"a few more times\", qualche altra volta, nel 2027",
-   "fonte": "Reuters; FXStreet"
+   "titolo": "Hammack (Fed di Cleveland): i tassi dovranno salire \"a few more times\", qualche altra volta, nel 2027"
   },
   {
+   "fonte": "StockAnalysis; FXStreet",
    "ora": "13:00",
-   "titolo": "Sorpresa da Londra: Bank of England ferma al 4,00% con voto 5-4; un rialzo a febbraio resta possibile. Sterlina a 1,2732",
-   "fonte": "StockAnalysis; FXStreet"
+   "titolo": "Sorpresa da Londra: Bank of England ferma al 4,00% con voto 5-4; un rialzo a febbraio resta possibile. Sterlina a 1,2732"
   },
   {
+   "fonte": "Business Wire",
    "ora": "12:38",
-   "titolo": "Accenture: ricavi 19,4 miliardi (+4%), utile 4,06 dollari; stima di utile annuo ritoccata in basso per il cambio",
-   "fonte": "Business Wire"
+   "titolo": "Accenture: ricavi 19,4 miliardi (+4%), utile 4,06 dollari; stima di utile annuo ritoccata in basso per il cambio"
   },
   {
+   "fonte": "The Company Chronicle",
    "ora": "12:25",
-   "titolo": "Nvidia circa +5,4% e Micron +2,7% prima dell'apertura; CarMax circa +5% dopo conti sopra le attese",
-   "fonte": "The Company Chronicle"
+   "titolo": "Nvidia circa +5,4% e Micron +2,7% prima dell'apertura; CarMax circa +5% dopo conti sopra le attese"
   },
   {
+   "fonte": "TokenPost",
    "ora": "11:41",
-   "titolo": "Bitcoin a 45.473 dollari, dal minimo di 42.451 di ieri sera; indice di fiducia a 8, paura estrema",
-   "fonte": "TokenPost"
+   "titolo": "Bitcoin a 45.473 dollari, dal minimo di 42.451 di ieri sera; indice di fiducia a 8, paura estrema"
   },
   {
+   "fonte": "Al Jazeera",
    "ora": "11:10",
-   "titolo": "Lutnick (Commercio) alle 15:00 davanti al Senato sui chip Nvidia arrivati in Cina e sul caso Megaspeed",
-   "fonte": "Al Jazeera"
+   "titolo": "Lutnick (Commercio) alle 15:00 davanti al Senato sui chip Nvidia arrivati in Cina e sul caso Megaspeed"
   },
   {
+   "fonte": "UCapital",
    "ora": "10:44",
-   "titolo": "Brent a 88,04 dollari (+2,2%) per gli attacchi alle petroliere",
-   "fonte": "UCapital"
+   "titolo": "Brent a 88,04 dollari (+2,2%) per gli attacchi alle petroliere"
   },
   {
+   "fonte": "Forex Fundamentals; ActionForex",
    "ora": "10:00",
-   "titolo": "Norges Bank ferma al 4,50%; Ifo tedesco a 90,7 da 90,6, ma le aspettative scendono a 91,5",
-   "fonte": "Forex Fundamentals; ActionForex"
+   "titolo": "Norges Bank ferma al 4,50%; Ifo tedesco a 90,7 da 90,6, ma le aspettative scendono a 91,5"
   },
   {
-   "ora": "Mer",
-   "titolo": "Almeno nove navi colpite fra il 13 e il 16 dicembre a Hormuz e dintorni, secondo il Financial Times",
-   "fonte": "Seoul Economic Daily"
+   "ora": "Gio",
+   "titolo": "OpenAI valuta la Borsa in primavera 2027, con documenti pubblici già a fine febbraio (The Information, fonti anonime)",
+   "fonte": "FinanceFeeds; TradingKey"
   },
   {
-   "ora": "Mer",
-   "titolo": "Multa UE da 1,91 miliardi di euro a TikTok per il design che crea dipendenza; l'azienda annuncia ricorso",
-   "fonte": "The Company Chronicle (BBC)"
+   "ora": "Gio",
+   "titolo": "Il Senato USA vieta all'unanimità le auto cinesi almeno fino al 2042; manca il voto della Camera",
+   "fonte": "Reuters via Business Recorder"
   },
   {
-   "ora": "Mer",
-   "titolo": "Google paga 1 miliardo di dollari per chiudere con la FTC il caso sulla privacy dei minori",
-   "fonte": "The Company Chronicle"
+   "ora": "Gio",
+   "titolo": "Petrolio: Brent 88,79 dollari (+3%) e WTI 81,26 (+3,7%), prezzi senza orario preciso",
+   "fonte": "Trading Economics"
   },
   {
+   "ora": "Gio",
+   "titolo": "La banca centrale di Taiwan alza di 12,5 punti base al 2,125%",
+   "fonte": "Newsquawk via StockNow"
+  },
+  {
+   "fonte": "Seoul Economic Daily",
    "ora": "Mer",
-   "titolo": "Nvidia: Huang ha fatto nuove ammissioni al Congresso e la procura di New York indaga; il titolo ha comunque chiuso a +3,4%",
-   "fonte": "NYT e WSJ via Newsquawk"
+   "titolo": "Almeno nove navi colpite fra il 13 e il 16 dicembre a Hormuz e dintorni, secondo il Financial Times"
+  },
+  {
+   "fonte": "The Company Chronicle (BBC)",
+   "ora": "Mer",
+   "titolo": "Multa UE da 1,91 miliardi di euro a TikTok per il design che crea dipendenza; l'azienda annuncia ricorso"
+  },
+  {
+   "fonte": "The Company Chronicle",
+   "ora": "Mer",
+   "titolo": "Google paga 1 miliardo di dollari per chiudere con la FTC il caso sulla privacy dei minori"
+  },
+  {
+   "fonte": "NYT e WSJ via Newsquawk",
+   "ora": "Mer",
+   "titolo": "Nvidia: Huang ha fatto nuove ammissioni al Congresso e la procura di New York indaga; il titolo ha comunque chiuso a +3,4%"
   },
   {
    "fonte": "TokenPost; crypto.news",
@@ -267,7 +338,7 @@
   {
    "fonte": "TokenPost; AP",
    "ora": "07:37",
-   "titolo": "Asia in forte rialzo con i chip: Nikkei 59.766 (+3,0%), Kospi 5.153 (+2,25%); SoftBank circa +10%"
+   "titolo": "Asia in forte rialzo con i chip: Nikkei 59.766 (+3,0%), Kospi 5.153 (+2,25%); SoftBank oltre +11% in chiusura"
   },
   {
    "fonte": "MLQ",
@@ -355,11 +426,6 @@
    "titolo": "Quattro Stati USA fanno causa a OpenAI, Anthropic, Google, Meta e SpaceX sui modelli AI ad alto rischio"
   },
   {
-   "fonte": "Market Index; Newsquawk",
-   "ora": "Mer",
-   "titolo": "Oggi il segretario al Commercio Lutnick è atteso in Senato sui controlli all'export di chip"
-  },
-  {
    "fonte": "The Company Chronicle",
    "ora": "Mer",
    "titolo": "Chiusura USA: S&P 500 6.974,08 (+1,2%), Nasdaq 23.448,50 (+1,5%), Dow 47.916,42 (+0,4%); VIX 23,77"
@@ -395,7 +461,7 @@
   },
   {
    "nome": "BCE",
-   "nota": "Inflazione vista al 3,1% nel 2027 e al 2,3% nel 2028; crescita 1,4% nel 2027. Alcuni analisti pensano che sia l'ultimo rialzo (Reuters). Dall'8 febbraio presidente Pablo Hernández de Cos.",
+   "nota": "Lagarde: nessun impegno sui prossimi passi, rischi sull'inflazione più equilibrati. Inflazione vista al 3,1% nel 2027 e al 2,3% nel 2028. Il mercato sconta un altro rialzo entro metà 2027 (Bloomberg, via TheStreet). Dall'8 febbraio presidente Pablo Hernández de Cos.",
    "prossima": "4 febbraio 2027",
    "tasso": "Depositi 2,75% · rifinanziamento 2,90% (dal 23 dicembre)",
    "tono": "Terzo rialzo dell'anno, nessun impegno sul prossimo"
@@ -430,6 +496,62 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "WTBX (Reuters) — Wall St opens higher on chips boost",
+   "url": "https://wtbx.com/2026/12/17/wall-st-opens-higher-on-chips-boost-lutnick-testimony-in-focus/"
+  },
+  {
+   "titolo": "CBS News — Audizione di Lutnick, diretta",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+  },
+  {
+   "titolo": "TechCrunch — Lutnick testifies on Megaspeed delay",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+  },
+  {
+   "titolo": "BNN Bloomberg (AP) — Lutnick testifies to a hostile Senate",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/17/us-commerce-secretary-lutnick-testifies-to-a-hostile-senate-seeking-answers-on-nvidia/"
+  },
+  {
+   "titolo": "Yahoo Finance (Reuters) — Lagarde comments at ECB press conference",
+   "url": "https://finance.yahoo.com/economy/policy/articles/lagarde-comments-ecb-press-conference-142405649.html"
+  },
+  {
+   "titolo": "TalkMarkets (ING) — Euro shows little reaction to ECB hike",
+   "url": "https://talkmarkets.com/article/the-euro-shows-little-reaction-to-the-ecbs-widely-anticipated-interest-rate-hike"
+  },
+  {
+   "titolo": "TheStreet Pro — Stock Market Today, 17 dicembre",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+  },
+  {
+   "titolo": "CP24 (Reuters) — Moderna and Merck bladder cancer vaccine",
+   "url": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
+  },
+  {
+   "titolo": "FinanceFeeds — OpenAI eyes a spring debut",
+   "url": "https://financefeeds.com/openai-eyes-a-spring-debut-after-months/"
+  },
+  {
+   "titolo": "TradingKey — OpenAI restarts IPO process",
+   "url": "https://www.tradingkey.com/analysis/stocks/more/262351994-openai-revives-ipo-late-february-public-softbank-surges-tradingkey"
+  },
+  {
+   "titolo": "Business Recorder (Reuters) — US Senate passes Chinese car ban",
+   "url": "https://www.brecorder.com/news/40454083/us-senate-passes-chinese-car-ban-through-at-least-2042"
+  },
+  {
+   "titolo": "Trading Economics — Crude oil",
+   "url": "https://tradingeconomics.com/commodity/crude-oil"
+  },
+  {
+   "titolo": "Invezz — Bitcoin rebounds to highest since Tuesday",
+   "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
+  },
+  {
+   "titolo": "StockNow (Newsquawk) — US Opening News, 17 dicembre",
+   "url": "https://stocknow.ai/en/breaking-news/a1hvxshw3qx12tnf9xd0xdhs/newsquawk-daily-us-opening-news-17th-december-2026"
+  },
   {
    "titolo": "StockAnalysis — Bank of England holds rates at 4%",
    "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"

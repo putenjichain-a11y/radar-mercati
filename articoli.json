@@ -1,20 +1,21 @@
 {
- "aggiornato": "2026-12-17T13:54:43Z",
+ "aggiornato": "2026-12-17T14:58:08Z",
  "articoli": [
   {
-   "id": "2026-12-17-nvidia-lutnick",
-   "t": "2026-12-17T13:37:00Z",
+   "id": "2026-12-17-apertura-wall-street",
+   "t": "2026-12-17T14:30:00Z",
    "categoria": "azionario",
-   "titolo": "Nvidia guida i future, ma alle 15:00 parla Lutnick al Senato",
-   "sottotitolo": "Il Nasdaq ha toccato 27.064 e poi ha rallentato.",
+   "titolo": "Wall Street apre in forte rialzo, Nvidia vola di oltre l'8%",
+   "sottotitolo": "Secondo giorno di recupero per i chip, NQ sopra 27.100.",
    "testo": [
-    "Prima dell'apertura Nvidia saliva di circa il 5,4% e Micron del 2,7% (The Company Chronicle). Il future sul Nasdaq 100 è arrivato a 27.064,5 alle 13:25, poi è sceso a 26.915 alle 14:37: resta circa l'1,5% sopra il livello delle 22:00 di ieri. L'S&P 500 ha toccato 7.129,5 ed è a 7.105.",
-    "Il segretario al Commercio Howard Lutnick è atteso alle 15:00 italiane davanti alla commissione Banche del Senato. I senatori vogliono sapere come sono stati gestiti gli avvisi sui chip arrivati in Cina passando da altri Paesi, il caso Megaspeed e le vendite del modello H200. Si parlerà anche di possibili conflitti d'interesse: Cantor Fitzgerald, guidata dal figlio, possiede oltre 228 milioni di dollari in azioni Nvidia (Al Jazeera)."
+    "Alla campana l'S&P 500 era a 7.055,47 (+1,17%), il Nasdaq a 23.881,12 (+1,85%) e il Dow a 48.230,27 (+0,65%), riporta Reuters. Nei primi minuti gli indici sono saliti ancora: l'S&P 500 era a 7.094,6 alle 15:44.",
+    "Guidano i chip. Nvidia era a 133,86 dollari, circa +8,6%, Arm circa +11%, AMD e Intel circa +6%, Broadcom circa +4%. Forte anche Microsoft, circa +3,5%. Micron è più prudente, circa +1,8%: pubblica i conti stasera dopo la chiusura.",
+    "Il future sul Nasdaq 100 ha superato il massimo del mattino ed è arrivato a 27.134,75. Quello sull'S&P 500 ha toccato 7.146,5, sopra il massimo di lunedì a 7.134."
    ],
-   "perche": "Nvidia tira tutto il Nasdaq in questi due giorni di rimbalzo. Una frase su nuove restrizioni può togliere slancio all'indice, un tono morbido può sostenerlo. Poi la parola passa a Micron, dopo la chiusura.",
+   "perche": "Il mercato sale anche con sussidi molto bassi e rendimenti più alti, quindi oggi comandano i chip e non i tassi. È un movimento concentrato su pochi titoli grandi: i conti di Micron diranno se ha basi solide.",
    "livelli": [
-    "NQ (future): 26.904 e 26.717 sotto; 27.000 e 27.064 sopra",
-    "ES (future): 7.100 e 7.063 sotto; 7.129 e 7.134 sopra"
+    "NQ (future): 27.064 e 26.985 sotto; 27.134 massimo di oggi",
+    "ES (future): 7.134 e 7.120 sotto; 7.146 massimo di oggi"
    ],
    "asset": [
     "NQ",
@@ -24,16 +25,80 @@
    ],
    "fonti": [
     {
-     "titolo": "The Company Chronicle — Before the bell, 17 dicembre",
-     "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
+     "titolo": "WTBX (Reuters) — Wall St opens higher on chips boost",
+     "url": "https://wtbx.com/2026/12/17/wall-st-opens-higher-on-chips-boost-lutnick-testimony-in-focus/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-nvidia-lutnick",
+   "t": "2026-12-17T14:20:00Z",
+   "categoria": "azionario",
+   "titolo": "Lutnick al Senato sui chip in Cina, ma Nvidia sale lo stesso",
+   "sottotitolo": "Toni duri da entrambi i partiti, finora nessuna nuova regola.",
+   "testo": [
+    "Il segretario al Commercio Howard Lutnick è davanti alla commissione Banche del Senato dalle 15:00 italiane. Ha respinto l'accusa di essere morbido sulla sicurezza nazionale e ha detto che il capo di Nvidia, Jensen Huang, gli scrisse per lamentarsi di 40 miliardi di vendite perse a causa delle licenze americane. Consegnerà quei messaggi alla commissione (CBS News).",
+    "Il punto più delicato è Megaspeed, la società al centro del caso: i senatori chiedono perché il ministero abbia aspettato a metterla nella lista nera. Lutnick si aspetta incriminazioni \"molto presto\" per due persone legate alla vicenda, ma la decisione spetta al ministero della Giustizia (TechCrunch). Il repubblicano Kennedy ha paragonato i controlli sull'export al Titanic, per quanto fanno acqua (AP).",
+    "Nvidia non ne risente: alle 15:44 era a 133,86 dollari, circa l'8,6% sopra la chiusura di ieri. Nelle fonti lette, ferme alla prima mezz'ora di audizione, non ci sono annunci di nuove restrizioni."
+   ],
+   "perche": "Nvidia tira tutto il Nasdaq in questo rimbalzo. Finché dal Senato non arrivano nuovi limiti alle vendite il mercato guarda oltre, ma l'audizione continua e un annuncio può cambiare il tono in pochi minuti.",
+   "livelli": [
+    "NQ (future): 27.064 e 26.985 sotto; 27.134 sopra",
+    "Nvidia: 130,39 minimo dopo l'apertura, 134,12 massimo"
+   ],
+   "asset": [
+    "NQ",
+    "NVDA"
+   ],
+   "fonti": [
+    {
+     "titolo": "CBS News — Audizione di Lutnick, diretta",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+    },
+    {
+     "titolo": "TechCrunch — Lutnick testifies on Megaspeed delay",
+     "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+    },
+    {
+     "titolo": "BNN Bloomberg (AP) — Lutnick testifies to a hostile Senate",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/17/us-commerce-secretary-lutnick-testifies-to-a-hostile-senate-seeking-answers-on-nvidia/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     },
     {
      "titolo": "Al Jazeera — Why is Lutnick testifying on AI chip exports?",
      "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-moderna-vaccino",
+   "t": "2026-12-17T14:12:00Z",
+   "categoria": "azionario",
+   "titolo": "Moderna balza con il vaccino contro il tumore alla vescica",
+   "sottotitolo": "Risultati definiti incoraggianti, ma i numeri non ci sono ancora.",
+   "testo": [
+    "Moderna e Merck dicono che il loro vaccino personalizzato, usato insieme al farmaco Keytruda, ha allungato il tempo senza malattia in una prima analisi di uno studio di fase 2 sul tumore alla vescica. Le due aziende non hanno però pubblicato i dati (Reuters).",
+    "Prima dell'apertura Moderna saliva di circa il 22% e Merck del 4%. Poi una parte del rialzo è rientrata: il titolo ha aperto a 261,98 dollari ed era a 246,24 alle 15:44, circa +11,5% (feed prezzi del sito). Gli analisti di RBC restano prudenti: questo tumore ha meno mutazioni del melanoma, dove la stessa cura aveva ridotto del 42% il rischio di morte o ricaduta."
+   ],
+   "perche": "È una storia di singolo titolo e sposta poco gli indici. Mostra però che il denaro torna sui titoli più rischiosi, non solo sui chip.",
+   "livelli": [
+    "Moderna: 241,57 minimo e 262,03 massimo dopo l'apertura"
+   ],
+   "asset": [
+    "MRNA",
+    "NQ"
+   ],
+   "fonti": [
     {
-     "titolo": "Eurasia Business News — Stock futures, 17 dicembre",
-     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/"
+     "titolo": "CP24 (Reuters) — Moderna and Merck bladder cancer vaccine",
+     "url": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
     },
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
@@ -128,11 +193,12 @@
    "testo": [
     "La BCE ha portato il tasso sui depositi dal 2,50% al 2,75% e quello di rifinanziamento al 2,90%, in vigore dal 23 dicembre. Era la mossa attesa da quasi tutti.",
     "La novità sono le stime: inflazione al 3,1% nel 2027, contro il 2,5% previsto a settembre, e ritorno al 2,0% solo nel 2029. La crescita 2027 resta all'1,4%. La banca dice di non impegnarsi su un percorso preciso e descrive i rischi sull'inflazione come più equilibrati (StockAnalysis, Euronews).",
-    "Dopo l'annuncio l'euro era a 1,0714 dollari, il rendimento tedesco a due anni al 3,04% dal 3,02% e lo Stoxx 600 oltre l'1% in rialzo. Alcuni analisti sentiti da Reuters pensano che possa essere l'ultimo aumento. In mattinata l'indice tedesco Ifo era salito di poco, a 90,7. La conferenza di Lagarde, iniziata alle 14:45, non è coperta in questo aggiornamento."
+    "Dopo l'annuncio l'euro era a 1,0714 dollari, il rendimento tedesco a due anni al 3,04% dal 3,02% e lo Stoxx 600 oltre l'1% in rialzo. Alcuni analisti sentiti da Reuters pensano che possa essere l'ultimo aumento. In mattinata l'indice tedesco Ifo era salito di poco, a 90,7.",
+    "Aggiornamento dopo la conferenza: Lagarde ha confermato che non c'è un percorso già deciso e ha parlato di una \"nuvola di incertezza\". Il lavoro resta solido ma rallenta un po', e la crescita sarà modesta e diversa da settore a settore (Reuters). Per ING l'euro ha reagito poco. Il DXY è salito fino a 106,37 ed è poi tornato a 106,28."
    ],
    "perche": "L'euro pesa più della metà del DXY. Se il mercato crede che la BCE possa salire ancora, il dollaro perde terreno e l'oro respira; se vede la fine dei rialzi, vale il contrario.",
    "livelli": [
-    "DXY: 106,09 e 106,00 sotto; 106,35 e 106,65 sopra",
+    "DXY: 106,17 e 106,09 sotto; 106,37 e 106,65 sopra",
     "EUR/USD: 1,0714 dopo la decisione"
    ],
    "asset": [
@@ -159,6 +225,14 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Yahoo Finance (Reuters) — Lagarde comments at ECB press conference",
+     "url": "https://finance.yahoo.com/economy/policy/articles/lagarde-comments-ecb-press-conference-142405649.html"
+    },
+    {
+     "titolo": "TalkMarkets (ING) — Euro shows little reaction to ECB hike",
+     "url": "https://talkmarkets.com/article/the-euro-shows-little-reaction-to-the-ecbs-widely-anticipated-interest-rate-hike"
     }
    ]
   },
@@ -189,6 +263,32 @@
     {
      "titolo": "FXStreet — Hammack",
      "url": "https://www.fxstreet.com/news/feds-hammack-will-need-to-raise-rates-few-more-times-in-2027-202612171243"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-openai-borsa",
+   "t": "2026-12-17T12:12:00Z",
+   "categoria": "azionario",
+   "titolo": "OpenAI pensa alla Borsa in primavera, SoftBank sale dell'11%",
+   "sottotitolo": "I documenti potrebbero diventare pubblici a fine febbraio.",
+   "testo": [
+    "Alcuni dirigenti di OpenAI hanno discusso di rendere pubblici i documenti per la quotazione già a fine febbraio, con debutto negli USA nella primavera 2027. Lo scrive The Information citando fonti anonime: non c'è una conferma ufficiale, né un prezzo o una Borsa scelta (FinanceFeeds, TradingKey).",
+    "I ricavi 2026 sono stimati in 35 miliardi di dollari, con un consumo di cassa di circa 45 miliardi. SoftBank, che ha investito molto nella società, ha chiuso a Tokyo in rialzo dell'11,2%. Come esempio si guarda ad Anthropic, quotata a novembre a 83 dollari e chiusa ieri a 131,40."
+   ],
+   "perche": "Una quotazione così grande può ridare fiducia ai titoli legati all'AI, ma assorbe anche molto denaro degli investitori. I conti in forte perdita restano il punto debole.",
+   "livelli": [],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinanceFeeds — OpenAI eyes a spring debut",
+     "url": "https://financefeeds.com/openai-eyes-a-spring-debut-after-months/"
+    },
+    {
+     "titolo": "TradingKey — OpenAI restarts IPO process",
+     "url": "https://www.tradingkey.com/analysis/stocks/more/262351994-openai-revives-ipo-late-february-public-softbank-surges-tradingkey"
     }
    ]
   },
@@ -264,6 +364,29 @@
    ]
   },
   {
+   "id": "2026-12-17-auto-cinesi",
+   "t": "2026-12-17T09:12:00Z",
+   "categoria": "macro",
+   "titolo": "Il Senato USA vieta le auto cinesi fino al 2042",
+   "sottotitolo": "Voto unanime; ora tocca alla Camera e poi a Trump.",
+   "testo": [
+    "Il Senato ha approvato all'unanimità un divieto sulle auto cinesi negli Stati Uniti almeno fino al 2042, per motivi di sicurezza nazionale. La regola colpisce i costruttori con almeno il 25% di proprietà cinese, soglia che scende al 20% dal 2029, e arriva a camion e autobus pesanti entro il 2032 (Reuters).",
+    "Il voto finale della Camera era atteso oggi intorno alle 16:00 italiane: l'esito non era noto al momento di questo aggiornamento. Pechino è contraria. L'effetto immediato sulle vendite è piccolo, perché i marchi cinesi sono quasi assenti negli USA."
+   ],
+   "perche": "Conta soprattutto per i rapporti fra Washington e Pechino. Un'eventuale risposta cinese può toccare i titoli più esposti alla Cina, proprio mentre il mercato festeggia toni più morbidi sui chip.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — US Senate passes Chinese car ban",
+     "url": "https://www.brecorder.com/news/40454083/us-senate-passes-chinese-car-ban-through-at-least-2042"
+    }
+   ]
+  },
+  {
    "id": "2026-12-17-bitcoin-45000",
    "t": "2026-12-17T07:04:00Z",
    "categoria": "crypto",
@@ -272,11 +395,12 @@
    "testo": [
     "Bitcoin è risalito intorno a 45.040 dollari dopo un minimo di circa 42.510 e un massimo di 45.363 (TokenPost, COINTURK). L'indice di fiducia Fear & Greed è passato da 6 a 8: resta paura estrema.",
     "Gli ETF americani continuano a perdere soldi: 281,6 milioni mercoledì, 1,06 miliardi in cinque sedute. La settimana scorsa si era chiusa comunque in positivo per circa 571 milioni, dopo sei settimane di uscite (dati Farside, via crypto.news).",
-    "Aggiornamento: alle 11:41 italiane bitcoin era a 45.473 dollari, circa il 7% sopra il minimo di mercoledì sera. L'indice di fiducia è rimasto a 8 (TokenPost)."
+    "Aggiornamento: alle 11:41 italiane bitcoin era a 45.473 dollari, circa il 7% sopra il minimo di mercoledì sera. L'indice di fiducia è rimasto a 8 (TokenPost).",
+    "Alle 13:46 italiane era a 45.623 dollari, dopo un massimo a 45.889, il livello più alto da martedì. Secondo Invezz non c'è una notizia precisa dietro il rialzo: contano la voglia di rischio e la chiusura di posizioni ribassiste."
    ],
    "perche": "Il prezzo sale insieme ai titoli tecnologici, non perché tornano i compratori negli ETF. Se NQ gira, bitcoin è fra i primi a risentirne.",
    "livelli": [
-    "Bitcoin: 42.510 minimo di mercoledì, 45.363 massimo della notte, 40.000 soglia tonda"
+    "Bitcoin: 42.450 minimo di mercoledì, 45.889 massimo di oggi, 46.130 massimo di martedì"
    ],
    "asset": [
     "BTC",
@@ -298,6 +422,10 @@
     {
      "titolo": "TokenPost — Bitcoin near $45,500",
      "url": "https://www.tokenpost.com/news/investing/77251"
+    },
+    {
+     "titolo": "Invezz — Bitcoin rebounds to highest since Tuesday",
+     "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
     }
    ]
   },
@@ -349,17 +477,18 @@
    "id": "2026-12-17-oro-rimbalzo",
    "t": "2026-12-17T06:39:00Z",
    "categoria": "materie",
-   "titolo": "Oro, rimbalzo verso 3.700 dopo il minimo di due settimane",
-   "sottotitolo": "Recupera terreno anche con il dollaro vicino ai massimi.",
+   "titolo": "Oro, il rimbalzo si ferma: di nuovo sotto 3.700",
+   "sottotitolo": "Massimo a 3.718, poi discesa fino a 3.680 sul future.",
    "testo": [
     "L'oro spot è risalito a circa 3.683 dollari l'oncia, +0,7%, e il future di febbraio a circa 3.702 (MLQ, dati delle 07:39 italiane). Mercoledì era sceso al livello più basso dal 2 dicembre: il future aveva toccato 3.632,7.",
     "Si muove bene anche l'argento, intorno a 43 dollari (NordFX). Il dollaro non ha ceduto davvero: l'indice DXY era a 106,49 nella notte, contro il massimo di 106,65 di ieri.",
-    "Aggiornamento delle 14:45: il future ha toccato 3.718 alle 14:06, mentre il dollaro scendeva, poi è tornato a 3.704 dopo i sussidi USA molto bassi. Il minimo dopo i dati è 3.696."
+    "Aggiornamento delle 14:45: il future ha toccato 3.718 alle 14:06, mentre il dollaro scendeva, poi è tornato a 3.704 dopo i sussidi USA molto bassi. Il minimo dopo i dati è 3.696.",
+    "Aggiornamento delle 15:45: il future è sceso fino a 3.680 alle 15:11 e alle 15:38 era a 3.690. Nello stesso momento Wall Street saliva con forza e il decennale USA era al 4,95%, 4 punti base in più (TheStreet)."
    ],
-   "perche": "Il dollaro più debole dopo le decisioni di Londra e Francoforte aiuta l'oro, ma un mercato del lavoro così solido lascia alla Fed spazio per alzare ancora. Per questo il prezzo non riesce ad allontanarsi da 3.700.",
+   "perche": "Con i rendimenti in salita e il denaro che torna sui titoli tecnologici, l'oro oggi ha meno sostegno. Il dollaro resta però sotto i massimi di ieri, e questo limita la discesa.",
    "livelli": [
-    "Oro (future): 3.696 e 3.671 sotto; 3.718 e 3.727 sopra",
-    "DXY: 106,09 sotto, 106,35 sopra"
+    "Oro (future): 3.680 e 3.671 sotto; 3.699 e 3.718 sopra",
+    "DXY: 106,09 sotto, 106,37 sopra"
    ],
    "asset": [
     "XAUUSD",
@@ -381,6 +510,10 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "TheStreet Pro — Stock Market Today, 17 dicembre",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
     }
    ]
   },
@@ -437,7 +570,8 @@
     "Il Brent è salito a 88,11 dollari (+2,2%) e il WTI a 80,00 (+2,1%) nelle prime ore di giovedì (MLQ). Ieri avevano chiuso già in forte rialzo, dopo i minimi da quattro mesi toccati martedì.",
     "I Pasdaran dicono che quattro petroliere sono in fiamme nello stretto di Hormuz: due sarebbero esplose durante un travaso di greggio, due avrebbero colpito mine. Annunciano anche una \"nuova fase di gestione\" dello stretto. Reuters non ha potuto verificare, e domenica il comando USA aveva detto che le rotte principali sono libere da mine.",
     "Conta anche il calo delle scorte americane, 2,1 milioni di barili, il primo in sei settimane (Trading Economics).",
-    "Aggiornamento: in mattinata il Brent era a 88,04 dollari (UCapital). Secondo il Financial Times, ripreso dal Seoul Economic Daily, almeno nove navi sono state colpite fra il 13 e il 16 dicembre a Hormuz e nelle acque vicine."
+    "Aggiornamento: in mattinata il Brent era a 88,04 dollari (UCapital). Secondo il Financial Times, ripreso dal Seoul Economic Daily, almeno nove navi sono state colpite fra il 13 e il 16 dicembre a Hormuz e nelle acque vicine.",
+    "Nel pomeriggio il rialzo è continuato: Brent a 88,79 dollari (+3%) e WTI a 81,26 (+3,7%), secondo Trading Economics, che non indica l'orario preciso."
    ],
    "perche": "Petrolio più caro vuol dire inflazione più dura da battere e tassi alti più a lungo: un problema per gli indici. Sull'oro l'effetto è doppio, perché la tensione aiuta ma il dollaro forte pesa.",
    "livelli": [
@@ -473,6 +607,10 @@
     {
      "titolo": "Seoul Economic Daily — At least 9 ships hit in four days",
      "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+    },
+    {
+     "titolo": "Trading Economics — Crude oil",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
     }
    ]
   },
