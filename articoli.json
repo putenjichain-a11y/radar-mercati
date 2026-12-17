@@ -1,6 +1,322 @@
 {
- "aggiornato": "2026-12-16T21:58:27Z",
+ "aggiornato": "2026-12-17T07:58:14Z",
  "articoli": [
+  {
+   "id": "2026-12-17-bitcoin-45000",
+   "t": "2026-12-17T07:04:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin torna a 45.000, ma dagli ETF è uscito oltre un miliardo",
+   "sottotitolo": "Rimbalzo di oltre il 6% dal minimo di mercoledì.",
+   "testo": [
+    "Bitcoin è risalito intorno a 45.040 dollari dopo un minimo di circa 42.510 e un massimo di 45.363 (TokenPost, COINTURK). L'indice di fiducia Fear & Greed è passato da 6 a 8: resta paura estrema.",
+    "Gli ETF americani continuano a perdere soldi: 281,6 milioni mercoledì, 1,06 miliardi in cinque sedute. La settimana scorsa si era chiusa comunque in positivo per circa 571 milioni, dopo sei settimane di uscite (dati Farside, via crypto.news)."
+   ],
+   "perche": "Il prezzo sale insieme ai titoli tecnologici, non perché tornano i compratori negli ETF. Se NQ gira, bitcoin è fra i primi a risentirne.",
+   "livelli": [
+    "Bitcoin: 42.510 minimo di mercoledì, 45.363 massimo della notte, 40.000 soglia tonda"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "crypto.news — Bitcoin rebounds above $45K, ETF outflows top $1 billion",
+     "url": "https://crypto.news/bitcoin-price-45000-etf-outflows-40000-risk/"
+    },
+    {
+     "titolo": "COINTURK — Bitcoin rebounds 6.7%",
+     "url": "https://en.coin-turk.com/bitcoin-rebounds-6-7yuzde-to-45363-as-etf-outflows-reach-1-06-billion-in-five-days/"
+    },
+    {
+     "titolo": "TokenPost — ETF su bitcoin, flussi settimanali",
+     "url": "https://www.tokenpost.com/news/investing/77135"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-chip-asia",
+   "t": "2026-12-17T06:45:00Z",
+   "categoria": "azionario",
+   "titolo": "I chip trascinano anche l'Asia: Tokyo +3%, future USA in rialzo",
+   "sottotitolo": "Il rimbalzo di Wall Street continua nella notte.",
+   "testo": [
+    "Tokyo ha chiuso a 59.766 punti, circa +3%, e Seul a 5.153, +2,25% (TokenPost). Durante la seduta SoftBank guadagnava circa il 10% e Tokyo Electron il 4,6%; Taiwan era a +3,8% con TSMC a +3,5%. Ferme invece Hong Kong e Shanghai (AP).",
+    "La spinta arriva da Wall Street: mercoledì AMD ha fatto +9,2%, Micron +7,9% e Nvidia +3,4%. Trump avrebbe detto a Xi di essere disposto a esportare più chip. Alle 07:45 italiane i future sul Nasdaq 100 erano a 26.859,75 (+1,28%) e quelli sull'S&P 500 a 7.082,25 (+0,70%) (MLQ)."
+   ],
+   "perche": "NQ è tornato sopra il massimo di lunedì. Per dire che il rimbalzo è solido serve che partecipino anche gli altri settori: ieri quasi tutto il merito è stato dei semiconduttori.",
+   "livelli": [
+    "NQ (future): 26.717 e 26.500 sotto; 27.000 e 27.058 sopra",
+    "ES (future): 7.063 e 7.029 sotto; 7.100 e 7.134 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "NVDA",
+    "AMD"
+   ],
+   "fonti": [
+    {
+     "titolo": "TokenPost — Nikkei and KOSPI close higher on Dec. 17",
+     "url": "https://www.tokenpost.com/news/investing/77127"
+    },
+    {
+     "titolo": "AP via News4Jax — Asian shares advance, led by tech",
+     "url": "https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+    },
+    {
+     "titolo": "MLQ — US futures climb, oil rises 2% before BoE and ECB",
+     "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"
+    },
+    {
+     "titolo": "Market Index — Morning Wrap, 17 dicembre",
+     "url": "https://www.marketindex.com.au/news/morning-wrap-asx-200-futures-flat-chipmakers-lift-s-and-p-500-woolies-outage"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-oro-rimbalzo",
+   "t": "2026-12-17T06:39:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, rimbalzo verso 3.700 dopo il minimo di due settimane",
+   "sottotitolo": "Recupera terreno anche con il dollaro vicino ai massimi.",
+   "testo": [
+    "L'oro spot è risalito a circa 3.683 dollari l'oncia, +0,7%, e il future di febbraio a circa 3.702 (MLQ, dati delle 07:39 italiane). Mercoledì era sceso al livello più basso dal 2 dicembre: il future aveva toccato 3.632,7.",
+    "Si muove bene anche l'argento, intorno a 43 dollari (NordFX). Il dollaro non ha ceduto davvero: l'indice DXY era a 106,49 nella notte, contro il massimo di 106,65 di ieri."
+   ],
+   "perche": "Oggi l'oro dipende dalle banche centrali europee. Se Londra e Francoforte sono più dure del previsto il dollaro può indebolirsi e aiutarlo; se Londra rinvia il rialzo vale il contrario.",
+   "livelli": [
+    "Oro (future): 3.671 e 3.633 sotto; 3.704 e 3.727 sopra",
+    "DXY: 106,24 sotto, 106,65 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — US futures climb, oil rises 2% before BoE and ECB",
+     "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"
+    },
+    {
+     "titolo": "NordFX — Market Pulse, 17 dicembre",
+     "url": "https://nordfx.com/market-news/market-pulse-december-17-2026"
+    },
+    {
+     "titolo": "FX Leaders — Gold Price Forecast, 17 dicembre",
+     "url": "https://www.fxleaders.com/news/2026/12/17/gold-price-forecast-xau-usd-holds-3610-as-global-rate-hikes-test-the-dollar/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-micron-attesa",
+   "t": "2026-12-17T06:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Micron alla prova dei conti: attesi ricavi per quasi 62 miliardi",
+   "sottotitolo": "I risultati arrivano stasera dopo la chiusura di Wall Street.",
+   "testo": [
+    "Gli analisti si aspettano ricavi per 61,83 miliardi di dollari e un utile di 38,28 dollari per azione (Newsquawk). Secondo Di-VerZe la società aveva indicato ricavi di 61,5 miliardi, con un margine di 1,5 miliardi in più o in meno.",
+    "Il titolo arriva all'appuntamento dopo il +7,9% di mercoledì, a 801,79 dollari, spinto dall'accordo con Apple. Le opzioni prezzano un movimento fra l'8,4% e il 9,8% a seconda della fonte. Negli ultimi otto trimestri il movimento vero ha superato quello previsto tre volte (Investing.com)."
+   ],
+   "perche": "Micron misura la domanda di memorie per l'intelligenza artificiale. Contano soprattutto le previsioni per il prossimo trimestre: possono muovere tutto il settore e NQ a mercato chiuso, quando gli scambi sono più sottili.",
+   "livelli": [
+    "Micron: 801,79 chiusura di mercoledì",
+    "NQ (future): 26.717 sotto, 27.000 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "MU",
+    "NVDA"
+   ],
+   "fonti": [
+    {
+     "titolo": "Newsquawk — US earnings estimates, 17 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-earnings-estimates---17th-december-2026-acn-mu-nke"
+    },
+    {
+     "titolo": "Investing.com — Micron options signal 8.7% move",
+     "url": "https://www.investing.com/news/stock-market-news/micron-options-signal-87-move-ahead-of-dec-17-earnings-93CH-5079850"
+    },
+    {
+     "titolo": "Di-VerZe — Micron Q1 FY2027 preview",
+     "url": "https://www.diverzeent.com/micron-earnings-december-17-2026-q1-fy2027-revenue-preview/"
+    },
+    {
+     "titolo": "Global Eye 24 — Micron earnings due after rally",
+     "url": "https://globaleye24.com/news/micron-earnings-due-after-rally-5762"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-petrolio-hormuz",
+   "t": "2026-12-17T06:18:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio, Brent sopra 88 dollari: Teheran parla di quattro navi in fiamme",
+   "sottotitolo": "Secondo giorno di forti rialzi; la versione iraniana non è verificata.",
+   "testo": [
+    "Il Brent è salito a 88,11 dollari (+2,2%) e il WTI a 80,00 (+2,1%) nelle prime ore di giovedì (MLQ). Ieri avevano chiuso già in forte rialzo, dopo i minimi da quattro mesi toccati martedì.",
+    "I Pasdaran dicono che quattro petroliere sono in fiamme nello stretto di Hormuz: due sarebbero esplose durante un travaso di greggio, due avrebbero colpito mine. Annunciano anche una \"nuova fase di gestione\" dello stretto. Reuters non ha potuto verificare, e domenica il comando USA aveva detto che le rotte principali sono libere da mine.",
+    "Conta anche il calo delle scorte americane, 2,1 milioni di barili, il primo in sei settimane (Trading Economics)."
+   ],
+   "perche": "Petrolio più caro vuol dire inflazione più dura da battere e tassi alti più a lungo: un problema per gli indici. Sull'oro l'effetto è doppio, perché la tensione aiuta ma il dollaro forte pesa.",
+   "livelli": [
+    "Brent: 86,18 chiusura di mercoledì",
+    "WTI: 80 soglia tonda, 78,34 chiusura di mercoledì"
+   ],
+   "asset": [
+    "USOIL",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — US futures climb, oil rises 2% before BoE and ECB",
+     "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"
+    },
+    {
+     "titolo": "The Korea Times (Reuters) — Iran says oil tankers on fire in Hormuz",
+     "url": "https://www.koreatimes.co.kr/world/20261217/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management"
+    },
+    {
+     "titolo": "Trading Economics — Brent",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+     "titolo": "Mitrade — Market News Today, 17 dicembre",
+     "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-17-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-boe-bce-giorno",
+   "t": "2026-12-17T06:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Giorno di tassi: BCE quasi scontata, la sorpresa può arrivare da Londra",
+   "sottotitolo": "Bank of England alle 13:00, BCE alle 14:15, Lagarde alle 14:45.",
+   "testo": [
+    "Per la BCE il rialzo è prezzato fra il 96% e il 99%: il tasso sui depositi passerebbe dal 2,50% al 2,75% (TIOmarkets, FinChiefs). Escono anche le nuove proiezioni, quindi l'attenzione va su cosa succede nel 2027.",
+    "Per la Bank of England la probabilità di salire dal 4,00% al 4,25% è scesa a circa il 74%, da oltre l'80%, dopo l'inflazione sotto le attese. Goldman Sachs e Deutsche Bank si aspettano un voto di 5 a 4. Non è prevista una conferenza stampa.",
+    "Decide anche la Norges Bank, attesa ferma al 4,50%. Nella notte di venerdì tocca alla Bank of Japan, attesa all'1,50%."
+   ],
+   "perche": "Con il DXY vicino ai massimi da 21 mesi, euro e sterlina oggi decidono la direzione del dollaro e quindi una parte di quella dell'oro. Fra le 14:15 e le 14:45 si sommano BCE, dati USA e Lagarde: movimenti veloci in tutte e due le direzioni.",
+   "livelli": [
+    "DXY: 106,24 e 106,00 sotto; 106,65 e 107,00 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "TIOmarkets — BCE, anteprima di dicembre",
+     "url": "https://tiomarkets.com/article/ecb-rate-decision-december-2026-preview"
+    },
+    {
+     "titolo": "FinChiefs — ECB meeting preview",
+     "url": "https://finchiefs.com/central-banks/ecb/meetings/2026-12-17"
+    },
+    {
+     "titolo": "NDFX — BoE & ECB Rate Decision, 17 dicembre",
+     "url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+    },
+    {
+     "titolo": "Yahoo Finance (Investing.com) — BoE preview",
+     "url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html"
+    },
+    {
+     "titolo": "Market Index — Morning Wrap, 17 dicembre",
+     "url": "https://www.marketindex.com.au/news/morning-wrap-asx-200-futures-flat-chipmakers-lift-s-and-p-500-woolies-outage"
+    },
+    {
+     "titolo": "Forex Fundamentals — Norges Bank",
+     "url": "https://forexfundamentals.com/economic-calendar/norges-bank/2026-12-17"
+    },
+    {
+     "titolo": "Yahoo Finance (Investing.com) — Bank of Japan preview",
+     "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-preview-december-25-032516505.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-dati-usa-oggi",
+   "t": "2026-12-17T05:45:00Z",
+   "categoria": "macro",
+   "titolo": "Dati USA alle 14:30: sussidi e Philly Fed dopo i PMI deludenti",
+   "sottotitolo": "Alle 16:00 le vendite di case in corso.",
+   "testo": [
+    "Per le nuove richieste di sussidio il mercato si aspetta 194.000–195.000, quasi come le 193.000 della settimana prima. L'indice manifatturiero della Fed di Filadelfia è visto a 12,3 da 6,3. Permessi di costruzione attesi a 1,31 milioni e nuovi cantieri a 1,26 (Investing.com, E8 Markets).",
+    "Ieri i dati hanno dato un quadro misto: PMI composito sceso a 51,3, minimo da nove mesi, ma consumi di fondo a +0,7%."
+   ],
+   "perche": "Da soli sono dati di impatto medio. Oggi però escono fra la decisione BCE e le parole di Lagarde, quindi la reazione può essere confusa. Un Philly Fed debole dopo i PMI rafforzerebbe l'idea di un'economia che rallenta.",
+   "livelli": [
+    "DXY: 106,24 sotto, 106,65 sopra",
+    "ES (future): 7.063 sotto, 7.100 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — Key data due Thursday",
+     "url": "https://ng.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-2864609"
+    },
+    {
+     "titolo": "E8 Markets — Three U.S. data releases",
+     "url": "https://blog.e8markets.com/article/three-us-data-releases-that-could-move-markets-on-thursday"
+    },
+    {
+     "titolo": "NDFX — BoE & ECB Rate Decision, 17 dicembre",
+     "url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+    },
+    {
+     "titolo": "Newsquawk — Daily Asia-Pac Opening News, 17 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-rame-rimbalzo",
+   "t": "2026-12-17T02:47:00Z",
+   "categoria": "materie",
+   "titolo": "Rame, dal minimo di un anno al massimo di tre settimane in due giorni",
+   "sottotitolo": "Aiutano le borse in ripresa e il blocco di parte dell'export dal Congo.",
+   "testo": [
+    "A Londra il rame è arrivato a 11.912,5 dollari la tonnellata, il livello più alto dal 27 novembre, e alle 03:47 italiane guadagnava il 2,1%. Martedì era sceso a 11.479,5, minimo da dodici mesi (Reuters).",
+    "Oltre al recupero delle borse conta l'offerta: le dogane della Repubblica Democratica del Congo hanno ordinato di trattenere le esportazioni di 45 società minerarie per questioni legate al carburante."
+   ],
+   "perche": "Il rame è un termometro della crescita e della spesa per i data center. Il rimbalzo va d'accordo con quello dei chip, ma una parte dipende dall'offerta e non dalla domanda.",
+   "livelli": [
+    "Rame LME: 11.479,5 minimo di martedì, 11.912,5 massimo di oggi"
+   ],
+   "asset": [
+    "COPPER",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Copper hits 20-day high",
+     "url": "https://www.brecorder.com/news/40454056/copper-hits-20-day-high-as-equities-rally"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Copper rises from one-year low",
+     "url": "https://www.brecorder.com/news/40454035/copper-rises-from-one-year-low"
+    }
+   ]
+  },
   {
    "id": "2026-12-16-review",
    "tipo": "review",
@@ -59,6 +375,32 @@
     {
      "titolo": "Radar Mercati — feed prezzi (pv.json)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-de-cos-bce",
+   "t": "2026-12-16T21:45:00Z",
+   "categoria": "tassi",
+   "titolo": "BCE, il dopo Lagarde è ufficiale: arriva Pablo Hernández de Cos",
+   "sottotitolo": "Il nuovo presidente entra in carica l'8 febbraio 2027.",
+   "testo": [
+    "Il Consiglio europeo ha nominato lo spagnolo Pablo Hernández de Cos presidente della Banca centrale europea. Il mandato dura otto anni e non si può rinnovare.",
+    "Cambia anche il comitato esecutivo: Laurence Boone prende il posto di Isabel Schnabel dal 4 gennaio, Markus Brunnermeier quello di Philip Lane dal 1° giugno. L'ultima riunione di Lagarde in calendario è quella del 4 febbraio (TIOmarkets)."
+   ],
+   "perche": "Nell'immediato sposta poco, perché la nomina era attesa. Conta per il 2027: tre posti su sei del comitato cambiano in pochi mesi, e con loro può cambiare il tono sui tassi e sull'euro.",
+   "livelli": [],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Consiglio europeo — Pablo Hernández de Cos presidente della BCE",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/"
+    },
+    {
+     "titolo": "TIOmarkets — BCE, anteprima di dicembre",
+     "url": "https://tiomarkets.com/article/ecb-rate-decision-december-2026-preview"
     }
    ]
   },
@@ -183,6 +525,35 @@
     {
      "titolo": "Investrade — Market Review, 16 dicembre",
      "url": "https://investrade.com/market-review-december-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-anthropic-17-miliardi",
+   "t": "2026-12-16T18:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Anthropic tratta 17 miliardi di prestiti per comprare chip Nvidia",
+   "sottotitolo": "Al tavolo Blackstone, Apollo e Goldman Sachs; nessun accordo firmato.",
+   "testo": [
+    "Anthropic sta trattando un finanziamento di circa 17 miliardi di dollari per acquistare chip Nvidia. Lo scrive Reuters citando una persona informata; la notizia era stata data anche da Bloomberg. La chiusura sarebbe probabile nel nuovo anno. Anthropic non ha commentato.",
+    "L'operazione rientrerebbe nel piano da 500 miliardi presentato da Nvidia ad agosto con sei società finanziarie, e secondo Quartz sarebbe la prima. Nvidia può garantire fino al 25% di ogni operazione."
+   ],
+   "perche": "Per Nvidia sarebbe un modo di incassare senza concedere pagamenti lunghi, uno dei dubbi che pesano sul titolo. Resta però il tema di fondo: la spesa per l'AI si regge sempre più sul debito.",
+   "livelli": [
+    "Nvidia: 123,28 chiusura di mercoledì, 119,11 minimo di martedì"
+   ],
+   "asset": [
+    "NQ",
+    "NVDA"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com (Reuters) — Anthropic in talks for $17 billion financing",
+     "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601"
+    },
+    {
+     "titolo": "Quartz — Anthropic, trattative per 17 miliardi",
+     "url": "https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626"
     }
    ]
   },
