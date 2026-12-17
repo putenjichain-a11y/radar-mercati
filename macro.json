@@ -1,322 +1,523 @@
 {
  "data": "2026-12-17",
- "etichetta": "Gio 17 · Bank of England, BCE e Micron",
- "aggiornato": "2026-12-17T07:58:14Z",
- "titolo": "Il rimbalzo dei chip continua nella notte: oggi passa l'esame di Bank of England, BCE e, in serata, Micron.",
- "sintesi": "Dopo il +1,2% dell'S&P 500 di ieri, la notte è stata positiva: Tokyo circa +3%, Seul +2,25% e future USA in rialzo, con NQ a 26.859,75 alle 07:45 (MLQ). L'oro spot è risalito a circa 3.683 dollari dal minimo di due settimane, il Brent è sopra 88 con le tensioni a Hormuz e il dollaro resta vicino ai massimi da 21 mesi. Il mercato dà quasi per certo il rialzo BCE al 2,75% sui depositi (14:15), mentre per la Bank of England (13:00) la probabilità è circa 74%: la sorpresa può arrivare più facilmente da Londra. Alle 14:30 escono sussidi e Philly Fed, alle 14:45 parla Lagarde, dopo le 22:00 i conti di Micron. Limiti di questo giro: il calendario ForexFactory non era leggibile, quindi le attese vengono da Investing.com, E8, NDFX e TIOmarkets; i prezzi del sito sono fermi alle 04:17.",
+ "etichetta": "Gio 17 · Londra ferma, BCE al 2,75%, stasera Micron",
+ "aggiornato": "2026-12-17T13:54:43Z",
+ "titolo": "Londra non alza a sorpresa, la BCE sì: il dollaro scende, ma i future USA restituiscono parte del rialzo.",
+ "sintesi": "La Bank of England ha lasciato i tassi al 4,00% con un voto di 5 a 4, mentre il mercato dava circa il 75% a un rialzo; la BCE ha alzato i depositi al 2,75% come previsto e ha portato la stima d'inflazione 2027 dal 2,5% al 3,1%. Alle 14:30 dati USA contrastanti: sussidi scesi a 181.000 (attesi 194.000–195.000), ma Philly Fed a 2,3 contro circa 12 atteso e cantieri in calo del 7,1%. Il DXY è sceso a 106,14, l'oro è intorno a 3.704 dopo un massimo a 3.718 e NQ è tornato a 26.915 da un massimo di 27.064,5: resta in rialzo di circa l'1,5% rispetto alle 22:00 di ieri. Ora contano le parole di Lagarde (dalle 14:45), l'audizione di Lutnick al Senato (15:00), l'apertura di New York (15:30) e i conti di Micron dopo le 22:00. Limiti di questo giro: prezzi del feed fermi alle 14:37 (DXY alle 14:33), quindi la reazione a Lagarde non c'è ancora; nessuna fonte letta riporta i rendimenti USA dopo i dati.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Spot circa 3.683 alle 07:39; future 3.702. Notte sul future fino alle 04:03: 3.671,0 (02:00) – 3.704,0 (03:15)",
-   "direzione": "neutrale · rimbalzo dentro una tendenza debole",
+   "prezzo": "Future 3.703,9 alle 14:37. Giornata sul future: 3.671,0 – 3.718,2 (14:06)",
+   "direzione": "neutrale · prova a rialzare la testa, manca la conferma",
    "supporti": [
+    "3.696 (minimo dopo i dati delle 14:30)",
     "3.671 (minimo della notte)",
-    "3.633 (minimo di mercoledì)",
-    "3.613 (minimo dell'1 dicembre)"
+    "3.633 (minimo di mercoledì)"
    ],
    "resistenze": [
-    "3.704 (massimo della notte)",
+    "3.718 (massimo di oggi)",
     "3.727 (massimo di mercoledì)",
     "3.748 (massimo di martedì)"
    ],
-   "nota": "Il dollaro vicino ai massimi frena il recupero. Sopra 3.704 l'idea ribassista di ieri perde forza, sotto 3.671 torna in gioco. Livelli sul future: lo spot è circa 15–20 dollari più basso. Fonti: MLQ, feed prezzi del sito."
+   "nota": "Il dollaro più debole aiuta, ma sopra 3.710 finora il prezzo non ha tenuto e i sussidi forti frenano. Sotto 3.696 il recupero perde forza. Livelli sul future: lo spot è circa 15–20 dollari più basso. Fonte: feed prezzi del sito."
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "Future 26.859,75 alle 07:45. Notte fino alle 04:03: 26.500,5 (02:15) – 26.826,75 (03:40)",
-   "direzione": "rialzista di breve · sopra i massimi di lunedì",
+   "prezzo": "Future 26.915 alle 14:37. Giornata: 26.500,5 – 27.064,5 (13:25)",
+   "direzione": "rialzista di breve · respinto sopra 27.000",
    "supporti": [
-    "26.717 (massimo di lunedì, ora superato)",
-    "26.646 (massimo di mercoledì)",
-    "26.500 (minimo della notte)"
+    "26.904 (minimo dopo i dati delle 14:30)",
+    "26.717 (massimo di lunedì)",
+    "26.646 (massimo di mercoledì)"
    ],
    "resistenze": [
     "27.000 (tondo)",
-    "27.058 (massimo del 10 dicembre)"
+    "27.064 (massimo di oggi, vicino al 27.058 del 10 dicembre)"
    ],
-   "nota": "La spinta viene dai chip. Micron stasera è il vero esame: le opzioni indicano un movimento del titolo fra l'8,4% e il 9,8%. Fonti: MLQ, feed prezzi del sito, Global Eye 24, Di-VerZe."
+   "nota": "Ha toccato la zona del massimo del 10 dicembre ed è tornato giù. Nvidia era a circa +5% prima dell'apertura. Rischi: Lutnick al Senato alle 15:00 e Micron stasera. Fonti: feed prezzi del sito, The Company Chronicle."
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "Future 7.082,25 alle 07:45. Notte fino alle 04:03: 7.029,25 (02:15) – 7.078,25 (04:00)",
-   "direzione": "rialzista di breve, da confermare",
+   "prezzo": "Future 7.105,25 alle 14:37. Giornata: 7.029,25 – 7.129,5 (13:25)",
+   "direzione": "rialzista di breve, da confermare all'apertura",
    "supporti": [
-    "7.063 (massimo di martedì, ora superato)",
-    "7.029 (minimo della notte)",
-    "7.000 (tondo)"
+    "7.100 (tondo)",
+    "7.063 (massimo di martedì)",
+    "7.029 (minimo della notte)"
    ],
    "resistenze": [
-    "7.100 (tondo)",
+    "7.129 (massimo di oggi)",
     "7.134 (massimo di lunedì)"
    ],
-   "nota": "Per ora è un rimbalzo: il dollaro non è sceso e il decennale USA è al 4,91%. VIX 23,77 alla chiusura di ieri. Fonti: MLQ, feed prezzi del sito."
+   "nota": "Si è fermato poco sotto il massimo di lunedì. VIX sceso a 22,04 da 23,77 della chiusura di ieri. Decennale USA al 4,93% in mattinata (Tradeweb, via Eurasia Business News). Fonte dei livelli: feed prezzi del sito."
   },
   {
    "asset": "DXY",
-   "prezzo": "106,49 alle 04:03; notte 106,45 – 106,59",
-   "direzione": "rialzista · in pausa sotto i massimi da 21 mesi",
+   "prezzo": "106,14 alle 14:33. Giornata: 106,09 – 106,59",
+   "direzione": "neutrale · in calo dai massimi da 21 mesi",
    "supporti": [
-    "106,45 (minimo della notte)",
-    "106,24 (minimo della seduta USA di ieri)",
+    "106,09 (minimo di oggi)",
     "106,00 (tondo)"
    ],
    "resistenze": [
-    "106,65 (massimo di ieri)",
-    "107,00 (tondo)"
+    "106,24 (minimo USA di ieri, ora superato al ribasso)",
+    "106,35 (massimo dopo la Bank of England)",
+    "106,65 (massimo di ieri)"
    ],
-   "nota": "Oggi lo muovono soprattutto sterlina (1,2757) ed euro (1,0670). Banche europee più dure del previsto lo indeboliscono, e viceversa. Fonti: feed prezzi del sito, MLQ."
+   "nota": "Non ha reagito ai sussidi molto forti: segno di debolezza di breve. L'euro era a 1,0714 dopo la BCE (Reuters). Fonti: feed prezzi del sito, FXStreet, Reuters."
   }
  ],
  "scenari": [
   {
-   "titolo": "Bank of England",
-   "quando": "Gio 17 · 13:00",
-   "contesto": "Non è un evento USA, ma è il più incerto della giornata. Il mercato dà circa il 74% a un rialzo al 4,25% (NDFX, Market Index). Sul voto: 6-3 nei calendari, 5-4 per Goldman e Deutsche Bank. Non c'è conferenza stampa.",
    "casi": [
     {
-     "tipo": "caldo",
-     "nome": "Rialzo con messaggio duro",
      "condizione": "4,25% con maggioranza ampia, o richiesta di altri rialzi",
      "effetto": "Sterlina su e DXY verso 106,24: aiuta oro sopra 3.704. NQ ed ES reagiscono poco, rischio dai rendimenti",
-     "prob": "~25% (stima)"
+     "nome": "Rialzo con messaggio duro",
+     "prob": "~25% (stima)",
+     "tipo": "caldo"
     },
     {
-     "tipo": "linea",
-     "nome": "Rialzo prudente",
      "condizione": "4,25% con voto stretto e toni cauti sul 2027",
      "effetto": "DXY fra 106,24 e 106,65; oro fra 3.671 e 3.704; NQ ed ES sopra 26.717 e 7.063",
-     "prob": "~50% (stima)"
+     "nome": "Rialzo prudente",
+     "prob": "~50% (stima)",
+     "tipo": "linea"
     },
     {
-     "tipo": "freddo",
-     "nome": "Tassi fermi",
      "condizione": "4,00%, sorpresa per il mercato",
      "effetto": "Sterlina giù e DXY verso 106,65–107,00: oro sotto pressione verso 3.671 e 3.633; effetto misto sugli indici",
-     "prob": "~25% (stima)"
+     "nome": "Tassi fermi",
+     "prob": "~25% (stima)",
+     "tipo": "freddo"
     }
-   ]
+   ],
+   "contesto": "ESITO: tassi fermi al 4,00%, voto 5-4: è uscito il caso \"Tassi fermi\". Il dollaro è salito solo fino a 106,35 e poi è sceso, quindi l'effetto previsto su DXY e oro non si è visto.",
+   "quando": "Gio 17 · 13:00",
+   "titolo": "Bank of England"
   },
   {
-   "titolo": "BCE, dati USA e Lagarde",
-   "quando": "Gio 17 · 14:15–14:45",
-   "contesto": "Tre notizie in mezz'ora. Il rialzo BCE è prezzato fra il 96% e il 99%: contano proiezioni e parole sul 2027. Alle 14:30 sussidi (attesi 194.000–195.000) e Philly Fed (atteso 12,3), di impatto medio. Ieri i PMI USA hanno deluso.",
    "casi": [
     {
      "tipo": "caldo",
-     "nome": "Dollaro più forte",
-     "condizione": "BCE cauta sui prossimi rialzi e dati USA sopra le attese",
-     "effetto": "DXY sopra 106,65 verso 107,00; oro sotto 3.671 verso 3.633; NQ rischia 26.717 e 26.646, ES 7.063 e 7.029",
+     "nome": "Il dollaro recupera",
+     "condizione": "Lagarde fa capire che i rialzi possono essere finiti e il mercato guarda ai sussidi forti",
+     "effetto": "DXY sopra 106,35 verso 106,65; oro sotto 3.696 verso 3.671; NQ rischia 26.717, ES 7.063",
      "prob": "~35% (stima)"
     },
     {
      "tipo": "linea",
-     "nome": "Tutto come previsto",
-     "condizione": "Depositi al 2,75%, nessun impegno sul futuro, dati USA vicini alle attese",
-     "effetto": "DXY fra 106,24 e 106,65; oro 3.671–3.704; NQ 26.717–27.000, ES 7.063–7.100, in attesa di Micron",
+     "nome": "Si resta nel range di oggi",
+     "condizione": "Lagarde non si impegna, nessuna novità",
+     "effetto": "DXY 106,09–106,35; oro 3.696–3.718; NQ 26.717–27.064, ES 7.063–7.129, in attesa di Micron",
      "prob": "~40% (stima)"
     },
     {
      "tipo": "freddo",
-     "nome": "Dollaro più debole",
-     "condizione": "Lagarde apre ad altri rialzi e Philly Fed o sussidi deludono",
-     "effetto": "DXY sotto 106,24 verso 106,00; oro sopra 3.704 verso 3.727; NQ verso 27.000–27.058, ES verso 7.100–7.134",
+     "nome": "Dollaro ancora giù",
+     "condizione": "Lagarde insiste sull'inflazione al 3,1% nel 2027 e pesa il Philly Fed debole",
+     "effetto": "DXY sotto 106,09 verso 106,00; oro sopra 3.718 verso 3.727 e 3.748; NQ di nuovo a 27.000–27.064",
      "prob": "~25% (stima)"
+    }
+   ],
+   "contesto": "PRIMO ESITO (14:37): BCE al 2,75% senza impegni sul futuro e con rischi sull'inflazione più equilibrati; sussidi USA forti, Philly Fed molto debole. Il DXY è sotto 106,24 come nel caso \"Dollaro più debole\", ma l'oro non tiene sopra 3.718 e gli indici scendono dai massimi. Manca ancora la reazione a Lagarde.",
+   "quando": "Gio 17 · 14:15–14:45",
+   "titolo": "BCE, dati USA e Lagarde"
+  },
+  {
+   "titolo": "Micron, conti dopo la chiusura",
+   "quando": "Gio 17 · dopo le 22:00",
+   "contesto": "Attesi ricavi per circa 62 miliardi e un utile intorno a 38,3 dollari. Le opzioni indicano un movimento del titolo fra l'8,4% e il 9,8%. Contano soprattutto le previsioni sul prossimo trimestre.",
+   "casi": [
+    {
+     "tipo": "caldo",
+     "nome": "Previsioni sopra le attese",
+     "condizione": "Ricavi e previsioni oltre il consenso",
+     "effetto": "NQ sopra 27.064; ES verso 7.134; oro poco toccato",
+     "prob": "~40% (stima)"
+    },
+    {
+     "tipo": "linea",
+     "nome": "Conti in linea",
+     "condizione": "Numeri vicini al consenso, previsioni senza sorprese",
+     "effetto": "NQ fra 26.717 e 27.064, movimenti rapidi ma senza direzione",
+     "prob": "~30% (stima)"
+    },
+    {
+     "tipo": "freddo",
+     "nome": "Delusione",
+     "condizione": "Previsioni o margini sotto le attese dopo due giorni di rialzo",
+     "effetto": "NQ verso 26.717 e 26.646; ES verso 7.063; i chip restituiscono il rimbalzo",
+     "prob": "~30% (stima)"
     }
    ]
   }
  ],
  "news": [
   {
-   "ora": "08:04",
-   "titolo": "Bitcoin intorno a 45.040 dollari, dopo un minimo a circa 42.510 nelle ultime 24 ore",
-   "fonte": "TokenPost; crypto.news"
+   "ora": "14:37",
+   "titolo": "Dopo i dati i future arretrano: NQ 26.915 da 26.975 prima dell'uscita, ES 7.105,25; massimi di oggi 27.064,5 e 7.129,5",
+   "fonte": "Feed prezzi del sito"
   },
   {
-   "ora": "07:45",
-   "titolo": "Future USA in rialzo: NQ 26.859,75 (+1,28%), ES 7.082,25 (+0,70%). Altre fonti, con orari diversi, indicano rialzi più piccoli",
-   "fonte": "MLQ"
+   "ora": "14:33",
+   "titolo": "Il dollaro non sfrutta i sussidi forti: DXY intorno a 106,14, −0,4% sul giorno",
+   "fonte": "FXStreet; feed prezzi del sito"
   },
   {
-   "ora": "07:39",
-   "titolo": "Oro spot 3.683 dollari (+0,7%), future di febbraio 3.702 dopo il minimo da due settimane di mercoledì",
-   "fonte": "MLQ"
+   "ora": "14:30",
+   "titolo": "Sussidi USA a 181.000 (attesi 194.000–195.000), il minimo da oltre 57 anni; chi già li riceve sale a 1,683 milioni",
+   "fonte": "investingLive; Investing.com (Reuters)"
   },
   {
-   "ora": "07:37",
-   "titolo": "Asia in forte rialzo con i chip: Nikkei 59.766 (+3,0%), Kospi 5.153 (+2,25%); SoftBank circa +10%",
-   "fonte": "TokenPost; AP"
-  },
-  {
-   "ora": "07:18",
-   "titolo": "Petrolio ancora su: Brent 88,11 (+2,2%), WTI 80,00 (+2,1%)",
-   "fonte": "MLQ"
-  },
-  {
-   "ora": "06:45",
-   "titolo": "Borse europee attese in rialzo; mercoledì Stoxx 600 −0,9%, Dax −1,3%, Cac 40 −1,4%",
-   "fonte": "finanzen.ch (RTTNews)"
-  },
-  {
-   "ora": "06:06",
-   "titolo": "Taiwan +3,8% con TSMC +3,5%; Hong Kong −0,2%, Shanghai −0,1%",
-   "fonte": "AP"
-  },
-  {
-   "ora": "05:31",
-   "titolo": "Yuan: la banca centrale cinese fissa il cambio a 6,7087, più forte delle attese per la prima volta da marzo",
+   "ora": "14:30",
+   "titolo": "Philly Fed a 2,3 contro circa 12 atteso e 6,3 prima; i nuovi ordini però salgono a 21,5 e i prezzi pagati scendono a 51,3",
    "fonte": "investingLive"
   },
   {
-   "ora": "05:31",
-   "titolo": "Dollaro/yen intorno a 162, decennale giapponese al 2,66%; venerdì la Bank of Japan, atteso il rialzo all'1,50%",
-   "fonte": "investingLive; Yahoo Finance"
+   "ora": "14:30",
+   "titolo": "Case USA: cantieri a 1,191 milioni (−7,1%) e permessi a 1,191 milioni (−8,2%), entrambi sotto le attese",
+   "fonte": "TokenPost; Finviz"
   },
   {
-   "ora": "03:47",
-   "titolo": "Rame a Londra fino a 11.912,5 dollari, massimo dal 27 novembre; il Congo trattiene l'export di 45 società minerarie",
-   "fonte": "Business Recorder (Reuters)"
+   "ora": "14:15",
+   "titolo": "BCE: terzo rialzo dell'anno, depositi al 2,75%. Inflazione 2027 vista al 3,1% (da 2,5%); nessun impegno sui prossimi passi",
+   "fonte": "Reuters; Euronews; StockAnalysis"
   },
   {
-   "ora": "01:30",
-   "titolo": "Australia: disoccupazione al 4,8% (da 4,9%), ma occupati +17.900 contro +25.000 attesi e −41.800 posti a tempo pieno",
-   "fonte": "investingLive; Mitrade"
+   "ora": "14:15",
+   "titolo": "Euro a 1,0714, biennale tedesco al 3,04% (da 3,02%), Stoxx 600 oltre +1% dopo la BCE",
+   "fonte": "Yahoo Finance (Reuters)"
   },
   {
-   "ora": "Mer",
-   "titolo": "Il Consiglio europeo nomina Pablo Hernández de Cos presidente della BCE dall'8 febbraio 2027",
-   "fonte": "Consiglio europeo"
+   "ora": "13:43",
+   "titolo": "Hammack (Fed di Cleveland): i tassi dovranno salire \"a few more times\", qualche altra volta, nel 2027",
+   "fonte": "Reuters; FXStreet"
   },
   {
-   "ora": "Mer",
-   "titolo": "Nuova Zelanda: PIL del terzo trimestre +0,3% contro +0,5% atteso",
-   "fonte": "investingLive"
+   "ora": "13:00",
+   "titolo": "Sorpresa da Londra: Bank of England ferma al 4,00% con voto 5-4; un rialzo a febbraio resta possibile. Sterlina a 1,2732",
+   "fonte": "StockAnalysis; FXStreet"
   },
   {
-   "ora": "Mer",
-   "titolo": "ETF su bitcoin: altri 281,6 milioni di deflussi, 1,06 miliardi in cinque sedute",
-   "fonte": "crypto.news (dati Farside)"
+   "ora": "12:38",
+   "titolo": "Accenture: ricavi 19,4 miliardi (+4%), utile 4,06 dollari; stima di utile annuo ritoccata in basso per il cambio",
+   "fonte": "Business Wire"
   },
   {
-   "ora": "Mer",
-   "titolo": "Anthropic tratta un finanziamento di circa 17 miliardi per comprare chip Nvidia, con Blackstone, Apollo e Goldman Sachs (una fonte Reuters)",
-   "fonte": "Investing.com (Reuters); Quartz"
+   "ora": "12:25",
+   "titolo": "Nvidia circa +5,4% e Micron +2,7% prima dell'apertura; CarMax circa +5% dopo conti sopra le attese",
+   "fonte": "The Company Chronicle"
   },
   {
-   "ora": "Mer",
-   "titolo": "I Pasdaran: quattro petroliere in fiamme a Hormuz e \"nuova fase di gestione\" dello stretto. Reuters non ha potuto verificare",
-   "fonte": "The Korea Times (Reuters)"
+   "ora": "11:41",
+   "titolo": "Bitcoin a 45.473 dollari, dal minimo di 42.451 di ieri sera; indice di fiducia a 8, paura estrema",
+   "fonte": "TokenPost"
   },
   {
-   "ora": "Mer",
-   "titolo": "Trump avrebbe detto a Xi di essere disposto a esportare più chip; i titoli dei semiconduttori salgono",
-   "fonte": "AP; Market Index"
+   "ora": "11:10",
+   "titolo": "Lutnick (Commercio) alle 15:00 davanti al Senato sui chip Nvidia arrivati in Cina e sul caso Megaspeed",
+   "fonte": "Al Jazeera"
   },
   {
-   "ora": "Mer",
-   "titolo": "Bessent critica la Fed: teme una stretta eccessiva sui tassi",
-   "fonte": "Longbridge (Zhitong); Newsquawk"
+   "ora": "10:44",
+   "titolo": "Brent a 88,04 dollari (+2,2%) per gli attacchi alle petroliere",
+   "fonte": "UCapital"
   },
   {
-   "ora": "Mer",
-   "titolo": "Bowman (Fed): inflazione più alta e persistente del previsto; servono dati prima di altri rialzi",
-   "fonte": "Newsquawk; Market Index"
-  },
-  {
-   "ora": "Mer",
-   "titolo": "Bank of England: probabilità di rialzo scesa a circa il 74% da oltre l'80% dopo l'inflazione al 3,6%",
-   "fonte": "Market Index; NDFX"
+   "ora": "10:00",
+   "titolo": "Norges Bank ferma al 4,50%; Ifo tedesco a 90,7 da 90,6, ma le aspettative scendono a 91,5",
+   "fonte": "Forex Fundamentals; ActionForex"
   },
   {
    "ora": "Mer",
-   "titolo": "Zelensky rifiuta l'invito di Putin a trattare a Mosca",
-   "fonte": "Longbridge (Zhitong)"
+   "titolo": "Almeno nove navi colpite fra il 13 e il 16 dicembre a Hormuz e dintorni, secondo il Financial Times",
+   "fonte": "Seoul Economic Daily"
   },
   {
    "ora": "Mer",
-   "titolo": "Samsung porta l'investimento in Texas fino a 133 miliardi, con altre tre fabbriche; SpaceX lavorerebbe a un chip AI con Broadcom",
-   "fonte": "Newsquawk; Longbridge (Zhitong)"
+   "titolo": "Multa UE da 1,91 miliardi di euro a TikTok per il design che crea dipendenza; l'azienda annuncia ricorso",
+   "fonte": "The Company Chronicle (BBC)"
   },
   {
    "ora": "Mer",
-   "titolo": "Quattro Stati USA fanno causa a OpenAI, Anthropic, Google, Meta e SpaceX sui modelli AI ad alto rischio",
-   "fonte": "Market Index"
-  },
-  {
-   "ora": "Mer",
-   "titolo": "Oggi il segretario al Commercio Lutnick è atteso in Senato sui controlli all'export di chip",
-   "fonte": "Market Index; Newsquawk"
-  },
-  {
-   "ora": "Mer",
-   "titolo": "Chiusura USA: S&P 500 6.974,08 (+1,2%), Nasdaq 23.448,50 (+1,5%), Dow 47.916,42 (+0,4%); VIX 23,77",
+   "titolo": "Google paga 1 miliardo di dollari per chiudere con la FTC il caso sulla privacy dei minori",
    "fonte": "The Company Chronicle"
   },
   {
    "ora": "Mer",
-   "titolo": "Chip +6% come settore: AMD +9,2%, Micron +7,9%, Nvidia +3,4% a 123,28",
-   "fonte": "AP; The Company Chronicle"
+   "titolo": "Nvidia: Huang ha fatto nuove ammissioni al Congresso e la procura di New York indaga; il titolo ha comunque chiuso a +3,4%",
+   "fonte": "NYT e WSJ via Newsquawk"
   },
   {
-   "ora": "Mer",
-   "titolo": "Dollaro: DXY fino a 106,65, massimo da 21 mesi; decennale USA al 4,90%",
-   "fonte": "Newsquawk; The Company Chronicle"
+   "fonte": "TokenPost; crypto.news",
+   "ora": "08:04",
+   "titolo": "Bitcoin intorno a 45.040 dollari, dopo un minimo a circa 42.510 nelle ultime 24 ore"
   },
   {
-   "ora": "Mer",
-   "titolo": "Vendite al dettaglio USA ferme, gruppo di controllo +0,7%; PMI composito a 51,3, minimo da nove mesi",
-   "fonte": "Newsquawk"
+   "fonte": "MLQ",
+   "ora": "07:45",
+   "titolo": "Future USA in rialzo: NQ 26.859,75 (+1,28%), ES 7.082,25 (+0,70%). Altre fonti, con orari diversi, indicano rialzi più piccoli"
   },
   {
+   "fonte": "MLQ",
+   "ora": "07:39",
+   "titolo": "Oro spot 3.683 dollari (+0,7%), future di febbraio 3.702 dopo il minimo da due settimane di mercoledì"
+  },
+  {
+   "fonte": "TokenPost; AP",
+   "ora": "07:37",
+   "titolo": "Asia in forte rialzo con i chip: Nikkei 59.766 (+3,0%), Kospi 5.153 (+2,25%); SoftBank circa +10%"
+  },
+  {
+   "fonte": "MLQ",
+   "ora": "07:18",
+   "titolo": "Petrolio ancora su: Brent 88,11 (+2,2%), WTI 80,00 (+2,1%)"
+  },
+  {
+   "fonte": "AP",
+   "ora": "06:06",
+   "titolo": "Taiwan +3,8% con TSMC +3,5%; Hong Kong −0,2%, Shanghai −0,1%"
+  },
+  {
+   "fonte": "investingLive",
+   "ora": "05:31",
+   "titolo": "Yuan: la banca centrale cinese fissa il cambio a 6,7087, più forte delle attese per la prima volta da marzo"
+  },
+  {
+   "fonte": "investingLive; Yahoo Finance",
+   "ora": "05:31",
+   "titolo": "Dollaro/yen intorno a 162, decennale giapponese al 2,66%; venerdì la Bank of Japan, atteso il rialzo all'1,50%"
+  },
+  {
+   "fonte": "Business Recorder (Reuters)",
+   "ora": "03:47",
+   "titolo": "Rame a Londra fino a 11.912,5 dollari, massimo dal 27 novembre; il Congo trattiene l'export di 45 società minerarie"
+  },
+  {
+   "fonte": "investingLive; Mitrade",
+   "ora": "01:30",
+   "titolo": "Australia: disoccupazione al 4,8% (da 4,9%), ma occupati +17.900 contro +25.000 attesi e −41.800 posti a tempo pieno"
+  },
+  {
+   "fonte": "Consiglio europeo",
    "ora": "Mer",
-   "titolo": "Scorte USA di greggio −2,1 milioni di barili: primo calo in sei settimane",
-   "fonte": "Trading Economics; Newsquawk"
+   "titolo": "Il Consiglio europeo nomina Pablo Hernández de Cos presidente della BCE dall'8 febbraio 2027"
+  },
+  {
+   "fonte": "investingLive",
+   "ora": "Mer",
+   "titolo": "Nuova Zelanda: PIL del terzo trimestre +0,3% contro +0,5% atteso"
+  },
+  {
+   "fonte": "crypto.news (dati Farside)",
+   "ora": "Mer",
+   "titolo": "ETF su bitcoin: altri 281,6 milioni di deflussi, 1,06 miliardi in cinque sedute"
+  },
+  {
+   "fonte": "Investing.com (Reuters); Quartz",
+   "ora": "Mer",
+   "titolo": "Anthropic tratta un finanziamento di circa 17 miliardi per comprare chip Nvidia, con Blackstone, Apollo e Goldman Sachs (una fonte Reuters)"
+  },
+  {
+   "fonte": "The Korea Times (Reuters)",
+   "ora": "Mer",
+   "titolo": "I Pasdaran: quattro petroliere in fiamme a Hormuz e \"nuova fase di gestione\" dello stretto. Reuters non ha potuto verificare"
+  },
+  {
+   "fonte": "AP; Market Index",
+   "ora": "Mer",
+   "titolo": "Trump avrebbe detto a Xi di essere disposto a esportare più chip; i titoli dei semiconduttori salgono"
+  },
+  {
+   "fonte": "Longbridge (Zhitong); Newsquawk",
+   "ora": "Mer",
+   "titolo": "Bessent critica la Fed: teme una stretta eccessiva sui tassi"
+  },
+  {
+   "fonte": "Newsquawk; Market Index",
+   "ora": "Mer",
+   "titolo": "Bowman (Fed): inflazione più alta e persistente del previsto; servono dati prima di altri rialzi"
+  },
+  {
+   "fonte": "Longbridge (Zhitong)",
+   "ora": "Mer",
+   "titolo": "Zelensky rifiuta l'invito di Putin a trattare a Mosca"
+  },
+  {
+   "fonte": "Newsquawk; Longbridge (Zhitong)",
+   "ora": "Mer",
+   "titolo": "Samsung porta l'investimento in Texas fino a 133 miliardi, con altre tre fabbriche; SpaceX lavorerebbe a un chip AI con Broadcom"
+  },
+  {
+   "fonte": "Market Index",
+   "ora": "Mer",
+   "titolo": "Quattro Stati USA fanno causa a OpenAI, Anthropic, Google, Meta e SpaceX sui modelli AI ad alto rischio"
+  },
+  {
+   "fonte": "Market Index; Newsquawk",
+   "ora": "Mer",
+   "titolo": "Oggi il segretario al Commercio Lutnick è atteso in Senato sui controlli all'export di chip"
+  },
+  {
+   "fonte": "The Company Chronicle",
+   "ora": "Mer",
+   "titolo": "Chiusura USA: S&P 500 6.974,08 (+1,2%), Nasdaq 23.448,50 (+1,5%), Dow 47.916,42 (+0,4%); VIX 23,77"
+  },
+  {
+   "fonte": "AP; The Company Chronicle",
+   "ora": "Mer",
+   "titolo": "Chip +6% come settore: AMD +9,2%, Micron +7,9%, Nvidia +3,4% a 123,28"
+  },
+  {
+   "fonte": "Newsquawk; The Company Chronicle",
+   "ora": "Mer",
+   "titolo": "Dollaro: DXY fino a 106,65, massimo da 21 mesi; decennale USA al 4,90%"
+  },
+  {
+   "fonte": "Newsquawk",
+   "ora": "Mer",
+   "titolo": "Vendite al dettaglio USA ferme, gruppo di controllo +0,7%; PMI composito a 51,3, minimo da nove mesi"
+  },
+  {
+   "fonte": "Trading Economics; Newsquawk",
+   "ora": "Mer",
+   "titolo": "Scorte USA di greggio −2,1 milioni di barili: primo calo in sei settimane"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "tasso": "4,00–4,25%",
-   "tono": "Da falco: +25 pb il 9 dicembre, altri due rialzi nel 2027 nelle proiezioni",
+   "nota": "Hammack (Cleveland) oggi: serviranno altri rialzi nel 2027. Il mercato dava stamattina circa l'80% a un rialzo a gennaio (CME FedWatch, via MLQ). Bessent teme una stretta eccessiva.",
    "prossima": "26–27 gennaio 2027",
-   "nota": "Il mercato dà circa l'80% a un altro rialzo a gennaio (CME FedWatch, via MLQ). Il segretario al Tesoro Bessent teme una stretta eccessiva."
+   "tasso": "4,00–4,25%",
+   "tono": "Da falco: +25 pb il 9 dicembre, altri due rialzi nel 2027 nelle proiezioni"
   },
   {
    "nome": "BCE",
-   "tasso": "Depositi 2,50% · rifinanziamento 2,65%",
-   "tono": "Rialzo quasi certo oggi",
-   "prossima": "Oggi, ore 14:15 (poi 4 febbraio 2027)",
-   "nota": "44 centri di ricerca su 45 aspettano +25 pb (FinChiefs). Lagarde alle 14:45. Dall'8 febbraio 2027 presidente Pablo Hernández de Cos."
+   "nota": "Inflazione vista al 3,1% nel 2027 e al 2,3% nel 2028; crescita 1,4% nel 2027. Alcuni analisti pensano che sia l'ultimo rialzo (Reuters). Dall'8 febbraio presidente Pablo Hernández de Cos.",
+   "prossima": "4 febbraio 2027",
+   "tasso": "Depositi 2,75% · rifinanziamento 2,90% (dal 23 dicembre)",
+   "tono": "Terzo rialzo dell'anno, nessun impegno sul prossimo"
   },
   {
    "nome": "BoE",
+   "nota": "Greene, Lombardelli, Mann e Pill volevano il 4,25%. Picco d'inflazione visto intorno al 4% a metà 2027, prima era circa 5%.",
+   "prossima": "4 febbraio 2027",
    "tasso": "4,00%",
-   "tono": "Rialzo probabile, non certo",
-   "prossima": "Oggi, ore 13:00",
-   "nota": "Circa 74% per il 4,25%. I conteggi del sondaggio Reuters riportati dalle fonti non coincidono."
+   "tono": "Ferma a sorpresa, ma divisa 5 a 4"
   },
   {
    "nome": "BoJ",
-   "tasso": "1,25%",
-   "tono": "Da falco, rialzo quasi dato per certo",
+   "nota": "Atteso l'1,50%, il livello più alto dal 1995. Yen intorno a 162 per dollaro; ING vede un altro rialzo a marzo.",
    "prossima": "18 dicembre",
-   "nota": "Atteso l'1,50%, il livello più alto dal 1995. Yen intorno a 162 per dollaro; ING vede un altro rialzo a marzo."
+   "tasso": "1,25%",
+   "tono": "Da falco, rialzo quasi dato per certo"
   },
   {
    "nome": "Norges Bank",
+   "nota": "Decisione di oggi in linea con le attese (Forex Fundamentals).",
+   "prossima": "21 gennaio 2027",
    "tasso": "4,50%",
-   "tono": "Attesa ferma",
-   "prossima": "Oggi, ore 10:00",
-   "nota": "Conferenza stampa alle 10:30."
+   "tono": "Ferma, come previsto"
   },
   {
    "nome": "PBoC",
-   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5%",
-   "tono": "Accomodante",
+   "nota": "Yuan fissato a 6,7087, più forte delle attese per la prima volta da marzo.",
    "prossima": "21 dicembre (LPR)",
-   "nota": "Yuan fissato a 6,7087, più forte delle attese per la prima volta da marzo."
+   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5%",
+   "tono": "Accomodante"
   }
  ],
  "fonti": [
+  {
+   "titolo": "StockAnalysis — Bank of England holds rates at 4%",
+   "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+  },
+  {
+   "titolo": "FXStreet — BoE holds at 4% vs 4.25% expected",
+   "url": "https://www.fxstreet.com/news/boe-expected-to-hike-interest-rate-to-425-as-markets-monitor-policy-clues-202612170800"
+  },
+  {
+   "titolo": "FXStreet — Euro climbs against Pound after BoE hold",
+   "url": "https://fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
+  },
+  {
+   "titolo": "StockAnalysis — ECB raises rates to 2.75%",
+   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+  },
+  {
+   "titolo": "Yahoo Finance (Reuters) — ECB raises rates for third time this year",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-rates-third-time-133835364.html"
+  },
+  {
+   "titolo": "Euronews — ECB raises interest rates",
+   "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+  },
+  {
+   "titolo": "investingLive — US initial claims 181K",
+   "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
+  },
+  {
+   "titolo": "FXStreet — Initial Jobless Claims 181K",
+   "url": "https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333"
+  },
+  {
+   "titolo": "investingLive — Philadelphia Fed index 2.3",
+   "url": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/"
+  },
+  {
+   "titolo": "TokenPost — Housing starts and permits fall in November",
+   "url": "https://www.tokenpost.com/news/insights/77387"
+  },
+  {
+   "titolo": "Finviz — Calendario economico",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-14"
+  },
+  {
+   "titolo": "Yahoo Finance (Reuters) — Hammack: 'a few more' hikes",
+   "url": "https://finance.yahoo.com/news/feds-hammack-says-few-more-124750570.html"
+  },
+  {
+   "titolo": "FXStreet — Hammack",
+   "url": "https://www.fxstreet.com/news/feds-hammack-will-need-to-raise-rates-few-more-times-in-2027-202612171243"
+  },
+  {
+   "titolo": "Business Wire — Accenture, primo trimestre fiscale 2027",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-17-accenture-reports-first-quarter-fiscal-2027-results"
+  },
+  {
+   "titolo": "The Company Chronicle — Before the bell, 17 dicembre",
+   "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
+  },
+  {
+   "titolo": "Eurasia Business News — Stock futures, 17 dicembre",
+   "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/"
+  },
+  {
+   "titolo": "Al Jazeera — Why is Lutnick testifying on AI chip exports?",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
+  },
+  {
+   "titolo": "Seoul Economic Daily — At least 9 ships hit in four days",
+   "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+  },
+  {
+   "titolo": "UCapital — Brent rises on tanker attacks",
+   "url": "https://ucapital.com/en/news/macro/brent-rises-tanker-attacks-middle-east-supply-fears-6b23636b422ffeeb5cdbe8a5"
+  },
+  {
+   "titolo": "ActionForex — German Ifo 90.7",
+   "url": "https://www.actionforex.com/live-comments/664436-german-ifo-business-climate-edges-up-to-90-7-as-expectations-deteriorate/"
+  },
+  {
+   "titolo": "TokenPost — Bitcoin near $45,500",
+   "url": "https://www.tokenpost.com/news/investing/77251"
+  },
+  {
+   "titolo": "ForexFactory — Calendario della settimana",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
   {
    "titolo": "MLQ — US futures climb, oil rises 2% before BoE and ECB",
    "url": "https://mlq.ai/news/us-futures-climb-and-oil-rises-2-before-boe-and-ecb-rate-decisions/"

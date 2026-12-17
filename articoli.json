@@ -1,6 +1,268 @@
 {
- "aggiornato": "2026-12-17T07:58:14Z",
+ "aggiornato": "2026-12-17T13:54:43Z",
  "articoli": [
+  {
+   "id": "2026-12-17-nvidia-lutnick",
+   "t": "2026-12-17T13:37:00Z",
+   "categoria": "azionario",
+   "titolo": "Nvidia guida i future, ma alle 15:00 parla Lutnick al Senato",
+   "sottotitolo": "Il Nasdaq ha toccato 27.064 e poi ha rallentato.",
+   "testo": [
+    "Prima dell'apertura Nvidia saliva di circa il 5,4% e Micron del 2,7% (The Company Chronicle). Il future sul Nasdaq 100 è arrivato a 27.064,5 alle 13:25, poi è sceso a 26.915 alle 14:37: resta circa l'1,5% sopra il livello delle 22:00 di ieri. L'S&P 500 ha toccato 7.129,5 ed è a 7.105.",
+    "Il segretario al Commercio Howard Lutnick è atteso alle 15:00 italiane davanti alla commissione Banche del Senato. I senatori vogliono sapere come sono stati gestiti gli avvisi sui chip arrivati in Cina passando da altri Paesi, il caso Megaspeed e le vendite del modello H200. Si parlerà anche di possibili conflitti d'interesse: Cantor Fitzgerald, guidata dal figlio, possiede oltre 228 milioni di dollari in azioni Nvidia (Al Jazeera)."
+   ],
+   "perche": "Nvidia tira tutto il Nasdaq in questi due giorni di rimbalzo. Una frase su nuove restrizioni può togliere slancio all'indice, un tono morbido può sostenerlo. Poi la parola passa a Micron, dopo la chiusura.",
+   "livelli": [
+    "NQ (future): 26.904 e 26.717 sotto; 27.000 e 27.064 sopra",
+    "ES (future): 7.100 e 7.063 sotto; 7.129 e 7.134 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "NVDA",
+    "MU"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Before the bell, 17 dicembre",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
+    },
+    {
+     "titolo": "Al Jazeera — Why is Lutnick testifying on AI chip exports?",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports"
+    },
+    {
+     "titolo": "Eurasia Business News — Stock futures, 17 dicembre",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-dati-usa-oggi",
+   "t": "2026-12-17T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Sussidi USA ai minimi da 57 anni, ma il Philly Fed delude",
+   "sottotitolo": "Il lavoro tiene, le fabbriche di Filadelfia quasi si fermano.",
+   "testo": [
+    "Le nuove richieste di sussidio sono scese a 181.000, contro 194.000–195.000 attese e 195.000 della settimana prima (dato rivisto). È il livello più basso da oltre 57 anni, scrive Reuters. Chi già riceve il sussidio sale però a 1,683 milioni, 30.000 in più.",
+    "L'indice manifatturiero della Fed di Filadelfia è sceso a 2,3 da 6,3, mentre le attese erano intorno a 12. Sotto la superficie il quadro è meno brutto: i nuovi ordini passano da −0,4 a 21,5. I prezzi pagati rallentano a 51,3 da 58,2 e quelli incassati a 23,2 da 47,0 (investingLive).",
+    "Fra le 14:30 e le 14:37 il future sul Nasdaq 100 è passato da 26.975 a 26.915 e quello sull'S&P 500 da 7.116 a 7.105. L'oro è sceso fino a 3.696 e poi è tornato a 3.704, con il DXY quasi fermo a 106,14."
+   ],
+   "perche": "Pochi licenziamenti lasciano alla Fed spazio per alzare ancora, e questo frena indici e oro. Il Philly Fed debole e i prezzi in rallentamento tirano dalla parte opposta: per questo la reazione è stata piccola.",
+   "livelli": [
+    "NQ (future): 26.904 minimo dopo i dati, 27.000 sopra",
+    "ES (future): 7.100 sotto, 7.129 sopra",
+    "Oro (future): 3.696 sotto, 3.718 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — US initial claims 181K",
+     "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
+    },
+    {
+     "titolo": "FXStreet — Initial Jobless Claims 181K",
+     "url": "https://www.fxstreet.com/news/united-states-weekly-initial-jobless-claims-decline-to-181k-vs-194k-expected-202612171333"
+    },
+    {
+     "titolo": "investingLive — Philadelphia Fed index 2.3",
+     "url": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Investing.com (Reuters) — Jobless claims lowest in more than 57 years",
+     "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-cantieri-usa",
+   "t": "2026-12-17T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Case USA, a novembre si costruisce meno: cantieri giù del 7%",
+   "sottotitolo": "Scendono anche i permessi, che anticipano i lavori dei prossimi mesi.",
+   "testo": [
+    "I nuovi cantieri sono calati del 7,1% a 1,191 milioni l'anno; il dato di ottobre è stato rivisto in basso, da 1,309 a 1,282 milioni. I permessi sono scesi dell'8,2%, anche loro a 1,191 milioni (TokenPost).",
+    "Le attese erano di circa 1,255 milioni per i cantieri e 1,315 milioni per i permessi (Finviz). Il mutuo a 30 anni costava in media il 7,23% la settimana scorsa secondo Freddie Mac, e ieri il costruttore Lennar aveva mostrato un utile quasi azzerato."
+   ],
+   "perche": "L'edilizia è uno dei primi settori a sentire i tassi alti. Un calo così non cambia da solo le scelte della Fed, ma si aggiunge ai PMI e al Philly Fed deboli: se il quadro continua, i rendimenti potrebbero scendere e l'oro ne avrebbe un aiuto.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "TokenPost — Housing starts and permits fall in November",
+     "url": "https://www.tokenpost.com/news/insights/77387"
+    },
+    {
+     "titolo": "Finviz — Calendario economico",
+     "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-14"
+    },
+    {
+     "titolo": "TipRanks — Attese sui dati del 17 dicembre",
+     "url": "https://www.tipranks.com/news/u-s-stocks-rise-ahead-of-housing-starts-jobless-claims-philly-fed-data-and-micron-earnings-today"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-bce-rialzo",
+   "t": "2026-12-17T13:15:00Z",
+   "categoria": "tassi",
+   "titolo": "La BCE alza al 2,75% e vede più inflazione nel 2027",
+   "sottotitolo": "Terzo rialzo dell'anno, ma nessuna promessa sul prossimo.",
+   "testo": [
+    "La BCE ha portato il tasso sui depositi dal 2,50% al 2,75% e quello di rifinanziamento al 2,90%, in vigore dal 23 dicembre. Era la mossa attesa da quasi tutti.",
+    "La novità sono le stime: inflazione al 3,1% nel 2027, contro il 2,5% previsto a settembre, e ritorno al 2,0% solo nel 2029. La crescita 2027 resta all'1,4%. La banca dice di non impegnarsi su un percorso preciso e descrive i rischi sull'inflazione come più equilibrati (StockAnalysis, Euronews).",
+    "Dopo l'annuncio l'euro era a 1,0714 dollari, il rendimento tedesco a due anni al 3,04% dal 3,02% e lo Stoxx 600 oltre l'1% in rialzo. Alcuni analisti sentiti da Reuters pensano che possa essere l'ultimo aumento. In mattinata l'indice tedesco Ifo era salito di poco, a 90,7. La conferenza di Lagarde, iniziata alle 14:45, non è coperta in questo aggiornamento."
+   ],
+   "perche": "L'euro pesa più della metà del DXY. Se il mercato crede che la BCE possa salire ancora, il dollaro perde terreno e l'oro respira; se vede la fine dei rialzi, vale il contrario.",
+   "livelli": [
+    "DXY: 106,09 e 106,00 sotto; 106,35 e 106,65 sopra",
+    "EUR/USD: 1,0714 dopo la decisione"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance (Reuters) — ECB raises rates for third time this year",
+     "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-rates-third-time-133835364.html"
+    },
+    {
+     "titolo": "StockAnalysis — ECB raises rates to 2.75%",
+     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
+    },
+    {
+     "titolo": "Euronews — ECB raises interest rates",
+     "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
+    },
+    {
+     "titolo": "ActionForex — German Ifo 90.7",
+     "url": "https://www.actionforex.com/live-comments/664436-german-ifo-business-climate-edges-up-to-90-7-as-expectations-deteriorate/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-hammack-fed",
+   "t": "2026-12-17T12:43:00Z",
+   "categoria": "tassi",
+   "titolo": "Fed, Hammack: nel 2027 serviranno altri rialzi",
+   "sottotitolo": "La presidente della Fed di Cleveland mette l'inflazione al primo posto.",
+   "testo": [
+    "In un messaggio su LinkedIn, Beth Hammack ha scritto che la Fed dovrà alzare i tassi \"a few more times\", cioè qualche altra volta, nel 2027 per riportare l'inflazione all'obiettivo in tempi ragionevoli. Ha aggiunto di aver sostenuto l'aumento della settimana scorsa (Reuters).",
+    "Il dollaro non si è mosso in modo visibile: l'indice era intorno a 106,25, in calo dello 0,3% sul giorno (FXStreet)."
+   ],
+   "perche": "La linea coincide con le proiezioni della Fed, che indicano altri due rialzi nel 2027. Se più membri parlassero di tre o più, il mercato dovrebbe alzare le sue attese: sarebbe un sostegno per il dollaro e un peso per oro e tecnologici.",
+   "livelli": [
+    "DXY: 106,24 e 106,65 sopra; 106,09 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance (Reuters) — Hammack: 'a few more' hikes",
+     "url": "https://finance.yahoo.com/news/feds-hammack-says-few-more-124750570.html"
+    },
+    {
+     "titolo": "FXStreet — Hammack",
+     "url": "https://www.fxstreet.com/news/feds-hammack-will-need-to-raise-rates-few-more-times-in-2027-202612171243"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-boe-ferma",
+   "t": "2026-12-17T12:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Sorpresa da Londra: la Bank of England non alza i tassi",
+   "sottotitolo": "Voto spaccato, 5 a 4: quattro membri volevano il 4,25%.",
+   "testo": [
+    "La Bank of England ha lasciato il tasso al 4,00%. Cinque membri, compreso il governatore Bailey, hanno votato per restare fermi; Greene, Lombardelli, Mann e Pill volevano salire al 4,25%. Il mercato dava circa il 75% di probabilità al rialzo (FXStreet, che cita Reuters).",
+    "Secondo la banca i dati usciti dopo novembre non giustificano due rialzi di fila. Il picco dell'inflazione è ora visto intorno al 4% a metà 2027, contro circa il 5% stimato prima. Un aumento già a febbraio resta possibile: la prossima riunione è il 4 febbraio.",
+    "La sterlina è scesa a 1,2732 dollari, −0,17% sul giorno, e l'euro è salito a circa 0,8396 sterline, +0,40% (FXStreet). Ferma anche la Norges Bank norvegese, al 4,50%, come previsto."
+   ],
+   "perche": "Una sterlina più debole di solito aiuta il dollaro. Oggi l'effetto è durato poco: il DXY è salito fino a 106,35 e poi è sceso verso 106,10. È un segnale che il dollaro, vicino ai massimi da 21 mesi, fatica a trovare nuovi compratori.",
+   "livelli": [
+    "DXY: 106,09 minimo di oggi; 106,35 massimo dopo la decisione",
+    "GBP/USD: 1,2732 dopo l'annuncio"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "StockAnalysis — Bank of England holds rates at 4%",
+     "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+    },
+    {
+     "titolo": "FXStreet — BoE holds at 4% vs 4.25% expected",
+     "url": "https://www.fxstreet.com/news/boe-expected-to-hike-interest-rate-to-425-as-markets-monitor-policy-clues-202612170800"
+    },
+    {
+     "titolo": "FXStreet — Euro climbs against Pound after BoE hold",
+     "url": "https://fxstreet.com/news/euro-climbs-against-british-pound-after-surprise-boe-hold-ecb-decision-looms-202612171234"
+    },
+    {
+     "titolo": "Forex Fundamentals — Norges Bank",
+     "url": "https://forexfundamentals.com/economic-calendar/norges-bank/2026-12-17"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ],
+   "breaking": true
+  },
+  {
+   "id": "2026-12-17-accenture",
+   "t": "2026-12-17T11:38:00Z",
+   "categoria": "azionario",
+   "titolo": "Accenture cresce del 4%, il cambio taglia le stime di utile",
+   "sottotitolo": "Ricavi a 19,4 miliardi e previsioni di crescita confermate.",
+   "testo": [
+    "Nel trimestre chiuso a novembre Accenture ha registrato ricavi per 19,4 miliardi di dollari, +4%, e un utile di 4,06 dollari per azione, sopra i 3,90–3,94 attesi. I nuovi contratti valgono 21,5 miliardi, +2%.",
+    "La crescita dei ricavi per l'anno resta prevista fra il 3% e il 6% in valuta locale. La stima di utile scende a 14,11–14,53 dollari per l'effetto del cambio, circa 2 punti negativi; senza quell'effetto sarebbe rimasta a 14,39–14,81 (comunicato della società)."
+   ],
+   "perche": "Accenture misura quanto spendono le grandi aziende in consulenza e tecnologia. Il taglio dovuto al cambio ricorda anche un costo del dollaro forte: riduce gli utili esteri delle società americane, un tema per tutto l'S&P 500.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "ACN"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Wire — Accenture, primo trimestre fiscale 2027",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-17-accenture-reports-first-quarter-fiscal-2027-results"
+    },
+    {
+     "titolo": "Quartz — Accenture Q1 earnings",
+     "url": "https://qz.com/accenture-earnings-beat-revenue-bookings-climb-121726"
+    }
+   ]
+  },
   {
    "id": "2026-12-17-bitcoin-45000",
    "t": "2026-12-17T07:04:00Z",
@@ -9,7 +271,8 @@
    "sottotitolo": "Rimbalzo di oltre il 6% dal minimo di mercoledì.",
    "testo": [
     "Bitcoin è risalito intorno a 45.040 dollari dopo un minimo di circa 42.510 e un massimo di 45.363 (TokenPost, COINTURK). L'indice di fiducia Fear & Greed è passato da 6 a 8: resta paura estrema.",
-    "Gli ETF americani continuano a perdere soldi: 281,6 milioni mercoledì, 1,06 miliardi in cinque sedute. La settimana scorsa si era chiusa comunque in positivo per circa 571 milioni, dopo sei settimane di uscite (dati Farside, via crypto.news)."
+    "Gli ETF americani continuano a perdere soldi: 281,6 milioni mercoledì, 1,06 miliardi in cinque sedute. La settimana scorsa si era chiusa comunque in positivo per circa 571 milioni, dopo sei settimane di uscite (dati Farside, via crypto.news).",
+    "Aggiornamento: alle 11:41 italiane bitcoin era a 45.473 dollari, circa il 7% sopra il minimo di mercoledì sera. L'indice di fiducia è rimasto a 8 (TokenPost)."
    ],
    "perche": "Il prezzo sale insieme ai titoli tecnologici, non perché tornano i compratori negli ETF. Se NQ gira, bitcoin è fra i primi a risentirne.",
    "livelli": [
@@ -31,6 +294,10 @@
     {
      "titolo": "TokenPost — ETF su bitcoin, flussi settimanali",
      "url": "https://www.tokenpost.com/news/investing/77135"
+    },
+    {
+     "titolo": "TokenPost — Bitcoin near $45,500",
+     "url": "https://www.tokenpost.com/news/investing/77251"
     }
    ]
   },
@@ -86,12 +353,13 @@
    "sottotitolo": "Recupera terreno anche con il dollaro vicino ai massimi.",
    "testo": [
     "L'oro spot è risalito a circa 3.683 dollari l'oncia, +0,7%, e il future di febbraio a circa 3.702 (MLQ, dati delle 07:39 italiane). Mercoledì era sceso al livello più basso dal 2 dicembre: il future aveva toccato 3.632,7.",
-    "Si muove bene anche l'argento, intorno a 43 dollari (NordFX). Il dollaro non ha ceduto davvero: l'indice DXY era a 106,49 nella notte, contro il massimo di 106,65 di ieri."
+    "Si muove bene anche l'argento, intorno a 43 dollari (NordFX). Il dollaro non ha ceduto davvero: l'indice DXY era a 106,49 nella notte, contro il massimo di 106,65 di ieri.",
+    "Aggiornamento delle 14:45: il future ha toccato 3.718 alle 14:06, mentre il dollaro scendeva, poi è tornato a 3.704 dopo i sussidi USA molto bassi. Il minimo dopo i dati è 3.696."
    ],
-   "perche": "Oggi l'oro dipende dalle banche centrali europee. Se Londra e Francoforte sono più dure del previsto il dollaro può indebolirsi e aiutarlo; se Londra rinvia il rialzo vale il contrario.",
+   "perche": "Il dollaro più debole dopo le decisioni di Londra e Francoforte aiuta l'oro, ma un mercato del lavoro così solido lascia alla Fed spazio per alzare ancora. Per questo il prezzo non riesce ad allontanarsi da 3.700.",
    "livelli": [
-    "Oro (future): 3.671 e 3.633 sotto; 3.704 e 3.727 sopra",
-    "DXY: 106,24 sotto, 106,65 sopra"
+    "Oro (future): 3.696 e 3.671 sotto; 3.718 e 3.727 sopra",
+    "DXY: 106,09 sotto, 106,35 sopra"
    ],
    "asset": [
     "XAUUSD",
@@ -168,7 +436,8 @@
    "testo": [
     "Il Brent è salito a 88,11 dollari (+2,2%) e il WTI a 80,00 (+2,1%) nelle prime ore di giovedì (MLQ). Ieri avevano chiuso già in forte rialzo, dopo i minimi da quattro mesi toccati martedì.",
     "I Pasdaran dicono che quattro petroliere sono in fiamme nello stretto di Hormuz: due sarebbero esplose durante un travaso di greggio, due avrebbero colpito mine. Annunciano anche una \"nuova fase di gestione\" dello stretto. Reuters non ha potuto verificare, e domenica il comando USA aveva detto che le rotte principali sono libere da mine.",
-    "Conta anche il calo delle scorte americane, 2,1 milioni di barili, il primo in sei settimane (Trading Economics)."
+    "Conta anche il calo delle scorte americane, 2,1 milioni di barili, il primo in sei settimane (Trading Economics).",
+    "Aggiornamento: in mattinata il Brent era a 88,04 dollari (UCapital). Secondo il Financial Times, ripreso dal Seoul Economic Daily, almeno nove navi sono state colpite fra il 13 e il 16 dicembre a Hormuz e nelle acque vicine."
    ],
    "perche": "Petrolio più caro vuol dire inflazione più dura da battere e tassi alti più a lungo: un problema per gli indici. Sull'oro l'effetto è doppio, perché la tensione aiuta ma il dollaro forte pesa.",
    "livelli": [
@@ -196,6 +465,14 @@
     {
      "titolo": "Mitrade — Market News Today, 17 dicembre",
      "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-december-17-2026"
+    },
+    {
+     "titolo": "UCapital — Brent rises on tanker attacks",
+     "url": "https://ucapital.com/en/news/macro/brent-rises-tanker-attacks-middle-east-supply-fears-6b23636b422ffeeb5cdbe8a5"
+    },
+    {
+     "titolo": "Seoul Economic Daily — At least 9 ships hit in four days",
+     "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
     }
    ]
   },
@@ -208,7 +485,8 @@
    "testo": [
     "Per la BCE il rialzo è prezzato fra il 96% e il 99%: il tasso sui depositi passerebbe dal 2,50% al 2,75% (TIOmarkets, FinChiefs). Escono anche le nuove proiezioni, quindi l'attenzione va su cosa succede nel 2027.",
     "Per la Bank of England la probabilità di salire dal 4,00% al 4,25% è scesa a circa il 74%, da oltre l'80%, dopo l'inflazione sotto le attese. Goldman Sachs e Deutsche Bank si aspettano un voto di 5 a 4. Non è prevista una conferenza stampa.",
-    "Decide anche la Norges Bank, attesa ferma al 4,50%. Nella notte di venerdì tocca alla Bank of Japan, attesa all'1,50%."
+    "Decide anche la Norges Bank, attesa ferma al 4,50%. Nella notte di venerdì tocca alla Bank of Japan, attesa all'1,50%.",
+    "Com'è andata: la Bank of England è rimasta ferma al 4,00% (voto 5-4), la BCE è salita al 2,75% sui depositi. I dettagli sono nei due articoli dedicati."
    ],
    "perche": "Con il DXY vicino ai massimi da 21 mesi, euro e sterlina oggi decidono la direzione del dollaro e quindi una parte di quella dell'oro. Fra le 14:15 e le 14:45 si sommano BCE, dati USA e Lagarde: movimenti veloci in tutte e due le direzioni.",
    "livelli": [
@@ -246,45 +524,14 @@
     {
      "titolo": "Yahoo Finance (Investing.com) — Bank of Japan preview",
      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-preview-december-25-032516505.html"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-17-dati-usa-oggi",
-   "t": "2026-12-17T05:45:00Z",
-   "categoria": "macro",
-   "titolo": "Dati USA alle 14:30: sussidi e Philly Fed dopo i PMI deludenti",
-   "sottotitolo": "Alle 16:00 le vendite di case in corso.",
-   "testo": [
-    "Per le nuove richieste di sussidio il mercato si aspetta 194.000–195.000, quasi come le 193.000 della settimana prima. L'indice manifatturiero della Fed di Filadelfia è visto a 12,3 da 6,3. Permessi di costruzione attesi a 1,31 milioni e nuovi cantieri a 1,26 (Investing.com, E8 Markets).",
-    "Ieri i dati hanno dato un quadro misto: PMI composito sceso a 51,3, minimo da nove mesi, ma consumi di fondo a +0,7%."
-   ],
-   "perche": "Da soli sono dati di impatto medio. Oggi però escono fra la decisione BCE e le parole di Lagarde, quindi la reazione può essere confusa. Un Philly Fed debole dopo i PMI rafforzerebbe l'idea di un'economia che rallenta.",
-   "livelli": [
-    "DXY: 106,24 sotto, 106,65 sopra",
-    "ES (future): 7.063 sotto, 7.100 sopra"
-   ],
-   "asset": [
-    "DXY",
-    "ES",
-    "XAUUSD"
-   ],
-   "fonti": [
-    {
-     "titolo": "Investing.com — Key data due Thursday",
-     "url": "https://ng.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-2864609"
     },
     {
-     "titolo": "E8 Markets — Three U.S. data releases",
-     "url": "https://blog.e8markets.com/article/three-us-data-releases-that-could-move-markets-on-thursday"
+     "titolo": "StockAnalysis — Bank of England holds rates at 4%",
+     "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
     },
     {
-     "titolo": "NDFX — BoE & ECB Rate Decision, 17 dicembre",
-     "url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
-    },
-    {
-     "titolo": "Newsquawk — Daily Asia-Pac Opening News, 17 dicembre",
-     "url": "https://www.newsquawk.com/headlines/daily-asia-pac-opening-news---17th-december-2026"
+     "titolo": "Yahoo Finance (Reuters) — ECB raises rates for third time this year",
+     "url": "https://finance.yahoo.com/economy/policy/articles/ecb-raises-rates-third-time-133835364.html"
     }
    ]
   },
