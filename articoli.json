@@ -1,6 +1,444 @@
 {
- "aggiornato": "2026-12-17T14:58:08Z",
+ "aggiornato": "2026-12-18T07:57:42Z",
  "articoli": [
+  {
+   "id": "2026-12-18-dati-uk-germania",
+   "t": "2026-12-18T07:00:00Z",
+   "categoria": "macro",
+   "titolo": "Regno Unito, i consumi sorprendono; in Germania i prezzi corrono",
+   "sottotitolo": "Vendite al dettaglio +0,3%, prezzi alla produzione tedeschi +8,5%.",
+   "testo": [
+    "A novembre le vendite al dettaglio britanniche sono salite dello 0,3%, mentre gli economisti sentiti da Reuters si aspettavano un calo dello 0,2%. La fiducia dei consumatori resta però bassa, a −22 in dicembre, e a gennaio le tariffe regolate dell'energia dovrebbero salire del 26%.",
+    "In Germania i prezzi alla produzione sono cresciuti dell'8,5% in un anno, più dell'8,1% previsto."
+   ],
+   "perche": "Consumi che tengono e costi che salgono lasciano spazio ad altri rialzi di Bank of England e BCE. Per il dollaro è un piccolo freno, perché rende più interessanti sterlina ed euro.",
+   "livelli": [],
+   "asset": [
+    "GBPUSD",
+    "EURUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Global Banking & Finance (Reuters) — UK retail sales",
+     "url": "https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/"
+    },
+    {
+     "titolo": "Newsquawk — German PPI (Nov)",
+     "url": "https://www.newsquawk.com/headlines/german-ppi-nov-yy-85-vs-exp-81-prev-81"
+    },
+    {
+     "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
+     "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-oro-sotto-3700",
+   "t": "2026-12-18T06:54:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, il balzo di ieri non regge: di nuovo sotto 3.700",
+   "sottotitolo": "Spot a 3.671,6 dollari, con i rendimenti USA vicini al 5%.",
+   "testo": [
+    "Giovedì il future è salito fino a 3.739 dollari e ha chiuso intorno a 3.720, circa +2,2%. Nella notte il movimento si è invertito: verso le 08:00 lo spot era a 3.671,6 dollari, −0,6%, secondo Bloomberg.",
+    "Il dollaro è un po' più debole, con il DXY a 105,90, ma non basta: il decennale USA è al 4,98% e il mercato si aspetta un altro rialzo della Fed a gennaio. Ieri sera lo spot era circa 20 dollari sotto il future, quindi i livelli vanno letti sullo strumento giusto."
+   ],
+   "perche": "Con i rendimenti quasi al 5% l'oro, che non paga interessi, fatica a tenere i rialzi. Le notizie da Hormuz restano l'elemento che può cambiare il quadro in fretta.",
+   "livelli": [
+    "Oro (future): 3.671 e 3.633 sotto; 3.718 e 3.739 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
+     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
+    },
+    {
+     "titolo": "Mitrade — Gold rebounds above 3,700",
+     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-above-3700-ecb-hikes"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-bitcoin-44800",
+   "t": "2026-12-18T06:45:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin supera 46.000 e torna indietro: sesto giorno di uscite dagli ETF",
+   "sottotitolo": "Prezzo intorno a 44.800 dollari, fiducia ancora a paura estrema.",
+   "testo": [
+    "Giovedì bitcoin è arrivato a 46.444 dollari. Nelle 24 ore fino alle 19:00 italiane sono state chiuse a forza posizioni per circa 224 milioni di dollari, quasi l'87% al ribasso. Poi il prezzo è sceso: minimo della notte a 44.257 e 44.820 alle 07:45.",
+    "Gli ETF americani su bitcoin hanno perso altri 89,4 milioni, per un totale di circa 1,15 miliardi in sei giorni. Quelli su ether invece hanno raccolto 49,2 milioni. L'indice di fiducia è a 8 su 100."
+   ],
+   "perche": "Un rialzo spinto dalla chiusura dei ribassisti dura poco se non arrivano nuovi compratori. Finché gli ETF perdono denaro, bitcoin segue l'umore del Nasdaq.",
+   "livelli": [
+    "BTC: 44.257 e 43.811 sotto; 45.456 e 46.444 sopra"
+   ],
+   "asset": [
+    "BTCUSD",
+    "ETHUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "CryptoTicker — Bitcoin price near $44,800",
+     "url": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
+    },
+    {
+     "titolo": "KuCoin (Farside) — ETF, flussi del 17 dicembre",
+     "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
+    },
+    {
+     "titolo": "The Crypto Times — Bitcoin jumps, short liquidations",
+     "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-dollaro-rendimenti",
+   "t": "2026-12-18T06:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro sotto 106, ma i rendimenti USA restano vicini al 5%",
+   "sottotitolo": "DXY a 105,90, decennale al 4,98% e biennale al 4,79%.",
+   "testo": [
+    "Il DXY è sceso a 105,90, dal massimo da 21 mesi di 106,65 toccato mercoledì. L'euro è a 1,0736 e la sterlina a 1,2801. I rendimenti invece non scendono: il decennale USA è al 4,98%, il biennale al 4,79%.",
+    "Il mercato dà circa l'80% a un rialzo della Fed a gennaio. Trump ha detto di essere \"deluso\" dal presidente della Fed Warsh. In Europa Goldman Sachs ora prevede un rialzo della Bank of England a febbraio, e secondo indiscrezioni alcuni funzionari BCE guardano a marzo."
+   ],
+   "perche": "Se anche Europa e Giappone alzano i tassi, il dollaro perde parte del suo vantaggio. Per oro e Nasdaq però conta di più il decennale: sopra il 5% la pressione aumenta.",
+   "livelli": [
+    "DXY: 105,50 sotto (stima); 106,06 e 106,43 sopra",
+    "Decennale USA: 5,00% (tondo)"
+   ],
+   "asset": [
+    "DXY",
+    "EURUSD",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Newsquawk — European Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+    },
+    {
+     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
+     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
+    },
+    {
+     "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
+     "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
+    },
+    {
+     "titolo": "Vista Partners — Stock Market Today, 17 dicembre",
+     "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-scadenza-opzioni",
+   "t": "2026-12-18T05:48:00Z",
+   "categoria": "azionario",
+   "titolo": "Scadenza record: oggi finiscono opzioni per oltre 7.600 miliardi",
+   "sottotitolo": "È l'ultima scadenza trimestrale del 2026 e arriva dopo una seduta da +3%.",
+   "testo": [
+    "Oggi scadono insieme opzioni e future su indici e singole azioni. Citigroup stima circa 7.600 miliardi di dollari, altre stime arrivano a 7.800: in ogni caso sarebbe la cifra più alta di sempre. È un valore nozionale, cioè il valore teorico dei contratti, non denaro che entra o esce dal mercato.",
+    "In chiusura c'è anche il ribilanciamento trimestrale dell'S&P 500. In Europa i derivati sugli indici scadono intorno a mezzogiorno."
+   ],
+   "perche": "Chi ha venduto opzioni deve comprare o vendere gli indici per coprirsi. Questo può tenere i prezzi fermi per ore e poi muoverli di colpo, anche senza notizie, soprattutto all'apertura delle 15:30 e nell'ultima ora.",
+   "livelli": [
+    "ES (future): 7.200 e 7.146 sotto; 7.251 e 7.277 sopra",
+    "NQ (future): 27.134 sotto; 27.547 sopra"
+   ],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Global Eye 24 — Record options expiry",
+     "url": "https://globaleye24.com/news/record-7-67-8-trillion-options-expiry-set-for-friday-18-december-5914"
+    },
+    {
+     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
+     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "CME Lite Group — Economic calendar this week",
+     "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-petroliere-record",
+   "t": "2026-12-18T04:20:00Z",
+   "categoria": "materie",
+   "titolo": "Otto petroliere colpite in un giorno, il petrolio va verso un +5% settimanale",
+   "sottotitolo": "Brent vicino a 90 dollari, stamattina in leggera pausa.",
+   "testo": [
+    "Giovedì almeno otto petroliere sono state colpite in Medio Oriente, il numero più alto in un giorno dall'inizio della guerra, secondo fonti della sicurezza marittima citate da Reuters. Sei trasportavano greggio. Alcuni casi sono vicino a Bassora e a Fujairah, quindi non solo nello stretto di Hormuz.",
+    "Le versioni sono diverse: le fonti di Reuters attribuiscono gli attacchi all'Iran, mentre Teheran parla di navi finite su mine. Il ministro degli Esteri iraniano Araghchi ha detto che non ci sono negoziati seri con gli Stati Uniti.",
+    "Alle 05:20 il Brent era a 89,49 dollari (−0,2%) e il WTI a 81,30 (−0,3%), dopo circa +4% giovedì e +3% mercoledì."
+   ],
+   "perche": "Il petrolio caro tiene alta l'inflazione e quindi i rendimenti: un freno per gli indici. Per l'oro l'effetto è doppio, perché la paura aiuta ma i tassi alti pesano.",
+   "livelli": [
+    "Brent: 90 dollari (tondo) sopra",
+    "WTI: 80 dollari (tondo) sotto"
+   ],
+   "asset": [
+    "BRENT",
+    "WTI",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Oil heads for 5% weekly gain",
+     "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+    },
+    {
+     "titolo": "Yahoo (Al Jazeera/Reuters) — Iran attacks most tankers in single day",
+     "url": "https://www.yahoo.com/news/world/articles/iran-attacks-most-tankers-single-194409646.html"
+    },
+    {
+     "titolo": "Newsquawk — European Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-rame-pausa",
+   "t": "2026-12-18T03:45:00Z",
+   "categoria": "materie",
+   "titolo": "Rame in pausa a 11.965 dollari dopo una settimana di montagne russe",
+   "sottotitolo": "Le scorte basse sostengono i prezzi, Micron toglie slancio.",
+   "testo": [
+    "Alle 04:45 il rame a tre mesi a Londra era a 11.965 dollari la tonnellata, −0,28%, ma ancora in rialzo di circa lo 0,3% sulla settimana. Pochi giorni fa aveva toccato il minimo di un anno. A Shanghai il contratto principale saliva dell'1,4%.",
+    "Reuters nota che questa settimana il rame ha seguito da vicino le borse. A sostenerlo sono le scorte basse fuori dagli Stati Uniti: a Shanghai quelle disponibili sono scese a 22.771 tonnellate."
+   ],
+   "perche": "Il rame è un termometro della crescita e ora si muove con i titoli tecnologici. Se scende insieme al Nasdaq, il mercato sta riducendo il rischio in generale.",
+   "livelli": [
+    "Rame LME: 12.000 dollari (tondo) sopra"
+   ],
+   "asset": [
+    "RAME",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Copper drifts lower in London",
+     "url": "https://www.brecorder.com/news/40454239/copper-drifts-lower-in-london-but-set-to-end-week-flat"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-boj-rialzo",
+   "t": "2026-12-18T02:54:00Z",
+   "categoria": "tassi",
+   "titolo": "La Bank of Japan alza all'1,50%, il livello più alto dal 1995",
+   "sottotitolo": "Voto 7-2 e nessuna indicazione sui tempi del prossimo rialzo.",
+   "testo": [
+    "La Bank of Japan ha portato il tasso dall'1,25% all'1,50%, come si aspettavano gli economisti. È il terzo rialzo del 2026 e vale dal 21 dicembre. Asada e Sato hanno votato per restare fermi.",
+    "La banca dice che continuerà ad alzare i tassi se economia e prezzi andranno come previsto. A novembre l'inflazione senza alimentari freschi è salita al 2,6%. Il governatore Ueda però non ha dato tempi: si decide riunione per riunione, guardando ai salari di primavera e al cambio.",
+    "Il dollaro è sceso fino a circa 160,9 yen, poi è risalito verso 161,4 durante la conferenza. Il decennale giapponese è intorno al 2,7%. Un sondaggio Reuters vede l'1,75% entro fine marzo."
+   ],
+   "perche": "Tassi giapponesi più alti rendono meno conveniente prendere yen in prestito per comprare azioni e bond altrove. Finora la reazione è ordinata, quindi l'effetto su Nasdaq e oro resta limitato.",
+   "livelli": [
+    "USD/JPY: 160,9 sotto (minimo dopo la decisione); 162,27 sopra (massimo di mercoledì)",
+    "DXY: 105,90 in mattinata; 106,06 sopra"
+   ],
+   "asset": [
+    "USDJPY",
+    "DXY",
+    "NQ",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Babypips — BOJ hiked to 1.50%",
+     "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+    },
+    {
+     "titolo": "The Company Chronicle — Bank of Japan raises rates to 1.5%",
+     "url": "https://thecompanychronicle.com/story/boj-raises-rates-to-1-5-percent-7-2-vote-highest-since-1995-december-18-2026"
+    },
+    {
+     "titolo": "1Trader — BoJ, decisione del 18 dicembre",
+     "url": "https://1trader.com/en/boj-decision-2026-12-18/"
+    }
+   ],
+   "breaking": true
+  },
+  {
+   "id": "2026-12-17-review",
+   "t": "2026-12-17T21:30:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: i chip fanno volare Wall Street, poi Micron raffredda la serata",
+   "sottotitolo": "S&P 500 +3,19% e Nasdaq +4,14%, con l'oro di nuovo sopra 3.700 in chiusura.",
+   "testo": [
+    "L'S&P 500 ha chiuso a 7.196,60 (+3,19%), il Nasdaq a 24.420,18 (+4,14%) e il Dow a 48.973,79 (+2,21%). Nvidia ha guadagnato l'11,75% a 137,77 dollari, l'indice dei chip l'8,65%. Il VIX è sceso a 20,38 da 23,77. Dopo la chiusura, però, Micron è scesa nonostante conti sopra le attese.",
+    "I dati hanno dato segnali diversi: sussidi a 181.000, ai minimi da 57 anni, ma Philly Fed a soli 2,3 e case in corso di vendita al minimo storico. Il decennale USA è salito al 4,97%, mentre il dollaro è sceso: DXY a circa 106,05, −0,5%. La BCE ha alzato i tassi al 2,75%, la Bank of England è rimasta ferma a sorpresa.",
+    "Il future sull'oro ha chiuso intorno a 3.720 dollari (+2,2%), dopo un massimo a 3.739. Il petrolio è salito di circa il 4% per gli attacchi alle petroliere. Bitcoin era vicino a 46.000 dollari, circa +4,6%."
+   ],
+   "perche": "Il rialzo è stato largo, ma la spinta è arrivata dai chip. Venerdì si vede se regge, fra la delusione su Micron e una scadenza record di opzioni.",
+   "livelli": [
+    "NQ (future): 27.134 sotto, 27.724 sopra",
+    "ES (future): 7.146 sotto, 7.277 sopra",
+    "Oro (future): 3.680 sotto, 3.739 sopra",
+    "DXY: 106,00 sotto, 106,43 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Stocks close sharply higher",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    },
+    {
+     "titolo": "The Fed Up Report — Closing recap, 17 dicembre",
+     "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
+    },
+    {
+     "titolo": "Vista Partners — Stock Market Today, 17 dicembre",
+     "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ],
+   "tipo": "review"
+  },
+  {
+   "id": "2026-12-18-nike-conti",
+   "t": "2026-12-17T21:15:00Z",
+   "categoria": "azionario",
+   "titolo": "Nike, ricavi giù dell'11% e Cina a −29%",
+   "sottotitolo": "Trimestre sotto le attese, ma le previsioni per l'anno restano uguali.",
+   "testo": [
+    "Nel trimestre chiuso il 30 novembre Nike ha fatturato circa 11 miliardi di dollari, −11%, contro 11,1 attesi. L'utile è di 0,37 dollari per azione, contro 0,39 previsti. In Cina le vendite sono scese del 29%, in Nord America dell'8%.",
+    "L'azienda conferma per l'anno un utile rettificato fra 1,15 e 1,35 dollari. Dopo la chiusura il titolo perdeva circa il 2%, a 33,27 dollari."
+   ],
+   "perche": "Nike pesa poco sul Nasdaq, ma dice qualcosa sui consumi: la debolezza in Cina e negli Stati Uniti è un segnale diverso dall'euforia sui chip.",
+   "livelli": [],
+   "asset": [
+    "NKE",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Nacionale — Nike, conti del trimestre",
+     "url": "https://www.nacionale.com/en/articles/did-nike-beat-earnings-q2-fiscal-2027-sales-fall-11-percent-nke-stock-after-hours"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-micron-conti",
+   "t": "2026-12-17T21:01:00Z",
+   "categoria": "azionario",
+   "titolo": "Micron batte le attese, ma il titolo scende e il Nasdaq ritraccia",
+   "sottotitolo": "Ricavi record per 63,6 miliardi, però la previsione divide gli analisti.",
+   "testo": [
+    "Nel trimestre chiuso il 3 dicembre Micron ha registrato ricavi per 63,61 miliardi di dollari e un utile rettificato di 39,93 dollari per azione, sopra le stime di circa 62,2 miliardi e 38,4–38,5 dollari. Il margine lordo è dell'87%.",
+    "Per il trimestre in corso la società prevede circa 68 miliardi di ricavi. Qui le fonti non concordano: per alcune è sopra il consenso, vicino a 67,4 miliardi, mentre Bloomberg ricorda che diversi analisti puntavano a più di 70. Pesano anche i 24 miliardi di investimenti previsti nel primo semestre fiscale.",
+    "Dopo la chiusura il titolo ha perso fra il 5% e il 9%, a seconda dell'orario. Nvidia ha ceduto circa il 2,4% e AMD il 2,7%. Stamattina i future sul Nasdaq 100 sono in calo di circa l'1%."
+   ],
+   "perche": "Dopo un balzo del 4,4% del Nasdaq 100 in un giorno, buoni conti non bastano: il mercato voleva di più. Se i chip tengono comunque, il rimbalzo è più solido.",
+   "livelli": [
+    "NQ (future): 27.134 e 27.000 sotto; 27.547 e 27.724 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "MU",
+    "NVDA",
+    "AMD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Nacionale — Micron, conti del trimestre",
+     "url": "https://www.nacionale.com/en/articles/did-micron-beat-earnings-q1-2027-results-63-billion-stock-falls-after-hours"
+    },
+    {
+     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
+     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
+    },
+    {
+     "titolo": "Investing.com — US stock futures fall; Micron slides",
+     "url": "https://za.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-4634998"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-micron-wolfspeed",
+   "t": "2026-12-17T19:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Micron investe 25 miliardi a New York e fa volare Wolfspeed",
+   "sottotitolo": "La fabbrica servirà per le memorie usate nei chip di intelligenza artificiale.",
+   "testo": [
+    "Micron ha annunciato 25 miliardi di dollari per il suo primo impianto americano di assemblaggio avanzato, a Marcy, nello Stato di New York. Dovrebbe essere attivo entro il 2031.",
+    "Wolfspeed sarà partner del progetto, con una linea pilota entro il 2028. Gli impegni verso la società valgono 600 milioni, di cui 200 milioni come investimento diretto. Il titolo Wolfspeed ha chiuso a circa +36%."
+   ],
+   "perche": "Conferma che i produttori di chip continuano a spendere molto negli Stati Uniti. È lo stesso tema che preoccupa su Micron: tanti investimenti oggi, ricavi da dimostrare domani.",
+   "livelli": [],
+   "asset": [
+    "MU",
+    "WOLF",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 17 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "titolo": "The Fed Up Report — Closing recap, 17 dicembre",
+     "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-case-in-corso",
+   "t": "2026-12-17T15:00:00Z",
+   "categoria": "macro",
+   "titolo": "Case USA, terzo minimo storico di fila per i contratti firmati",
+   "sottotitolo": "A novembre −0,6% sul mese e −18,8% in un anno.",
+   "testo": [
+    "L'indice delle vendite di case in corso, calcolato dall'associazione degli agenti immobiliari NAR, è sceso a 62,7. Il calo è dello 0,6% sul mese e del 18,8% sull'anno. Alla vigilia le stime erano per un piccolo aumento.",
+    "Salgono il Nord-Est (+1,5%) e l'Ovest (+1,1%), scendono il Sud (−2,0%) e il Midwest (−1,1%). Il mutuo a 30 anni costa in media il 7,15%."
+   ],
+   "perche": "La casa è il settore che sente per primo i tassi alti. Dati così deboli non fermano la Fed finché l'inflazione resta alta, ma mostrano dove l'economia sta soffrendo.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Pending home sales, record low",
+     "url": "https://thecompanychronicle.com/story/pending-home-sales-november-2026-record-low-62-7-nar"
+    },
+    {
+     "titolo": "The Company Chronicle — Stocks close sharply higher",
+     "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    }
+   ]
+  },
   {
    "id": "2026-12-17-apertura-wall-street",
    "t": "2026-12-17T14:30:00Z",
@@ -367,11 +805,12 @@
    "id": "2026-12-17-auto-cinesi",
    "t": "2026-12-17T09:12:00Z",
    "categoria": "macro",
-   "titolo": "Il Senato USA vieta le auto cinesi fino al 2042",
-   "sottotitolo": "Voto unanime; ora tocca alla Camera e poi a Trump.",
+   "titolo": "Il Congresso USA vieta le auto cinesi fino al 2042, ora tocca a Trump",
+   "sottotitolo": "Senato unanime, Camera 405 a 7: manca solo la firma.",
    "testo": [
     "Il Senato ha approvato all'unanimità un divieto sulle auto cinesi negli Stati Uniti almeno fino al 2042, per motivi di sicurezza nazionale. La regola colpisce i costruttori con almeno il 25% di proprietà cinese, soglia che scende al 20% dal 2029, e arriva a camion e autobus pesanti entro il 2032 (Reuters).",
-    "Il voto finale della Camera era atteso oggi intorno alle 16:00 italiane: l'esito non era noto al momento di questo aggiornamento. Pechino è contraria. L'effetto immediato sulle vendite è piccolo, perché i marchi cinesi sono quasi assenti negli USA."
+    "Giovedì anche la Camera ha approvato il testo, con 405 voti a 7. Ora passa al presidente Trump: la Casa Bianca non ha detto subito se lo firmerà.",
+    "Pechino è contraria. L'effetto immediato sulle vendite è piccolo, perché i marchi cinesi sono quasi assenti negli USA."
    ],
    "perche": "Conta soprattutto per i rapporti fra Washington e Pechino. Un'eventuale risposta cinese può toccare i titoli più esposti alla Cina, proprio mentre il mercato festeggia toni più morbidi sui chip.",
    "livelli": [],
@@ -383,6 +822,10 @@
     {
      "titolo": "Business Recorder (Reuters) — US Senate passes Chinese car ban",
      "url": "https://www.brecorder.com/news/40454083/us-senate-passes-chinese-car-ban-through-at-least-2042"
+    },
+    {
+     "titolo": "Al Jazeera — US House approves Chinese car ban",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
     }
    ]
   },
