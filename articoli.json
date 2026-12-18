@@ -1,57 +1,80 @@
 {
- "aggiornato": "2026-12-18T07:57:42Z",
+ "aggiornato": "2026-12-18T13:56:48Z",
  "articoli": [
   {
-   "id": "2026-12-18-dati-uk-germania",
-   "t": "2026-12-18T07:00:00Z",
-   "categoria": "macro",
-   "titolo": "Regno Unito, i consumi sorprendono; in Germania i prezzi corrono",
-   "sottotitolo": "Vendite al dettaglio +0,3%, prezzi alla produzione tedeschi +8,5%.",
+   "id": "2026-12-18-premercato",
+   "t": "2026-12-18T13:42:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street verso l'apertura: il Nasdaq dimezza il calo della notte",
+   "sottotitolo": "I chip restano deboli, il Dow è quasi fermo.",
    "testo": [
-    "A novembre le vendite al dettaglio britanniche sono salite dello 0,3%, mentre gli economisti sentiti da Reuters si aspettavano un calo dello 0,2%. La fiducia dei consumatori resta però bassa, a −22 in dicembre, e a gennaio le tariffe regolate dell'energia dovrebbero salire del 26%.",
-    "In Germania i prezzi alla produzione sono cresciuti dell'8,5% in un anno, più dell'8,1% previsto."
+    "Alle 14:42 il future sul Nasdaq 100 era a 27.496,25, circa −0,6%, dopo un minimo di 27.371 nella notte e un massimo di 27.608,75 alle 13:01. Il future sull'S&P 500 era a 7.237,0, circa −0,3%. I dati delle 14:30 hanno lasciato gli indici quasi fermi.",
+    "Fra i titoli, prima dell'apertura scendono Micron (−6,5%), SanDisk (−6,1%) e AMD (−2,7%). Nvidia cede dopo il +11,75% di giovedì. Accenture sale grazie al giudizio più alto di William Blair, mentre Stellantis scende dopo il taglio di JPMorgan.",
+    "In Europa lo Stoxx 600 guadagnava circa lo 0,5% in tarda mattinata."
    ],
-   "perche": "Consumi che tengono e costi che salgono lasciano spazio ad altri rialzi di Bank of England e BCE. Per il dollaro è un piccolo freno, perché rende più interessanti sterlina ed euro.",
-   "livelli": [],
+   "perche": "Dopo due sedute molto forti il mercato sta cedendo poco. La scadenza record di opzioni può però dare scatti all'apertura e nell'ultima ora anche senza notizie.",
+   "livelli": [
+    "NQ (future): 27.371 sotto; 27.609 e 27.724 sopra",
+    "ES (future): 7.218,5 sotto; 7.257 e 7.277 sopra"
+   ],
    "asset": [
-    "GBPUSD",
-    "EURUSD",
-    "DXY"
+    "NQ",
+    "ES",
+    "MU",
+    "NVDA",
+    "AMD"
    ],
    "fonti": [
     {
-     "titolo": "Global Banking & Finance (Reuters) — UK retail sales",
-     "url": "https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/"
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     },
     {
-     "titolo": "Newsquawk — German PPI (Nov)",
-     "url": "https://www.newsquawk.com/headlines/german-ppi-nov-yy-85-vs-exp-81-prev-81"
+     "titolo": "Yahoo Finance (Reuters) — S&P 500, Nasdaq futures muted",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
     },
     {
-     "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
-     "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
+     "titolo": "Yahoo Finance (Investing.com) — Premarket movers",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html"
+    },
+    {
+     "titolo": "MarketReader Minute — 18 dicembre",
+     "url": "https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/"
+    },
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
     }
    ]
   },
   {
    "id": "2026-12-18-oro-sotto-3700",
-   "t": "2026-12-18T06:54:00Z",
+   "t": "2026-12-18T13:36:00Z",
    "categoria": "materie",
-   "titolo": "Oro, il balzo di ieri non regge: di nuovo sotto 3.700",
-   "sottotitolo": "Spot a 3.671,6 dollari, con i rendimenti USA vicini al 5%.",
+   "titolo": "Oro, nuovo minimo di giornata a 3.651,8 dopo i dati USA",
+   "sottotitolo": "Il future perde circa il 2% e va verso la seconda settimana in calo.",
    "testo": [
-    "Giovedì il future è salito fino a 3.739 dollari e ha chiuso intorno a 3.720, circa +2,2%. Nella notte il movimento si è invertito: verso le 08:00 lo spot era a 3.671,6 dollari, −0,6%, secondo Bloomberg.",
-    "Il dollaro è un po' più debole, con il DXY a 105,90, ma non basta: il decennale USA è al 4,98% e il mercato si aspetta un altro rialzo della Fed a gennaio. Ieri sera lo spot era circa 20 dollari sotto il future, quindi i livelli vanno letti sullo strumento giusto."
+    "Nella notte il future sull'oro era risalito fino a 3.731,8 dollari. Da lì è sceso per tutta la mattina e alle 14:36, pochi minuti dopo i dati americani, ha toccato 3.651,8. Alle 14:42 era a 3.660,0, circa il 2% sotto la chiusura di giovedì.",
+    "A pesare sono i tassi: secondo Reuters il mercato dà l'85% a un rialzo della Fed a gennaio, e le richieste di sussidio sono ai minimi da oltre 57 anni. Il decennale USA è al 4,97% e il DXY è tornato a 106,19, massimo di oggi.",
+    "Lo spot in tarda mattinata era a 3.651 dollari secondo Newsquawk. Spot e future hanno prezzi diversi, quindi i livelli vanno letti sullo strumento giusto."
    ],
-   "perche": "Con i rendimenti quasi al 5% l'oro, che non paga interessi, fatica a tenere i rialzi. Le notizie da Hormuz restano l'elemento che può cambiare il quadro in fretta.",
+   "perche": "L'oro ha perso il minimo di giovedì, 3.671. Con rendimenti vicini al 5% e dollaro forte i rialzi faticano a reggere; le notizie da Hormuz possono però cambiare il quadro in fretta.",
    "livelli": [
-    "Oro (future): 3.671 e 3.633 sotto; 3.718 e 3.739 sopra"
+    "Oro (future): 3.651,8 e 3.633 sotto; 3.669, 3.694 e 3.732 sopra"
    ],
    "asset": [
     "XAUUSD",
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
+     "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+    },
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
     {
      "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
      "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
@@ -67,51 +90,19 @@
    ]
   },
   {
-   "id": "2026-12-18-bitcoin-44800",
-   "t": "2026-12-18T06:45:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin supera 46.000 e torna indietro: sesto giorno di uscite dagli ETF",
-   "sottotitolo": "Prezzo intorno a 44.800 dollari, fiducia ancora a paura estrema.",
-   "testo": [
-    "Giovedì bitcoin è arrivato a 46.444 dollari. Nelle 24 ore fino alle 19:00 italiane sono state chiuse a forza posizioni per circa 224 milioni di dollari, quasi l'87% al ribasso. Poi il prezzo è sceso: minimo della notte a 44.257 e 44.820 alle 07:45.",
-    "Gli ETF americani su bitcoin hanno perso altri 89,4 milioni, per un totale di circa 1,15 miliardi in sei giorni. Quelli su ether invece hanno raccolto 49,2 milioni. L'indice di fiducia è a 8 su 100."
-   ],
-   "perche": "Un rialzo spinto dalla chiusura dei ribassisti dura poco se non arrivano nuovi compratori. Finché gli ETF perdono denaro, bitcoin segue l'umore del Nasdaq.",
-   "livelli": [
-    "BTC: 44.257 e 43.811 sotto; 45.456 e 46.444 sopra"
-   ],
-   "asset": [
-    "BTCUSD",
-    "ETHUSD"
-   ],
-   "fonti": [
-    {
-     "titolo": "CryptoTicker — Bitcoin price near $44,800",
-     "url": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
-    },
-    {
-     "titolo": "KuCoin (Farside) — ETF, flussi del 17 dicembre",
-     "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
-    },
-    {
-     "titolo": "The Crypto Times — Bitcoin jumps, short liquidations",
-     "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/"
-    }
-   ]
-  },
-  {
    "id": "2026-12-18-dollaro-rendimenti",
-   "t": "2026-12-18T06:00:00Z",
+   "t": "2026-12-18T13:34:00Z",
    "categoria": "tassi",
-   "titolo": "Dollaro sotto 106, ma i rendimenti USA restano vicini al 5%",
-   "sottotitolo": "DXY a 105,90, decennale al 4,98% e biennale al 4,79%.",
+   "titolo": "Dollaro di nuovo sopra 106, rialzo Fed a gennaio dato all'85%",
+   "sottotitolo": "DXY a 106,19, massimo di oggi, e decennale USA al 4,97%.",
    "testo": [
-    "Il DXY è sceso a 105,90, dal massimo da 21 mesi di 106,65 toccato mercoledì. L'euro è a 1,0736 e la sterlina a 1,2801. I rendimenti invece non scendono: il decennale USA è al 4,98%, il biennale al 4,79%.",
-    "Il mercato dà circa l'80% a un rialzo della Fed a gennaio. Trump ha detto di essere \"deluso\" dal presidente della Fed Warsh. In Europa Goldman Sachs ora prevede un rialzo della Bank of England a febbraio, e secondo indiscrezioni alcuni funzionari BCE guardano a marzo."
+    "Il DXY è sceso fino a 105,81 alle 07:20, poi ha recuperato tutto: alle 14:34 era a 106,19. Secondo Reuters va verso l'ottava settimana di fila in rialzo, la serie più lunga da luglio 2023. In tarda mattinata l'euro era a 1,0719 e il dollaro/yen a 161,50.",
+    "Dietro c'è la Fed. Le probabilità di un rialzo a gennaio sono salite all'85%. Beth Hammack, presidente della Fed di Cleveland, vuole altri rialzi nel 2027 e Austan Goolsbee, di Chicago, teme che gli investimenti in AI spingano i prezzi. Michelle Bowman è più prudente: per lei il percorso non è prefissato.",
+    "In Europa Kazimir, della BCE, non considera finito il ciclo di rialzi. Goldman Sachs ora prevede un rialzo della Bank of England a febbraio."
    ],
    "perche": "Se anche Europa e Giappone alzano i tassi, il dollaro perde parte del suo vantaggio. Per oro e Nasdaq però conta di più il decennale: sopra il 5% la pressione aumenta.",
    "livelli": [
-    "DXY: 105,50 sotto (stima); 106,06 e 106,43 sopra",
+    "DXY: 105,81 sotto; 106,43 e 106,65 sopra",
     "Decennale USA: 5,00% (tondo)"
    ],
    "asset": [
@@ -121,6 +112,26 @@
     "NQ"
    ],
    "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
+    {
+     "titolo": "Hawaii Tribune-Herald (Reuters) — Fed officials united on inflation fight",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Yen holds ground",
+     "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
+     "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+    },
     {
      "titolo": "Newsquawk — European Opening News, 18 dicembre",
      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
@@ -140,6 +151,178 @@
    ]
   },
   {
+   "id": "2026-12-18-bitcoin-44800",
+   "t": "2026-12-18T13:31:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin scende sotto 44.000: sesto giorno di uscite dagli ETF",
+   "sottotitolo": "Giovedì era arrivato a 46.444 dollari, ora è intorno a 43.900.",
+   "testo": [
+    "Il rialzo di giovedì, fino a 46.444 dollari, è già stato annullato. Intorno alle 14:30 bitcoin era a circa 43.926 dollari secondo Yahoo Finance. Prima dell'apertura di Wall Street scendono anche Coinbase (−4,2%) e Strategy.",
+    "Gli ETF americani su bitcoin hanno perso altri 89,4 milioni giovedì: in sei sedute sono usciti circa 1,15 miliardi. Nelle 24 ore fino a stamattina sono state chiuse a forza posizioni per 318,8 milioni, l'84% al rialzo. Secondo JPMorgan gli indicatori di flussi e posizioni sono su livelli molto negativi."
+   ],
+   "perche": "Un rialzo spinto dalla chiusura dei ribassisti dura poco se non arrivano nuovi compratori. Finché gli ETF perdono denaro, bitcoin segue l'umore del Nasdaq.",
+   "livelli": [
+    "BTC: 43.811 sotto; 44.257 e 46.444 sopra"
+   ],
+   "asset": [
+    "BTCUSD",
+    "ETHUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "CoinReporter — Bitcoin slips below $45,000",
+     "url": "https://www.coinreporter.io/2026/12/bitcoin-price-slips-below-45000-etf-outflows-six-days/"
+    },
+    {
+     "titolo": "Yahoo Finance (Reuters) — S&P 500, Nasdaq futures muted",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+    },
+    {
+     "titolo": "MarketReader Minute — 18 dicembre",
+     "url": "https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/"
+    },
+    {
+     "titolo": "Yahoo Finance (Investing.com) — Premarket movers",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html"
+    },
+    {
+     "titolo": "CryptoTicker — Bitcoin price near $44,800",
+     "url": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
+    },
+    {
+     "titolo": "KuCoin (Farside) — ETF, flussi del 17 dicembre",
+     "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
+    },
+    {
+     "titolo": "The Crypto Times — Bitcoin jumps, short liquidations",
+     "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-conto-corrente-usa",
+   "t": "2026-12-18T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "USA, il deficit con l'estero sale a 361 miliardi",
+   "sottotitolo": "È il più ampio da inizio 2025 e supera le attese.",
+   "testo": [
+    "Nel terzo trimestre il deficit delle partite correnti americane è stato di 361,4 miliardi di dollari, il 39% in più rispetto ai 260,0 miliardi (dato rivisto) del secondo. Gli economisti si aspettavano circa 325 miliardi. Ora vale il 4,4% del PIL, contro il 3,2% di prima.",
+    "La causa principale è l'import: gli acquisti dall'estero sono saliti di 91,9 miliardi, mentre le entrate sono scese di 9,6. Il dato misura quanto gli Stati Uniti pagano al resto del mondo più di quanto incassano."
+   ],
+   "perche": "Un deficit più ampio va finanziato con capitali esteri e nel lungo periodo può pesare sul dollaro. Oggi però il DXY è rimasto vicino ai massimi del giorno e gli indici si sono mossi poco: è un dato trimestrale e guarda al passato.",
+   "livelli": [
+    "DXY: 105,81 sotto; 106,43 sopra",
+    "ES (future): 7.218,5 sotto; 7.257 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — US current account deficit widens in Q3",
+     "url": "https://mlq.ai/news/us-current-account-deficit-widens-39-to-3614-billion-in-q3/"
+    },
+    {
+     "titolo": "MarketReader Minute — 18 dicembre",
+     "url": "https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-canada-vendite",
+   "t": "2026-12-18T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Canada, consumi in calo a ottobre: vendite −1,0%",
+   "sottotitolo": "Meno peggio del previsto, ma il calo è diffuso.",
+   "testo": [
+    "Le vendite al dettaglio canadesi sono scese dell'1,0% a ottobre, contro il −1,2% atteso, dopo il +0,7% di settembre. Senza le auto il calo è dello 0,4%. In volume, cioè tolto l'effetto dei prezzi, le vendite perdono l'1,3%.",
+    "Scendono sette settori su nove e nove province su dieci. La prima stima di Statistics Canada per novembre è un altro −0,2%."
+   ],
+   "perche": "Il dollaro canadese pesa circa il 9% nel DXY: consumi deboli in Canada possono dare un piccolo sostegno all'indice del dollaro. Per oro e indici USA l'effetto è minimo.",
+   "livelli": [],
+   "asset": [
+    "USDCAD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "ActionForex — Canada retail sales fall 1.0%",
+     "url": "https://www.actionforex.com/live-comments/664646-canada-retail-sales-fall-1-0-broad-based-weakness-overshadows-better-than-expected-reading/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-darden",
+   "t": "2026-12-18T12:03:00Z",
+   "categoria": "azionario",
+   "titolo": "Darden sale: nei ristoranti americani si spende ancora",
+   "sottotitolo": "Vendite +6% e previsioni aggiornate per l'anno.",
+   "testo": [
+    "Darden, il gruppo di ristoranti a cui appartiene Olive Garden, ha chiuso il trimestre con vendite per 3,29 miliardi di dollari, +6%, poco sopra i 3,27 attesi. L'utile è di 2,21 dollari per azione; secondo MarketReader il consenso era 2,26.",
+    "Per l'anno la società prevede un utile fra 11,20 e 11,35 dollari e vendite per circa 13,75 miliardi. C'è anche un accordo di consegna in esclusiva con Uber. Prima dell'apertura il titolo guadagnava circa il 7%."
+   ],
+   "perche": "È un segnale opposto a quello di Nike: i consumi americani non sono deboli ovunque. Se la domanda tiene, la Fed ha meno motivi per fermare i rialzi.",
+   "livelli": [],
+   "asset": [
+    "DRI",
+    "UBER",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Unusual Whales — Premarket brief",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "titolo": "MarketReader Minute — 18 dicembre",
+     "url": "https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-dati-uk-germania",
+   "t": "2026-12-18T07:00:00Z",
+   "categoria": "macro",
+   "titolo": "Regno Unito, i consumi sorprendono; in Germania i prezzi corrono",
+   "sottotitolo": "Vendite al dettaglio +0,3%, prezzi alla produzione tedeschi +8,5%.",
+   "testo": [
+    "A novembre le vendite al dettaglio britanniche sono salite dello 0,3%, mentre gli economisti sentiti da Reuters si aspettavano un calo dello 0,2%. La fiducia dei consumatori resta però bassa, a −22 in dicembre, e a gennaio le tariffe regolate dell'energia dovrebbero salire del 26%.",
+    "In Germania i prezzi alla produzione sono cresciuti dell'8,5% in un anno, più dell'8,1% previsto.",
+    "In Germania peggiora anche la fiducia dei consumatori: l'indice GfK di gennaio scende a −31,2, sotto le attese. La Bundesbank prevede un'inflazione al 3,2% nel 2027."
+   ],
+   "perche": "Consumi che tengono e costi che salgono lasciano spazio ad altri rialzi di Bank of England e BCE. Per il dollaro è un piccolo freno, perché rende più interessanti sterlina ed euro.",
+   "livelli": [],
+   "asset": [
+    "GBPUSD",
+    "EURUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
+    {
+     "titolo": "Global Banking & Finance (Reuters) — UK retail sales",
+     "url": "https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/"
+    },
+    {
+     "titolo": "Newsquawk — German PPI (Nov)",
+     "url": "https://www.newsquawk.com/headlines/german-ppi-nov-yy-85-vs-exp-81-prev-81"
+    },
+    {
+     "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
+     "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
+    }
+   ]
+  },
+  {
    "id": "2026-12-18-scadenza-opzioni",
    "t": "2026-12-18T05:48:00Z",
    "categoria": "azionario",
@@ -151,8 +334,8 @@
    ],
    "perche": "Chi ha venduto opzioni deve comprare o vendere gli indici per coprirsi. Questo può tenere i prezzi fermi per ore e poi muoverli di colpo, anche senza notizie, soprattutto all'apertura delle 15:30 e nell'ultima ora.",
    "livelli": [
-    "ES (future): 7.200 e 7.146 sotto; 7.251 e 7.277 sopra",
-    "NQ (future): 27.134 sotto; 27.547 sopra"
+    "ES (future): 7.218,5 e 7.200 sotto; 7.257 e 7.277 sopra",
+    "NQ (future): 27.371 e 27.134 sotto; 27.609 e 27.724 sopra"
    ],
    "asset": [
     "ES",
@@ -182,16 +365,16 @@
    "t": "2026-12-18T04:20:00Z",
    "categoria": "materie",
    "titolo": "Otto petroliere colpite in un giorno, il petrolio va verso un +5% settimanale",
-   "sottotitolo": "Brent vicino a 90 dollari, stamattina in leggera pausa.",
+   "sottotitolo": "Brent e WTI oggi in calo, dopo due giorni di forti rialzi.",
    "testo": [
     "Giovedì almeno otto petroliere sono state colpite in Medio Oriente, il numero più alto in un giorno dall'inizio della guerra, secondo fonti della sicurezza marittima citate da Reuters. Sei trasportavano greggio. Alcuni casi sono vicino a Bassora e a Fujairah, quindi non solo nello stretto di Hormuz.",
     "Le versioni sono diverse: le fonti di Reuters attribuiscono gli attacchi all'Iran, mentre Teheran parla di navi finite su mine. Il ministro degli Esteri iraniano Araghchi ha detto che non ci sono negoziati seri con gli Stati Uniti.",
-    "Alle 05:20 il Brent era a 89,49 dollari (−0,2%) e il WTI a 81,30 (−0,3%), dopo circa +4% giovedì e +3% mercoledì."
+    "Alle 10:29 il Brent era a 88,47 dollari (−1,3%) e il WTI a 80,36 (−1,4%), una pausa dopo circa +4% giovedì e +3% mercoledì. Secondo Kpler da Hormuz passano circa 10,5 milioni di barili al giorno a dicembre, contro 11,8 milioni a novembre."
    ],
    "perche": "Il petrolio caro tiene alta l'inflazione e quindi i rendimenti: un freno per gli indici. Per l'oro l'effetto è doppio, perché la paura aiuta ma i tassi alti pesano.",
    "livelli": [
-    "Brent: 90 dollari (tondo) sopra",
-    "WTI: 80 dollari (tondo) sotto"
+    "Brent: 88,46 (minimo della mattina) sotto; 90 dollari (tondo) sopra",
+    "WTI: 80 dollari (tondo) sotto; 81,50 (massimo della mattina) sopra"
    ],
    "asset": [
     "BRENT",
@@ -199,6 +382,14 @@
     "XAUUSD"
    ],
    "fonti": [
+    {
+     "titolo": "Unbiased Headlines — Brent eases to $88.47",
+     "url": "https://unbiasedheadlines.com/article/brent-eases-to-8847-friday-still-set-for-5-weekly-gain-after-eight-tanker-day"
+    },
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
     {
      "titolo": "Business Recorder (Reuters) — Oil heads for 5% weekly gain",
      "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
@@ -277,6 +468,34 @@
    "breaking": true
   },
   {
+   "id": "2026-12-18-novo-glemway",
+   "t": "2026-12-17T22:17:00Z",
+   "categoria": "azionario",
+   "titolo": "Novo Nordisk, via libera USA alla nuova cura contro l'obesità",
+   "sottotitolo": "Glemway arriva a gennaio e sfida Eli Lilly anche sul prezzo.",
+   "testo": [
+    "L'autorità americana dei farmaci (FDA) ha approvato giovedì Glemway, un'iniezione settimanale che unisce semaglutide e cagrilintide. Negli studi, in 68 settimane, il calo di peso è stato di circa il 20%, contro il 3% del placebo. Il farmaco porta un'avvertenza sul rischio di tumori alla tiroide.",
+    "Le vendite partono a gennaio. Per chi paga di tasca propria il prezzo a regime è di 299 dollari, contro i 449 di Zepbound di Eli Lilly. Venerdì mattina Novo saliva fra il 2% e il 4%."
+   ],
+   "perche": "I farmaci contro l'obesità pesano molto su Novo in Europa e su Lilly nell'S&P 500. La concorrenza sui prezzi può spostare i titoli della salute; su oro e dollaro non ha effetto.",
+   "livelli": [],
+   "asset": [
+    "NVO",
+    "LLY",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "TimesLIVE (Reuters) — Novo gets US approval",
+     "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — European shares steady",
+     "url": "https://www.brecorder.com/news/40454253/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains"
+    }
+   ]
+  },
+  {
    "id": "2026-12-17-review",
    "t": "2026-12-17T21:30:00Z",
    "categoria": "macro",
@@ -352,11 +571,11 @@
    "testo": [
     "Nel trimestre chiuso il 3 dicembre Micron ha registrato ricavi per 63,61 miliardi di dollari e un utile rettificato di 39,93 dollari per azione, sopra le stime di circa 62,2 miliardi e 38,4–38,5 dollari. Il margine lordo è dell'87%.",
     "Per il trimestre in corso la società prevede circa 68 miliardi di ricavi. Qui le fonti non concordano: per alcune è sopra il consenso, vicino a 67,4 miliardi, mentre Bloomberg ricorda che diversi analisti puntavano a più di 70. Pesano anche i 24 miliardi di investimenti previsti nel primo semestre fiscale.",
-    "Dopo la chiusura il titolo ha perso fra il 5% e il 9%, a seconda dell'orario. Nvidia ha ceduto circa il 2,4% e AMD il 2,7%. Stamattina i future sul Nasdaq 100 sono in calo di circa l'1%."
+    "Venerdì prima dell'apertura Micron perde fra il 5% e il 6,5% a seconda dell'orario, con SanDisk e AMD in calo. Wells Fargo ha abbassato il giudizio sul titolo giovedì. Il future sul Nasdaq 100 ha però recuperato dal minimo della notte, 27.371, e alle 14:42 era a 27.496,25, circa −0,6%."
    ],
    "perche": "Dopo un balzo del 4,4% del Nasdaq 100 in un giorno, buoni conti non bastano: il mercato voleva di più. Se i chip tengono comunque, il rimbalzo è più solido.",
    "livelli": [
-    "NQ (future): 27.134 e 27.000 sotto; 27.547 e 27.724 sopra"
+    "NQ (future): 27.371 e 27.134 sotto; 27.609 e 27.724 sopra"
    ],
    "asset": [
     "NQ",
@@ -366,6 +585,14 @@
     "AMD"
    ],
    "fonti": [
+    {
+     "titolo": "Unusual Whales — Premarket brief",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "titolo": "MarketReader Minute — 18 dicembre",
+     "url": "https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/"
+    },
     {
      "titolo": "Nacionale — Micron, conti del trimestre",
      "url": "https://www.nacionale.com/en/articles/did-micron-beat-earnings-q1-2027-results-63-billion-stock-falls-after-hours"
