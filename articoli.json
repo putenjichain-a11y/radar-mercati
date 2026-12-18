@@ -1,6 +1,215 @@
 {
- "aggiornato": "2026-12-18T13:56:48Z",
+ "aggiornato": "2026-12-18T15:11:32Z",
  "articoli": [
+  {
+   "id": "2026-12-18-michigan-anticipatore",
+   "t": "2026-12-18T15:00:00Z",
+   "categoria": "macro",
+   "titolo": "USA, famiglie più fiduciose ma l'indice anticipatore scende",
+   "sottotitolo": "Fiducia Michigan a 56,4, indice del Conference Board a −0,5%.",
+   "testo": [
+    "La lettura finale di dicembre della fiducia Michigan è 56,4, contro 55,8 atteso e 55,7 della prima stima. A novembre era 51,5: è il valore più alto da febbraio. Migliorano soprattutto i giudizi sulla situazione attuale, da 49,4 a 52,9.",
+    "Le attese d'inflazione non cambiano rispetto alla prima stima: 3,5% a un anno e 3,2% a lungo termine, entrambe sotto i valori di novembre.",
+    "Alla stessa ora è uscito l'indice anticipatore del Conference Board, che mette insieme vari segnali sull'economia dei prossimi mesi. A novembre è sceso dello 0,5%, contro −0,1% atteso. L'istituto prevede una crescita USA del 2,5% nel 2026 e del 2,4% nel 2027."
+   ],
+   "perche": "I due dati si bilanciano: fiducia migliore, segnali futuri più deboli. Attese d'inflazione ferme non cambiano il quadro della Fed. Il prossimo dato pesante è l'inflazione PCE di mercoledì 23 dicembre.",
+   "livelli": [
+    "DXY: 106,43 e 106,65 sopra; 106,00 sotto",
+    "Oro (future): 3.646,4 sotto; 3.669 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "StockAnalysis — Michigan sentiment, dicembre finale",
+     "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+    },
+    {
+     "titolo": "Trading Economics — US consumer confidence",
+     "url": "https://tradingeconomics.com/united-states/consumer-confidence"
+    },
+    {
+     "titolo": "Conference Board (PR Newswire) — LEI, novembre",
+     "url": "https://www.prnewswire.com/news-releases/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november-302971800.html"
+    },
+    {
+     "titolo": "Forex Factory — Calendario della settimana",
+     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-dollaro-rendimenti",
+   "t": "2026-12-18T14:44:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro ai massimi di giornata, a un passo da quelli di ieri",
+   "sottotitolo": "DXY fino a 106,41; rialzo Fed a gennaio dato all'84–85%.",
+   "testo": [
+    "Il DXY è sceso fino a 105,81 alle 07:20, poi ha recuperato tutto: fra le 15:40 e le 15:45 ha toccato 106,41, a due centesimi dal massimo di giovedì. Secondo Reuters va verso l'ottava settimana di fila in rialzo, la serie più lunga da luglio 2023. In tarda mattinata l'euro era a 1,0719 e il dollaro/yen a 161,50.",
+    "Dietro c'è la Fed. Le probabilità di un rialzo a gennaio sono salite all'84–85%. Beth Hammack, presidente della Fed di Cleveland, vuole altri rialzi nel 2027 e Austan Goolsbee, di Chicago, teme che gli investimenti in AI spingano i prezzi. Michelle Bowman è più prudente: per lei il percorso non è prefissato.",
+    "In Europa Kazimir, della BCE, non considera finito il ciclo di rialzi. Goldman Sachs ora prevede un rialzo della Bank of England a febbraio."
+   ],
+   "perche": "Se anche Europa e Giappone alzano i tassi, il dollaro perde parte del suo vantaggio. Per oro e Nasdaq però conta di più il decennale: sopra il 5% la pressione aumenta.",
+   "livelli": [
+    "DXY: 106,00 e 105,81 sotto; 106,43 e 106,65 sopra",
+    "Decennale USA: 5,00% (tondo)"
+   ],
+   "asset": [
+    "DXY",
+    "EURUSD",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
+    {
+     "titolo": "Hawaii Tribune-Herald (Reuters) — Fed officials united on inflation fight",
+     "url": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Yen holds ground",
+     "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
+     "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+    },
+    {
+     "titolo": "Newsquawk — European Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
+    },
+    {
+     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
+     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
+    },
+    {
+     "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
+     "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
+    },
+    {
+     "titolo": "Vista Partners — Stock Market Today, 17 dicembre",
+     "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
+    },
+    {
+     "titolo": "FinancialMarkets — Two-year yields jumped 10 basis points",
+     "url": "https://www.financialmarkets.com/article/two-year-treasury-yields-jumped-10-basis-points-on-a-day-stocks-rallied-3-bill-r"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-oro-sotto-3700",
+   "t": "2026-12-18T14:41:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, nuovo minimo di giornata a 3.646 dopo l'apertura USA",
+   "sottotitolo": "Il future perde circa il 2,2% e va verso la seconda settimana in calo.",
+   "testo": [
+    "Nella notte il future sull'oro era risalito fino a 3.731,8 dollari. Da lì è sceso per tutta la mattina: 3.651,8 pochi minuti dopo i dati americani delle 14:30, poi 3.646,4 alle 15:41, con Wall Street aperta. Alle 15:56 era a 3.652,4, circa il 2,2% sotto la chiusura di giovedì.",
+    "A pesare sono i tassi: secondo Reuters il mercato dà l'85% a un rialzo della Fed a gennaio, e le richieste di sussidio sono ai minimi da oltre 57 anni. Il decennale USA è vicino al 5% e il DXY è salito fino a 106,41, massimo di oggi.",
+    "Lo spot in tarda mattinata era a 3.651 dollari secondo Newsquawk. Spot e future hanno prezzi diversi, quindi i livelli vanno letti sullo strumento giusto."
+   ],
+   "perche": "L'oro ha perso il minimo di giovedì, 3.671. Con rendimenti vicini al 5% e dollaro forte i rialzi faticano a reggere; le notizie da Hormuz possono però cambiare il quadro in fretta.",
+   "livelli": [
+    "Oro (future): 3.646,4 e 3.633 sotto; 3.662, 3.669 e 3.694 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
+     "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
+    },
+    {
+     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
+    {
+     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
+     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
+    },
+    {
+     "titolo": "Mitrade — Gold rebounds above 3,700",
+     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-above-3700-ecb-hikes"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-apertura-wall-street",
+   "t": "2026-12-18T14:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Micron cade di quasi il 10%, ma Wall Street tiene",
+   "sottotitolo": "Software e cybersecurity compensano i chip, poi parte del rialzo rientra.",
+   "testo": [
+    "New York ha aperto incerta. Nei primi cinque minuti l'S&P 500 perdeva lo 0,1% e il Nasdaq 100 lo 0,3%, mentre il Dow saliva dello 0,2% (Investing.com). Il future sul Nasdaq 100 ha toccato 27.519 alle 15:34 e da lì è salito fino a 27.760,25 alle 15:52, sopra il massimo di giovedì. Alle 15:56 era già tornato a 27.624.",
+    "Il mercato è diviso in due. Alle 15:58 Micron era a 777,66 dollari, −9,6%, il giorno dopo i conti. Scendevano anche Intel (−3,4%), Nvidia (−1,8%) e AMD (−1,8%). Dall'altra parte salivano Palantir (+5,0%), CrowdStrike (+4,7%), Tesla (+3,3%), Cisco (+2,8%) e Microsoft (+1,4%).",
+    "Alla stessa ora l'S&P 500 era a 7.213,21 (+0,2%) e il Nasdaq 100 a 27.345,5 (−0,2%). Il VIX era sceso sotto 20."
+   ],
+   "perche": "Gli acquisti si spostano dai chip ad altri titoli, quindi l'S&P 500 regge meglio del Nasdaq. Con la scadenza record di opzioni l'ultima ora può cambiare il risultato anche senza notizie.",
+   "livelli": [
+    "NQ (future): 27.519 e 27.371 sotto; 27.724 e 27.760 sopra",
+    "ES (future): 7.242 e 7.218,5 sotto; 7.277 e 7.293 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "MU",
+    "NVDA",
+    "PLTR",
+    "CRWD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
+    },
+    {
+     "titolo": "Investing.com — Wall Street mixed after the open",
+     "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-carnival",
+   "t": "2026-12-18T14:15:00Z",
+   "categoria": "azionario",
+   "titolo": "Carnival chiude un anno record e alza il dividendo",
+   "sottotitolo": "Utile poco sopra le attese, ma il primo trimestre 2027 parte piano.",
+   "testo": [
+    "Nel quarto trimestre Carnival ha avuto ricavi per 6,46 miliardi di dollari, il valore più alto per questo periodo dell'anno. L'utile rettificato è di 0,24 dollari per azione, contro 0,23 atteso dagli analisti di Zacks. Nell'intero anno i ricavi sono 27,7 miliardi.",
+    "Il dividendo trimestrale sale da 0,15 a 0,20 dollari. Per il 2027 la società prevede un utile rettificato di circa 2,50 dollari per azione, ma nel primo trimestre i ricavi netti per passeggero dovrebbero scendere leggermente."
+   ],
+   "perche": "Dopo Darden è un altro segnale che gli americani spendono ancora per il tempo libero. Aiuta l'idea di un'economia che regge, che però lascia alla Fed spazio per alzare i tassi.",
+   "livelli": [],
+   "asset": [
+    "CCL",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Carnival — comunicato sui conti (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corporation-outperforms-guidance-delivering-141500482.html"
+    },
+    {
+     "titolo": "Yahoo Finance (AP) — Carnival, conti in breve",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-fiscal-q4-earnings-snapshot-142129454.html"
+    }
+   ]
+  },
   {
    "id": "2026-12-18-premercato",
    "t": "2026-12-18T13:42:00Z",
@@ -48,109 +257,6 @@
    ]
   },
   {
-   "id": "2026-12-18-oro-sotto-3700",
-   "t": "2026-12-18T13:36:00Z",
-   "categoria": "materie",
-   "titolo": "Oro, nuovo minimo di giornata a 3.651,8 dopo i dati USA",
-   "sottotitolo": "Il future perde circa il 2% e va verso la seconda settimana in calo.",
-   "testo": [
-    "Nella notte il future sull'oro era risalito fino a 3.731,8 dollari. Da lì è sceso per tutta la mattina e alle 14:36, pochi minuti dopo i dati americani, ha toccato 3.651,8. Alle 14:42 era a 3.660,0, circa il 2% sotto la chiusura di giovedì.",
-    "A pesare sono i tassi: secondo Reuters il mercato dà l'85% a un rialzo della Fed a gennaio, e le richieste di sussidio sono ai minimi da oltre 57 anni. Il decennale USA è al 4,97% e il DXY è tornato a 106,19, massimo di oggi.",
-    "Lo spot in tarda mattinata era a 3.651 dollari secondo Newsquawk. Spot e future hanno prezzi diversi, quindi i livelli vanno letti sullo strumento giusto."
-   ],
-   "perche": "L'oro ha perso il minimo di giovedì, 3.671. Con rendimenti vicini al 5% e dollaro forte i rialzi faticano a reggere; le notizie da Hormuz possono però cambiare il quadro in fretta.",
-   "livelli": [
-    "Oro (future): 3.651,8 e 3.633 sotto; 3.669, 3.694 e 3.732 sopra"
-   ],
-   "asset": [
-    "XAUUSD",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
-     "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
-    },
-    {
-     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
-     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
-    },
-    {
-     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
-     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
-    },
-    {
-     "titolo": "Mitrade — Gold rebounds above 3,700",
-     "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-above-3700-ecb-hikes"
-    },
-    {
-     "titolo": "Radar Mercati — feed prezzi (pv.json)",
-     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-18-dollaro-rendimenti",
-   "t": "2026-12-18T13:34:00Z",
-   "categoria": "tassi",
-   "titolo": "Dollaro di nuovo sopra 106, rialzo Fed a gennaio dato all'85%",
-   "sottotitolo": "DXY a 106,19, massimo di oggi, e decennale USA al 4,97%.",
-   "testo": [
-    "Il DXY è sceso fino a 105,81 alle 07:20, poi ha recuperato tutto: alle 14:34 era a 106,19. Secondo Reuters va verso l'ottava settimana di fila in rialzo, la serie più lunga da luglio 2023. In tarda mattinata l'euro era a 1,0719 e il dollaro/yen a 161,50.",
-    "Dietro c'è la Fed. Le probabilità di un rialzo a gennaio sono salite all'85%. Beth Hammack, presidente della Fed di Cleveland, vuole altri rialzi nel 2027 e Austan Goolsbee, di Chicago, teme che gli investimenti in AI spingano i prezzi. Michelle Bowman è più prudente: per lei il percorso non è prefissato.",
-    "In Europa Kazimir, della BCE, non considera finito il ciclo di rialzi. Goldman Sachs ora prevede un rialzo della Bank of England a febbraio."
-   ],
-   "perche": "Se anche Europa e Giappone alzano i tassi, il dollaro perde parte del suo vantaggio. Per oro e Nasdaq però conta di più il decennale: sopra il 5% la pressione aumenta.",
-   "livelli": [
-    "DXY: 105,81 sotto; 106,43 e 106,65 sopra",
-    "Decennale USA: 5,00% (tondo)"
-   ],
-   "asset": [
-    "DXY",
-    "EURUSD",
-    "XAUUSD",
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Radar Mercati — feed prezzi (pv.json)",
-     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
-    },
-    {
-     "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
-     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
-    },
-    {
-     "titolo": "Hawaii Tribune-Herald (Reuters) — Fed officials united on inflation fight",
-     "url": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/"
-    },
-    {
-     "titolo": "Business Recorder (Reuters) — Yen holds ground",
-     "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023"
-    },
-    {
-     "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
-     "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
-    },
-    {
-     "titolo": "Newsquawk — European Opening News, 18 dicembre",
-     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
-    },
-    {
-     "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
-     "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
-    },
-    {
-     "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
-     "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
-    },
-    {
-     "titolo": "Vista Partners — Stock Market Today, 17 dicembre",
-     "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
-    }
-   ]
-  },
-  {
    "id": "2026-12-18-bitcoin-44800",
    "t": "2026-12-18T13:31:00Z",
    "categoria": "crypto",
@@ -158,11 +264,12 @@
    "sottotitolo": "Giovedì era arrivato a 46.444 dollari, ora è intorno a 43.900.",
    "testo": [
     "Il rialzo di giovedì, fino a 46.444 dollari, è già stato annullato. Intorno alle 14:30 bitcoin era a circa 43.926 dollari secondo Yahoo Finance. Prima dell'apertura di Wall Street scendono anche Coinbase (−4,2%) e Strategy.",
-    "Gli ETF americani su bitcoin hanno perso altri 89,4 milioni giovedì: in sei sedute sono usciti circa 1,15 miliardi. Nelle 24 ore fino a stamattina sono state chiuse a forza posizioni per 318,8 milioni, l'84% al rialzo. Secondo JPMorgan gli indicatori di flussi e posizioni sono su livelli molto negativi."
+    "Gli ETF americani su bitcoin hanno perso altri 89,4 milioni giovedì: in sei sedute sono usciti circa 1,15 miliardi. Nelle 24 ore fino a stamattina sono state chiuse a forza posizioni per 318,8 milioni, l'84% al rialzo. Secondo JPMorgan gli indicatori di flussi e posizioni sono su livelli molto negativi.",
+    "Nel calo di oggi il minimo è stato fra 43.600 e 43.700 dollari, con 215 milioni di posizioni al rialzo chiuse a forza in 24 ore (Crypto Briefing). Dopo l'apertura Strategy perdeva circa il 3,6%."
    ],
    "perche": "Un rialzo spinto dalla chiusura dei ribassisti dura poco se non arrivano nuovi compratori. Finché gli ETF perdono denaro, bitcoin segue l'umore del Nasdaq.",
    "livelli": [
-    "BTC: 43.811 sotto; 44.257 e 46.444 sopra"
+    "BTC: 43.600 sotto; 44.257 e 46.444 sopra"
    ],
    "asset": [
     "BTCUSD",
@@ -196,6 +303,14 @@
     {
      "titolo": "The Crypto Times — Bitcoin jumps, short liquidations",
      "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/"
+    },
+    {
+     "titolo": "Crypto Briefing — Bitcoin falls below $44,000",
+     "url": "https://cryptobriefing.com/bitcoin-below-44000-215m-longs-liquidated/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },
@@ -286,6 +401,34 @@
    ]
   },
   {
+   "id": "2026-12-18-rendimenti-due-anni",
+   "t": "2026-12-18T10:55:00Z",
+   "categoria": "tassi",
+   "titolo": "Borsa in festa, obbligazioni no: il 2 anni USA sale al 4,81%",
+   "sottotitolo": "Giovedì i rendimenti sono saliti su tutte le scadenze.",
+   "testo": [
+    "Giovedì, mentre l'S&P 500 guadagnava oltre il 3%, i titoli di Stato americani scendevano di prezzo. Il rendimento a 2 anni, il più sensibile alla Fed, è salito di 10 punti base al 4,81%. Il 10 anni è arrivato al 4,99% e il 30 anni al 5,38%.",
+    "I future danno circa l'84% a un rialzo della Fed a gennaio, contro circa l'80% di inizio settimana. Pesano anche i prezzi delle importazioni, +9,7% in un anno a novembre.",
+    "La prossima prova è l'asta di titoli a 20 anni per 13 miliardi di dollari del 22 dicembre."
+   ],
+   "perche": "Con il 10 anni a un passo dal 5% il denaro costa di più: è un freno per l'oro, che non paga interessi, e per i titoli tecnologici più cari. Finora però la Borsa lo ha ignorato.",
+   "livelli": [
+    "Decennale USA: 5,00% (tondo)",
+    "DXY: 106,43 e 106,65 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinancialMarkets — Two-year yields jumped 10 basis points",
+     "url": "https://www.financialmarkets.com/article/two-year-treasury-yields-jumped-10-basis-points-on-a-day-stocks-rallied-3-bill-r"
+    }
+   ]
+  },
+  {
    "id": "2026-12-18-dati-uk-germania",
    "t": "2026-12-18T07:00:00Z",
    "categoria": "macro",
@@ -330,12 +473,13 @@
    "sottotitolo": "È l'ultima scadenza trimestrale del 2026 e arriva dopo una seduta da +3%.",
    "testo": [
     "Oggi scadono insieme opzioni e future su indici e singole azioni. Citigroup stima circa 7.600 miliardi di dollari, altre stime arrivano a 7.800: in ogni caso sarebbe la cifra più alta di sempre. È un valore nozionale, cioè il valore teorico dei contratti, non denaro che entra o esce dal mercato.",
-    "In chiusura c'è anche il ribilanciamento trimestrale dell'S&P 500. In Europa i derivati sugli indici scadono intorno a mezzogiorno."
+    "In chiusura c'è anche il ribilanciamento trimestrale dell'S&P 500. In Europa i derivati sugli indici scadono intorno a mezzogiorno.",
+    "All'apertura lo scatto è arrivato: in 18 minuti il future sul Nasdaq 100 è passato da 27.519 a 27.760, poi ha perso circa 136 punti in quattro minuti. Secondo Invezz, che cita SpotGamma, contando tutti i titoli derivati il totale supererebbe 9.000 miliardi."
    ],
    "perche": "Chi ha venduto opzioni deve comprare o vendere gli indici per coprirsi. Questo può tenere i prezzi fermi per ore e poi muoverli di colpo, anche senza notizie, soprattutto all'apertura delle 15:30 e nell'ultima ora.",
    "livelli": [
-    "ES (future): 7.218,5 e 7.200 sotto; 7.257 e 7.277 sopra",
-    "NQ (future): 27.371 e 27.134 sotto; 27.609 e 27.724 sopra"
+    "ES (future): 7.242 e 7.218,5 sotto; 7.277 e 7.293 sopra",
+    "NQ (future): 27.519 e 27.371 sotto; 27.724 e 27.760 sopra"
    ],
    "asset": [
     "ES",
@@ -357,6 +501,10 @@
     {
      "titolo": "CME Lite Group — Economic calendar this week",
      "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
+    },
+    {
+     "titolo": "Invezz — 5 things to know, 18 dicembre",
+     "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/"
     }
    ]
   },
@@ -566,16 +714,17 @@
    "id": "2026-12-18-micron-conti",
    "t": "2026-12-17T21:01:00Z",
    "categoria": "azionario",
-   "titolo": "Micron batte le attese, ma il titolo scende e il Nasdaq ritraccia",
+   "titolo": "Micron batte le attese, ma in Borsa perde quasi il 10%",
    "sottotitolo": "Ricavi record per 63,6 miliardi, però la previsione divide gli analisti.",
    "testo": [
     "Nel trimestre chiuso il 3 dicembre Micron ha registrato ricavi per 63,61 miliardi di dollari e un utile rettificato di 39,93 dollari per azione, sopra le stime di circa 62,2 miliardi e 38,4–38,5 dollari. Il margine lordo è dell'87%.",
     "Per il trimestre in corso la società prevede circa 68 miliardi di ricavi. Qui le fonti non concordano: per alcune è sopra il consenso, vicino a 67,4 miliardi, mentre Bloomberg ricorda che diversi analisti puntavano a più di 70. Pesano anche i 24 miliardi di investimenti previsti nel primo semestre fiscale.",
-    "Venerdì prima dell'apertura Micron perde fra il 5% e il 6,5% a seconda dell'orario, con SanDisk e AMD in calo. Wells Fargo ha abbassato il giudizio sul titolo giovedì. Il future sul Nasdaq 100 ha però recuperato dal minimo della notte, 27.371, e alle 14:42 era a 27.496,25, circa −0,6%."
+    "Venerdì il titolo ha aperto in forte calo e alle 15:58 era a 777,66 dollari, −9,6%, dopo un minimo di 774,61. Wells Fargo ha abbassato il giudizio giovedì. Il future sul Nasdaq 100 ha comunque recuperato dal minimo della notte, 27.371, fino a 27.760, per poi tornare a 27.624 alle 15:56."
    ],
-   "perche": "Dopo un balzo del 4,4% del Nasdaq 100 in un giorno, buoni conti non bastano: il mercato voleva di più. Se i chip tengono comunque, il rimbalzo è più solido.",
+   "perche": "Dopo un balzo del 4,4% del Nasdaq 100 in un giorno, buoni conti non bastano: il mercato voleva di più. Finora il calo resta sui chip e non ha trascinato tutto il listino.",
    "livelli": [
-    "NQ (future): 27.371 e 27.134 sotto; 27.609 e 27.724 sopra"
+    "NQ (future): 27.519 e 27.371 sotto; 27.724 e 27.760 sopra",
+    "Micron: 774,61 (minimo delle 15:55) sotto"
    ],
    "asset": [
     "NQ",
@@ -1025,6 +1174,35 @@
     {
      "titolo": "Quartz — Accenture Q1 earnings",
      "url": "https://qz.com/accenture-earnings-beat-revenue-bookings-climb-121726"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-17-nvidia-consiglio-senato",
+   "t": "2026-12-17T11:32:00Z",
+   "categoria": "azionario",
+   "titolo": "Il Senato vuole sentire anche i vertici del consiglio Nvidia",
+   "sottotitolo": "La commissione Banche è pronta a votare per obbligarli.",
+   "testo": [
+    "Tim Scott, presidente repubblicano della commissione Banche del Senato, ha detto giovedì che il presidente di Nvidia Harvey Jones e il capo legale Tim Teter saranno obbligati a testimoniare se rifiutano di farlo da soli. Al centro ci sono le vendite di chip verso la Cina.",
+    "Secondo Reuters, Scott e la democratica Elizabeth Warren vogliono ascoltare anche i tre consiglieri che seguono i controlli sull'export e Jeffrey Kessler, responsabile della materia al ministero del Commercio. Huang aveva già testimoniato a inizio dicembre."
+   ],
+   "perche": "Il caso non si chiude con l'audizione di Lutnick. Nvidia pesa molto sul Nasdaq, quindi nuove date o nuove regole possono muovere l'indice in pochi minuti.",
+   "livelli": [
+    "Nvidia: 134,57 (minimo di venerdì, 15:55) sotto; 137,77 (chiusura di giovedì) sopra"
+   ],
+   "asset": [
+    "NVDA",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "NewsBreak (Reuters) — Senate panel, Nvidia board",
+     "url": "https://www.newsbreak.com/reuters-555486/5075646076136-us-senate-panel-threatens-to-compel-nvidia-board-to-testify-on-china-chip-exports"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (pv.json)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
     }
    ]
   },

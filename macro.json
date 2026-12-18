@@ -1,98 +1,100 @@
 {
  "data": "2026-12-18",
  "etichetta": "Ven 18 · Scadenza record di opzioni, dopo Micron e Bank of Japan",
- "aggiornato": "2026-12-18T13:56:48Z",
- "titolo": "L'oro fa il minimo di giornata dopo i dati delle 14:30; il Nasdaq ha recuperato parte del calo da Micron e ora conta la scadenza record.",
- "sintesi": "Alle 14:30 il deficit delle partite correnti USA è uscito peggiore del previsto: 361,4 miliardi di dollari contro circa 325 attesi. Gli indici si sono mossi poco, mentre il future sull'oro è sceso da 3.668 a 3.651,8, minimo di giornata, con il dollaro ai massimi del giorno (DXY 106,19). Il Nasdaq 100 ha recuperato dai minimi della notte (27.371), ma resta circa lo 0,6% sotto la chiusura: Micron perde fra il 5% e il 6,5% prima dell'apertura. Il mercato dà circa l'85% a un rialzo della Fed a gennaio e il decennale USA è al 4,97%. Ora contano l'apertura di New York alle 15:30, con la scadenza record di opzioni (7.600–7.800 miliardi), e la fiducia Michigan finale alle 16:00. Limiti: il calendario Forex Factory non era accessibile; i prezzi del feed arrivano alle 14:42.",
+ "aggiornato": "2026-12-18T15:11:32Z",
+ "titolo": "Gli indici recuperano dopo l'apertura anche con Micron a quasi −10%; l'oro segna un nuovo minimo e il dollaro sale ancora.",
+ "sintesi": "New York ha aperto debole e poi ha recuperato: il future sul Nasdaq 100 è passato da 27.519 a 27.760, per tornare a 27.624 alle 15:56. Micron perde quasi il 10% e Nvidia circa il 2%, ma salgono Microsoft, Tesla, Palantir e CrowdStrike. L'oro non ha seguito: nuovo minimo a 3.646,4, con il DXY fino a 106,41. Alle 16:00 la fiducia Michigan finale è uscita a 56,4, meglio di 55,8 atteso, con attese d'inflazione invariate (3,5% e 3,2%); l'indice anticipatore è sceso dello 0,5%, peggio di −0,1%. Il mercato dà circa l'84–85% a un rialzo della Fed a gennaio. Ora contano l'intervento Fed delle 17:00 e l'ultima ora, con la scadenza record di opzioni. Limiti: i prezzi del feed si fermano fra le 15:43 e le 15:58, quindi la reazione ai dati delle 16:00 non è ancora misurata; per il petrolio non c'è un prezzo aggiornato dopo l'apertura.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Future 3.660,0 alle 14:42 (circa −2,0%), fra 3.651,8 e 3.731,8 oggi. Spot 3.651 in tarda mattinata",
-   "direzione": "ribassista di breve · minimo di giornata dopo le 14:30",
-   "supporti": [
-    "3.651,8 (minimo di oggi, 14:36)",
-    "3.633 (minimo di mercoledì)"
-   ],
+   "direzione": "ribassista di breve · nuovo minimo dopo l'apertura",
+   "nota": "Ha rotto di poco il minimo delle 14:36 e si è fermato lì: finora nessun rimbalzo vero. Pesano dollaro ai massimi di oggi e attese di rialzo Fed. Livelli sul future: lo spot è un prezzo diverso e nella serata di giovedì era più basso di circa 20 dollari. Fonti: feed prezzi del sito, Reuters, FinancialMarkets.",
+   "prezzo": "Future 3.652,4 alle 15:56 (circa −2,2%), fra 3.646,4 e 3.731,8 oggi; dopo le 15:30 fra 3.646,4 e 3.661,6",
    "resistenze": [
-    "3.669 (livello prima del dato)",
+    "3.662 (massimo dopo le 15:30)",
+    "3.669 (livello prima dei dati delle 14:30)",
     "3.694 (massimo della mattina)",
-    "3.732 (massimo della notte)",
-    "3.739 (massimo di giovedì)"
+    "3.732 (massimo della notte)"
    ],
-   "nota": "Perso il minimo di giovedì (3.671), che ora fa da resistenza vicina. Pesano dollaro, rendimenti e attese di rialzo Fed; va verso la seconda settimana in calo. Livelli sul future: lo spot è più basso, ieri sera di circa 20 dollari. Su spot un analista di VT Markets indica supporto vicino a 3.650. Fonti: feed prezzi del sito, Reuters, Newsquawk."
+   "supporti": [
+    "3.646,4 (minimo di oggi, 15:41)",
+    "3.633 (minimo di mercoledì)"
+   ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "27.496,25 alle 14:42 (circa −0,6%), fra 27.371 e 27.608,75 oggi",
-   "direzione": "neutrale · recupera dai minimi, ma sotto la chiusura",
-   "supporti": [
-    "27.371 (minimo della notte, 03:40)",
-    "27.134 (massimo dei primi minuti di New York di ieri)",
-    "27.000 (tondo)"
-   ],
+   "direzione": "neutrale · ha rotto il massimo del mattino ma lo sta restituendo",
+   "nota": "Superato il massimo di giovedì (27.724) per pochi minuti, poi 136 punti in meno in quattro minuti. I chip pesano: Micron −9,6%, Intel −3,4%, Nvidia −1,8%. Software e cybersecurity compensano. Indice Nasdaq 100 a 27.345,5 alle 15:58 (−0,2%). Fonte: feed prezzi del sito.",
+   "prezzo": "27.624,0 alle 15:56 (circa −0,2%), fra 27.371 e 27.760,25 oggi; dopo le 15:30 fra 27.519 e 27.760",
    "resistenze": [
-    "27.609 (massimo di oggi, 13:01)",
-    "27.724 (massimo di giovedì)"
+    "27.724 (massimo di giovedì)",
+    "27.760 (massimo di oggi, 15:52)"
    ],
-   "nota": "Dopo il dato delle 14:30 si è mosso fra 27.484 e 27.516: reazione minima. Prima dell'apertura Micron −5/−6,5%, AMD, Intel e Nvidia in calo. Con la scadenza di oggi contano anche le coperture. Fonti: feed prezzi del sito, Reuters, MarketReader."
+   "supporti": [
+    "27.519 (minimo dopo l'apertura, 15:34)",
+    "27.371 (minimo della notte)",
+    "27.134 (massimo dei primi minuti di New York di ieri)"
+   ]
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "7.237,0 alle 14:42 (circa −0,3%), fra 7.218,5 e 7.256,75 oggi",
-   "direzione": "neutrale · tiene meglio del Nasdaq",
-   "supporti": [
-    "7.218,5 (minimo della notte)",
-    "7.200 (tondo)",
-    "7.146 (massimo dei primi minuti di New York di ieri)"
-   ],
+   "direzione": "leggermente rialzista · più forte del Nasdaq",
+   "nota": "Superato il massimo di giovedì, poi rientro sotto. Indice S&P 500 a 7.213,21 alle 15:58 (+0,2%). VIX a 19,89 alle 15:43, sotto 20 e sotto la chiusura di 20,38. Fonte: feed prezzi del sito.",
+   "prezzo": "7.273,25 alle 15:56 (circa +0,2%), fra 7.218,5 e 7.292,75 oggi; dopo le 15:30 fra 7.242 e 7.293",
    "resistenze": [
-    "7.257 (massimo di oggi, 13:29)",
-    "7.277 (massimo di giovedì)"
+    "7.277 (massimo di giovedì)",
+    "7.293 (massimo di oggi, 15:52)",
+    "7.300 (tondo)"
    ],
-   "nota": "Dow quasi fermo: il calo resta concentrato sui chip. VIX a 20,77, poco sopra la chiusura di 20,38. Fonti: feed prezzi del sito, Reuters."
+   "supporti": [
+    "7.242 (minimo dopo l'apertura, 15:34)",
+    "7.218,5 (minimo della notte)",
+    "7.200 (tondo)"
+   ]
   },
   {
    "asset": "DXY",
-   "prezzo": "106,19 alle 14:34 (circa +0,1%), massimo di oggi",
-   "direzione": "rialzista di breve · di nuovo sopra 106",
-   "supporti": [
-    "105,81 (minimo di oggi, 07:20)",
-    "105,50 (stima)"
-   ],
+   "direzione": "rialzista di breve · a ridosso del massimo di ieri",
+   "nota": "Va verso l'ottava settimana di fila in rialzo. Il rendimento USA a 2 anni giovedì è salito di 10 punti base al 4,81%. Fonti: feed prezzi del sito, Investing.com, FinancialMarkets, Reuters.",
+   "prezzo": "106,38 alle 15:48 (circa +0,3%), fra 105,81 e 106,41 oggi",
    "resistenze": [
     "106,43 (massimo della seduta di ieri)",
     "106,65 (massimo da 21 mesi, mercoledì)"
    ],
-   "nota": "Ha recuperato il calo della mattina. In tarda mattinata euro a 1,0719 e dollaro/yen a 161,50. Va verso l'ottava settimana di fila in rialzo. Fonti: feed prezzi del sito, Newsquawk, Reuters."
+   "supporti": [
+    "106,28 (minimo dopo le 15:30)",
+    "106,00 (tondo)",
+    "105,81 (minimo di oggi, 07:20)"
+   ]
   }
  ],
  "scenari": [
   {
    "casi": [
     {
-     "condizione": "I chip assorbono Micron e NQ supera 27.609",
-     "effetto": "NQ verso 27.724, ES oltre 7.257 verso 7.277; oro poco toccato, fra 3.652 e 3.694",
-     "nome": "Si riprende il rialzo di ieri",
-     "prob": "~30% (stima)",
-     "tipo": "caldo"
+     "tipo": "caldo",
+     "nome": "Il recupero continua",
+     "condizione": "NQ torna sopra 27.724 e tiene, ES sopra 7.293",
+     "effetto": "NQ oltre 27.760, ES verso 7.300 e oltre; l'oro resta debole se il DXY supera 106,43",
+     "prob": "~30% (stima)"
     },
     {
-     "condizione": "Nessuna notizia nuova, le coperture tengono gli indici dentro la fascia di oggi",
-     "effetto": "NQ fra 27.371 e 27.609, ES fra 7.218 e 7.257, con scatti all'apertura e nell'ultima ora",
-     "nome": "Prezzi bloccati dalle scadenze",
-     "prob": "~50% (stima)",
-     "tipo": "linea"
+     "tipo": "linea",
+     "nome": "Prezzi nella fascia dopo l'apertura",
+     "condizione": "Le coperture sulle opzioni frenano i movimenti fino alla sera",
+     "effetto": "NQ fra 27.519 e 27.760, ES fra 7.242 e 7.293, oro fra 3.646 e 3.662; scatti possibili nell'ultima ora",
+     "prob": "~50% (stima)"
     },
     {
-     "condizione": "Micron trascina i chip e NQ scende sotto 27.371",
-     "effetto": "NQ verso 27.134, ES verso 7.200 e 7.146; l'oro recupera 3.669 solo se scendono anche i rendimenti",
-     "nome": "Il rimbalzo si sgonfia",
-     "prob": "~20% (stima)",
-     "tipo": "freddo"
+     "tipo": "freddo",
+     "nome": "I chip riportano giù il Nasdaq",
+     "condizione": "Micron e Nvidia fanno nuovi minimi e NQ scende sotto 27.519",
+     "effetto": "NQ verso 27.371, ES verso 7.218; l'oro recupera 3.669 solo se scendono anche dollaro e rendimenti",
+     "prob": "~20% (stima)"
     }
    ],
-   "contesto": "Evento del giorno: scadenza stimata fra 7.600 e 7.800 miliardi di dollari. Il dato delle 14:30 non ha mosso gli indici; NQ è a metà fra il minimo della notte (27.371) e il massimo di oggi (27.609).",
-   "quando": "Ven 18 · 15:30 e 21:00–22:00",
+   "contesto": "L'apertura ha dato lo scatto atteso: minimo alle 15:34 e massimo alle 15:52, poi rientro. Il movimento al rialzo ha raggiunto 27.724 e 7.277, ma senza i chip. Restano le ultime due finestre: il pomeriggio e l'ultima ora.",
+   "quando": "Ven 18 · 21:00–22:00",
    "titolo": "Scadenza trimestrale di opzioni e future"
   },
   {
@@ -119,76 +121,116 @@
      "tipo": "freddo"
     }
    ],
-   "contesto": "È la versione finale: di solito si muove poco rispetto alla preliminare. Contano soprattutto le attese d'inflazione.",
+   "contesto": "Uscita alle 16:00: 56,4 contro 55,8 atteso; attese d'inflazione 3,5% a un anno e 3,2% a lungo termine, uguali alla preliminare. Vale lo scenario centrale, dato confermato. La reazione dei prezzi non è ancora nel feed.",
    "quando": "Ven 18 · 16:00",
-   "titolo": "Fiducia Michigan, lettura finale"
+   "titolo": "Fiducia Michigan, lettura finale · uscita"
   }
  ],
  "news": [
   {
-   "ora": "14:45",
-   "titolo": "Prima dell'apertura: Micron −6,5%, SanDisk −6,1%, AMD −2,7%, Coinbase −4,2%; Darden +7,2%",
-   "fonte": "MarketReader"
+   "ora": "16:00",
+   "titolo": "Fiducia Michigan finale di dicembre a 56,4, sopra 55,8 atteso e 55,7 preliminare; attese d'inflazione ferme al 3,5% e 3,2%",
+   "fonte": "StockAnalysis; Trading Economics"
   },
   {
-   "ora": "14:36",
-   "titolo": "Oro, minimo di giornata: il future tocca 3.651,8 dollari dopo i dati delle 14:30",
+   "ora": "16:00",
+   "titolo": "Indice anticipatore USA −0,5% a novembre contro −0,1% atteso; ottobre rivisto a −0,2%",
+   "fonte": "Conference Board"
+  },
+  {
+   "ora": "15:58",
+   "titolo": "Micron −9,6% a 777,66 dollari, Intel −3,4%, Nvidia −1,8%; salgono Palantir +5,0%, CrowdStrike +4,7%, Tesla +3,3%, Cisco +2,8%, Microsoft +1,4%",
    "fonte": "Feed prezzi del sito"
   },
   {
-   "ora": "14:30",
-   "titolo": "Deficit delle partite correnti USA a 361,4 miliardi nel terzo trimestre, contro circa 325 attesi: il più ampio da inizio 2025",
-   "fonte": "MLQ (dati BEA); MarketReader"
+   "ora": "15:52",
+   "titolo": "Indici sui massimi di giornata: future Nasdaq 100 a 27.760,25 e S&P 500 a 7.292,75, poi rientro",
+   "fonte": "Feed prezzi del sito"
   },
   {
-   "ora": "14:30",
-   "titolo": "Canada, vendite al dettaglio −1,0% a ottobre contro −1,2% atteso; prima stima di novembre −0,2%",
-   "fonte": "ActionForex (dati Statistics Canada)"
+   "ora": "15:41",
+   "titolo": "Oro, nuovo minimo di giornata: il future scende a 3.646,4 dollari",
+   "fonte": "Feed prezzi del sito"
   },
   {
+   "ora": "15:35",
+   "titolo": "Wall Street mista nei primi minuti: S&P 500 −0,1%, Nasdaq 100 −0,3%, Dow +0,2%; Micron oltre −7%",
+   "fonte": "Investing.com; feed prezzi del sito"
+  },
+  {
+   "ora": "15:15",
+   "titolo": "Carnival: utile rettificato 0,24 dollari contro 0,23 atteso, ricavi record per il trimestre a 6,46 miliardi, dividendo +33%",
+   "fonte": "Carnival; AP via Yahoo"
+  },
+  {
+   "ora": "14:45",
+   "titolo": "Bitcoin sotto 44.000 dollari: 215 milioni di posizioni al rialzo chiuse a forza in 24 ore",
+   "fonte": "Crypto Briefing"
+  },
+  {
+   "fonte": "MarketReader",
+   "ora": "14:45",
+   "titolo": "Prima dell'apertura: Micron −6,5%, SanDisk −6,1%, AMD −2,7%, Coinbase −4,2%; Darden +7,2%"
+  },
+  {
+   "fonte": "Feed prezzi del sito",
+   "ora": "14:36",
+   "titolo": "Oro, minimo di giornata: il future tocca 3.651,8 dollari dopo i dati delle 14:30"
+  },
+  {
+   "fonte": "MLQ (dati BEA); MarketReader",
+   "ora": "14:30",
+   "titolo": "Deficit delle partite correnti USA a 361,4 miliardi nel terzo trimestre, contro circa 325 attesi: il più ampio da inizio 2025"
+  },
+  {
+   "fonte": "ActionForex (dati Statistics Canada)",
+   "ora": "14:30",
+   "titolo": "Canada, vendite al dettaglio −1,0% a ottobre contro −1,2% atteso; prima stima di novembre −0,2%"
+  },
+  {
+   "fonte": "Unusual Whales; MarketReader",
    "ora": "13:03",
-   "titolo": "Darden: vendite +6% a 3,29 miliardi e utile di 2,21 dollari; accordo di consegna in esclusiva con Uber",
-   "fonte": "Unusual Whales; MarketReader"
+   "titolo": "Darden: vendite +6% a 3,29 miliardi e utile di 2,21 dollari; accordo di consegna in esclusiva con Uber"
   },
   {
+   "fonte": "Investing.com via Yahoo",
    "ora": "13:00",
-   "titolo": "Accenture in rialzo e Stellantis in calo dopo i cambi di giudizio di William Blair e JPMorgan",
-   "fonte": "Investing.com via Yahoo"
+   "titolo": "Accenture in rialzo e Stellantis in calo dopo i cambi di giudizio di William Blair e JPMorgan"
   },
   {
+   "fonte": "Reuters via Yahoo",
    "ora": "12:38",
-   "titolo": "Future in recupero dai minimi: Nasdaq 100 −0,25%, S&P 500 −0,11%, Dow +0,11%",
-   "fonte": "Reuters via Yahoo"
+   "titolo": "Future in recupero dai minimi: Nasdaq 100 −0,25%, S&P 500 −0,11%, Dow +0,11%"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "11:58",
-   "titolo": "Dollaro di nuovo sopra 106, decennale USA al 4,97%, oro spot a 3.651",
-   "fonte": "Newsquawk"
+   "titolo": "Dollaro di nuovo sopra 106, decennale USA al 4,97%, oro spot a 3.651"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "11:58",
-   "titolo": "Il ministero del Commercio cinese: Cina e USA attueranno un'ulteriore tregua commerciale",
-   "fonte": "Newsquawk"
+   "titolo": "Il ministero del Commercio cinese: Cina e USA attueranno un'ulteriore tregua commerciale"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "11:58",
-   "titolo": "La Bundesbank vede l'inflazione tedesca al 3,2% nel 2027; la Banca di Francia taglia la crescita 2027 allo 0,5%",
-   "fonte": "Newsquawk"
+   "titolo": "La Bundesbank vede l'inflazione tedesca al 3,2% nel 2027; la Banca di Francia taglia la crescita 2027 allo 0,5%"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "11:58",
-   "titolo": "BCE: Kazimir non vede finito il ciclo di rialzi, Kocher dice che non c'è un percorso deciso",
-   "fonte": "Newsquawk"
+   "titolo": "BCE: Kazimir non vede finito il ciclo di rialzi, Kocher dice che non c'è un percorso deciso"
   },
   {
+   "fonte": "Unbiased Headlines",
    "ora": "10:29",
-   "titolo": "Brent a 88,47 (−1,3%) e WTI a 80,36 (−1,4%), ma la settimana resta oltre +5%",
-   "fonte": "Unbiased Headlines"
+   "titolo": "Brent a 88,47 (−1,3%) e WTI a 80,36 (−1,4%), ma la settimana resta oltre +5%"
   },
   {
+   "fonte": "Reuters via Business Recorder",
    "ora": "09:06",
-   "titolo": "Borse europee poco mosse: Stoxx 600 +0,17%, Novo Nordisk +3,4%",
-   "fonte": "Reuters via Business Recorder"
+   "titolo": "Borse europee poco mosse: Stoxx 600 +0,17%, Novo Nordisk +3,4%"
   },
   {
    "fonte": "Babypips",
@@ -206,9 +248,9 @@
    "titolo": "Germania, prezzi alla produzione +8,5% in un anno contro 8,1% atteso"
   },
   {
+   "fonte": "Newsquawk",
    "ora": "08:00",
-   "titolo": "Fiducia dei consumatori tedeschi in calo a −31,2, sotto le attese",
-   "fonte": "Newsquawk"
+   "titolo": "Fiducia dei consumatori tedeschi in calo a −31,2, sotto le attese"
   },
   {
    "fonte": "Bloomberg via swissinfo",
@@ -241,9 +283,9 @@
    "titolo": "Oggi scadono opzioni per 7.600–7.800 miliardi di dollari, la cifra più alta di sempre"
   },
   {
+   "fonte": "Reuters via Business Recorder",
    "ora": "05:36",
-   "titolo": "Attese di un rialzo Fed a gennaio all'85% (CME FedWatch); oro verso la seconda settimana in calo",
-   "fonte": "Reuters via Business Recorder"
+   "titolo": "Attese di un rialzo Fed a gennaio all'85% (CME FedWatch); oro verso la seconda settimana in calo"
   },
   {
    "fonte": "Reuters via Business Recorder",
@@ -351,30 +393,45 @@
    "titolo": "Europa in rialzo: DAX 25.175,51 (+1,4%), Euro Stoxx 50 6.051,28 (+1,7%)"
   },
   {
+   "fonte": "Reuters via Hawaii Tribune-Herald",
    "ora": "Gio",
-   "titolo": "Goolsbee (Fed di Chicago): la corsa agli investimenti in AI può spingere l'inflazione",
-   "fonte": "Reuters via Hawaii Tribune-Herald"
+   "titolo": "Goolsbee (Fed di Chicago): la corsa agli investimenti in AI può spingere l'inflazione"
+  },
+  {
+   "fonte": "Reuters via TimesLIVE",
+   "ora": "Gio",
+   "titolo": "Novo Nordisk ottiene il via libera USA a Glemway, nuova cura contro l'obesità"
+  },
+  {
+   "fonte": "CNN via Newsquawk",
+   "ora": "Gio",
+   "titolo": "CNN: pianificazione militare ad alto livello per una possibile operazione USA a Cuba, obiettivi e tempi non chiari"
+  },
+  {
+   "fonte": "APA",
+   "ora": "Gio",
+   "titolo": "Trump lega il prolungamento dell'intesa con la Cina oltre il 10 gennaio alla firma di un buon accordo"
   },
   {
    "ora": "Gio",
-   "titolo": "Novo Nordisk ottiene il via libera USA a Glemway, nuova cura contro l'obesità",
-   "fonte": "Reuters via TimesLIVE"
+   "titolo": "Rendimenti USA: il 2 anni sale di 10 punti base al 4,81%, il 10 anni al 4,99%, nel giorno in cui la Borsa guadagna il 3%",
+   "fonte": "FinancialMarkets"
   },
   {
    "ora": "Gio",
-   "titolo": "CNN: pianificazione militare ad alto livello per una possibile operazione USA a Cuba, obiettivi e tempi non chiari",
-   "fonte": "CNN via Newsquawk"
+   "titolo": "La commissione Banche del Senato minaccia di obbligare a testimoniare il presidente di Nvidia, Harvey Jones, e il capo legale Tim Teter",
+   "fonte": "Reuters via NewsBreak"
   },
   {
    "ora": "Gio",
-   "titolo": "Trump lega il prolungamento dell'intesa con la Cina oltre il 10 gennaio alla firma di un buon accordo",
-   "fonte": "APA"
+   "titolo": "Cambi negli indici da lunedì: Anthropic entra nel Nasdaq 100 ed esce CoreWeave; Cheniere e Roivant entrano nell'S&P 500",
+   "fonte": "Invezz"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Il mercato dà circa l'85% a un rialzo a gennaio (CME FedWatch, via Reuters). Hammack vuole altri rialzi nel 2027, Bowman parla di percorso non prefissato. Il 23 dicembre escono inflazione PCE e PIL finale.",
+   "nota": "Il mercato dà circa l'84–85% a un rialzo a gennaio (FinancialMarkets; CME FedWatch via Reuters). Alle 17:00 è previsto un intervento di Bowman. Il 23 dicembre escono inflazione PCE e PIL finale.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri due rialzi nel 2027 nelle proiezioni"
@@ -599,6 +656,50 @@
   {
    "titolo": "APA — Trump on extending China trade agreement",
    "url": "https://en.apa.az/america/trump-reveals-condition-for-extending-trade-agreement-with-china-542998"
+  },
+  {
+   "titolo": "Investing.com — Wall Street mixed after the open",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+  },
+  {
+   "titolo": "StockAnalysis — Michigan sentiment, dicembre finale",
+   "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
+  },
+  {
+   "titolo": "Trading Economics — US consumer confidence",
+   "url": "https://tradingeconomics.com/united-states/consumer-confidence"
+  },
+  {
+   "titolo": "Conference Board (PR Newswire) — LEI, novembre",
+   "url": "https://www.prnewswire.com/news-releases/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november-302971800.html"
+  },
+  {
+   "titolo": "FinancialMarkets — Two-year yields jumped 10 basis points",
+   "url": "https://www.financialmarkets.com/article/two-year-treasury-yields-jumped-10-basis-points-on-a-day-stocks-rallied-3-bill-r"
+  },
+  {
+   "titolo": "Carnival — comunicato sui conti (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corporation-outperforms-guidance-delivering-141500482.html"
+  },
+  {
+   "titolo": "Yahoo Finance (AP) — Carnival, conti in breve",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-fiscal-q4-earnings-snapshot-142129454.html"
+  },
+  {
+   "titolo": "NewsBreak (Reuters) — Senate panel, Nvidia board",
+   "url": "https://www.newsbreak.com/reuters-555486/5075646076136-us-senate-panel-threatens-to-compel-nvidia-board-to-testify-on-china-chip-exports"
+  },
+  {
+   "titolo": "Crypto Briefing — Bitcoin falls below $44,000",
+   "url": "https://cryptobriefing.com/bitcoin-below-44000-215m-longs-liquidated/"
+  },
+  {
+   "titolo": "Invezz — 5 things to know, 18 dicembre",
+   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/"
+  },
+  {
+   "titolo": "Forex Factory — Calendario della settimana",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   }
  ]
 }
