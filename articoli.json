@@ -1,6 +1,140 @@
 {
- "aggiornato": "2026-12-23T14:53:02Z",
+ "aggiornato": "2026-12-23T21:55:55Z",
  "articoli": [
+  {
+   "id": "2026-12-23-review",
+   "tipo": "review",
+   "t": "2026-12-23T21:15:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: i chip rimbalzano, la tregua con la Cina allunga il respiro, il dollaro non molla",
+   "sottotitolo": "S&P 500 +0,8%, Nasdaq +1,1%, Dow sopra 50.000. Rendimenti al 5,02%, Brent −3,5%, oro in rimonta.",
+   "testo": [
+    "Wall Street ha chiuso l'ultima seduta piena prima di Natale in rialzo: S&P 500 +0,8% a 7.378,44, Nasdaq Composite +1,1% a 25.028,96, Dow +0,7% a 50.106,46. Il Nasdaq 100 ha chiuso a 27.865 (+1,2%). A spingere sono stati i chip dopo il crollo di martedì: Nvidia circa +4,4%, Broadcom quasi +3%, il fondo sui semiconduttori SMH +1,8%. L'ultima spinta è arrivata alle 21:50 italiane con la proroga della tregua commerciale USA-Cina fino al 10 luglio 2027.",
+    "Il PCE di fondo di novembre è uscito a +0,2% su mese, come atteso, ma al 3,4% su anno contro il 3,3% previsto; il PIL del terzo trimestre è confermato al 4,3%. Il rendimento del Treasury a 10 anni è salito al 5,02% e la probabilità di un rialzo Fed a gennaio è passata all'85% dall'83% (CME FedWatch). Il dollaro (DXY) ha chiuso a 106,34, vicino ai massimi da 21 mesi; il VIX è sceso a 15,7.",
+    "Il petrolio ha perso oltre il 3%: Brent a 90,65 dollari (−3,5%) e WTI a 81,29 (−3,6%), con le scorte USA salite di 828.000 barili contro un calo atteso. L'oro (future di febbraio) ha toccato 3.581,6 alle 16:15 e poi è risalito fino a 3.639,8 in chiusura (+0,7% su martedì), interrompendo tre sedute di calo. Bitcoin si è mantenuto intorno a 47.000 dollari, dopo il balzo del 4% di martedì."
+   ],
+   "perche": "Domani la seduta americana chiude alle 19:00 italiane e venerdì le Borse sono chiuse: la liquidità sarà bassa e i movimenti possono essere esagerati. Restano aperte la firma o il veto di Trump sulla legge sui chip e la risposta cinese sulle terre rare; alle 14:30 escono i sussidi di disoccupazione e alle 02:05 parla Ueda (BoJ).",
+   "livelli": [
+    "NQ (future): 28.183,75 sopra (massimo di oggi), poi 28.278; 28.000 e 27.936 sotto",
+    "ES (future): 7.447,25 sopra; 7.434,5 e 7.407,75 sotto",
+    "Oro (future): 3.640,8 sopra; 3.622 e 3.604 sotto",
+    "DXY: 106,47 e 106,65 sopra; 106,00 e 105,97 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Invezz — Nasdaq rises 1.1% as Nvidia leads Wall Street rebound",
+     "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+    },
+    {
+     "titolo": "Invezz — Evening digest: oil prices slide, China plans rare earth restrictions",
+     "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+    },
+    {
+     "titolo": "Investing.com — U.S. and China agree to six-month trade truce extension, Bessent says",
+     "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947"
+    },
+    {
+     "titolo": "House of Saud (Reuters) — Brent crude falls $3.25 to settle at $90.65",
+     "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+    },
+    {
+     "titolo": "Quartz — Treasury yields edge up as PCE inflation runs hotter than expected",
+     "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+    },
+    {
+     "titolo": "StockTitan — Stock market today live, 23 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+     "titolo": "Fortune — Current price of Bitcoin for Dec. 23, 2026",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-legge-chip-trump",
+   "t": "2026-12-23T21:05:00Z",
+   "categoria": "azionario",
+   "titolo": "Nvidia rimbalza del 4%, ma la legge sui chip è ancora sul tavolo di Trump",
+   "sottotitolo": "Il presidente non ha ancora deciso se firmare: teme una guerra commerciale con la Cina.",
+   "testo": [
+    "Dopo il −4,6% di martedì Nvidia ha recuperato circa il 4,4% e il fondo sui semiconduttori SMH l'1,8%. Bene anche Broadcom (quasi +3%) e i titoli delle terre rare: Critical Metals +14,3%, USA Rare Earth +4,3%.",
+    "La legge sul controllo dell'export di chip è passata all'unanimità al Senato e alla Camera (331 a 0). Trump non l'ha ancora firmata: al Wall Street Journal ha detto che rischia di causare una guerra commerciale su larga scala e martedì che potrebbe far scendere molto questi titoli. A chi gli chiedeva cosa farà ha risposto «We'll see, I'm looking at it now».",
+    "Il ministero del Commercio cinese ha detto martedì che prenderà contromisure se gli USA vanno avanti; secondo Reuters, Pechino valuta restrizioni più ampie sulle terre rare, fino al blocco."
+   ],
+   "perche": "La legge colpisce i nomi che pesano di più sul Nasdaq 100. Una firma può riportare vendite sui chip, un veto o un rinvio può alimentare il rimbalzo: in entrambi i casi la notizia può arrivare a mercati chiusi.",
+   "livelli": [
+    "NQ (future): 28.000 e 27.701 sotto; 28.183,75 e 28.278 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Forbes — China reportedly weighs rare earth export ban as Trump expresses doubts about AI chip bill",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+    },
+    {
+     "titolo": "StockTitan — Stock market today live, 23 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+     "titolo": "Invezz — Nasdaq rises 1.1% as Nvidia leads Wall Street rebound",
+     "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-tregua-usa-cina",
+   "t": "2026-12-23T20:50:00Z",
+   "categoria": "macro",
+   "titolo": "USA e Cina prorogano la tregua commerciale fino a luglio",
+   "sottotitolo": "Sei mesi in più per l'accordo di Busan: scadeva il 10 gennaio, ora il 10 luglio 2027.",
+   "testo": [
+    "Il segretario al Tesoro Scott Bessent e il rappresentante per il commercio Jamieson Greer hanno annunciato mercoledì, poco prima della chiusura di Wall Street, una proroga di sei mesi della tregua commerciale con Pechino. L'accordo nato a Busan dal vertice Trump-Xi di ottobre 2025 ora scade il 10 luglio 2027.",
+    "Con quell'accordo Washington aveva abbassato i dazi sui prodotti cinesi e la Cina aveva sospeso i controlli sull'export di terre rare, ripreso gli acquisti di soia americana e promesso collaborazione sui precursori del fentanyl. La sospensione dei controlli cinesi sulle terre rare sarebbe scaduta il 10 gennaio.",
+    "La notizia arriva mentre a Pechino si valuta un blocco delle terre rare in risposta alla legge USA sui chip, che Trump non ha ancora firmato. Gli indici hanno accelerato in chiusura: il future sul Nasdaq 100 è passato da circa 28.086 alle 21:30 a 28.156,75 alle 22:00."
+   ],
+   "perche": "La proroga riduce il rischio di una nuova guerra di dazi a inizio anno e allontana la scadenza sulle terre rare, materia prima chiave per chip e difesa. Ma la legge sui chip resta un punto di attrito che può riaprire lo scontro.",
+   "livelli": [
+    "NQ (future): 28.183,75 e 28.278 sopra; 28.000 sotto",
+    "ES (future): 7.447,25 sopra; 7.434,5 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — U.S. and China agree to six-month trade truce extension, Bessent says",
+     "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947"
+    },
+    {
+     "titolo": "StockTitan — Stock market today live, 23 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+    },
+    {
+     "titolo": "Invezz — Nasdaq rises 1.1% as Nvidia leads Wall Street rebound",
+     "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
   {
    "id": "2026-12-23-apertura-wall-street",
    "t": "2026-12-23T14:30:00Z",
@@ -44,23 +178,27 @@
    "id": "2026-12-23-oro",
    "t": "2026-12-23T13:45:00Z",
    "categoria": "materie",
-   "titolo": "L'oro non teme il dollaro, teme il 5% dei Treasury",
-   "sottotitolo": "Future a 3.605 dopo il PCE; martedì minimo a 3.583,9. Pesa il rendimento a 10 anni al 5,02%.",
+   "titolo": "L'oro tocca 3.582 e poi rimonta: chiusura vicino ai massimi del giorno",
+   "sottotitolo": "Future da 3.581,6 a 3.639,8 nel pomeriggio, nonostante rendimenti al 5,02% e dollaro a 106,3.",
    "testo": [
-    "L'oro (future di febbraio) era a 3.605,2 dollari alle 14:41 italiane, poco sotto i 3.615,8 della chiusura di martedì. Dopo il dato PCE ha fatto un breve scatto a 3.622,4 e poi è sceso a 3.604. Martedì aveva toccato 3.583,9, il minimo della settimana.",
-    "Il fattore che pesa di più sono i rendimenti: con il 10 anni USA al 5,02% tenere oro, che non paga interessi, costa di più. Il dollaro vicino ai massimi da 21 mesi completa il quadro.",
-    "Lunedì l'oro spot era salito fino a 3.683 dollari in Asia, poi aveva perso il rialzo prima di scendere sotto 3.600 martedì. Da inizio anno il metallo ha perso circa il 15%."
+    "L'oro (future di febbraio) ha chiuso a 3.639,8 dollari alle 22:00 italiane, sopra i 3.615,8 della chiusura di martedì (+0,7%). Dopo il dato PCE era sceso fino a 3.581,6 alle 16:15, sotto il minimo di martedì (3.583,9), e da lì ha recuperato quasi 60 dollari. Lo spot a metà pomeriggio era a 3.606,5 (Invezz).",
+    "Il rimbalzo è arrivato senza un calo del dollaro, rimasto intorno a 106,3, e con il 10 anni USA salito al 5,02%. Ha interrotto tre sedute di calo; l'ultima spinta è arrivata con la proroga della tregua USA-Cina.",
+    "Il metallo resta oltre il 35% sotto il record di 5.594,82 dollari di fine gennaio (Invezz). L'argento è salito dello 0,4% a 41,68 dollari."
    ],
-   "perche": "Finché i rendimenti restano sopra il 5% e la Fed è attesa in rialzo, i rimbalzi dell'oro restano fragili. Un dato debole o un calo dei rendimenti sono i fattori che possono girarlo.",
+   "perche": "Il rimbalzo dal minimo con rendimenti e dollaro ancora alti mostra compratori sotto 3.590. Con poca liquidità nei giorni di Natale, la tenuta di 3.622 dice se la rimonta ha basi.",
    "livelli": [
-    "Oro (future): 3.597 e 3.584 sotto",
-    "3.622, 3.629 e 3.646 sopra"
+    "Oro (future): 3.622 e 3.604 sotto; 3.581,6 minimo di oggi",
+    "3.640,8 sopra (massimo di oggi), poi 3.650 circa (stima)"
    ],
    "asset": [
     "XAUUSD",
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "Invezz — Evening digest: oil prices slide, China plans rare earth restrictions",
+     "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+    },
     {
      "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
@@ -80,9 +218,9 @@
    "t": "2026-12-23T13:35:00Z",
    "categoria": "tassi",
    "titolo": "Il rialzo Fed di gennaio è già nei prezzi: ora conterebbe solo una sorpresa in basso",
-   "sottotitolo": "Mercato all'80% per un altro +25 punti base. Diversi membri della Fed indicano l'intelligenza artificiale come nuova fonte d'inflazione.",
+   "sottotitolo": "Dopo il PCE il mercato sale all'85% per un altro +25 punti base. Diversi membri della Fed indicano l'intelligenza artificiale come nuova fonte d'inflazione.",
    "testo": [
-    "Dopo il rialzo del 9 dicembre, che ha portato i tassi al 4,00–4,25%, il mercato dà circa l'80% di probabilità a un altro rialzo nella riunione del 26–27 gennaio. Il PCE di fondo di novembre in linea (+0,2%) non cambia questo quadro.",
+    "Dopo il rialzo del 9 dicembre, che ha portato i tassi al 4,00–4,25%, il mercato dà l'85% di probabilità (dall'83%) a un altro rialzo nella riunione del 26–27 gennaio, secondo il CME FedWatch. Il PCE di fondo di novembre in linea su mese (+0,2%) ma al 3,4% su anno ha rafforzato questa idea, e il 10 anni è salito al 5,02%.",
     "Nelle ultime settimane diversi membri della Fed hanno legato l'inflazione alla corsa dell'intelligenza artificiale: il 17 dicembre Austan Goolsbee (Chicago) l'ha definita una minaccia «pericolosa» per i prezzi, per la domanda di energia, chip e investimenti. Secondo altri resoconti, per alcuni membri questo rischio pesa più di dazi ed energia.",
     "I rendimenti restano alti: martedì il 2 anni ha chiuso al 4,85% e il 10 anni al 5,02%. Il dollaro (DXY) è a 106,35, vicino ai massimi da 21 mesi."
    ],
@@ -97,6 +235,14 @@
     "NQ"
    ],
    "fonti": [
+    {
+     "titolo": "Invezz — Evening digest: oil prices slide, China plans rare earth restrictions",
+     "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+    },
+    {
+     "titolo": "Quartz — Treasury yields edge up as PCE inflation runs hotter than expected",
+     "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+    },
     {
      "titolo": "BigGo Finance — PCE e PIL, Anthropic nel Nasdaq-100",
      "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
@@ -207,17 +353,17 @@
    "id": "2026-12-23-petrolio",
    "t": "2026-12-23T12:56:00Z",
    "categoria": "materie",
-   "titolo": "Petrolio, Trump pesa più delle mine: Brent giù dopo il balzo",
-   "sottotitolo": "Martedì +3,6% a 93,90 dollari per le petroliere colpite; oggi −2,7% a 91,35 dopo lo stop agli attacchi immediati sull'Iran.",
+   "titolo": "Petrolio, Brent sotto 91 dollari: pesano Trump e le scorte USA",
+   "sottotitolo": "Brent −3,5% a 90,65, WTI −3,6% a 81,29. Scorte USA in aumento contro un calo atteso.",
    "testo": [
-    "Martedì il Brent di febbraio ha chiuso a 93,90 dollari (+3,6%) e il WTI a 84,34 (+3,3%), spinti dagli attacchi alle petroliere vicino a Hormuz e Bassora. In serata Trump ha detto di non avere piani per attacchi immediati all'Iran.",
-    "Oggi il prezzo è sceso: alle 13:56 italiane il Brent era a 91,35 dollari (−2,7%) e il WTI a 82,04 (−2,7%), con un minimo a 90,40. Il calo è arrivato nonostante i Pasdaran abbiano detto che tre petroliere hanno urtato mine nello stretto: notizia non confermata da USA né dall'agenzia marittima britannica UKMTO.",
-    "Ha pesato anche l'API, che segnala un aumento delle scorte USA di 2,48 milioni di barili contro un calo atteso di circa 0,8 milioni. Il dato ufficiale EIA esce alle 16:30 italiane."
+    "Martedì il Brent di febbraio aveva chiuso a 93,90 dollari (+3,6%) e il WTI a 84,34, spinti dagli attacchi alle petroliere vicino a Hormuz e Bassora. In serata Trump ha detto di non avere piani per nuove azioni militari immediate contro l'Iran.",
+    "Mercoledì il Brent ha chiuso a 90,65 dollari (−3,25, −3,5%) e il WTI a 81,29 (−3,05, −3,6%). Non ha cambiato la direzione l'annuncio dei Pasdaran su tre petroliere che avrebbero urtato mine nello stretto, non confermato da USA né dall'agenzia marittima britannica UKMTO.",
+    "Il dato EIA ha pesato: scorte commerciali USA +828.000 barili nella settimana al 18 dicembre, contro un calo atteso di 764.000. La riserva strategica è scesa di 3,66 milioni di barili. Secondo Reuters hanno contato anche il dollaro forte e gli scambi ridotti delle feste."
    ],
    "perche": "Il petrolio è il canale con cui la guerra arriva all'inflazione e quindi alla Fed. Un Brent sopra 90 tiene alte le attese d'inflazione e i rendimenti, che pesano su oro e Nasdaq.",
    "livelli": [
-    "Brent: 90,40 sotto (minimo di oggi); 93,90 sopra (chiusura di martedì)",
-    "WTI: 81,34 sotto; 84,49 sopra"
+    "Brent: 90,40 sotto; 93,90 sopra (chiusura di martedì)",
+    "WTI: 81 sotto; 84,34 sopra"
    ],
    "asset": [
     "XAUUSD",
@@ -225,6 +371,14 @@
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "House of Saud (Reuters) — Brent crude falls $3.25 to settle at $90.65",
+     "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+    },
+    {
+     "titolo": "Invezz — Evening digest: oil prices slide, China plans rare earth restrictions",
+     "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+    },
     {
      "titolo": "Invezz — Oil price today, 23 dicembre",
      "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"

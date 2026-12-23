@@ -1,69 +1,66 @@
 {
  "data": "2026-12-23",
- "etichetta": "Mer 23 · PCE e PIL finale prima di Natale",
- "aggiornato": "2026-12-23T14:53:02Z",
- "titolo": "Wall Street apre e i chip rimbalzano: Nasdaq sopra i massimi del dopo-PCE, oro sui minimi del giorno sotto 3.600.",
- "sintesi": "Martedì i chip erano crollati (semiconduttori −4,57%, Nvidia −4,6% dopo il taglio del rating di S&P) e stanotte in Asia la vendita è continuata (Taiwan −3,61%), mentre l'Europa ha fatto il quinto rialzo di fila. Alle 14:30 il PCE di fondo di novembre è uscito a +0,2% su mese come atteso, ma su anno è salito al 3,4% (atteso 3,3%); il PIL del terzo trimestre è confermato al 4,3%. Il mercato resta convinto di un rialzo Fed a gennaio (circa 80%). All'apertura delle 15:30 NQ ha fatto un ultimo minimo a 27.701 e poi è salito a 27.925 trainato dai chip (Broadcom, Micron, AMD); ES ha fatto il nuovo massimo di giornata a 7.407,75, mentre l'oro è sceso al minimo del giorno a 3.588,3 (future) e il dollaro resta sopra 106. Contano ora le scorte di petrolio EIA alle 16:30, le notizie su firma della legge sui chip e terre rare cinesi; domani seduta corta e venerdì Borse USA chiuse.",
+ "etichetta": "Mer 23 · PCE e PIL finale prima di Natale · chiusura",
+ "aggiornato": "2026-12-23T21:54:37Z",
+ "titolo": "Chiusura in rialzo: Nvidia e i chip trascinano il Nasdaq (+1,1%), la tregua USA-Cina prorogata a luglio e l'oro risale sopra 3.630.",
+ "sintesi": "Il PCE di fondo di novembre è uscito in linea su mese (+0,2%) ma al 3,4% su anno, e il PIL del terzo trimestre è confermato al 4,3%: il mercato ha alzato all'85% la probabilità di un rialzo Fed a gennaio (CME FedWatch via Invezz) e il Treasury a 10 anni è salito al 5,02%. Nonostante questo Wall Street ha chiuso in rialzo con il rimbalzo dei chip: S&P 500 +0,8% a 7.378,44, Nasdaq Composite +1,1% a 25.028,96, Dow +0,7% sopra 50.000, Nvidia circa +4,4%. Alle 21:50 Bessent e Greer hanno annunciato la proroga di sei mesi della tregua commerciale con la Cina (fino al 10 luglio 2027), che spinge NQ ai massimi di giornata in chiusura; il petrolio invece è sceso del 3,5% (Brent 90,65) e l'oro, dopo il minimo a 3.581,6 alle 16:15, ha chiuso vicino ai massimi a 3.639,8 (future). Per domani: seduta corta (Wall Street chiude alle 19:00 italiane), sussidi di disoccupazione alle 14:30, discorso di Ueda alle 02:05; resta aperta la firma o il veto di Trump sulla legge sui chip e la minaccia cinese sulle terre rare; venerdì Borse chiuse per Natale.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "ribassista · nuovo minimo del giorno, rendimenti al 5% e dollaro forte",
-   "nota": "L'apertura di Wall Street non ha aiutato l'oro: rotto il minimo della notte (3.596,9) e del dopo-dato (3.604), ora lavora sotto 3.605. Il PCE di fondo annuo al 3,4% tiene alti rendimenti e dollaro. Livelli sul future di febbraio: lo spot è più basso di qualche dollaro. Fonti: feed prezzi del sito (dati delle 15:41), GSM Global News, The Company Chronicle.",
-   "prezzo": "Future 3.600,1 alle 15:41; all'apertura USA 3.591,8, poi fino a 3.603,2. Minimo del giorno 3.588,3 (alle 15:00), massimo 3.628,6",
+   "direzione": "neutrale con spinta in alto · recuperato tutto il calo del dopo-PCE",
+   "nota": "Dalle 16:15 l'oro è risalito di quasi 60 dollari mentre il dollaro restava fermo intorno a 106,3: ha chiuso tre giorni di calo (Invezz). L'ultima spinta è arrivata con la proroga della tregua USA-Cina. Livelli sul future di febbraio: lo spot è più basso di circa 15-30 dollari. Fonti: feed prezzi del sito (dati fino alle 22:18), Invezz.",
+   "prezzo": "Future 3.639,8 alla chiusura delle 22:00 (massimo del giorno 3.640,8); minimo 3.581,6 alle 16:15. Spot 3.606,5 a metà pomeriggio (Invezz)",
    "resistenze": [
-    "3.604–3.605 (minimo dopo il dato, ora resistenza)",
-    "3.622 (massimo dopo il dato)",
-    "3.628,6 (massimo di oggi)"
+    "3.640,8 (massimo di oggi, alle 22:00)",
+    "3.650 circa (stima, tondo)"
    ],
    "supporti": [
-    "3.588,3 (minimo di oggi, 15:00)",
-    "3.583,9 (minimo di martedì)",
-    "3.570 circa (stima, tondo sotto)"
+    "3.622 (massimo dopo il dato, ora supporto)",
+    "3.604–3.605 (minimo dopo il dato)",
+    "3.581,6 (minimo di oggi)"
    ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale con spinta in alto · i chip rimbalzano all'apertura",
-   "nota": "Dopo la prima candela verso il basso (27.701) il future è salito di oltre 200 punti con i semiconduttori: Broadcom +2,4%, Micron +1,1%, AMD +1,2%, Seagate +2,6% dall'apertura. Nvidia a 135,9 dollari da 133,9. Il massimo di giornata a 27.936 è a un passo: sopra si apre 28.000. Fonti: feed prezzi del sito (dati delle 15:41), Strategitz, CEO Economy.",
-   "prezzo": "27.895,25 alle 15:41 (circa +0,0% sul giorno); aperto a 27.769, minimo 27.701 alle 15:31, massimo 27.924,75 alle 15:41. Nasdaq 100 a pronti 27.613 (+0,3% su martedì)",
+   "direzione": "rialzista nel breve · chiusura sui massimi, sopra 28.000",
+   "nota": "Nvidia circa +4,4%, Broadcom quasi +3%, il fondo sui chip SMH +1,8% dopo il −4,7% di martedì (Invezz, StockTitan). Salita costante tutto il pomeriggio, accelerata dopo la notizia della tregua alle 21:50. Fonti: feed prezzi del sito, Invezz, StockTitan.",
+   "prezzo": "Future 28.156,75 alle 22:00 (massimo 28.183,75 alle 22:00); minimo del giorno 27.585 alle 03:30. Nasdaq 100 a pronti 27.865 (+1,2% su martedì), Nasdaq Composite 25.028,96 (+1,1%)",
    "resistenze": [
-    "27.936 (massimo di oggi, fatto a mezzanotte)",
-    "28.000 (tondo)",
+    "28.183,75 (massimo di oggi)",
     "28.278 (massimo di martedì)"
    ],
    "supporti": [
-    "27.776 (minimo dopo il dato)",
-    "27.701 (minimo dopo l'apertura)",
-    "27.585 (minimo della notte)"
+    "28.000 (tondo, rotto alle 19:00)",
+    "27.936 (massimo della notte)",
+    "27.701 (minimo dopo l'apertura)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale con spinta in alto · nuovo massimo del giorno",
-   "nota": "Stessa dinamica del Nasdaq: sweep in basso alle 15:31 e poi risalita fino al nuovo massimo. VIX a 17,36, poco mosso. Fonti: feed prezzi del sito (dati delle 15:41), CEO Economy.",
-   "prezzo": "7.401,75 alle 15:41; aperto a 7.383, minimo 7.366,5 alle 15:31, nuovo massimo di giornata 7.407,75 alle 15:41. S&P 500 a pronti 7.338,4 (+0,3% su martedì)",
+   "direzione": "rialzista nel breve · sopra i massimi di lunedì e martedì",
+   "nota": "Il VIX è sceso a 15,7 da 17,4. Dow a 50.106,46 (+0,7%). Fonti: feed prezzi del sito, Invezz.",
+   "prezzo": "Future 7.443,5 alle 22:00 (massimo 7.447,25 alle 22:10); minimo 7.353,75 alle 03:30. S&P 500 a pronti 7.378,44 (+0,8%)",
    "resistenze": [
-    "7.407,75 (massimo di oggi, 15:41)",
-    "7.431,25 (massimo di martedì)",
-    "7.434,5 (massimo di lunedì)"
+    "7.447,25 (massimo di oggi)",
+    "7.460 circa (stima)"
    ],
    "supporti": [
-    "7.383 (apertura)",
-    "7.366,5 (minimo dopo l'apertura)",
-    "7.353,75 (minimo della notte)"
+    "7.434,5 (massimo di lunedì)",
+    "7.407,75 (massimo dopo l'apertura)",
+    "7.383 (apertura)"
    ]
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista · vicino ai massimi da 21 mesi",
-   "nota": "Il dato PCE ha dato un breve calo fino a 105,97, poi il dollaro è risalito ai massimi del giorno: il PCE di fondo annuo al 3,4% conferma l'idea di un rialzo Fed a gennaio (circa 80–83% secondo le fonti). Fonti: feed prezzi del sito (dati delle 15:41), BigGo Finance, ANC Trading Community.",
-   "prezzo": "106,39 alle 15:33, fra 105,97 e 106,44 oggi",
+   "direzione": "rialzista · fermo sui massimi da 21 mesi",
+   "nota": "Dollaro quasi fermo nel pomeriggio: i rendimenti al 5,02% e l'85% di probabilità di rialzo Fed a gennaio lo tengono in alto. Fonti: feed prezzi del sito, Quartz, Invezz.",
+   "prezzo": "106,34 alle 22:00, fra 105,97 e 106,47 oggi",
    "resistenze": [
-    "106,44 (massimo di oggi, 15:00)",
+    "106,47 (massimo di oggi, 15:50)",
     "106,65 (massimo da 21 mesi, 16 dicembre)"
    ],
    "supporti": [
-    "106,00 (tondo e minimo di martedì)",
+    "106,00 (tondo)",
     "105,97 (minimo di oggi, alle 14:30)"
    ]
   }
@@ -75,64 +72,94 @@
      "condizione": "PCE di fondo 0,3% o più",
      "effetto": "Rialzo Fed a gennaio quasi certo: dollaro su, oro verso 3.584, NQ sotto 27.585, ES verso 7.344.",
      "nome": "Inflazione sopra le attese",
-     "prob": "~25% (stima prima del dato) · non verificato",
+     "prob": "~25% (stima prima del dato) · non uscito",
      "tipo": "caldo"
     },
     {
      "condizione": "PCE di fondo 0,2%",
      "effetto": "Nessun cambio sulla Fed: dopo il primo scatto contano chip e petrolio. Previsto NQ fra 27.585 e 27.936, oro fra 3.597 e 3.629, ES fra 7.354 e 7.407. Alle 15:41: NQ 27.895 e ES 7.401,75 nella parte alta (ES l'ha già superata), oro 3.600 dopo essere sceso sotto il range a 3.588,3.",
      "nome": "In linea",
-     "prob": "~50% (stima prima del dato) · è quello uscito",
+     "prob": "~50% (stima prima del dato) · è quello uscito e ha vinto",
      "tipo": "linea"
     },
     {
      "condizione": "PCE di fondo 0,1% o meno",
      "effetto": "Calano le attese di rialzo: dollaro giù, oro verso 3.646, NQ verso 28.000.",
      "nome": "Sorpresa in basso",
-     "prob": "~25% (stima prima del dato) · non verificato",
+     "prob": "~25% (stima prima del dato) · non uscito",
      "tipo": "freddo"
     }
    ],
-   "contesto": "Il mercato si aspettava PCE di fondo +0,2% su mese e PIL al 4,3%, e prezzava già circa l'80% di rialzo Fed a gennaio. Uscito +0,2% su mese (3,4% su anno, un decimo sopra le attese) e PIL confermato al 4,3%: è il caso in linea. Reazione alle 14:30: scatto in alto e poi discesa (NQ 27.776, oro 3.604). All'apertura delle 15:30 seconda gamba in basso su NQ (27.701) e ES (7.366,5), poi rimbalzo dei chip: NQ a 27.925 e ES al nuovo massimo 7.407,75. L'oro invece ha continuato a scendere fino a 3.588,3. Lo scenario in linea resta valido, ma con gli indici ora sopra la parte alta del range e l'oro sotto la parte bassa.",
-   "quando": "Mer 23 · 14:30 (già uscito) · aggiornato dopo l'apertura USA",
+   "contesto": "Il mercato si aspettava PCE di fondo +0,2% su mese e PIL al 4,3%, e prezzava già circa l'80% di rialzo Fed a gennaio. Uscito +0,2% su mese (3,4% su anno, un decimo sopra le attese) e PIL confermato al 4,3%: è il caso in linea. Reazione alle 14:30: scatto in alto e poi discesa (NQ 27.776, oro 3.604). All'apertura delle 15:30 seconda gamba in basso su NQ (27.701) e ES (7.366,5), poi rimbalzo dei chip: NQ a 27.925 e ES al nuovo massimo 7.407,75. L'oro invece ha continuato a scendere fino a 3.588,3. Lo scenario in linea resta valido, ma con gli indici ora sopra la parte alta del range e l'oro sotto la parte bassa. Chiusura: ha vinto lo scenario in linea, con una svolta rialzista nel pomeriggio. Gli indici hanno superato la parte alta del range (NQ 28.156,75, ES 7.443,5) e anche l'oro, dopo il minimo a 3.581,6, ha chiuso sopra (3.639,8).",
+   "quando": "Mer 23 · 14:30 (già uscito) · chiusura della giornata",
    "titolo": "PCE di novembre e PIL finale"
   }
  ],
  "news": [
   {
+   "ora": "22:05",
+   "titolo": "Trump non ha ancora firmato la legge sui chip: «Sto guardando», teme una guerra commerciale",
+   "fonte": "Forbes, StockTitan"
+  },
+  {
+   "ora": "22:00",
+   "titolo": "Wall Street chiude in rialzo: S&P 500 +0,8% a 7.378,44, Nasdaq +1,1% a 25.028,96, Dow +0,7% a 50.106,46",
+   "fonte": "Invezz"
+  },
+  {
+   "ora": "22:00",
+   "titolo": "Nvidia rimbalza di circa il 4,4% dopo il −4,6% di martedì; il fondo sui chip SMH +1,8%",
+   "fonte": "Invezz, StockTitan"
+  },
+  {
+   "ora": "21:50",
+   "titolo": "USA e Cina prorogano di sei mesi la tregua commerciale di Busan: nuova scadenza 10 luglio 2027",
+   "fonte": "Investing.com"
+  },
+  {
+   "ora": "20:30",
+   "titolo": "Petrolio, Brent chiude a 90,65 dollari (−3,5%) e WTI a 81,29 (−3,6%)",
+   "fonte": "Reuters (via House of Saud)"
+  },
+  {
+   "ora": "20:30",
+   "titolo": "Treasury a 10 anni al 5,02% dopo il PCE sopra le attese su anno",
+   "fonte": "Quartz"
+  },
+  {
+   "ora": "16:30",
+   "titolo": "Scorte di petrolio USA +828.000 barili, attese in calo di 764.000",
+   "fonte": "Reuters (via House of Saud)"
+  },
+  {
+   "ora": "16:15",
+   "titolo": "Oro al minimo del giorno a 3.581,6 (future), poi rimonta di quasi 60 dollari fino a 3.639,8 in chiusura",
+   "fonte": "Feed prezzi del sito, Invezz"
+  },
+  {
+   "ora": "15:53",
+   "titolo": "Fed, probabilità di rialzo a gennaio salita all'85% dopo il PCE",
+   "fonte": "Invezz (CME FedWatch)"
+  },
+  {
+   "fonte": "Feed prezzi del sito",
    "ora": "15:41",
-   "titolo": "I chip trascinano l'apertura: NQ da 27.701 a 27.925, ES al nuovo massimo del giorno a 7.407,75",
-   "fonte": "Feed prezzi del sito"
+   "titolo": "I chip trascinano l'apertura: NQ da 27.701 a 27.925, ES al nuovo massimo del giorno a 7.407,75"
   },
   {
+   "fonte": "Feed prezzi del sito",
    "ora": "15:30",
-   "titolo": "Wall Street apre in rialzo: S&P 500 e Nasdaq 100 +0,3%; Broadcom +2,4% e Micron +1,1% dall'apertura",
-   "fonte": "Feed prezzi del sito"
+   "titolo": "Wall Street apre in rialzo: S&P 500 e Nasdaq 100 +0,3%; Broadcom +2,4% e Micron +1,1% dall'apertura"
   },
   {
+   "fonte": "Feed prezzi del sito",
    "ora": "15:00",
-   "titolo": "Oro al minimo del giorno a 3.588,3 dollari (future) con il dollaro sopra 106,4",
-   "fonte": "Feed prezzi del sito"
+   "titolo": "Oro al minimo del giorno a 3.588,3 dollari (future) con il dollaro sopra 106,4"
   },
   {
+   "fonte": "GSM Global News (BEA), MarketChameleon, ANC Trading Community",
    "ora": "14:30",
-   "titolo": "USA, PIL del terzo trimestre confermato al 4,3%; PCE di fondo su anno al 3,4%, il più alto da fine 2023",
-   "fonte": "GSM Global News (BEA), MarketChameleon, ANC Trading Community"
-  },
-  {
-   "ora": "14:00",
-   "titolo": "Europa al quinto rialzo di fila: DAX +1,3%, Stoxx 600 +0,9%, FTSE 100 vicino a 10.900; banche in testa, energia giù",
-   "fonte": "GazeWire"
-  },
-  {
-   "ora": "09:50",
-   "titolo": "La Cina multa per 519 milioni di yuan due società legate al Giappone per export illegale di gallio",
-   "fonte": "AP (via ABC News)"
-  },
-  {
-   "ora": "07:30",
-   "titolo": "Chip asiatici ancora giù: Taiwan −3,61%, TSMC −3,7%, Advantest −6%; Hong Kong +1,6%",
-   "fonte": "FinancialMarkets.com"
+   "titolo": "USA, PIL del terzo trimestre confermato al 4,3%; PCE di fondo su anno al 3,4%, il più alto da fine 2023"
   },
   {
    "fonte": "FXEmpire, feed prezzi del sito",
@@ -145,6 +172,11 @@
    "titolo": "Trump sulla legge sui chip: «Il mercato dei chip sta crollando», rischio di guerra commerciale"
   },
   {
+   "fonte": "GazeWire",
+   "ora": "14:00",
+   "titolo": "Europa al quinto rialzo di fila: DAX +1,3%, Stoxx 600 +0,9%, FTSE 100 vicino a 10.900; banche in testa, energia giù"
+  },
+  {
    "fonte": "Invezz, EnergyNow",
    "ora": "13:56",
    "titolo": "Petrolio, Brent a 91,35 dollari (−2,7%) dopo che Trump ha escluso attacchi immediati all'Iran"
@@ -155,14 +187,24 @@
    "titolo": "I Pasdaran dicono che tre petroliere hanno urtato mine a Hormuz; nessuna conferma da USA o UKMTO"
   },
   {
+   "fonte": "FXStreet, TokenPost",
+   "ora": "11:55",
+   "titolo": "Bitcoin intorno a 47.000 dollari dopo il +6% di martedì; ETF ancora in uscita (−77 milioni martedì)"
+  },
+  {
    "fonte": "Reuters (via BNN Bloomberg)",
    "ora": "11:50",
    "titolo": "La Cina valuta nuove restrizioni, fino al blocco, sulle terre rare in risposta alla legge USA sui chip"
   },
   {
-   "fonte": "FXStreet, TokenPost",
-   "ora": "11:55",
-   "titolo": "Bitcoin intorno a 47.000 dollari dopo il +6% di martedì; ETF ancora in uscita (−77 milioni martedì)"
+   "fonte": "AP (via ABC News)",
+   "ora": "09:50",
+   "titolo": "La Cina multa per 519 milioni di yuan due società legate al Giappone per export illegale di gallio"
+  },
+  {
+   "fonte": "FinancialMarkets.com",
+   "ora": "07:30",
+   "titolo": "Chip asiatici ancora giù: Taiwan −3,61%, TSMC −3,7%, Advantest −6%; Hong Kong +1,6%"
   },
   {
    "fonte": "Eurasia Business News, CEO Economy",
@@ -273,7 +315,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Il mercato dà circa l'80–83% a un rialzo a gennaio (BigGo Finance, CME FedWatch citato da ANC). PCE di fondo di novembre +0,2% su mese ma 3,4% su anno. Goolsbee e altri membri vedono nell'AI un rischio d'inflazione.",
+   "nota": "Dopo il PCE la probabilità di un rialzo a gennaio è salita all'85% dall'83% (CME FedWatch via Invezz). PCE di fondo di novembre +0,2% su mese ma 3,4% su anno. Treasury a 10 anni al 5,02%.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri rialzi nelle proiezioni 2027"
@@ -315,6 +357,42 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "Invezz — Nasdaq rises 1.1% as Nvidia leads Wall Street rebound",
+   "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+  },
+  {
+   "titolo": "Invezz — Evening digest: oil prices slide, China plans rare earth restrictions",
+   "url": "https://invezz.com/news/2026/12/23/evening-digest-oil-prices-slide-china-plans-rare-earth-restrictions/"
+  },
+  {
+   "titolo": "Investing.com — U.S. and China agree to six-month trade truce extension, Bessent says",
+   "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947"
+  },
+  {
+   "titolo": "House of Saud (Reuters) — Brent crude falls $3.25 to settle at $90.65",
+   "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+  },
+  {
+   "titolo": "Quartz — Treasury yields edge up as PCE inflation runs hotter than expected",
+   "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+  },
+  {
+   "titolo": "StockTitan — Stock market today live, 23 dicembre 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+  },
+  {
+   "titolo": "Forbes — China reportedly weighs rare earth export ban as Trump expresses doubts about AI chip bill",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/"
+  },
+  {
+   "titolo": "Fortune — Current price of Bitcoin for Dec. 23, 2026",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026"
+  },
+  {
+   "titolo": "FinanceFeeds — Bitcoin reclaims $47,000 despite ETF outflows",
+   "url": "https://financefeeds.com/bitcoin-pushes-above-47000-as-cryptocurrency-market-stages-recovery/"
+  },
   {
    "titolo": "GSM Global News — GDP final estimate holds at 4.3% in Q3",
    "url": "https://gsmglobalnews.com/article/d20261223-gap0527-gdp3rd1.html"
