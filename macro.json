@@ -1,705 +1,366 @@
 {
- "data": "2026-12-18",
- "etichetta": "Ven 18 · Scadenza record di opzioni, dopo Micron e Bank of Japan",
- "aggiornato": "2026-12-18T15:11:32Z",
- "titolo": "Gli indici recuperano dopo l'apertura anche con Micron a quasi −10%; l'oro segna un nuovo minimo e il dollaro sale ancora.",
- "sintesi": "New York ha aperto debole e poi ha recuperato: il future sul Nasdaq 100 è passato da 27.519 a 27.760, per tornare a 27.624 alle 15:56. Micron perde quasi il 10% e Nvidia circa il 2%, ma salgono Microsoft, Tesla, Palantir e CrowdStrike. L'oro non ha seguito: nuovo minimo a 3.646,4, con il DXY fino a 106,41. Alle 16:00 la fiducia Michigan finale è uscita a 56,4, meglio di 55,8 atteso, con attese d'inflazione invariate (3,5% e 3,2%); l'indice anticipatore è sceso dello 0,5%, peggio di −0,1%. Il mercato dà circa l'84–85% a un rialzo della Fed a gennaio. Ora contano l'intervento Fed delle 17:00 e l'ultima ora, con la scadenza record di opzioni. Limiti: i prezzi del feed si fermano fra le 15:43 e le 15:58, quindi la reazione ai dati delle 16:00 non è ancora misurata; per il petrolio non c'è un prezzo aggiornato dopo l'apertura.",
+ "data": "2026-12-23",
+ "etichetta": "Mer 23 · PCE e PIL finale prima di Natale",
+ "aggiornato": "2026-12-23T13:55:25Z",
+ "titolo": "PCE in linea e reazione piccola: oggi pesano di più la legge sui chip, la minaccia cinese sulle terre rare e il petrolio.",
+ "sintesi": "Martedì i chip sono crollati (indice dei semiconduttori −4,57%, Nvidia −4,6% dopo il taglio del rating di S&P) e il petrolio è salito di quasi il 4% per gli attacchi alle petroliere; stamattina il Brent ha restituito una parte del rialzo dopo che Trump ha escluso attacchi immediati all'Iran. Alle 14:30 l'inflazione PCE di fondo di novembre è uscita a +0,2% su mese, come atteso (fonte: calendario FXEmpire; gli altri valori di PCE e PIL non erano ancora disponibili da fonti verificabili al momento dell'aggiornamento). La reazione è stata piccola: un breve scatto in alto, poi indici e oro sono scesi ai minimi dopo il dato (NQ 27.776, oro 3.604 sul future); il mercato resta convinto di un rialzo Fed a gennaio (circa 80%). Contano ora Wall Street alle 15:30, le scorte di petrolio EIA alle 16:30 e le notizie su firma della legge sui chip e terre rare cinesi; domani seduta corta e venerdì Borse USA chiuse.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "ribassista di breve · nuovo minimo dopo l'apertura",
-   "nota": "Ha rotto di poco il minimo delle 14:36 e si è fermato lì: finora nessun rimbalzo vero. Pesano dollaro ai massimi di oggi e attese di rialzo Fed. Livelli sul future: lo spot è un prezzo diverso e nella serata di giovedì era più basso di circa 20 dollari. Fonti: feed prezzi del sito, Reuters, FinancialMarkets.",
-   "prezzo": "Future 3.652,4 alle 15:56 (circa −2,2%), fra 3.646,4 e 3.731,8 oggi; dopo le 15:30 fra 3.646,4 e 3.661,6",
-   "resistenze": [
-    "3.662 (massimo dopo le 15:30)",
-    "3.669 (livello prima dei dati delle 14:30)",
-    "3.694 (massimo della mattina)",
-    "3.732 (massimo della notte)"
-   ],
+   "prezzo": "Future 3.605,2 alle 14:41 (circa −0,3%), fra 3.596,9 e 3.628,6 oggi; dopo le 14:30 fra 3.604,3 e 3.622,4",
+   "direzione": "ribassista · rendimenti al 5% e dollaro forte",
    "supporti": [
-    "3.646,4 (minimo di oggi, 15:41)",
-    "3.633 (minimo di mercoledì)"
-   ]
+    "3.604 (minimo dopo il dato)",
+    "3.596,9 (minimo di oggi)",
+    "3.583,9 (minimo di martedì)"
+   ],
+   "resistenze": [
+    "3.622 (massimo dopo il dato)",
+    "3.628,6 (massimo di oggi)",
+    "3.646,4 (massimo di martedì)"
+   ],
+   "nota": "Il dato in linea non ha dato spinta: scatto fino a 3.622 e subito sotto il livello di partenza. Il rendimento a 10 anni USA è al 5,02% e il dollaro sopra 106. Livelli sul future di febbraio: lo spot è più basso di qualche dollaro. Fonti: feed prezzi del sito, The Company Chronicle, CEO Economy."
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale · ha rotto il massimo del mattino ma lo sta restituendo",
-   "nota": "Superato il massimo di giovedì (27.724) per pochi minuti, poi 136 punti in meno in quattro minuti. I chip pesano: Micron −9,6%, Intel −3,4%, Nvidia −1,8%. Software e cybersecurity compensano. Indice Nasdaq 100 a 27.345,5 alle 15:58 (−0,2%). Fonte: feed prezzi del sito.",
-   "prezzo": "27.624,0 alle 15:56 (circa −0,2%), fra 27.371 e 27.760,25 oggi; dopo le 15:30 fra 27.519 e 27.760",
-   "resistenze": [
-    "27.724 (massimo di giovedì)",
-    "27.760 (massimo di oggi, 15:52)"
-   ],
+   "prezzo": "27.780,25 alle 14:41 (circa −0,4%), fra 27.585 e 27.936,25 oggi; dopo le 14:30 fra 27.776,5 e 27.859,25",
+   "direzione": "neutrale con debolezza · i chip restano il punto debole",
    "supporti": [
-    "27.519 (minimo dopo l'apertura, 15:34)",
-    "27.371 (minimo della notte)",
-    "27.134 (massimo dei primi minuti di New York di ieri)"
-   ]
+    "27.776 (minimo dopo il dato)",
+    "27.585 (minimo della notte)",
+    "27.578 (minimo di martedì)"
+   ],
+   "resistenze": [
+    "27.859 (massimo dopo il dato)",
+    "27.936 (massimo di oggi)",
+    "28.278 (massimo di martedì)"
+   ],
+   "nota": "Martedì il Nasdaq 100 ha perso l'1,33% a 27.528,26 (Strategitz) con i semiconduttori a −4,57%. Pesano legge sui chip, possibile risposta cinese sulle terre rare e il rating di Nvidia. Fonti: feed prezzi del sito, CEO Economy, Strategitz."
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "leggermente rialzista · più forte del Nasdaq",
-   "nota": "Superato il massimo di giovedì, poi rientro sotto. Indice S&P 500 a 7.213,21 alle 15:58 (+0,2%). VIX a 19,89 alle 15:43, sotto 20 e sotto la chiusura di 20,38. Fonte: feed prezzi del sito.",
-   "prezzo": "7.273,25 alle 15:56 (circa +0,2%), fra 7.218,5 e 7.292,75 oggi; dopo le 15:30 fra 7.242 e 7.293",
-   "resistenze": [
-    "7.277 (massimo di giovedì)",
-    "7.293 (massimo di oggi, 15:52)",
-    "7.300 (tondo)"
-   ],
+   "prezzo": "7.389,75 alle 14:41 (circa −0,0%), fra 7.353,75 e 7.406,5 oggi; massimo di giornata fatto alle 14:31",
+   "direzione": "neutrale · più solido del Nasdaq",
    "supporti": [
-    "7.242 (minimo dopo l'apertura, 15:34)",
-    "7.218,5 (minimo della notte)",
-    "7.200 (tondo)"
-   ]
+    "7.389,5 (minimo dopo il dato)",
+    "7.353,75 (minimo della notte)",
+    "7.344,25 (minimo di martedì)"
+   ],
+   "resistenze": [
+    "7.406,5 (massimo di oggi, 14:31)",
+    "7.431,25 (massimo di martedì)",
+    "7.434,5 (massimo di lunedì)"
+   ],
+   "nota": "Martedì l'S&P 500 ha chiuso a 7.318,07 (−0,42%), ma la maggior parte dei titoli era in rialzo: il calo viene dalla tecnologia. VIX a 17,07 prima del dato (17,35 martedì). Fonti: feed prezzi del sito, CEO Economy, The Company Chronicle."
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista di breve · a ridosso del massimo di ieri",
-   "nota": "Va verso l'ottava settimana di fila in rialzo. Il rendimento USA a 2 anni giovedì è salito di 10 punti base al 4,81%. Fonti: feed prezzi del sito, Investing.com, FinancialMarkets, Reuters.",
-   "prezzo": "106,38 alle 15:48 (circa +0,3%), fra 105,81 e 106,41 oggi",
-   "resistenze": [
-    "106,43 (massimo della seduta di ieri)",
-    "106,65 (massimo da 21 mesi, mercoledì)"
-   ],
+   "prezzo": "106,35 alle 14:33, fra 106,10 e 106,39 oggi",
+   "direzione": "rialzista · vicino ai massimi da 21 mesi",
    "supporti": [
-    "106,28 (minimo dopo le 15:30)",
-    "106,00 (tondo)",
-    "105,81 (minimo di oggi, 07:20)"
-   ]
+    "106,10 (minimo di oggi)",
+    "106,00 (tondo e minimo di martedì)"
+   ],
+   "resistenze": [
+    "106,39 (massimo di oggi)",
+    "106,65 (massimo da 21 mesi, 16 dicembre)"
+   ],
+   "nota": "Il mercato dà circa l'80% a un rialzo Fed a gennaio; il dato PCE in linea non lo cambia. Rendimento a 2 anni al 4,85% e a 10 anni al 5,02% (chiusura di martedì). Fonti: feed prezzi del sito, The Company Chronicle, BigGo Finance."
   }
  ],
  "scenari": [
   {
+   "titolo": "PCE di novembre e PIL finale",
+   "quando": "Mer 23 · 14:30 (già uscito)",
+   "contesto": "Il mercato si aspettava PCE di fondo +0,2% su mese e PIL al 4,3%, e prezzava già circa l'80% di rialzo Fed a gennaio. Uscito +0,2% sul PCE di fondo: è il caso in linea. Reazione vera: NQ da 27.844 a 27.859 e poi giù a 27.776; oro da 3.618 a 3.622 e poi giù a 3.604; ES al massimo di giornata 7.406,5 e poi 7.390.",
    "casi": [
     {
      "tipo": "caldo",
-     "nome": "Il recupero continua",
-     "condizione": "NQ torna sopra 27.724 e tiene, ES sopra 7.293",
-     "effetto": "NQ oltre 27.760, ES verso 7.300 e oltre; l'oro resta debole se il DXY supera 106,43",
-     "prob": "~30% (stima)"
+     "nome": "Inflazione sopra le attese",
+     "condizione": "PCE di fondo 0,3% o più",
+     "effetto": "Rialzo Fed a gennaio quasi certo: dollaro su, oro verso 3.584, NQ sotto 27.585, ES verso 7.344.",
+     "prob": "~25% (stima prima del dato) · non verificato"
     },
     {
      "tipo": "linea",
-     "nome": "Prezzi nella fascia dopo l'apertura",
-     "condizione": "Le coperture sulle opzioni frenano i movimenti fino alla sera",
-     "effetto": "NQ fra 27.519 e 27.760, ES fra 7.242 e 7.293, oro fra 3.646 e 3.662; scatti possibili nell'ultima ora",
-     "prob": "~50% (stima)"
+     "nome": "In linea",
+     "condizione": "PCE di fondo 0,2%",
+     "effetto": "Nessun cambio sulla Fed: dopo il primo scatto contano chip e petrolio. NQ fra 27.585 e 27.936, oro fra 3.597 e 3.629, ES fra 7.354 e 7.407.",
+     "prob": "~50% (stima prima del dato) · è quello uscito"
     },
     {
      "tipo": "freddo",
-     "nome": "I chip riportano giù il Nasdaq",
-     "condizione": "Micron e Nvidia fanno nuovi minimi e NQ scende sotto 27.519",
-     "effetto": "NQ verso 27.371, ES verso 7.218; l'oro recupera 3.669 solo se scendono anche dollaro e rendimenti",
-     "prob": "~20% (stima)"
+     "nome": "Sorpresa in basso",
+     "condizione": "PCE di fondo 0,1% o meno",
+     "effetto": "Calano le attese di rialzo: dollaro giù, oro verso 3.646, NQ verso 28.000.",
+     "prob": "~25% (stima prima del dato) · non verificato"
     }
-   ],
-   "contesto": "L'apertura ha dato lo scatto atteso: minimo alle 15:34 e massimo alle 15:52, poi rientro. Il movimento al rialzo ha raggiunto 27.724 e 7.277, ma senza i chip. Restano le ultime due finestre: il pomeriggio e l'ultima ora.",
-   "quando": "Ven 18 · 21:00–22:00",
-   "titolo": "Scadenza trimestrale di opzioni e future"
-  },
-  {
-   "casi": [
-    {
-     "condizione": "A un anno sopra il 3,5%",
-     "effetto": "DXY verso 106,43; oro sotto 3.652 verso 3.633; NQ ed ES più deboli per i rendimenti",
-     "nome": "Attese d'inflazione più alte",
-     "prob": "~20% (stima)",
-     "tipo": "caldo"
-    },
-    {
-     "condizione": "Fiducia vicina a 55,7 e attese vicine al 3,5%",
-     "effetto": "Poca reazione: comandano l'apertura e la scadenza",
-     "nome": "Dato confermato",
-     "prob": "~60% (stima)",
-     "tipo": "linea"
-    },
-    {
-     "condizione": "A un anno sotto il 3,5%",
-     "effetto": "DXY verso 105,81; oro verso 3.669 e 3.694; piccolo aiuto a NQ ed ES",
-     "nome": "Attese d'inflazione più basse",
-     "prob": "~20% (stima)",
-     "tipo": "freddo"
-    }
-   ],
-   "contesto": "Uscita alle 16:00: 56,4 contro 55,8 atteso; attese d'inflazione 3,5% a un anno e 3,2% a lungo termine, uguali alla preliminare. Vale lo scenario centrale, dato confermato. La reazione dei prezzi non è ancora nel feed.",
-   "quando": "Ven 18 · 16:00",
-   "titolo": "Fiducia Michigan, lettura finale · uscita"
+   ]
   }
  ],
  "news": [
   {
-   "ora": "16:00",
-   "titolo": "Fiducia Michigan finale di dicembre a 56,4, sopra 55,8 atteso e 55,7 preliminare; attese d'inflazione ferme al 3,5% e 3,2%",
-   "fonte": "StockAnalysis; Trading Economics"
-  },
-  {
-   "ora": "16:00",
-   "titolo": "Indice anticipatore USA −0,5% a novembre contro −0,1% atteso; ottobre rivisto a −0,2%",
-   "fonte": "Conference Board"
-  },
-  {
-   "ora": "15:58",
-   "titolo": "Micron −9,6% a 777,66 dollari, Intel −3,4%, Nvidia −1,8%; salgono Palantir +5,0%, CrowdStrike +4,7%, Tesla +3,3%, Cisco +2,8%, Microsoft +1,4%",
-   "fonte": "Feed prezzi del sito"
-  },
-  {
-   "ora": "15:52",
-   "titolo": "Indici sui massimi di giornata: future Nasdaq 100 a 27.760,25 e S&P 500 a 7.292,75, poi rientro",
-   "fonte": "Feed prezzi del sito"
-  },
-  {
-   "ora": "15:41",
-   "titolo": "Oro, nuovo minimo di giornata: il future scende a 3.646,4 dollari",
-   "fonte": "Feed prezzi del sito"
-  },
-  {
-   "ora": "15:35",
-   "titolo": "Wall Street mista nei primi minuti: S&P 500 −0,1%, Nasdaq 100 −0,3%, Dow +0,2%; Micron oltre −7%",
-   "fonte": "Investing.com; feed prezzi del sito"
-  },
-  {
-   "ora": "15:15",
-   "titolo": "Carnival: utile rettificato 0,24 dollari contro 0,23 atteso, ricavi record per il trimestre a 6,46 miliardi, dividendo +33%",
-   "fonte": "Carnival; AP via Yahoo"
-  },
-  {
-   "ora": "14:45",
-   "titolo": "Bitcoin sotto 44.000 dollari: 215 milioni di posizioni al rialzo chiuse a forza in 24 ore",
-   "fonte": "Crypto Briefing"
-  },
-  {
-   "fonte": "MarketReader",
-   "ora": "14:45",
-   "titolo": "Prima dell'apertura: Micron −6,5%, SanDisk −6,1%, AMD −2,7%, Coinbase −4,2%; Darden +7,2%"
-  },
-  {
-   "fonte": "Feed prezzi del sito",
-   "ora": "14:36",
-   "titolo": "Oro, minimo di giornata: il future tocca 3.651,8 dollari dopo i dati delle 14:30"
-  },
-  {
-   "fonte": "MLQ (dati BEA); MarketReader",
    "ora": "14:30",
-   "titolo": "Deficit delle partite correnti USA a 361,4 miliardi nel terzo trimestre, contro circa 325 attesi: il più ampio da inizio 2025"
+   "titolo": "USA, PCE di fondo di novembre +0,2% su mese, come atteso; reazione piccola sui mercati",
+   "fonte": "FXEmpire, feed prezzi del sito"
   },
   {
-   "fonte": "ActionForex (dati Statistics Canada)",
    "ora": "14:30",
-   "titolo": "Canada, vendite al dettaglio −1,0% a ottobre contro −1,2% atteso; prima stima di novembre −0,2%"
+   "titolo": "Trump sulla legge sui chip: «Il mercato dei chip sta crollando», rischio di guerra commerciale",
+   "fonte": "Benzinga (WSJ)"
   },
   {
-   "fonte": "Unusual Whales; MarketReader",
-   "ora": "13:03",
-   "titolo": "Darden: vendite +6% a 3,29 miliardi e utile di 2,21 dollari; accordo di consegna in esclusiva con Uber"
+   "ora": "13:56",
+   "titolo": "Petrolio, Brent a 91,35 dollari (−2,7%) dopo che Trump ha escluso attacchi immediati all'Iran",
+   "fonte": "Invezz, EnergyNow"
   },
   {
-   "fonte": "Investing.com via Yahoo",
-   "ora": "13:00",
-   "titolo": "Accenture in rialzo e Stellantis in calo dopo i cambi di giudizio di William Blair e JPMorgan"
+   "ora": "13:08",
+   "titolo": "I Pasdaran dicono che tre petroliere hanno urtato mine a Hormuz; nessuna conferma da USA o UKMTO",
+   "fonte": "Invezz (Euronews)"
   },
   {
-   "fonte": "Reuters via Yahoo",
-   "ora": "12:38",
-   "titolo": "Future in recupero dai minimi: Nasdaq 100 −0,25%, S&P 500 −0,11%, Dow +0,11%"
+   "ora": "11:50",
+   "titolo": "La Cina valuta nuove restrizioni, fino al blocco, sulle terre rare in risposta alla legge USA sui chip",
+   "fonte": "Reuters (via BNN Bloomberg)"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "11:58",
-   "titolo": "Dollaro di nuovo sopra 106, decennale USA al 4,97%, oro spot a 3.651"
+   "ora": "11:55",
+   "titolo": "Bitcoin intorno a 47.000 dollari dopo il +6% di martedì; ETF ancora in uscita (−77 milioni martedì)",
+   "fonte": "FXStreet, TokenPost"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "11:58",
-   "titolo": "Il ministero del Commercio cinese: Cina e USA attueranno un'ulteriore tregua commerciale"
+   "ora": "Mar 22",
+   "titolo": "S&P taglia il rating di Nvidia ad AA−; Nvidia −4,6%, semiconduttori −4,57%",
+   "fonte": "Eurasia Business News, CEO Economy"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "11:58",
-   "titolo": "La Bundesbank vede l'inflazione tedesca al 3,2% nel 2027; la Banca di Francia taglia la crescita 2027 allo 0,5%"
+   "ora": "Mar 22",
+   "titolo": "Wall Street interrompe quattro rialzi: S&P 500 −0,42% a 7.318,07, Nasdaq −1,08%",
+   "fonte": "CEO Economy"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "11:58",
-   "titolo": "BCE: Kazimir non vede finito il ciclo di rialzi, Kocher dice che non c'è un percorso deciso"
+   "ora": "Mar 22",
+   "titolo": "Pechino minaccia contromisure non specificate contro la legge sui chip",
+   "fonte": "Reuters (via BNN Bloomberg)"
   },
   {
-   "fonte": "Unbiased Headlines",
-   "ora": "10:29",
-   "titolo": "Brent a 88,47 (−1,3%) e WTI a 80,36 (−1,4%), ma la settimana resta oltre +5%"
+   "ora": "Mar 22",
+   "titolo": "Petrolio, Brent +3,6% a 93,90 dollari per gli attacchi alle petroliere vicino a Hormuz e Bassora",
+   "fonte": "EnergyNow, Eurasia Business News"
   },
   {
-   "fonte": "Reuters via Business Recorder",
-   "ora": "09:06",
-   "titolo": "Borse europee poco mosse: Stoxx 600 +0,17%, Novo Nordisk +3,4%"
+   "ora": "Mar 22",
+   "titolo": "Fiducia dei consumatori USA (Conference Board) a 92,2, molto sotto le attese",
+   "fonte": "Strategitz, Eurasia Business News"
   },
   {
-   "fonte": "Babypips",
-   "ora": "08:15",
-   "titolo": "Ueda non dà tempi per il prossimo rialzo: conteranno i rinnovi salariali di primavera e il cambio; dollaro/yen fra 161,0 e 161,4"
+   "ora": "Mar 22",
+   "titolo": "Italia, prezzi alla produzione +15,2% su anno; energia e gas +50,3%",
+   "fonte": "Istat, ANSA"
   },
   {
-   "fonte": "Reuters via Global Banking & Finance",
-   "ora": "08:00",
-   "titolo": "Regno Unito, vendite al dettaglio a sorpresa in rialzo: +0,3% a novembre contro −0,2% atteso"
+   "ora": "Mar 22",
+   "titolo": "L'Europa regge mentre a Wall Street cadono i chip: Germania e Regno Unito in rialzo",
+   "fonte": "Strategitz"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "08:00",
-   "titolo": "Germania, prezzi alla produzione +8,5% in un anno contro 8,1% atteso"
+   "ora": "Lun 21",
+   "titolo": "La Camera USA approva 331-0 il pacchetto sui chip; dentro il MATCH Act che coinvolge ASML e Tokyo Electron",
+   "fonte": "TrendForce, Benzinga"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "08:00",
-   "titolo": "Fiducia dei consumatori tedeschi in calo a −31,2, sotto le attese"
+   "ora": "Lun 21",
+   "titolo": "Costa (UE): l'Europa «si rammarica» del MATCH Act e si opporrà se danneggia gli Stati membri",
+   "fonte": "Eastern Herald"
   },
   {
-   "fonte": "Bloomberg via swissinfo",
-   "ora": "07:54",
-   "titolo": "Future USA in calo: Nasdaq 100 circa −1%, S&P 500 −0,5%, Dow −0,1%. Decennale al 4,98%"
+   "ora": "Lun 21",
+   "titolo": "S&P 500 +0,66% a 7.349,16, quarto rialzo di fila; Anthropic entra nel Nasdaq-100",
+   "fonte": "CEO Economy, BigGo Finance"
   },
   {
-   "fonte": "Bloomberg via swissinfo",
-   "ora": "07:54",
-   "titolo": "Oro spot a 3.671,6 dollari (−0,6%), Brent a 89,27 (−0,4%)"
+   "ora": "Dom 20",
+   "titolo": "Il Senato USA approva all'unanimità il pacchetto di controlli sull'export di chip",
+   "fonte": "TrendForce"
   },
   {
-   "fonte": "CryptoTicker",
-   "ora": "07:45",
-   "titolo": "Bitcoin a 44.820 dollari dopo un massimo di 46.444 giovedì; minimo della notte 44.257"
+   "ora": "Dom 20",
+   "titolo": "Drone degli Houthi colpisce un impianto del gas a Jeddah, in Arabia Saudita",
+   "fonte": "Al Jazeera"
   },
   {
-   "fonte": "Newsquawk",
-   "ora": "07:00",
-   "titolo": "Il dollaro scende ancora: DXY a 105,90, euro a 1,0736, sterlina a 1,2801"
+   "ora": "Ven 18",
+   "titolo": "Mar Nero, droni colpiscono tre navi al largo della Romania; Bucarest accusa la Russia",
+   "fonte": "Al Jazeera, UNITED24"
   },
   {
-   "fonte": "Newsquawk; Bloomberg",
-   "ora": "07:00",
-   "titolo": "Asia mista: Nikkei +1% e di nuovo sopra 60.000, Hong Kong +0,4%, Shanghai −0,1%; Kospi −0,1% in chiusura"
+   "ora": "Gio 17",
+   "titolo": "Fed, Goolsbee: l'intelligenza artificiale è un rischio «pericoloso» per l'inflazione",
+   "fonte": "CNBC"
   },
   {
-   "fonte": "Global Eye 24; Citigroup via Bloomberg",
-   "ora": "06:48",
-   "titolo": "Oggi scadono opzioni per 7.600–7.800 miliardi di dollari, la cifra più alta di sempre"
-  },
-  {
-   "fonte": "Reuters via Business Recorder",
-   "ora": "05:36",
-   "titolo": "Attese di un rialzo Fed a gennaio all'85% (CME FedWatch); oro verso la seconda settimana in calo"
-  },
-  {
-   "fonte": "Reuters via Business Recorder",
-   "ora": "05:20",
-   "titolo": "Petrolio in pausa: Brent 89,49 e WTI 81,30, ma la settimana è oltre +5%"
-  },
-  {
-   "fonte": "Reuters via Business Recorder",
-   "ora": "04:45",
-   "titolo": "Rame a Londra −0,28% a 11.965 dollari; scorte basse fuori dagli USA sostengono i prezzi"
-  },
-  {
-   "fonte": "1Trader; Babypips",
-   "ora": "03:54",
-   "titolo": "La Bank of Japan alza i tassi all'1,50%, massimo dal 1995. Voto 7-2, Asada e Sato contrari"
-  },
-  {
-   "fonte": "Newsquawk",
-   "ora": "00:30",
-   "titolo": "Inflazione in Giappone al 2,5%, la più alta da un anno; senza alimentari freschi 2,6%"
-  },
-  {
-   "fonte": "Nacionale; Bloomberg; Investing.com",
-   "ora": "Gio",
-   "titolo": "Micron: ricavi 63,61 miliardi e utile 39,93 dollari, sopra le attese; previsti circa 68 miliardi nel trimestre in corso. Titolo fra −5% e −9% dopo la chiusura"
-  },
-  {
-   "fonte": "Nacionale",
-   "ora": "Gio",
-   "titolo": "Nike: ricavi −11% a 11 miliardi, utile 0,37 dollari contro 0,39 atteso; Cina −29%. Titolo circa −2%"
-  },
-  {
-   "fonte": "The Company Chronicle; Vista Partners",
-   "ora": "Gio",
-   "titolo": "Chiusura USA: S&P 500 7.196,60 (+3,19%), Nasdaq 24.420,18 (+4,14%), Dow 48.973,79 (+2,21%), VIX 20,38"
-  },
-  {
-   "fonte": "The Fed Up Report; Vista Partners",
-   "ora": "Gio",
-   "titolo": "Nvidia +11,75% a 137,77 dollari; indice dei chip +8,65%, AMD +11,6%, Intel +9,2%"
-  },
-  {
-   "fonte": "Investing.com; Bloomberg via Newsquawk",
-   "ora": "Gio",
-   "titolo": "Lutnick: Nvidia rischia sanzioni sui controlli dei clienti. Nvidia propone di dividere i ricavi con chi offre cloud"
-  },
-  {
-   "fonte": "Reuters via Yahoo; Newsquawk",
-   "ora": "Gio",
-   "titolo": "Almeno otto petroliere colpite in un giorno, record dall'inizio della guerra. Araghchi: nessun negoziato serio con gli USA"
-  },
-  {
-   "fonte": "Al Jazeera",
-   "ora": "Gio",
-   "titolo": "La Camera USA approva 405 a 7 il divieto alle auto cinesi fino al 2042: ora decide Trump"
-  },
-  {
-   "fonte": "Newsquawk; dpa-AFX",
-   "ora": "Gio",
-   "titolo": "Trump \"deluso\" dal presidente della Fed Warsh"
-  },
-  {
-   "fonte": "The Company Chronicle",
-   "ora": "Gio",
-   "titolo": "Case USA in corso di vendita −0,6% a novembre: indice a 62,7, terzo minimo storico di fila"
-  },
-  {
-   "fonte": "Newsquawk",
-   "ora": "Gio",
-   "titolo": "Dopo la BCE, alcuni funzionari valutano altri rialzi, si parla di marzo. Bank of England: Goldman ora prevede un rialzo a febbraio"
-  },
-  {
-   "fonte": "Newsquawk",
-   "ora": "Gio",
-   "titolo": "La Fed di Atlanta taglia la stima del PIL USA del quarto trimestre all'1,5% dall'1,7%"
-  },
-  {
-   "fonte": "Newsquawk",
-   "ora": "Gio",
-   "titolo": "Il Messico lascia i tassi al 6,25%"
-  },
-  {
-   "fonte": "KuCoin (dati Farside)",
-   "ora": "Gio",
-   "titolo": "ETF su bitcoin: −89,4 milioni, sesto giorno di uscite; ETF su ether +49,2 milioni"
-  },
-  {
-   "fonte": "Yahoo Finance; The Fed Up Report",
-   "ora": "Gio",
-   "titolo": "Micron annuncia 25 miliardi per una fabbrica nello Stato di New York e lavora con Wolfspeed, che sale del 36%"
-  },
-  {
-   "fonte": "Newsquawk; finanzen.at",
-   "ora": "Gio",
-   "titolo": "Imperial Brands respinge l'offerta di Japan Tobacco e Altria"
-  },
-  {
-   "fonte": "finanzen.at",
-   "ora": "Gio",
-   "titolo": "Stellantis +2% dopo aver smentito un aumento di capitale"
-  },
-  {
-   "fonte": "finanzen.at",
-   "ora": "Gio",
-   "titolo": "Europa in rialzo: DAX 25.175,51 (+1,4%), Euro Stoxx 50 6.051,28 (+1,7%)"
-  },
-  {
-   "fonte": "Reuters via Hawaii Tribune-Herald",
-   "ora": "Gio",
-   "titolo": "Goolsbee (Fed di Chicago): la corsa agli investimenti in AI può spingere l'inflazione"
-  },
-  {
-   "fonte": "Reuters via TimesLIVE",
-   "ora": "Gio",
-   "titolo": "Novo Nordisk ottiene il via libera USA a Glemway, nuova cura contro l'obesità"
-  },
-  {
-   "fonte": "CNN via Newsquawk",
-   "ora": "Gio",
-   "titolo": "CNN: pianificazione militare ad alto livello per una possibile operazione USA a Cuba, obiettivi e tempi non chiari"
-  },
-  {
-   "fonte": "APA",
-   "ora": "Gio",
-   "titolo": "Trump lega il prolungamento dell'intesa con la Cina oltre il 10 gennaio alla firma di un buon accordo"
-  },
-  {
-   "ora": "Gio",
-   "titolo": "Rendimenti USA: il 2 anni sale di 10 punti base al 4,81%, il 10 anni al 4,99%, nel giorno in cui la Borsa guadagna il 3%",
-   "fonte": "FinancialMarkets"
-  },
-  {
-   "ora": "Gio",
-   "titolo": "La commissione Banche del Senato minaccia di obbligare a testimoniare il presidente di Nvidia, Harvey Jones, e il capo legale Tim Teter",
-   "fonte": "Reuters via NewsBreak"
-  },
-  {
-   "ora": "Gio",
-   "titolo": "Cambi negli indici da lunedì: Anthropic entra nel Nasdaq 100 ed esce CoreWeave; Cheniere e Roivant entrano nell'S&P 500",
-   "fonte": "Invezz"
+   "ora": "Mer 16",
+   "titolo": "G20 di Miami, dichiarazione finale senza annunci economici di peso; chiede navigazione libera a Hormuz e nel Mar Nero",
+   "fonte": "Al Jazeera, UNITED24"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Il mercato dà circa l'84–85% a un rialzo a gennaio (FinancialMarkets; CME FedWatch via Reuters). Alle 17:00 è previsto un intervento di Bowman. Il 23 dicembre escono inflazione PCE e PIL finale.",
-   "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
-   "tono": "Da falco: +25 pb il 9 dicembre, altri due rialzi nel 2027 nelle proiezioni"
+   "tono": "Da falco: +25 pb il 9 dicembre, altri rialzi nelle proiezioni 2027",
+   "prossima": "26–27 gennaio 2027",
+   "nota": "Il mercato dà circa l'80% a un rialzo a gennaio (BigGo Finance, 1Trader). PCE di fondo di novembre in linea (+0,2% m/m). Goolsbee e altri membri vedono nell'AI un rischio d'inflazione."
   },
   {
    "nome": "BCE",
-   "nota": "Kazimir: il ciclo non è finito. Kocher: nessun percorso deciso. Secondo indiscrezioni marzo è fra le ipotesi (Newsquawk).",
-   "prossima": "4 febbraio 2027",
    "tasso": "Depositi 2,75% · rifinanziamento 2,90% (dal 23 dicembre)",
-   "tono": "Terzo rialzo dell'anno, nessun impegno sul prossimo"
+   "tono": "Terzo rialzo dell'anno, nessun impegno sul prossimo",
+   "prossima": "4 febbraio 2027",
+   "nota": "Prezzi alla produzione in Italia +15,2% su anno a novembre, quasi tutto per l'energia (Istat)."
   },
   {
    "nome": "BoE",
-   "nota": "Mann vede rischi d'inflazione verso l'alto. Goldman ora prevede un rialzo a febbraio.",
-   "prossima": "4 febbraio 2027",
    "tasso": "4,00%",
-   "tono": "Ferma a sorpresa, ma divisa 5 a 4"
+   "tono": "Ferma a sorpresa, ma divisa 5 a 4",
+   "prossima": "4 febbraio 2027",
+   "nota": "Febbraio resta la riunione chiave per un rialzo."
   },
   {
    "nome": "BoJ",
-   "nota": "Voto 7-2. In un sondaggio Reuters gli economisti vedono l'1,75% entro fine marzo.",
+   "tasso": "1,50%",
+   "tono": "Altri rialzi in arrivo, ma senza tempi",
    "prossima": "21–22 gennaio 2027",
-   "tasso": "1,50% (dal 21 dicembre)",
-   "tono": "Altri rialzi in arrivo, ma senza tempi"
+   "nota": "Ueda parla giovedì alle 02:05 italiane. Inflazione di Tokyo venerdì alle 00:30."
   },
   {
    "nome": "Norges Bank",
-   "nota": "Decisione di giovedì in linea con le attese.",
-   "prossima": "21 gennaio 2027",
    "tasso": "4,50%",
-   "tono": "Ferma, con tono da falco"
+   "tono": "Ferma, con tono da falco",
+   "prossima": "21 gennaio 2027",
+   "nota": "Nessuna novità questa settimana."
   },
   {
    "nome": "PBoC",
-   "nota": "Yuan fissato a 6,7060, più debole del 6,7015 atteso.",
-   "prossima": "21 dicembre (LPR)",
-   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5%",
-   "tono": "Accomodante"
+   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5% (ultimo dato verificato)",
+   "tono": "Accomodante",
+   "prossima": "gennaio 2027 (LPR)",
+   "nota": "Esito della LPR di dicembre non verificato in questo giro."
   }
  ],
  "fonti": [
   {
-   "titolo": "Babypips — BOJ hiked to 1.50%",
-   "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
-  },
-  {
-   "titolo": "The Company Chronicle — Bank of Japan raises rates to 1.5%",
-   "url": "https://thecompanychronicle.com/story/boj-raises-rates-to-1-5-percent-7-2-vote-highest-since-1995-december-18-2026"
-  },
-  {
-   "titolo": "1Trader — BoJ, decisione del 18 dicembre",
-   "url": "https://1trader.com/en/boj-decision-2026-12-18/"
-  },
-  {
-   "titolo": "swissinfo (Bloomberg) — US futures fall on Micron",
-   "url": "https://www.swissinfo.ch/eng/us-futures-fall-on-micron,-bitcoin-resumes-slide:-markets-wrap/92564074"
-  },
-  {
-   "titolo": "Investing.com — US stock futures fall; Micron slides",
-   "url": "https://za.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-4634998"
-  },
-  {
-   "titolo": "Newsquawk — European Opening News, 18 dicembre",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---18th-december-2026"
-  },
-  {
-   "titolo": "finanzen.at (Dow Jones) — Morning Briefing",
-   "url": "https://www.finanzen.at/nachrichten/aktien/morning-briefing-deutschland-europa-1036846611"
-  },
-  {
-   "titolo": "The Company Chronicle — Stocks close sharply higher",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
-  },
-  {
-   "titolo": "The Fed Up Report — Closing recap, 17 dicembre",
-   "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
-  },
-  {
-   "titolo": "Vista Partners — Stock Market Today, 17 dicembre",
-   "url": "https://vistapglobal.com/stock-market-today-december-17-2026-nvidia-strongly-rebounds-as-all-sp-500-sectors-along-go-along-for-green-ride-ant-eprx-googl-mood-mu-nvda-ser-spcx-tsla-tsm-wimi/"
-  },
-  {
-   "titolo": "Nacionale — Micron, conti del trimestre",
-   "url": "https://www.nacionale.com/en/articles/did-micron-beat-earnings-q1-2027-results-63-billion-stock-falls-after-hours"
-  },
-  {
-   "titolo": "FXBrokerTrust — Nasdaq 100 futures fall on Micron",
-   "url": "https://www.fxbrokertrust.com/insights/nasdaq-100-futures-fall-on-micron-outlook-boj-rate-hike"
-  },
-  {
-   "titolo": "Nacionale — Nike, conti del trimestre",
-   "url": "https://www.nacionale.com/en/articles/did-nike-beat-earnings-q2-fiscal-2027-sales-fall-11-percent-nke-stock-after-hours"
-  },
-  {
-   "titolo": "Yahoo Finance — Stock market today, 17 dicembre",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
-  },
-  {
-   "titolo": "Business Recorder (Reuters) — Oil heads for 5% weekly gain",
-   "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
-  },
-  {
-   "titolo": "Yahoo (Al Jazeera/Reuters) — Iran attacks most tankers in single day",
-   "url": "https://www.yahoo.com/news/world/articles/iran-attacks-most-tankers-single-194409646.html"
-  },
-  {
-   "titolo": "Mitrade — Gold rebounds above 3,700",
-   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-above-3700-ecb-hikes"
-  },
-  {
-   "titolo": "Business Recorder (Reuters) — Copper drifts lower in London",
-   "url": "https://www.brecorder.com/news/40454239/copper-drifts-lower-in-london-but-set-to-end-week-flat"
-  },
-  {
-   "titolo": "CryptoTicker — Bitcoin price near $44,800",
-   "url": "https://cryptoticker.io/en/etf-outflows-japan-rate-hike-bitcoin-price-44800/"
-  },
-  {
-   "titolo": "KuCoin (Farside) — ETF, flussi del 17 dicembre",
-   "url": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
-  },
-  {
-   "titolo": "The Crypto Times — Bitcoin jumps, short liquidations",
-   "url": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/"
-  },
-  {
-   "titolo": "Global Banking & Finance (Reuters) — UK retail sales",
-   "url": "https://www.globalbankingandfinance.com/uk-retail-sales-show-surprise-rise-november-ons/"
-  },
-  {
-   "titolo": "Newsquawk — German PPI (Nov)",
-   "url": "https://www.newsquawk.com/headlines/german-ppi-nov-yy-85-vs-exp-81-prev-81"
-  },
-  {
-   "titolo": "The Company Chronicle — Pending home sales, record low",
-   "url": "https://thecompanychronicle.com/story/pending-home-sales-november-2026-record-low-62-7-nar"
-  },
-  {
-   "titolo": "Global Eye 24 — Record options expiry",
-   "url": "https://globaleye24.com/news/record-7-67-8-trillion-options-expiry-set-for-friday-18-december-5914"
-  },
-  {
-   "titolo": "Al Jazeera — US House approves Chinese car ban",
-   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
-  },
-  {
-   "titolo": "Investing.com — Friday's US economic slate",
-   "url": "https://in.investing.com/news/stock-market-news/consumer-sentiment-and-current-account-data-headline-fridays-us-economic-slate-93CH-5763653"
-  },
-  {
-   "titolo": "FinanceCalendar — Calendario USA",
-   "url": "https://www.financecalendar.com/united-states/"
-  },
-  {
-   "titolo": "BEA — Release schedule",
-   "url": "https://www.bea.gov/news/schedule"
-  },
-  {
-   "titolo": "Radar Mercati — feed prezzi (pv.json)",
-   "url": "https://putenjichain-a11y.github.io/radar-mercati/pv.json"
-  },
-  {
-   "titolo": "CME Lite Group — Economic calendar this week",
-   "url": "https://www.cmelitegroup.com/knowledge-hub/economic-calendar-this-week/?cmeg_geo=tt"
-  },
-  {
-   "titolo": "Newsquawk — Daily US Opening News, 18 dicembre",
-   "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
-  },
-  {
-   "titolo": "MLQ — US current account deficit widens in Q3",
-   "url": "https://mlq.ai/news/us-current-account-deficit-widens-39-to-3614-billion-in-q3/"
-  },
-  {
-   "titolo": "MarketReader Minute — 18 dicembre",
-   "url": "https://newsletter.marketreader.com/micron-slides-on-soft-outlook-darden-jumps-on-beat-and-raised-sales-view-marketreader-minute/"
-  },
-  {
-   "titolo": "Yahoo Finance (Reuters) — S&P 500, Nasdaq futures muted",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
-  },
-  {
-   "titolo": "Yahoo Finance (Investing.com) — Premarket movers",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-nike-crypto-exposed-stocks-123204302.html"
-  },
-  {
-   "titolo": "Unusual Whales — Premarket brief",
-   "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
-  },
-  {
-   "titolo": "ActionForex — Canada retail sales fall 1.0%",
-   "url": "https://www.actionforex.com/live-comments/664646-canada-retail-sales-fall-1-0-broad-based-weakness-overshadows-better-than-expected-reading/"
-  },
-  {
-   "titolo": "TimesLIVE (Reuters) — Novo gets US approval",
-   "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-18-novo-gets-us-approval-for-next-gen-obesity-drug-in-race-with-lilly/"
-  },
-  {
-   "titolo": "Business Recorder (Reuters) — European shares steady",
-   "url": "https://www.brecorder.com/news/40454253/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains"
-  },
-  {
-   "titolo": "Business Recorder (Reuters) — Gold set for second weekly fall",
-   "url": "https://www.brecorder.com/news/40454236/gold-set-for-second-weekly-fall-as-fed-rate-concerns-loom"
-  },
-  {
-   "titolo": "Hawaii Tribune-Herald (Reuters) — Fed officials united on inflation fight",
-   "url": "https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/"
-  },
-  {
-   "titolo": "Business Recorder (Reuters) — Yen holds ground",
-   "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023"
-  },
-  {
-   "titolo": "Unbiased Headlines — Brent eases to $88.47",
-   "url": "https://unbiasedheadlines.com/article/brent-eases-to-8847-friday-still-set-for-5-weekly-gain-after-eight-tanker-day"
-  },
-  {
-   "titolo": "CoinReporter — Bitcoin slips below $45,000",
-   "url": "https://www.coinreporter.io/2026/12/bitcoin-price-slips-below-45000-etf-outflows-six-days/"
-  },
-  {
-   "titolo": "APA — Trump on extending China trade agreement",
-   "url": "https://en.apa.az/america/trump-reveals-condition-for-extending-trade-agreement-with-china-542998"
-  },
-  {
-   "titolo": "Investing.com — Wall Street mixed after the open",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
-  },
-  {
-   "titolo": "StockAnalysis — Michigan sentiment, dicembre finale",
-   "url": "https://stockanalysis.com/news/michigan-consumer-sentiment-final-december-2026/"
-  },
-  {
-   "titolo": "Trading Economics — US consumer confidence",
-   "url": "https://tradingeconomics.com/united-states/consumer-confidence"
-  },
-  {
-   "titolo": "Conference Board (PR Newswire) — LEI, novembre",
-   "url": "https://www.prnewswire.com/news-releases/the-conference-board-leading-economic-index-lei-for-the-us-declined-again-in-november-302971800.html"
-  },
-  {
-   "titolo": "FinancialMarkets — Two-year yields jumped 10 basis points",
-   "url": "https://www.financialmarkets.com/article/two-year-treasury-yields-jumped-10-basis-points-on-a-day-stocks-rallied-3-bill-r"
-  },
-  {
-   "titolo": "Carnival — comunicato sui conti (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corporation-outperforms-guidance-delivering-141500482.html"
-  },
-  {
-   "titolo": "Yahoo Finance (AP) — Carnival, conti in breve",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-fiscal-q4-earnings-snapshot-142129454.html"
-  },
-  {
-   "titolo": "NewsBreak (Reuters) — Senate panel, Nvidia board",
-   "url": "https://www.newsbreak.com/reuters-555486/5075646076136-us-senate-panel-threatens-to-compel-nvidia-board-to-testify-on-china-chip-exports"
-  },
-  {
-   "titolo": "Crypto Briefing — Bitcoin falls below $44,000",
-   "url": "https://cryptobriefing.com/bitcoin-below-44000-215m-longs-liquidated/"
-  },
-  {
-   "titolo": "Invezz — 5 things to know, 18 dicembre",
-   "url": "https://invezz.com/news/2026/12/18/wall-street-today-9-trillion-options-expiry-december-18-2026/"
-  },
-  {
-   "titolo": "Forex Factory — Calendario della settimana",
+   "titolo": "Forex Factory — calendario della settimana (JSON)",
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
+  {
+   "titolo": "FXEmpire — Core PCE m/m, calendario",
+   "url": "https://www.fxempire.com/tools/economic-calendar/united-states/core-pce-price-index-mom"
+  },
+  {
+   "titolo": "1Trader — US PCE Nov 2026 Preview",
+   "url": "https://1trader.com/en/us-pce-2026-12-23/"
+  },
+  {
+   "titolo": "BigGo Finance — PCE e PIL, Anthropic nel Nasdaq-100",
+   "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
+  },
+  {
+   "titolo": "BNN Bloomberg (Reuters) — China weighs broader rare earth export curbs over US chip bill",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+  },
+  {
+   "titolo": "Benzinga — Trump warns chip bill could trigger trade war",
+   "url": "https://benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"
+  },
+  {
+   "titolo": "TrendForce — Senate clears semiconductor export control package",
+   "url": "https://trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday"
+  },
+  {
+   "titolo": "Eastern Herald — EU regrets MATCH Act (Costa)",
+   "url": "https://easternherald.com/2026/12/21/eu-regrets-match-act-costa-chip-export-controls/"
+  },
+  {
+   "titolo": "The Company Chronicle — Chip selloff snaps four-day rally (22 dicembre)",
+   "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+  },
+  {
+   "titolo": "CEO Economy — S&P 500 falls 0.42% to 7,318.07",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+  },
+  {
+   "titolo": "Strategitz — Global Markets Close 12/22/26",
+   "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"
+  },
+  {
+   "titolo": "Eurasia Business News — Stock market today, 22 dicembre",
+   "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+  },
+  {
+   "titolo": "Premarket Daily — 23 dicembre: PCE e legge sui chip",
+   "url": "https://premarketdaily.com/2026/12/23/will-trump-sign-the-chip-bill-weighing-on-nvidia-as-pce-inflation-looms/"
+  },
+  {
+   "titolo": "Invezz — Oil price today, 23 dicembre",
+   "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+  },
+  {
+   "titolo": "EnergyNow — Oil falls more than 2% as Trump eases Iran concerns",
+   "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/"
+  },
+  {
+   "titolo": "HDFC Sky — Brent oil price, 23 dicembre",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
+  },
+  {
+   "titolo": "Al Jazeera — Houthi drone hits Jeddah gas facility",
+   "url": "https://aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+  },
+  {
+   "titolo": "Al Jazeera — Drones hit three ships off Romania",
+   "url": "https://aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+  },
+  {
+   "titolo": "UNITED24 — Romania confirms Russia attacked three ships",
+   "url": "https://united24media.com/world/romania-confirms-russia-attacked-three-commercial-ships-inside-its-territorial-waters-25393"
+  },
+  {
+   "titolo": "Al Jazeera — Key takeaways from Day 1 of G20",
+   "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
+  },
+  {
+   "titolo": "UNITED24 — G20 adopts Miami declaration",
+   "url": "https://united24media.com/world/g20-leaders-adopt-miami-summit-declaration-without-mentioning-ukraine-or-russias-war-25267"
+  },
+  {
+   "titolo": "Istat — Prezzi alla produzione dell'industria, novembre 2026",
+   "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/"
+  },
+  {
+   "titolo": "ANSA — Istat, prezzi di energia e gas +50,3% a novembre",
+   "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/22/istat-prezzi-della-fornitura-di-energia-e-gas-ancora-su-a-novembre-503_d1b793fc-1c3a-493f-995f-32bca157c301.html"
+  },
+  {
+   "titolo": "FXStreet — Bitcoin steadies near $47,000 (23 dicembre)",
+   "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-steadies-near-47-000-as-etf-outflows-meet-pre-pce-us-dollar-strength-202612231055"
+  },
+  {
+   "titolo": "TokenPost — Bitcoin ETF outflows reach $77.38 million",
+   "url": "https://www.tokenpost.com/news/investing/81147"
+  },
+  {
+   "titolo": "CNBC — Goolsbee: AI is a 'dangerous' inflation threat",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+  },
+  {
+   "titolo": "Seoul Economic Daily — Fed officials say AI-driven inflation outweighs other risks",
+   "url": "https://en.sedaily.com/world/2026/12/18/fed-officials-say-ai-driven-inflation-outweighs-tariff"
+  },
+  {
+   "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+   "url": "https://putenjichain-a11y.github.io/radar-mercati/"
   }
  ]
 }

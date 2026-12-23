@@ -1,6 +1,485 @@
 {
- "aggiornato": "2026-12-18T15:11:32Z",
+ "aggiornato": "2026-12-23T13:57:35Z",
  "articoli": [
+  {
+   "id": "2026-12-23-oro",
+   "t": "2026-12-23T13:45:00Z",
+   "categoria": "materie",
+   "titolo": "L'oro non teme il dollaro, teme il 5% dei Treasury",
+   "sottotitolo": "Future a 3.605 dopo il PCE; martedì minimo a 3.583,9. Pesa il rendimento a 10 anni al 5,02%.",
+   "testo": [
+    "L'oro (future di febbraio) era a 3.605,2 dollari alle 14:41 italiane, poco sotto i 3.615,8 della chiusura di martedì. Dopo il dato PCE ha fatto un breve scatto a 3.622,4 e poi è sceso a 3.604. Martedì aveva toccato 3.583,9, il minimo della settimana.",
+    "Il fattore che pesa di più sono i rendimenti: con il 10 anni USA al 5,02% tenere oro, che non paga interessi, costa di più. Il dollaro vicino ai massimi da 21 mesi completa il quadro.",
+    "Lunedì l'oro spot era salito fino a 3.683 dollari in Asia, poi aveva perso il rialzo prima di scendere sotto 3.600 martedì. Da inizio anno il metallo ha perso circa il 15%."
+   ],
+   "perche": "Finché i rendimenti restano sopra il 5% e la Fed è attesa in rialzo, i rimbalzi dell'oro restano fragili. Un dato debole o un calo dei rendimenti sono i fattori che possono girarlo.",
+   "livelli": [
+    "Oro (future): 3.597 e 3.584 sotto",
+    "3.622, 3.629 e 3.646 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "The Company Chronicle — Chip selloff snaps four-day rally (22 dicembre)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+    },
+    {
+     "titolo": "FinanceFeeds — Gold price today, 21 dicembre",
+     "url": "https://financefeeds.com/gold-price-today-3654-monday-early-rally-fades-before-pce-wednesday-bull-3760-bear-3570/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-fed-ia",
+   "t": "2026-12-23T13:35:00Z",
+   "categoria": "tassi",
+   "titolo": "Il rialzo Fed di gennaio è già nei prezzi: ora conterebbe solo una sorpresa in basso",
+   "sottotitolo": "Mercato all'80% per un altro +25 punti base. Diversi membri della Fed indicano l'intelligenza artificiale come nuova fonte d'inflazione.",
+   "testo": [
+    "Dopo il rialzo del 9 dicembre, che ha portato i tassi al 4,00–4,25%, il mercato dà circa l'80% di probabilità a un altro rialzo nella riunione del 26–27 gennaio. Il PCE di fondo di novembre in linea (+0,2%) non cambia questo quadro.",
+    "Nelle ultime settimane diversi membri della Fed hanno legato l'inflazione alla corsa dell'intelligenza artificiale: il 17 dicembre Austan Goolsbee (Chicago) l'ha definita una minaccia «pericolosa» per i prezzi, per la domanda di energia, chip e investimenti. Secondo altri resoconti, per alcuni membri questo rischio pesa più di dazi ed energia.",
+    "I rendimenti restano alti: martedì il 2 anni ha chiuso al 4,85% e il 10 anni al 5,02%. Il dollaro (DXY) è a 106,35, vicino ai massimi da 21 mesi."
+   ],
+   "perche": "Con il rialzo già scontato, i dati caldi spostano poco; un dato debole invece può far scendere dollaro e rendimenti e dare respiro a oro e Nasdaq. È il motivo per cui le sorprese al ribasso oggi valgono di più.",
+   "livelli": [
+    "DXY: 106,00 sotto; 106,39 e 106,65 sopra",
+    "Oro (future): 3.584 sotto; 3.629 e 3.646 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "BigGo Finance — PCE e PIL, Anthropic nel Nasdaq-100",
+     "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
+    },
+    {
+     "titolo": "1Trader — US PCE Nov 2026 Preview",
+     "url": "https://1trader.com/en/us-pce-2026-12-23/"
+    },
+    {
+     "titolo": "CNBC — Goolsbee: AI is a 'dangerous' inflation threat",
+     "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+    },
+    {
+     "titolo": "Seoul Economic Daily — Fed officials say AI-driven inflation outweighs other risks",
+     "url": "https://en.sedaily.com/world/2026/12/18/fed-officials-say-ai-driven-inflation-outweighs-tariff"
+    },
+    {
+     "titolo": "The Company Chronicle — Chip selloff snaps four-day rally (22 dicembre)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-pce-pil",
+   "t": "2026-12-23T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Inflazione PCE di novembre in linea: +0,2% il dato di fondo",
+   "sottotitolo": "Nessuna sorpresa nell'indicatore preferito dalla Fed. Reazione piccola: scatto in alto, poi indici e oro scendono.",
+   "testo": [
+    "L'indice PCE di fondo, quello senza alimentari ed energia che la Fed guarda di più, a novembre è salito dello 0,2% su mese, come previsto e meno dello 0,3% di ottobre (fonte: calendario FXEmpire). Alla stessa ora è uscita la stima finale del PIL del terzo trimestre, attesa al 4,3% annualizzato come la stima precedente: il valore ufficiale non era ancora disponibile da fonti verificabili al momento della pubblicazione.",
+    "Prima del dato le attese sull'inflazione di fondo annua erano fra 3,3% e 3,4%, contro il 3,3% di ottobre; per l'indice totale si attendeva il 3,7% dal 3,8%.",
+    "La reazione è stata contenuta. Sul future del Nasdaq 100 un primo scatto fino a 27.859, poi la discesa a 27.776; l'oro (future) è passato da 3.618 a 3.622 e poi a 3.604; il future S&P 500 ha toccato il massimo di giornata a 7.406,5 e poi è tornato verso 7.390."
+   ],
+   "perche": "Un dato in linea non cambia le attese su un rialzo Fed a gennaio, già prezzato all'80% circa. Il mercato ora torna a guardare chip, terre rare e petrolio. Il prossimo dato importante è l'inflazione di Tokyo di venerdì; i dati USA ripartono la settimana prossima.",
+   "livelli": [
+    "NQ: 27.859 sopra, 27.776 sotto (estremi dopo il dato)",
+    "Oro (future): 3.622 sopra, 3.597 e 3.584 sotto",
+    "ES: 7.406,5 sopra, 7.354 sotto"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXEmpire — Core PCE m/m, calendario",
+     "url": "https://www.fxempire.com/tools/economic-calendar/united-states/core-pce-price-index-mom"
+    },
+    {
+     "titolo": "1Trader — US PCE Nov 2026 Preview",
+     "url": "https://1trader.com/en/us-pce-2026-12-23/"
+    },
+    {
+     "titolo": "BigGo Finance — PCE e PIL, Anthropic nel Nasdaq-100",
+     "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
+    },
+    {
+     "titolo": "Forex Factory — calendario della settimana (JSON)",
+     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-petrolio",
+   "t": "2026-12-23T12:56:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio, Trump pesa più delle mine: Brent giù dopo il balzo",
+   "sottotitolo": "Martedì +3,6% a 93,90 dollari per le petroliere colpite; oggi −2,7% a 91,35 dopo lo stop agli attacchi immediati sull'Iran.",
+   "testo": [
+    "Martedì il Brent di febbraio ha chiuso a 93,90 dollari (+3,6%) e il WTI a 84,34 (+3,3%), spinti dagli attacchi alle petroliere vicino a Hormuz e Bassora. In serata Trump ha detto di non avere piani per attacchi immediati all'Iran.",
+    "Oggi il prezzo è sceso: alle 13:56 italiane il Brent era a 91,35 dollari (−2,7%) e il WTI a 82,04 (−2,7%), con un minimo a 90,40. Il calo è arrivato nonostante i Pasdaran abbiano detto che tre petroliere hanno urtato mine nello stretto: notizia non confermata da USA né dall'agenzia marittima britannica UKMTO.",
+    "Ha pesato anche l'API, che segnala un aumento delle scorte USA di 2,48 milioni di barili contro un calo atteso di circa 0,8 milioni. Il dato ufficiale EIA esce alle 16:30 italiane."
+   ],
+   "perche": "Il petrolio è il canale con cui la guerra arriva all'inflazione e quindi alla Fed. Un Brent sopra 90 tiene alte le attese d'inflazione e i rendimenti, che pesano su oro e Nasdaq.",
+   "livelli": [
+    "Brent: 90,40 sotto (minimo di oggi); 93,90 sopra (chiusura di martedì)",
+    "WTI: 81,34 sotto; 84,49 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Invezz — Oil price today, 23 dicembre",
+     "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+    },
+    {
+     "titolo": "EnergyNow — Oil falls more than 2% as Trump eases Iran concerns",
+     "url": "https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/"
+    },
+    {
+     "titolo": "HDFC Sky — Brent oil price, 23 dicembre",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-bitcoin",
+   "t": "2026-12-23T10:55:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin rimbalza sugli short, ma gli ETF continuano a vendere",
+   "sottotitolo": "Intorno a 47.000 dollari dopo il +6% di martedì. Dagli ETF quasi 300 milioni in uscita in due giorni.",
+   "testo": [
+    "Bitcoin era a 47.377 dollari stamattina, dopo un rialzo di oltre il 6% martedì. Il rimbalzo è arrivato con la chiusura di posizioni ribassiste: l'interesse aperto sui future è salito a 761.770 bitcoin, da 720.300 a inizio dicembre.",
+    "Gli acquisti dei fondi però non sono tornati: gli ETF su bitcoin hanno avuto uscite nette per 216,7 milioni di dollari lunedì e 77,4 milioni martedì, dopo circa 900 milioni la settimana prima.",
+    "Bitcoin resta in calo di circa il 20% a dicembre; il minimo dell'anno è 40.832 dollari, toccato il 5 dicembre."
+   ],
+   "perche": "Un rimbalzo fatto da ricoperture e senza compratori veri tende a durare poco. Bitcoin si muove spesso insieme al Nasdaq: la sua debolezza è un segnale di poca voglia di rischio.",
+   "livelli": [
+    "Bitcoin: 48.865 (ritracciamento del 23,6%) sopra; 40.832 (minimo dell'anno) sotto"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXStreet — Bitcoin steadies near $47,000 (23 dicembre)",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-steadies-near-47-000-as-etf-outflows-meet-pre-pce-us-dollar-strength-202612231055"
+    },
+    {
+     "titolo": "TokenPost — Bitcoin ETF outflows reach $77.38 million",
+     "url": "https://www.tokenpost.com/news/investing/81147"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-cina-terre-rare",
+   "t": "2026-12-23T10:50:00Z",
+   "categoria": "macro",
+   "breaking": true,
+   "titolo": "La Cina valuta un blocco delle terre rare contro la legge USA sui chip",
+   "sottotitolo": "Pechino studia restrizioni più ampie, fino al divieto di export. Trump: rischio di guerra commerciale.",
+   "testo": [
+    "Secondo due fonti sentite da Reuters, la Cina sta valutando nuove restrizioni sull'export di terre rare, compreso un possibile divieto totale, come risposta al pacchetto di controlli sui chip approvato dal Congresso USA. Si ragiona anche sull'estensione dei controlli ai macchinari per chip prodotti all'estero che contengono terre rare cinesi. Reuters precisa che non è chiaro se Pechino abbia già deciso né contro quali Paesi.",
+    "Martedì il ministero del Commercio cinese aveva minacciato contromisure non specificate. Pesa una scadenza: la sospensione delle regole cinesi più dure di ottobre 2025, decisa con la tregua commerciale, scade il 10 gennaio. La Cina produce circa il 91% delle terre rare raffinate usate nei magneti (dato IEA 2024). Il Giappone, già colpito quest'anno da blocchi cinesi su gallio e germanio, ha espresso preoccupazione per la legge.",
+    "Trump non ha ancora detto se firmerà. Al Wall Street Journal ha scritto che «il mercato dei chip sta crollando» e che la legge può portare a una guerra commerciale su larga scala; secondo lui basterebbe limitare i chip più avanzati di Nvidia."
+   ],
+   "perche": "Terre rare e chip sono il nodo che può far ripartire la guerra commerciale USA-Cina. Per NQ è il rischio principale dei prossimi giorni, anche in sedute sottili per le feste; un'escalation tende a sostenere l'oro come rifugio, ma oggi pesano di più dollaro e rendimenti.",
+   "livelli": [
+    "NQ: 27.585 e 27.578 sotto (minimi di oggi e di martedì); 27.936 sopra",
+    "ES: 7.344 sotto; 7.431 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "BNN Bloomberg (Reuters) — China weighs broader rare earth export curbs over US chip bill",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    },
+    {
+     "titolo": "Benzinga — Trump warns chip bill could trigger trade war",
+     "url": "https://benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"
+    },
+    {
+     "titolo": "SCMP — China resumes gallium exports to Japan (giugno 2026)",
+     "url": "https://scmp.com/economy/china-economy/article/3357776/china-resumes-gallium-exports-japan-after-4-month-pause-rare-earth-magnet-sales-surge"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-wall-street",
+   "t": "2026-12-22T21:05:00Z",
+   "categoria": "azionario",
+   "titolo": "Lunedì su con i chip, martedì giù: rendimenti fermi sopra il 5%",
+   "sottotitolo": "S&P 500 +0,66% lunedì a 7.349,16, poi −0,42%. Il 10 anni USA resta al 5,02%.",
+   "testo": [
+    "Lunedì 21 l'S&P 500 è salito dello 0,66% a 7.349,16 punti, quarto rialzo di fila, nel giorno dell'ingresso di Anthropic nel Nasdaq-100 (JPMorgan stimava acquisti dei fondi passivi per circa 18,7 miliardi di dollari).",
+    "Il rialzo non ha toccato le obbligazioni: martedì il rendimento a 10 anni ha chiuso al 5,02%, il 2 anni al 4,85% e il 30 anni al 5,41%. Con i titoli di Stato che rendono più del 5%, le azioni più care, a partire dai chip, diventano più fragili.",
+    "Martedì i chip hanno ceduto (−4,57%), mentre energia (+1,5%) e beni di prima necessità (+0,8%) sono saliti con il petrolio. Il VIX ha chiuso a 17,35."
+   ],
+   "perche": "Rendimenti sopra il 5% sono un tetto per le valutazioni del Nasdaq e un freno per l'oro. Finché restano lì, i rimbalzi dei chip sono esposti a vendite.",
+   "livelli": [
+    "ES: 7.434,5 (massimo di lunedì) sopra; 7.344 sotto",
+    "NQ: 28.342 (massimo di lunedì) sopra"
+   ],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "CEO Economy — S&P 500 falls 0.42% to 7,318.07",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+    },
+    {
+     "titolo": "The Company Chronicle — Chip selloff snaps four-day rally (22 dicembre)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+    },
+    {
+     "titolo": "Strategitz — Global Markets Close 12/22/26",
+     "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"
+    },
+    {
+     "titolo": "BigGo Finance — PCE e PIL, Anthropic nel Nasdaq-100",
+     "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-nvidia-sp",
+   "t": "2026-12-22T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "S&P taglia il rating di Nvidia, i chip perdono il 4,6%",
+   "sottotitolo": "Rating da AA ad AA−, prospettiva negativa. Nvidia −4,6%, Cadence −13,9%, Synopsys −10,7%.",
+   "testo": [
+    "S&P Global Ratings ha abbassato il giudizio sul debito di Nvidia da AA ad AA−, con prospettiva negativa. Le ragioni indicate: problemi di controllo interno e di governance e possibili violazioni dei controlli all'export su cui sono in corso indagini (nessuna violazione è stata accertata). È un giudizio sulla solidità del debito, non sul titolo.",
+    "Martedì Nvidia ha chiuso a 134,93 dollari (−4,6%). L'indice dei semiconduttori di Filadelfia ha perso il 4,57% a 9.662,63 punti, secondo calo di fila: AMD −5,8%, Applied Materials −5,6%, Marvell −7,6%, Micron −3,3%, e crolli per i software di progettazione Cadence (−13,9%) e Synopsys (−10,7%).",
+    "Il calo si è sommato alla legge sui chip approvata dal Congresso. L'S&P 500 ha chiuso a 7.318,07 (−0,42%) e il Nasdaq a 24.745,98 (−1,08%), mentre il Dow è rimasto quasi fermo (−0,04%). Anthropic, entrata da poco nel Nasdaq-100, ha perso il 7,2%."
+   ],
+   "perche": "Il peso dei chip nel Nasdaq 100 è tale che il loro calo basta a far scendere l'indice anche quando la maggior parte dei titoli sale: è quello che è successo martedì.",
+   "livelli": [
+    "NQ: 27.578 sotto; 28.278 sopra",
+    "ES: 7.344 sotto; 7.431 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Eurasia Business News — Stock market today, 22 dicembre",
+     "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    },
+    {
+     "titolo": "CEO Economy — S&P 500 falls 0.42% to 7,318.07",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+    },
+    {
+     "titolo": "The Company Chronicle — Chip selloff snaps four-day rally (22 dicembre)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+    },
+    {
+     "titolo": "Premarket Daily — 23 dicembre: PCE e legge sui chip",
+     "url": "https://premarketdaily.com/2026/12/23/will-trump-sign-the-chip-bill-weighing-on-nvidia-as-pce-inflation-looms/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-europa-chip",
+   "t": "2026-12-22T16:35:00Z",
+   "categoria": "azionario",
+   "titolo": "L'Europa regge mentre Wall Street perde i chip",
+   "sottotitolo": "Germania e Regno Unito in rialzo martedì; lunedì terza seduta positiva per le Borse europee.",
+   "testo": [
+    "Mentre a New York i semiconduttori perdevano il 4,6%, le Borse europee hanno tenuto: gli ETF su Germania e Regno Unito quotati negli USA hanno chiuso martedì a +0,86% e +0,75%. Lunedì l'Europa aveva segnato la terza seduta di fila in rialzo, con meno timori sull'intelligenza artificiale.",
+    "Il motivo è la composizione dei listini: in Europa pesano banche, industria, energia e beni di consumo, mentre i grandi produttori di chip sono soprattutto in Asia e negli USA. Il rischio europeo nel settore è concentrato su pochi nomi come ASML, toccata dalla legge USA.",
+    "In Asia invece i mercati dei chip hanno sofferto: martedì l'ETF sulla Corea del Sud ha perso il 2,2%."
+   ],
+   "perche": "Quando la vendita è concentrata sui chip, i listini europei possono fare da rifugio relativo. Per chi fa NQ ed ES la divergenza aiuta a capire se il calo è solo settoriale o un'uscita dal rischio.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Strategitz — Global Markets Close 12/22/26",
+     "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"
+    },
+    {
+     "titolo": "finanzen.at — European stocks rally for 3rd session (21 dicembre)",
+     "url": "https://finanzen.at/nachrichten/aktien/european-stocks-rally-for-3rd-session-on-easing-ai-concerns-1036849680"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-fiducia-usa",
+   "t": "2026-12-22T15:00:00Z",
+   "categoria": "macro",
+   "titolo": "L'America spende, ma le famiglie si fidano meno",
+   "sottotitolo": "Fiducia del Conference Board a 92,2 a dicembre, contro circa 101,8 atteso: cancellato quasi tutto il guadagno di novembre.",
+   "testo": [
+    "L'indice di fiducia dei consumatori del Conference Board è sceso a dicembre a 92,2, molto sotto le attese di circa 101,8. Il calo cancella quasi del tutto il miglioramento di novembre.",
+    "Il dato arriva mentre l'economia cresce a ritmi alti (PIL del terzo trimestre al 4,3% nella stima precedente) e i consumi tengono. Il lavoro però è più debole: a novembre i posti di lavoro sono calati di 6.000 unità.",
+    "La distanza fra consumi forti e fiducia in calo è un segnale da seguire: se le famiglie temono per il lavoro, prima o poi spendono meno."
+   ],
+   "perche": "Una fiducia in calo è un argomento per chi pensa che la Fed non debba alzare ancora. Se arrivassero altri dati deboli, le attese di rialzo a gennaio potrebbero scendere, con dollaro più debole e oro più sostenuto.",
+   "livelli": [
+    "DXY: 106,00 sotto",
+    "Oro (future): 3.646 sopra"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Strategitz — Global Markets Close 12/22/26",
+     "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"
+    },
+    {
+     "titolo": "Eurasia Business News — Stock market today, 22 dicembre",
+     "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-istat-prezzi",
+   "t": "2026-12-22T10:00:00Z",
+   "categoria": "macro",
+   "titolo": "Italia, i prezzi alla produzione salgono del 15,2%: quasi tutto per l'energia",
+   "sottotitolo": "A novembre +0,3% su mese. La fornitura di energia elettrica e gas corre del 50,3% in un anno.",
+   "testo": [
+    "Secondo l'Istat a novembre i prezzi alla produzione dell'industria sono saliti dello 0,3% rispetto a ottobre e del 15,2% rispetto a un anno prima.",
+    "La spinta viene dall'energia: i prezzi della fornitura di elettricità e gas sono aumentati del 50,3% su base annua. Sul mercato interno la crescita mensile si è attenuata rispetto ai mesi precedenti.",
+    "I prezzi alla produzione anticipano in parte quelli al consumo: costi energetici così alti tendono a scaricarsi su bollette e prodotti nei mesi successivi."
+   ],
+   "perche": "Conferma che l'inflazione europea è soprattutto energetica, legata al petrolio e al gas della crisi nel Golfo. È uno dei motivi per cui la BCE ha alzato i tassi e potrebbe farlo ancora a febbraio, con effetti su euro e dollaro.",
+   "livelli": [
+    "DXY: 106,00 sotto; 106,65 sopra"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Istat — Prezzi alla produzione dell'industria, novembre 2026",
+     "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026/"
+    },
+    {
+     "titolo": "ANSA — Istat, prezzi di energia e gas +50,3% a novembre",
+     "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/22/istat-prezzi-della-fornitura-di-energia-e-gas-ancora-su-a-novembre-503_d1b793fc-1c3a-493f-995f-32bca157c301.html"
+    },
+    {
+     "titolo": "Agenzia Nova — Istat, prezzi alla produzione +0,3% su mese e +15,2% su anno",
+     "url": "https://www.agenzianova.com/news/istat-prezzi-alla-produzione-dellindustria-in-aumento-dello-03-per-cento-su-mese-e-del-152-su-anno/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-22-chip-bill-europa",
+   "t": "2026-12-21T22:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Legge sui chip: il Congresso coinvolge anche ASML e l'Europa",
+   "sottotitolo": "Senato all'unanimità, Camera 331 a 0. Dentro il MATCH Act che spinge alleati come Olanda e Giappone a stringere sulla Cina.",
+   "testo": [
+    "Il Senato USA ha approvato all'unanimità domenica 20 dicembre un pacchetto di controlli sull'export di chip; lunedì 21 la Camera lo ha approvato con 331 voti a 0. Il testo riunisce tre leggi: limiti alla vendita di chip di classe Blackwell all'esercito cinese, obbligo di tracciare dove finiscono i chip AI esportati e il MATCH Act.",
+    "Il MATCH Act chiede agli alleati, in particolare Olanda e Giappone, di stringere le vendite di macchinari per chip alla Cina, altrimenti gli USA agiranno da soli. Per ASML e Tokyo Electron vuol dire possibili limiti anche sui macchinari meno avanzati e sull'assistenza a quelli già consegnati. Gli analisti stimano a rischio fra 5 e 7 miliardi di euro di vendite ASML in Cina.",
+    "Il presidente del Consiglio europeo António Costa ha detto che l'UE «si rammarica» della legge e che si opporrà a un'applicazione dannosa per gli Stati membri. Il testo ora è sul tavolo di Trump, che non ha deciso se firmarlo."
+   ],
+   "perche": "È il fattore che ha fatto crollare i semiconduttori martedì. Una firma, un veto o una risposta della Cina possono muovere NQ di centinaia di punti in poche ore.",
+   "livelli": [
+    "NQ: 27.578 sotto (minimo di martedì); 28.278 sopra (massimo di martedì)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "TrendForce — Senate clears semiconductor export control package",
+     "url": "https://trendforce.com/news/2026/12/21/news-u-s-senate-clears-sweeping-semiconductor-export-control-package-in-surprise-breakthrough-house-vote-expected-monday"
+    },
+    {
+     "titolo": "Eastern Herald — EU regrets MATCH Act (Costa)",
+     "url": "https://easternherald.com/2026/12/21/eu-regrets-match-act-costa-chip-export-controls/"
+    },
+    {
+     "titolo": "Benzinga — Trump warns chip bill could trigger trade war",
+     "url": "https://benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"
+    },
+    {
+     "titolo": "BNN Bloomberg (Reuters) — China weighs broader rare earth export curbs over US chip bill",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-20-houthi-jeddah",
+   "t": "2026-12-20T12:00:00Z",
+   "categoria": "macro",
+   "titolo": "Gli Houthi colpiscono Jeddah, ma il petrolio guarda al Golfo",
+   "sottotitolo": "Un drone ha colpito un impianto del gas nella città saudita sul Mar Rosso. Nei giorni dopo attacchi anche a Jazan e Riad.",
+   "testo": [
+    "Domenica 20 dicembre la coalizione guidata dall'Arabia Saudita ha detto che un drone degli Houthi ha colpito un impianto di una società del gas a Jeddah, il principale porto saudita sul Mar Rosso. Nei giorni successivi gli Houthi hanno rivendicato attacchi al porto di Jazan, all'impianto del gas di Uthmaniyah e a strutture Aramco a Riad.",
+    "Il prezzo del petrolio ha reagito poco agli attacchi sul Mar Rosso: il Brent era a 90,82 dollari lunedì, ancora sotto i massimi della settimana prima. Si è mosso molto di più martedì, quando sono arrivate notizie di petroliere colpite nel Golfo, vicino a Hormuz e Bassora.",
+    "Secondo l'UKMTO negli ultimi 30 giorni gli attacchi alle navi sono stati 47, il 21% in più del periodo prima."
+   ],
+   "perche": "Il mercato distingue: gli attacchi contro l'Arabia Saudita finora non hanno tolto offerta, mentre Hormuz è il passaggio da cui transita una quota decisiva del petrolio mondiale. Per l'oro e gli indici conta soprattutto quello che succede nel Golfo.",
+   "livelli": [
+    "Brent: 90 (soglia psicologica) sotto; 93,90 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Al Jazeera — Houthi drone hits Jeddah gas facility",
+     "url": "https://aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+    },
+    {
+     "titolo": "HDFC Sky — Brent oil price, 23 dicembre",
+     "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-23-2026-brent-falls-0-6percent-to-93-3-after-trump-rules-out-immediate-iran-attack-supply-risks-persist"
+    },
+    {
+     "titolo": "Invezz — Oil price today, 23 dicembre",
+     "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+    }
+   ]
+  },
   {
    "id": "2026-12-18-michigan-anticipatore",
    "t": "2026-12-18T15:00:00Z",
@@ -207,6 +686,37 @@
     {
      "titolo": "Yahoo Finance (AP) — Carnival, conti in breve",
      "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-fiscal-q4-earnings-snapshot-142129454.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-mar-nero",
+   "t": "2026-12-18T14:00:00Z",
+   "categoria": "macro",
+   "titolo": "Mar Nero, navi colpite davanti alla Romania: il rischio arriva alla NATO",
+   "sottotitolo": "Droni su tre navi commerciali, un capitano disperso. Bucarest accusa la Russia.",
+   "testo": [
+    "Il 18 dicembre droni hanno colpito tre navi commerciali al largo della Romania; su una petroliera chimica è scoppiato un incendio e il capitano risulta disperso. La Romania, Paese NATO, ha fatto decollare i suoi caccia e ha confermato che gli attacchi sono avvenuti nelle sue acque territoriali, accusando la Russia.",
+    "Gli attacchi alle navi nel Mar Nero sono in aumento con la guerra fra Russia e Ucraina, che si allarga alle rotte commerciali. Il Mar Nero è una via importante per grano e prodotti petroliferi.",
+    "Il G20 di Miami, pochi giorni prima, aveva chiesto navigazione libera e sicura anche nel Mar Nero."
+   ],
+   "perche": "Un incidente che coinvolge un Paese NATO alza il rischio geopolitico in Europa: è un fattore di sostegno per oro ed energia e di cautela per gli indici, anche se finora l'effetto sui prezzi è stato limitato.",
+   "livelli": [],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Al Jazeera — Drones hit three ships off Romania",
+     "url": "https://aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    },
+    {
+     "titolo": "UNITED24 — Romania confirms Russia attacked three ships",
+     "url": "https://united24media.com/world/romania-confirms-russia-attacked-three-commercial-ships-inside-its-territorial-waters-25393"
+    },
+    {
+     "titolo": "Al Jazeera — Why ship attacks are surging in the Black Sea",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea"
     }
    ]
   },
@@ -2150,6 +2660,34 @@
     {
      "titolo": "Investrade — Market Review, 16 dicembre",
      "url": "https://investrade.com/market-review-december-16-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-16-g20-miami",
+   "t": "2026-12-16T11:30:00Z",
+   "categoria": "macro",
+   "titolo": "Il G20 di Miami si chiude senza grandi annunci economici",
+   "sottotitolo": "Dichiarazione finale sulla resilienza dell'economia e sulla libertà di navigazione; nessuna menzione della guerra in Ucraina.",
+   "testo": [
+    "Il vertice G20 si è tenuto il 14 e 15 dicembre al resort di Trump a Doral, Miami. La dichiarazione finale, approvata anche da Cina e Russia, dice che l'economia mondiale è rimasta resistente nonostante molti shock e chiede navigazione libera e sicura a Hormuz, Bab al-Mandab e nel Mar Nero. Non cita la guerra della Russia in Ucraina.",
+    "Gli annunci economici sono stati pochi e bilaterali: aerei Boeing e prodotti agricoli venduti al Vietnam, un passo avanti verso un accordo commerciale provvisorio con l'India, nessuna firma con il Messico. Il prossimo vertice sarà nel Regno Unito.",
+    "Sui temi che contano per i mercati (dazi, chip, terre rare) il vertice non ha portato novità."
+   ],
+   "perche": "Il silenzio su dazi e tecnologia ha lasciato aperti i dossier che sono esplosi la settimana dopo con la legge USA sui chip e la possibile risposta cinese sulle terre rare.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Al Jazeera — Key takeaways from Day 1 of G20",
+     "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20"
+    },
+    {
+     "titolo": "UNITED24 — G20 adopts Miami declaration",
+     "url": "https://united24media.com/world/g20-leaders-adopt-miami-summit-declaration-without-mentioning-ukraine-or-russias-war-25267"
     }
    ]
   },
