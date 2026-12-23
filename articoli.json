@@ -1,6 +1,45 @@
 {
- "aggiornato": "2026-12-23T13:57:35Z",
+ "aggiornato": "2026-12-23T14:53:02Z",
  "articoli": [
+  {
+   "id": "2026-12-23-apertura-wall-street",
+   "t": "2026-12-23T14:30:00Z",
+   "categoria": "azionario",
+   "titolo": "I chip rialzano la testa all'apertura di Wall Street",
+   "sottotitolo": "Dopo il −4,6% di martedì i semiconduttori rimbalzano: Nasdaq 100 e S&P 500 +0,3%, il future ES al massimo del giorno.",
+   "testo": [
+    "Wall Street ha aperto in leggero rialzo. Alle 15:43 italiane l'S&P 500 era a 7.338 punti (+0,3% sui 7.318 di martedì) e il Nasdaq 100 a 27.613 (+0,3% sui 27.528). Nei primi minuti gli indici hanno toccato il minimo e poi sono risaliti.",
+    "A guidare sono i chip, che martedì avevano perso il 4,57% per la legge USA sull'export e il taglio del rating di Nvidia. Dall'apertura Broadcom guadagnava il 2,4%, Seagate il 2,6%, Micron l'1,1% e AMD l'1,2%; Nvidia era a 135,9 dollari da 133,9.",
+    "Sui future il Nasdaq 100 è passato da 27.701 a 27.925 in dieci minuti e l'S&P 500 ha segnato il nuovo massimo di giornata a 7.407,75. Il rimbalzo arriva con i rendimenti dei Treasury a 10 anni ancora intorno al 5% (5,02% alla chiusura di martedì): il costo del denaro resta il limite per i titoli tecnologici."
+   ],
+   "perche": "Dopo due giorni di vendite sui chip in USA e in Asia, la tenuta del rimbalzo dice se il mercato considera già prezzate la legge sull'export e la minaccia cinese sulle terre rare. Una firma o un veto di Trump possono cambiare il quadro in qualunque momento.",
+   "livelli": [
+    "NQ: 27.936 e 28.000 sopra, 27.701 e 27.585 sotto",
+    "ES: 7.407,75 e 7.431 sopra, 7.366,5 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "CEO Economy — S&P 500 falls 0.42% to 7,318.07",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+    },
+    {
+     "titolo": "Strategitz — Global Markets Close 12/22/26",
+     "url": "https://strategitz.substack.com/p/global-markets-close-122226-chip"
+    },
+    {
+     "titolo": "The Company Chronicle — Chip selloff snaps four-day rally (22 dicembre)",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+    }
+   ]
+  },
   {
    "id": "2026-12-23-oro",
    "t": "2026-12-23T13:45:00Z",
@@ -88,14 +127,14 @@
    "id": "2026-12-23-pce-pil",
    "t": "2026-12-23T13:30:00Z",
    "categoria": "macro",
-   "titolo": "Inflazione PCE di novembre in linea: +0,2% il dato di fondo",
-   "sottotitolo": "Nessuna sorpresa nell'indicatore preferito dalla Fed. Reazione piccola: scatto in alto, poi indici e oro scendono.",
+   "titolo": "PCE di novembre in linea su mese, ma su anno sale al 3,4%; PIL confermato al 4,3%",
+   "sottotitolo": "L'inflazione di fondo annua tocca il livello più alto da fine 2023. Reazione piccola su indici e oro.",
    "testo": [
-    "L'indice PCE di fondo, quello senza alimentari ed energia che la Fed guarda di più, a novembre è salito dello 0,2% su mese, come previsto e meno dello 0,3% di ottobre (fonte: calendario FXEmpire). Alla stessa ora è uscita la stima finale del PIL del terzo trimestre, attesa al 4,3% annualizzato come la stima precedente: il valore ufficiale non era ancora disponibile da fonti verificabili al momento della pubblicazione.",
-    "Prima del dato le attese sull'inflazione di fondo annua erano fra 3,3% e 3,4%, contro il 3,3% di ottobre; per l'indice totale si attendeva il 3,7% dal 3,8%.",
-    "La reazione è stata contenuta. Sul future del Nasdaq 100 un primo scatto fino a 27.859, poi la discesa a 27.776; l'oro (future) è passato da 3.618 a 3.622 e poi a 3.604; il future S&P 500 ha toccato il massimo di giornata a 7.406,5 e poi è tornato verso 7.390."
+    "L'indice PCE di fondo, quello senza alimentari ed energia che la Fed guarda di più, a novembre è salito dello 0,2% su mese, come previsto e meno dello 0,3% di ottobre. Su anno però è passato al 3,4% dal 3,3%, un decimo sopra le attese. L'indice totale è salito dello 0,1% su mese e del 3,8% su anno. Redditi +0,3%, spesa delle famiglie +0,4%.",
+    "Alla stessa ora la terza stima del PIL del terzo trimestre ha confermato una crescita del 4,3% annualizzato, invariata rispetto alla seconda stima. Il PCE di fondo del trimestre è stato rivisto al 2,6% dal 2,5%. Gli utili delle imprese sono saliti di 200,9 miliardi di dollari.",
+    "La reazione è stata contenuta. Sul future del Nasdaq 100 un primo scatto fino a 27.859, poi la discesa a 27.776; l'oro (future) è passato da 3.618 a 3.622 e poi a 3.604. Il dollaro è sceso per poco a 105,97 e poi è tornato sopra 106,4."
    ],
-   "perche": "Un dato in linea non cambia le attese su un rialzo Fed a gennaio, già prezzato all'80% circa. Il mercato ora torna a guardare chip, terre rare e petrolio. Il prossimo dato importante è l'inflazione di Tokyo di venerdì; i dati USA ripartono la settimana prossima.",
+   "perche": "Un dato su mese in linea non cambia le attese su un rialzo Fed a gennaio, già prezzato all'80% circa; l'inflazione annua al 3,4% però le rafforza. Il mercato torna a guardare chip, terre rare e petrolio. Il prossimo dato importante è l'inflazione di Tokyo di venerdì.",
    "livelli": [
     "NQ: 27.859 sopra, 27.776 sotto (estremi dopo il dato)",
     "Oro (future): 3.622 sopra, 3.597 e 3.584 sotto",
@@ -109,16 +148,20 @@
    ],
    "fonti": [
     {
+     "titolo": "GSM Global News — GDP final estimate holds at 4.3% in Q3",
+     "url": "https://gsmglobalnews.com/article/d20261223-gap0527-gdp3rd1.html"
+    },
+    {
+     "titolo": "MarketChameleon — Q3 GDP 4.3% third estimate, core PCE revised to 2.6%",
+     "url": "https://marketchameleon.com/articles/b/2026/12/23/gdp-q3-2026-third-estimate"
+    },
+    {
+     "titolo": "ANC Trading Community — US PCE November: core 3.4%",
+     "url": "https://ancstockinvestments.com/blog/2026/12/23/us-pce-november-breaking/"
+    },
+    {
      "titolo": "FXEmpire — Core PCE m/m, calendario",
      "url": "https://www.fxempire.com/tools/economic-calendar/united-states/core-pce-price-index-mom"
-    },
-    {
-     "titolo": "1Trader — US PCE Nov 2026 Preview",
-     "url": "https://1trader.com/en/us-pce-2026-12-23/"
-    },
-    {
-     "titolo": "BigGo Finance — PCE e PIL, Anthropic nel Nasdaq-100",
-     "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
     },
     {
      "titolo": "Forex Factory — calendario della settimana (JSON)",
@@ -127,6 +170,36 @@
     {
      "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-europa-asia-chip",
+   "t": "2026-12-23T13:00:00Z",
+   "categoria": "azionario",
+   "titolo": "L'Europa sale per il quinto giorno, i chip asiatici affondano",
+   "sottotitolo": "DAX +1,3% e Stoxx 600 +0,9% con banche e minerarie; Taiwan perde il 3,6% e Tokyo vende Advantest e Tokyo Electron.",
+   "testo": [
+    "Verso le 14 italiane lo Stoxx 600 guadagnava lo 0,89% a 656,3 punti, il DAX l'1,34% a 26.289, il CAC 40 lo 0,92% e il FTSE 100 lo 0,86% a 10.896, il quinto rialzo di fila per Londra. In testa banche e minerarie: Anglo American +3,6% dopo lo stop di dieci giorni alla miniera cilena di Los Bronces. L'energia era l'unico settore in calo con il Brent sotto 89 dollari.",
+    "In Asia invece la legge USA sull'export di chip ha pesato per il secondo giorno: l'indice di Taiwan ha chiuso a −3,61% con TSMC −3,7% e MediaTek −5,9%; a Tokyo Advantest −6%, Lasertec −3,4% e Tokyo Electron −2,5%, con il Nikkei intorno a −1,3%. Hong Kong è salita dell'1,6%.",
+    "La differenza nasce dalla composizione dei listini: in Europa pesano banche, difesa e materie prime, in Asia i produttori di chip e macchinari più esposti alle nuove regole."
+   ],
+   "perche": "Il divario fra Europa e Asia mostra dove il mercato vede il rischio della legge sui chip. Per chi segue NQ, i chip asiatici della notte sono il primo segnale del clima dell'apertura USA.",
+   "livelli": [
+    "NQ: 27.585 (minimo della notte, durante la vendita in Asia)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "GazeWire — European stocks extend year-end rally (23 dicembre)",
+     "url": "https://gazewire.com/economy/european-stocks-extend-year-end-rally-as-oil-retreats-and-london-banks-lead"
+    },
+    {
+     "titolo": "FinancialMarkets.com — Taiwan and Tokyo chip stocks fell for a second day",
+     "url": "https://www.financialmarkets.com/article/taiwan-and-tokyo-chip-stocks-fell-for-a-second-day-while-europe-rose-for-a-fifth"
     }
    ]
   },
@@ -229,6 +302,33 @@
     {
      "titolo": "SCMP — China resumes gallium exports to Japan (giugno 2026)",
      "url": "https://scmp.com/economy/china-economy/article/3357776/china-resumes-gallium-exports-japan-after-4-month-pause-rare-earth-magnet-sales-surge"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-cina-gallio-giappone",
+   "t": "2026-12-23T08:50:00Z",
+   "categoria": "macro",
+   "titolo": "La Cina multa due società legate al Giappone per l'export di gallio",
+   "sottotitolo": "Sanzioni per circa 519 milioni di yuan: il messaggio arriva mentre Pechino valuta nuove restrizioni sulle terre rare.",
+   "testo": [
+    "Il ministero del Commercio cinese ha multato Shin-Etsu Technology per circa 445 milioni di yuan (oltre 66 milioni di dollari) e Ganzhou Santoku Rare Earth Industries per circa 73,6 milioni di yuan (oltre 11 milioni). Secondo Pechino le due società hanno esportato gallio senza i permessi richiesti; dovranno anche cedere i guadagni. Le capogruppo giapponesi Shin-Etsu Chemical e Proterial non hanno commentato.",
+    "Il gallio serve per chip, pannelli solari e sistemi militari, e la Cina ne controlla gran parte della produzione mondiale. Il ministero dice che la decisione riguarda solo le due aziende e non il commercio normale con il Giappone.",
+    "Il caso arriva in un anno di tensioni fra i due Paesi e nello stesso giorno in cui Reuters riporta che Pechino valuta di allargare i limiti all'export di terre rare in risposta alla legge USA sui chip."
+   ],
+   "perche": "Le multe mostrano che Pechino usa già i controlli sui metalli critici. Per il Nasdaq il rischio è che lo stesso strumento venga usato contro gli Stati Uniti: è uno dei temi che può muovere i chip fuori orario.",
+   "livelli": [],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "ABC News (AP) — China fines Japanese companies over gallium exports",
+     "url": "https://abcnews.com/Business/wireStory/china-fines-japanese-companies-exports-critical-mineral-military-139141709"
+    },
+    {
+     "titolo": "BNN Bloomberg (Reuters) — China weighs broader rare earth export curbs over US chip bill",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
     }
    ]
   },
