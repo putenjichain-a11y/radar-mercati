@@ -1,6 +1,138 @@
 {
- "aggiornato": "2026-12-24T14:55:00Z",
+ "aggiornato": "2026-12-24T21:55:55Z",
  "articoli": [
+  {
+   "id": "2026-12-24-review",
+   "tipo": "review",
+   "t": "2026-12-24T21:45:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: vigilia in rialzo, poi Trump dice sì alla legge sui chip",
+   "sottotitolo": "S&P 500 +0,7%, Dow +0,9%, VIX sotto 15. Chip in calo nel finale, oro fermo sotto 3.665, bitcoin +4%.",
+   "testo": [
+    "Wall Street ha chiuso la seduta corta della vigilia in rialzo: S&P 500 +0,7% a 7.430,93, Nasdaq Composite +0,6% a 25.187,15, Dow +0,9% a 50.539,15, Russell 2000 +0,5% a 2.701,40. Tutti gli 11 settori sono saliti, con le megacap in testa (Microsoft circa +1,4%, Alphabet +1,2%). Nella settimana il Dow guadagna l'1,9%, l'S&P 500 l'1,8% e il Nasdaq l'1,2%. Negli ultimi minuti Trump ha detto che firmerà la legge sui chip: l'indice SOX ha chiuso a −0,9% e ASML a −1,5%, mentre Nvidia ha tenuto +0,7%.",
+    "Nessun dato macro USA in giornata. Il Treasury a 10 anni è rimasto intorno al 5,03% e il mercato prezza all'85% un rialzo della Fed a gennaio (CME FedWatch). Il dollaro (DXY) è sceso fino a 105,97 nel pomeriggio ed era a 106,04 alle 18:33; il VIX ha chiuso a 14,86, da 15,68 di mercoledì.",
+    "L'oro future si è mosso fra 3.621,4 e 3.663,4 ed era a 3.647,2 alle 18:41; lo spot alle 21:31 era a 3.635,8 (+0,3%), l'argento a 42,50 (+1,2%). Il Brent è rimasto intorno a 90 dollari e il WTI a 80,7, dopo il −3,5% di mercoledì. Bitcoin è salito verso 49.000 dollari (+4,1% a metà seduta)."
+   ],
+   "perche": "Venerdì tutto chiuso: i future riaprono domenica alle 00:00 italiane. Il rischio principale è la firma della legge sui chip e la risposta cinese sulle terre rare, che potrebbe far aprire NQ in gap. Poi la settimana corta di fine anno con i verbali della Fed mercoledì 30; venerdì alle 00:30 l'inflazione di Tokyo e alle 09:00 la scadenza delle opzioni bitcoin.",
+   "livelli": [
+    "NQ (future): 28.389,5 sopra (massimo di oggi); 28.156,75 e 28.057,75 sotto",
+    "ES (future): 7.499,75 e 7.500 sopra; 7.464,5 e 7.440 sotto",
+    "Oro (future): 3.663,4 e 3.700 (stima) sopra; 3.640,8 e 3.621,4 sotto",
+    "DXY: 106,35 e 106,47 sopra; 105,97 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Stocks end the Christmas Eve half-day higher",
+     "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
+     "titolo": "StockTitan — Stock market today live, 24 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+     "titolo": "Le Private Banker — US stocks close Christmas Eve higher",
+     "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
+    },
+    {
+     "titolo": "CBS News — Trump says he will sign export controls bill into law",
+     "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"
+    },
+    {
+     "titolo": "The Company Chronicle — Gold rises on Christmas Eve but sits 19% below a year ago",
+     "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
+    },
+    {
+     "titolo": "MQL5 (investingLive) — Crude oil extends losses: WTI $80.68, Brent $90.14",
+     "url": "https://www.mql5.com/en/blogs/post/786310"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-acquisizioni",
+   "t": "2026-12-24T18:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Acquisizioni di Natale: XPLR quasi raddoppia, Commerce.com +28%",
+   "sottotitolo": "Due offerte in contanti muovono i titoli nella seduta corta; WhiteFiber crolla",
+   "testo": [
+    "XPLR Infrastructure ha chiuso a +96%: un fondo di Ares la compra a 11 dollari per quota in contanti. Commerce.com ha guadagnato il 28% dopo l'offerta di Haveli a 4,15 dollari per azione (StockTitan).",
+    "In calo invece WhiteFiber (−11%), che ha depositato un programma di emissione fino a 500 milioni di dollari e ha tagliato le stime sui ricavi cloud, e Goosehead Insurance (−6,7%) dopo conti trimestrali con bilanci rettificati."
+   ],
+   "perche": "Le operazioni di fine anno confermano che i compratori con liquidità restano attivi anche con i tassi al 5%: un segnale di appetito per il rischio, ma su titoli piccoli che non muovono gli indici.",
+   "livelli": [],
+   "asset": [
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "StockTitan — Stock market today live, 24 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-legge-chip-veto",
+   "t": "2026-12-24T17:38:00Z",
+   "categoria": "macro",
+   "titolo": "Trump cambia idea: firmerà la legge sui chip. La Cina minaccia contromisure",
+   "sottotitolo": "«Non metterò il veto», ha detto a NBC: i semiconduttori girano in calo negli ultimi minuti della seduta",
+   "testo": [
+    "Giovedì, poco prima della chiusura anticipata di Wall Street, Trump ha detto a NBC News che firmerà la legge sui controlli all'export di chip avanzati (Export Controls Modernization Act), passata 331 a 0 alla Camera e all'unanimità al Senato. Ha aggiunto che la legge «can cause lots of problems», ma che non metterà il veto e la firmerà appena gli arriverà (CBS News, AP).",
+    "Solo mercoledì aveva scritto al Wall Street Journal che le nuove regole rischiavano una guerra commerciale su larga scala e che avrebbe preferito proteggere solo i chip Blackwell e quelli successivi. La data della firma non è ancora nota.",
+    "La reazione è arrivata negli ultimi minuti: l'indice dei semiconduttori SOX ha chiuso a −0,9%, ASML −1,5%, in calo anche AMD, Micron, Intel e Arm; Nvidia ha tenuto un +0,7%. Il ministero degli Esteri cinese ha detto che la legge si allontana dalle intese fra i due presidenti e ha promesso contromisure; secondo la stampa Pechino valuta limiti all'export di terre rare."
+   ],
+   "perche": "Il mercato ha avuto pochi minuti per reagire prima del ponte di Natale. La reazione piena arriverà alla riapertura di domenica sera: una risposta cinese sulle terre rare colpirebbe chip e NQ e potrebbe spingere l'oro come rifugio.",
+   "livelli": [
+    "NQ (future): 28.156,75 chiusura di mercoledì, poi 28.057,75 e 27.936 sotto; 28.389,5 massimo di oggi",
+    "ES (future): 7.464,5 e 7.440 sotto; 7.499,75 sopra",
+    "XAUUSD (future): 3.663,4 e 3.700 (stima) sopra in caso di tensione"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "CBS News — Trump says he will sign export controls bill into law",
+     "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"
+    },
+    {
+     "titolo": "PBS NewsHour (AP) — Trump says he'll sign chips export bill",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+    },
+    {
+     "titolo": "The Company Chronicle — Trump says he will not veto the chip export bill",
+     "url": "https://thecompanychronicle.com/story/trump-to-sign-chip-export-controls-bill-december-24-2026"
+    },
+    {
+     "titolo": "StockTitan — Stock market today live, 24 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+     "titolo": "Social News XYZ (IANS) — Trump signals he may veto AI chip export curbs",
+     "url": "https://www.socialnews.xyz/2026/12/24/trump-signals-he-may-veto-ai-chip-export-curbs-warning-of-large-scale-trade-war/"
+    },
+    {
+     "titolo": "TechSpot — Trump pushes back against chip export bill",
+     "url": "https://www.techspot.com/news/115099-trump-pushes-back-against-chip-export-bill-china.html"
+    },
+    {
+     "titolo": "Chip Dispatch — Trump weighs veto path as China threatens rare earth ban",
+     "url": "https://chipdispatch.com/articles/trump-weighs-veto-path-as-china-threatens-rare-earth-ban-over-chip-bill"
+    }
+   ],
+   "breaking": true
+  },
   {
    "id": "2026-12-24-apertura-wall-street",
    "t": "2026-12-24T14:48:00Z",
@@ -10,7 +142,8 @@
    "testo": [
     "Wall Street ha aperto in rialzo la seduta di vigilia, che dura solo tre ore e mezza. Alle 15:48 italiane il Nasdaq Composite saliva dello 0,7%, l'S&P 500 dello 0,5% e il Dow dello 0,6%, secondo l'agenzia svedese TT. Nvidia guadagnava l'1% e Anthropic il 3,5%.",
     "Prima della campanella i future erano già positivi di due-tre decimi (S&P 500 a 7.460, Nasdaq 100 a 28.229 secondo Yahoo Finance), con Microsoft e Oracle in rialzo e l'energia indietro (24/7 Wall St.). Il clima resta quello della tregua commerciale con la Cina prorogata fino a luglio 2027.",
-    "Sullo sfondo, il Treasury a 10 anni resta al 5,03% e il VIX a 15,6: tassi alti ma poca paura. La legge sui chip è ancora sul tavolo di Trump, che deve decidere entro il 1° gennaio; finora nessuna novità."
+    "Sullo sfondo, il Treasury a 10 anni resta al 5,03% e il VIX a 15,6: tassi alti ma poca paura. La legge sui chip è ancora sul tavolo di Trump, che deve decidere entro il 1° gennaio; finora nessuna novità.",
+    "Aggiornamento delle 22:45: la seduta si è chiusa alle 19:00 con S&P 500 +0,7% a 7.430,93, Nasdaq +0,6% a 25.187,15 e Dow +0,9% a 50.539,15. Tutti gli 11 settori in rialzo, VIX a 14,86 (The Company Chronicle)."
    ],
    "perche": "Con volumi bassi e chiusura alle 19:00 (future su indici fermi verso le 19:15) i movimenti sono piccoli ma una notizia sulla legge sui chip potrebbe muovere molto NQ. Gli indici entrano nel ponte di Natale vicino ai massimi della settimana.",
    "livelli": [
@@ -23,6 +156,10 @@
    ],
    "fonti": [
     {
+     "titolo": "The Company Chronicle — Stocks end the Christmas Eve half-day higher",
+     "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
      "titolo": "Sweden Herald (TT) — Wall Street stocks rise in early Christmas Eve trading",
      "url": "https://swedenherald.com/article/wall-street-stocks-rise-in-early-christmas-eve-trading-with-markets-open-for-a-half-day"
     },
@@ -33,42 +170,6 @@
     {
      "titolo": "24/7 Wall St. — Nasdaq Composite today: trade truce spurs tech",
      "url": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-legge-chip-veto",
-   "t": "2026-12-24T13:37:00Z",
-   "categoria": "macro",
-   "titolo": "Legge sui chip: Trump verso il veto? La Cina tiene pronte le terre rare",
-   "sottotitolo": "Il presidente propone di proteggere solo i chip Blackwell e successivi; decisione entro il 1° gennaio",
-   "testo": [
-    "La legge sui controlli all'export di chip (Export Controls Modernization Act, che unisce tre provvedimenti fra cui il MATCH Act) è passata all'unanimità al Senato il 20 dicembre e alla Camera 331 a 0 il 21. Trump non l'ha né firmata né bloccata: ha tempo fino alle 23:59 del 1° gennaio.",
-    "Al Wall Street Journal Trump ha scritto che firmarla porterebbe probabilmente a una «guerra commerciale su larga scala». La sua alternativa: proteggere solo i chip Blackwell e quelli più avanzati che verranno, e vendere il resto alla Cina. Un voto per superare un eventuale veto è considerato improbabile: il Congresso è fermo fino al 3 gennaio.",
-    "Dall'altra parte la Cina, secondo Reuters, valuta un blocco totale dell'export di terre rare se la legge entra in vigore, e il ministero del Commercio ha minacciato ritorsioni."
-   ],
-   "perche": "È l'unico grande rischio di notizia nei giorni di festa: un veto spingerebbe i chip e NQ, una firma potrebbe far scattare la risposta cinese, con vendite sui chip e acquisti di oro come rifugio.",
-   "livelli": [
-    "NQ: 28.278 (sopra, scenario veto), 28.000 e 27.701 (sotto, scenario firma)",
-    "XAUUSD (future): 3.670 e 3.700 in caso di tensione"
-   ],
-   "asset": [
-    "NQ",
-    "ES",
-    "XAUUSD"
-   ],
-   "fonti": [
-    {
-     "titolo": "Social News XYZ (IANS) — Trump signals he may veto AI chip export curbs",
-     "url": "https://www.socialnews.xyz/2026/12/24/trump-signals-he-may-veto-ai-chip-export-curbs-warning-of-large-scale-trade-war/"
-    },
-    {
-     "titolo": "TechSpot — Trump pushes back against chip export bill",
-     "url": "https://www.techspot.com/news/115099-trump-pushes-back-against-chip-export-bill-china.html"
-    },
-    {
-     "titolo": "Chip Dispatch — Trump weighs veto path as China threatens rare earth ban",
-     "url": "https://chipdispatch.com/articles/trump-weighs-veto-path-as-china-threatens-rare-earth-ban-over-chip-bill"
     }
    ]
   },
@@ -116,7 +217,8 @@
    "testo": [
     "Il Brent di febbraio è a 90,21 dollari al barile alle 13:38 italiane, in calo di 44 centesimi (−0,49%), secondo i dati raccolti da MLQ. Il WTI è intorno a 81 dollari (−0,3% verso le 10:00, Yahoo Finance). Ieri il Brent aveva chiuso a 90,65 dollari, giù del 3,5%.",
     "Il calo continua dopo che Trump ha escluso nuove azioni militari immediate contro l'Iran, e dopo che le scorte USA sono salite invece di scendere. Nella mattina di oggi un primo dato riportato qui indicava il Brent vicino a 88 dollari: il valore verificato sul contratto di febbraio è invece intorno a 90.",
-    "A Londra BP perde lo 0,4% nella mezza seduta di vigilia."
+    "A Londra BP perde lo 0,4% nella mezza seduta di vigilia.",
+    "Aggiornamento delle 22:45: nel pomeriggio il Brent è rimasto fra 90,1 e 90,5 dollari e il WTI intorno a 80,7, poco sotto le chiusure di mercoledì (90,65 e 81,29). Pesano le scorte USA salite di 828.000 barili e lo stop di Trump su nuove azioni contro l'Iran; restano gli attacchi alle infrastrutture energetiche nel Golfo (investingLive, Business Explainer)."
    ],
    "perche": "Il petrolio più basso raffredda le attese di inflazione e aiuta i titoli di crescita. Un nuovo incidente nel Golfo può invertire il movimento anche a mercati chiusi.",
    "livelli": [
@@ -127,6 +229,14 @@
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "MQL5 (investingLive) — Crude oil extends losses: WTI $80.68, Brent $90.14",
+     "url": "https://www.mql5.com/en/blogs/post/786310"
+    },
+    {
+     "titolo": "Business Explainer — Oil falls as Trump holds off on Iran strikes",
+     "url": "https://businessexplainer.co.za/global/2026/12/24/oil-falls-as-trump-holds-off-on-iran-strikes/"
+    },
     {
      "titolo": "MLQ — FTSE 100 and STOXX 600 edge higher in Christmas Eve half day",
      "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
@@ -183,17 +293,26 @@
     "L'oro ha continuato a salire nella notte: lo spot è arrivato a circa 3.657 dollari l'oncia (+0,9%) e il future di febbraio a 3.672,4 (+1,5%), secondo le quotazioni di Investing.com e FXStreet. Ieri il future aveva toccato il minimo di 3.581,6 alle 16:15 italiane e poi aveva chiuso a 3.639,8.",
     "La salita avviene con il dollaro quasi fermo (DXY 106,25) e i rendimenti del Treasury a 10 anni ancora intorno al 5%. Anche il rame è salito dello 0,5%, a 5,537 dollari la libbra.",
     "Il quadro dell'anno resta difficile per il metallo: a inizio settimana lo spot era sceso ai minimi da tre settimane, con il dollaro forte e le attese di un rialzo della Fed a gennaio, ora all'86%.",
-    "Aggiornamento delle 14:45: il future di febbraio ha toccato 3.670 dollari verso le 10:00 (+1,42%, Yahoo Finance) e lo spot 3.663 (+1,2%, Daily Letter). A inizio pomeriggio il future è tornato verso 3.656,6 (+1,05%), sempre sopra il massimo di ieri a 3.640,8."
+    "Aggiornamento delle 14:45: il future di febbraio ha toccato 3.670 dollari verso le 10:00 (+1,42%, Yahoo Finance) e lo spot 3.663 (+1,2%, Daily Letter). A inizio pomeriggio il future è tornato verso 3.656,6 (+1,05%), sempre sopra il massimo di ieri a 3.640,8.",
+    "Aggiornamento delle 22:45: dopo il massimo del pomeriggio a 3.663,4 sul future del feed (16:15), l'oro si è fermato. Alle 18:41 il future era a 3.647,2, lo spot alle 21:31 a 3.635,8 dollari (+0,3%) con l'argento a 42,50 (+1,2%). Su un anno l'oro perde circa il 19% e l'argento il 40% (The Company Chronicle). I metalli riaprono domenica sera."
    ],
    "perche": "Con la seduta americana corta e il ponte di Natale, l'oro può muoversi a strappi. Sopra il massimo di ieri il recupero resta valido; un ritorno sotto 3.622 riaprirebbe la strada verso i minimi della settimana.",
    "livelli": [
-    "XAUUSD (future): 3.670 massimo di oggi, 3.680 e 3.700 (stime)",
-    "XAUUSD (future): 3.640,8 massimo di ieri, 3.622 supporto"
+    "XAUUSD (future): 3.663,4 massimo di oggi, 3.700 (stima)",
+    "XAUUSD (future): 3.640,8 e 3.621,4 (minimo di oggi)"
    ],
    "asset": [
     "XAUUSD"
    ],
    "fonti": [
+    {
+     "titolo": "The Company Chronicle — Gold rises on Christmas Eve but sits 19% below a year ago",
+     "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
+    },
+    {
+     "titolo": "FXBrokerTrust (Reuters) — Spot gold rebounds above US$3,650",
+     "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+    },
     {
      "titolo": "Investing.com — Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
      "url": "https://investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
@@ -230,7 +349,8 @@
     "Bitcoin è salito a 47.880 dollari (+1,2%) nella notte, secondo FXStreet, sopra l'area di 46.500 dove si era fermato nel fine settimana.",
     "Venerdì 25 alle 08:00 UTC (09:00 italiane) scadono su Deribit le opzioni trimestrali di Natale: domenica scorsa risultavano aperti circa 209.900 BTC, con più call che put (rapporto 0,73). Le put più grandi sono a 40.000, 35.000 e 45.000 dollari, le call a 80.000 e 60.000.",
     "Gli ETF su bitcoin hanno avuto sei sedute di uscite fra il 10 e il 17 dicembre, per circa 1,15 miliardi, e un piccolo ingresso il 18. Il sentimento resta di paura estrema.",
-    "In mattinata bitcoin è salito a 48.043 dollari (+1,7%) secondo le quotazioni di Yahoo Finance verso le 10:00 italiane."
+    "In mattinata bitcoin è salito a 48.043 dollari (+1,7%) secondo le quotazioni di Yahoo Finance verso le 10:00 italiane.",
+    "Aggiornamento delle 22:45: durante la seduta americana bitcoin è salito fino a circa 49.090 dollari alle 16:01 italiane, +4,1% da mercoledì sera, e Strategy guadagnava oltre il 5% (StockTitan). Venerdì alle 09:00 scadono le opzioni di Natale su Deribit."
    ],
    "perche": "Una scadenza così grande con mercati tradizionali chiusi può creare movimenti bruschi. Bitcoin si muove ancora insieme al Nasdaq: un rialzo dei chip lo aiuta.",
    "livelli": [
@@ -240,6 +360,10 @@
     "NQ"
    ],
    "fonti": [
+    {
+     "titolo": "StockTitan — Stock market today live, 24 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
     {
      "titolo": "FXStreet — CNH rallies on 6-month trade truce extension and stronger CNY fixing",
      "url": "https://fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725"
@@ -262,7 +386,6 @@
    "id": "2026-12-24-asia-chip",
    "t": "2026-12-24T07:24:00Z",
    "categoria": "azionario",
-   "breaking": true,
    "titolo": "Vigilia di Natale in rialzo in Asia: i chip seguono Nvidia e la tregua con la Cina",
    "sottotitolo": "Taiwan +1,9% con TSMC +2,7%, Nikkei sopra 60.500. Future USA appena positivi prima della seduta corta.",
    "testo": [

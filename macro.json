@@ -1,68 +1,69 @@
 {
  "data": "2026-12-24",
  "etichetta": "Gio 24 · Vigilia di Natale, seduta corta",
- "aggiornato": "2026-12-24T14:55:00Z",
- "titolo": "Wall Street apre la vigilia in rialzo (Nasdaq +0,7%), oro sopra 3.650 e nessuna notizia sulla legge sui chip: seduta corta fino alle 19:00.",
- "sintesi": "Wall Street ha aperto la seduta corta in rialzo: alle 15:48 italiane Nasdaq +0,7%, S&P 500 +0,5% e Dow +0,6%, con Nvidia +1% e Anthropic +3,5% (TT via Sweden Herald); prima dell'apertura salivano Microsoft e Oracle, l'energia restava indietro (24/7 Wall St.). Il Treasury a 10 anni resta al 5,03% e il VIX a 15,6, il mercato prezza all'83-86% un rialzo Fed a gennaio; l'oro future è intorno a 3.656 (+1,0%) dopo il massimo del mattino a 3.670, il Brent sotto 90-90,2 dollari e bitcoin a 48.200 (+2,1%) (Yahoo Finance). Da qui alle 19:00 conta solo un eventuale annuncio di Trump su firma o veto della legge sui chip (scadenza 1° gennaio): finora nessuna novità. Il discorso di Cook delle 15:30 non risulta nel calendario Fed: probabilmente non c'è. Massimi e minimi della seduta USA non verificabili: il feed prezzi del sito è fermo all'01:21 e le fonti web danno solo le variazioni. Bedroomtrader non raggiungibile in questo giro (richiesta non autorizzata in tempo): restano coperti i 35 titoli letti alle 14:45.",
+ "aggiornato": "2026-12-24T21:55:55Z",
+ "titolo": "Vigilia chiusa in rialzo (S&P 500 +0,7%, Dow +0,9%), ma nel finale Trump dice che firmerà la legge sui chip: i semiconduttori girano in calo, rischio di gap lunedì.",
+ "sintesi": "Wall Street ha chiuso la seduta corta in rialzo: S&P 500 +0,7% a 7.430,93, Nasdaq Composite +0,6% a 25.187,15, Dow +0,9% a 50.539,15 (+432,69 punti), Russell 2000 +0,5% a 2.701,40, con tutti gli 11 settori in verde e il VIX sceso a 14,86 (The Company Chronicle, StockTitan). La notizia del giorno è arrivata verso le 18:38 italiane: Trump ha detto a NBC che firmerà la legge sui controlli all'export di chip («I'm not going to do a veto»); i chip hanno girato in calo negli ultimi minuti (indice SOX −0,9%, ASML −1,5%), mentre Nvidia ha tenuto +0,7%. La Cina ha già minacciato «contromisure» (CBS, AP via PBS). Il Treasury a 10 anni resta intorno al 5,03% e il mercato prezza all'85% un rialzo Fed a gennaio; oro spot a 3.635,8 (+0,3%) alle 21:31, future fermo a 3.647 sul feed del sito, Brent intorno a 90 dollari, bitcoin verso 49.000 (+4%). Fra i due scenari ha vinto quello centrale sui livelli (oro fra 3.621 e 3.663, ES sotto 7.500), con NQ salito fino a 28.389,5 prima della notizia; l'annuncio della firma, lo scenario «freddo», è arrivato troppo tardi per muovere gli indici. Bedroomtrader non raggiungibile neanche in questo giro (permesso di lettura non concesso in tempo): restano coperti i 35 titoli letti alle 14:45. Per domani: venerdì 25 Borse e future CME chiusi, Globex riapre domenica 27 alle 00:00 italiane; venerdì alle 00:30 inflazione di Tokyo e alle 09:00 la scadenza delle opzioni bitcoin su Deribit; resta aperta la firma vera della legge sui chip e la risposta cinese sulle terre rare, che può far aprire i chip in gap lunedì; mercoledì 30 i verbali della Fed.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "rialzista nel breve · laterale sotto il massimo del mattino",
-   "nota": "Dopo il massimo a 3.670 l'oro resta in un range stretto fra 3.645 e 3.670 sul future. Finché tiene 3.640 la rimonta resta valida; con i metalli che chiudono verso le 19:30 gli strappi a mercato sottile possono essere finti. Livelli sul future di febbraio, lo spot è circa 8-15 dollari più basso. Fonti: Yahoo Finance, Daily Letter, Mitrade.",
-   "prezzo": "Future 3.656,2 (+1,04%) e spot 3.647,4 (+0,84%) secondo Yahoo Finance; massimo del giorno sul future 3.670 in mattinata",
+   "direzione": "neutrale · rimonta ferma sotto 3.665, ponte di Natale",
+   "nota": "Giornata fra 3.621,4 (02:29) e 3.663,4 (16:15) sul future del feed; l'annuncio di Trump sui chip non ha spinto l'oro. Argento +1,2% a 42,50. Oro ancora −19% su anno. Livelli sul future, lo spot è circa 10 dollari più basso. Fonti: feed prezzi del sito, The Company Chronicle, FXBrokerTrust (Reuters).",
+   "prezzo": "Future 3.647,2 alle 18:41 (feed del sito, ultimo dato prima dello stop delle 19:30); spot 3.635,8 (+0,3%) alle 21:31 (The Company Chronicle)",
    "resistenze": [
-    "3.670 (massimo del mattino sul future)",
-    "3.680 circa (stima)",
+    "3.663,4 (massimo di oggi sul feed, future)",
+    "3.670 circa (massimo del mattino per Yahoo Finance)",
     "3.700 (tondo, stima)"
    ],
    "supporti": [
-    "3.644,3 (massimo della notte sul future fino all'01:20, feed del sito)",
-    "3.640,8 (massimo di ieri, future)",
-    "3.622 (future)"
+    "3.640,8 (massimo di mercoledì, future)",
+    "3.621,4 (minimo di oggi, future)",
+    "3.602,6 (chiusura ufficiale di mercoledì)"
    ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "rialzista nel breve · apertura positiva, chip in rialzo",
-   "nota": "Apertura sopra la chiusura di ieri con Nvidia +1% e Anthropic +3,5%. Il massimo di martedì a 28.278 è la prima soglia: sopra, la seduta corta può allungare. Nessuna notizia sulla legge sui chip. Massimo e minimo della seduta non verificati (feed del sito fermo). Fonti: Sweden Herald (TT), Yahoo Finance, 24/7 Wall St.",
-   "prezzo": "Nasdaq Composite +0,7% alle 15:48 (TT); future Nasdaq 100 in premercato 28.229 (+0,31%, Yahoo Finance)",
+   "direzione": "rialzista nel breve · ma chip deboli nel finale per la legge",
+   "nota": "Massimo a 28.389,5 alle 17:10, poi ritorno verso 28.260 dopo l'annuncio di Trump sulla firma della legge sui chip (SOX −0,9%, ASML −1,5%). Lunedì la reazione piena: occhio al gap sotto 28.156. Fonti: feed prezzi del sito, StockTitan, The Company Chronicle.",
+   "prezzo": "Future 28.260,75 alle 18:41 (feed del sito); Nasdaq 100 a vista circa 27.987 alle 18:43 (feed), Composite chiuso a 25.187,15 (+0,6%)",
    "resistenze": [
-    "28.257,25 (massimo della notte, 00:25)",
-    "28.278 (massimo di martedì)"
+    "28.389,5 (massimo di oggi, 17:10)",
+    "28.400 (tondo, stima)"
    ],
    "supporti": [
-    "28.156,75 (chiusura di ieri alle 22:00)",
-    "28.000 (tondo)",
+    "28.156,75 (chiusura di mercoledì)",
+    "28.057,75 (minimo di oggi, 01:05)",
     "27.936"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "rialzista nel breve · sopra i massimi della settimana",
-   "nota": "VIX a 15,6, poca paura e poca liquidità: rally di Natale con movimenti piccoli. Dow +0,6% in avvio. Massimo e minimo della seduta non verificati. Fonti: Sweden Herald (TT), Yahoo Finance.",
-   "prezzo": "S&P 500 +0,5% alle 15:48 (TT); future 7.460 (+0,25%) in premercato (Yahoo Finance)",
+   "direzione": "rialzista · tutti i settori in verde, VIX sotto 15",
+   "nota": "Seconda settimana di rialzo (S&P +1,8% sulla settimana), ancora circa 5% sotto il massimo del 6 ottobre. VIX a 14,86. Fonti: feed prezzi del sito, The Company Chronicle.",
+   "prezzo": "Future 7.486,75 alle 18:41 (feed del sito); S&P 500 chiuso a 7.430,93 (+0,7%)",
    "resistenze": [
-    "7.464,5 (massimo della notte, 00:25)",
-    "7.480 circa (stima)"
+    "7.499,75 (massimo di oggi, 18:27)",
+    "7.500 (tondo)"
    ],
    "supporti": [
-    "7.447,25 (massimo di ieri)",
-    "7.434,5 (massimo di lunedì)",
-    "7.407,75"
+    "7.464,5 (massimo della notte)",
+    "7.447,25 (massimo di mercoledì)",
+    "7.440 (minimo di oggi)"
    ]
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista · leggermente più debole oggi, sotto i massimi da 21 mesi",
-   "nota": "Nessun dato nuovo sul dollaro dopo l'apertura di New York: resta poco mosso intorno a 106,3, con euro e sterlina +0,2%. Fonti: Reuters, MLQ.",
-   "prezzo": "Circa 106,3 (Reuters, mattina); euro a 1,0693 e sterlina a 1,2778, entrambe +0,2% alle 13:48 (MLQ)",
+   "direzione": "rialzista nel medio · pausa di fine anno",
+   "nota": "Dollaro in lieve calo nel giorno, ma +8,5% su anno (BullionVault via The Company Chronicle). Fonti: feed prezzi del sito, FXBrokerTrust (Reuters).",
+   "prezzo": "106,04 alle 18:33 (feed del sito), minimo di giornata 105,97 alle 16:15",
    "resistenze": [
-    "106,47 (massimo di ieri)",
-    "106,65 (massimo da 21 mesi, 16 dicembre)"
+    "106,35 (apertura di oggi)",
+    "106,47",
+    "106,65 (massimo da 21 mesi)"
    ],
    "supporti": [
-    "106,00 (tondo)",
-    "105,97 (minimo di ieri)"
+    "105,97 (minimo di oggi e di mercoledì)",
+    "105,50 (stima)"
    ]
   }
  ],
@@ -91,26 +92,81 @@
      "tipo": "freddo"
     }
    ],
-   "contesto": "Oggi non escono dati USA ad alto impatto: lo scenario serve a inquadrare la seduta corta. All'apertura vale il caso centrale: Wall Street sale poco (Nasdaq +0,7%, S&P 500 +0,5% alle 15:48), oro fermo fra 3.645 e 3.670, dollaro poco mosso. L'unico rischio di notizia resta la decisione di Trump sulla legge sui chip (scadenza 1° gennaio); dell'intervento di Cook non c'è conferma.",
+   "contesto": "Esito: ha vinto il caso centrale sui livelli. NQ fra 28.057,75 e 28.389,5 (sopra 28.278 prima della notizia), ES fino a 7.499,75, oro fra 3.621,4 e 3.663,4. Il fatto dello scenario «freddo» è arrivato verso le 18:38: Trump ha detto che firmerà la legge sui chip (non l'ha ancora firmata). Effetto limitato ai chip negli ultimi minuti (SOX −0,9%), indici in rialzo, oro fermo. La reazione piena, con l'eventuale risposta cinese, si vedrà alla riapertura di domenica sera.",
    "quando": "Gio 24 · 15:30–19:15 (nessun dato USA in calendario)",
    "titolo": "Seduta corta di vigilia e legge sui chip"
   }
  ],
  "news": [
   {
+   "ora": "21:31",
+   "titolo": "Oro spot a 3.635,8 dollari (+0,3%), argento a 42,50 (+1,2%); oro −19% e argento −40% su anno",
+   "fonte": "The Company Chronicle"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Wall Street chiude la vigilia in rialzo: S&P 500 +0,7% a 7.430,93, Nasdaq +0,6% a 25.187,15, Dow +0,9% a 50.539,15; Russell 2000 +0,5%",
+   "fonte": "The Company Chronicle, StockTitan"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Settimana di Natale: Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2%; VIX a 14,86",
+   "fonte": "The Company Chronicle"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Chip in calo nel finale dopo le parole di Trump: SOX −0,9%, ASML −1,5%, giù anche AMD, Micron, Intel, Arm; Nvidia +0,7%",
+   "fonte": "StockTitan, The Company Chronicle"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Megacap in rialzo: Microsoft +1,4%, Alphabet +1,2%, Apple +0,95%, Meta +0,9%; Tesla −0,1%",
+   "fonte": "Le Private Banker"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Acquisizioni: XPLR Infrastructure +96% (Ares paga 11 dollari per quota), Commerce.com +28% (Haveli a 4,15 dollari)",
+   "fonte": "StockTitan"
+  },
+  {
+   "ora": "18:38",
+   "titolo": "Trump a NBC: firmerà la legge sui controlli all'export di chip, «I'm not going to do a veto»; la firma arriverà «soon»",
+   "fonte": "CBS News, AP (PBS), StockTitan"
+  },
+  {
+   "ora": "18:38",
+   "titolo": "Pechino: la legge «deviates from the important common understandings», pronte contromisure; sul tavolo limiti alle terre rare",
+   "fonte": "AP (PBS), The Company Chronicle"
+  },
+  {
+   "ora": "16:01",
+   "titolo": "Bitcoin a circa 49.090 dollari (+4,1% da mercoledì sera); Strategy +5%",
+   "fonte": "StockTitan"
+  },
+  {
+   "ora": "15:15",
+   "titolo": "Petrolio, Brent a 90,1-90,5 dollari e WTI a 80,7, ancora in lieve calo dopo il −3,5% di mercoledì",
+   "fonte": "investingLive (via MQL5), Business Explainer"
+  },
+  {
+   "ora": "15:15",
+   "titolo": "Dollaro al minimo di giornata a 105,97 (DXY); oro future al massimo a 3.663,4",
+   "fonte": "Feed prezzi del sito"
+  },
+  {
+   "fonte": "TT (via Sweden Herald)",
    "ora": "15:48",
-   "titolo": "Wall Street apre in rialzo la seduta corta: Nasdaq +0,7%, S&P 500 +0,5%, Dow +0,6%; Nvidia +1%, Anthropic +3,5%",
-   "fonte": "TT (via Sweden Herald)"
+   "titolo": "Wall Street apre in rialzo la seduta corta: Nasdaq +0,7%, S&P 500 +0,5%, Dow +0,6%; Nvidia +1%, Anthropic +3,5%"
   },
   {
+   "fonte": "24/7 Wall St.",
    "ora": "15:18",
-   "titolo": "Premercato: Microsoft e Oracle in rialzo, energia indietro; VIX sotto 16",
-   "fonte": "24/7 Wall St."
+   "titolo": "Premercato: Microsoft e Oracle in rialzo, energia indietro; VIX sotto 16"
   },
   {
+   "fonte": "Yahoo Finance",
    "ora": "13:19",
-   "titolo": "Treasury a 10 anni al 5,03%, bitcoin a 48.197 dollari (+2,1%), oro future 3.656 (+1,0%), WTI 81,05",
-   "fonte": "Yahoo Finance"
+   "titolo": "Treasury a 10 anni al 5,03%, bitcoin a 48.197 dollari (+2,1%), oro future 3.656 (+1,0%), WTI 81,05"
   },
   {
    "fonte": "MLQ (dati CNBC)",
@@ -391,7 +447,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Probabilità di un rialzo a gennaio all'86,1% secondo i future sui Fed Funds (FXStreet, 24/12). Treasury a 10 anni al 5,01% stamattina (Investing.com). PCE di fondo di novembre 3,4% su anno.",
+   "nota": "Probabilità di un rialzo a gennaio intorno all'85% (CME FedWatch via The Company Chronicle). Treasury a 10 anni vicino al 5,03% in chiusura. Verbali della riunione di dicembre mercoledì 30.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri rialzi nelle proiezioni 2027"
@@ -433,6 +489,46 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "The Company Chronicle — Stocks end the Christmas Eve half-day higher",
+   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+  },
+  {
+   "titolo": "StockTitan — Stock market today live, 24 dicembre 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+  },
+  {
+   "titolo": "Le Private Banker — US stocks close Christmas Eve higher, S&P 500 +0.7% to 7,431",
+   "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
+  },
+  {
+   "titolo": "CBS News — Trump says he will sign export controls bill into law",
+   "url": "https://cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law"
+  },
+  {
+   "titolo": "PBS NewsHour (AP) — Trump says he'll sign chips export bill",
+   "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+  },
+  {
+   "titolo": "The Company Chronicle — Trump says he will not veto the chip export bill",
+   "url": "https://thecompanychronicle.com/story/trump-to-sign-chip-export-controls-bill-december-24-2026"
+  },
+  {
+   "titolo": "The Company Chronicle — Gold rises on Christmas Eve but sits 19% below a year ago",
+   "url": "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026"
+  },
+  {
+   "titolo": "FXBrokerTrust — Spot gold rebounds above US$3,650 as dollar rally pauses",
+   "url": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+  },
+  {
+   "titolo": "MQL5 (investingLive) — Crude oil extends losses: WTI $80.68, Brent $90.14",
+   "url": "https://www.mql5.com/en/blogs/post/786310"
+  },
+  {
+   "titolo": "Business Explainer — Oil falls as Trump holds off on Iran strikes",
+   "url": "https://businessexplainer.co.za/global/2026/12/24/oil-falls-as-trump-holds-off-on-iran-strikes/"
+  },
   {
    "titolo": "Sweden Herald (TT) — Wall Street stocks rise in early Christmas Eve trading",
    "url": "https://swedenherald.com/article/wall-street-stocks-rise-in-early-christmas-eve-trading-with-markets-open-for-a-half-day"
