@@ -1,15 +1,15 @@
 {
  "data": "2026-12-24",
  "etichetta": "Gio 24 · Vigilia di Natale, seduta corta",
- "aggiornato": "2026-12-24T13:58:00Z",
- "titolo": "Vigilia senza dati USA: future in lieve rialzo prima della seduta corta, oro sopra 3.650 e Trump ancora indeciso sulla legge sui chip.",
- "sintesi": "Nessun dato USA alle 14:30 (i sussidi sono usciti ieri: 181.000), quindi niente reazione da registrare: la mattina è stata tranquilla e in lieve rialzo. Londra ha chiuso la mezza seduta a +0,36% (FTSE 100 a 10.946,32, sesto rialzo di fila) con Imperial Brands +4,9% dopo che il consiglio si è detto pronto a raccomandare l'offerta da 40 sterline; Stoxx 600 +0,22% (MLQ, MT Newswires). I future USA salgono poco (S&P 500 +0,24% a 7.459 alle 13:38 italiane), il Treasury a 10 anni resta al 5,02-5,03% e il mercato prezza all'83-86% un rialzo Fed a gennaio; l'oro future ha toccato 3.670 in mattinata (+1,4%) ed è poi tornato verso 3.657, il Brent è a 90,2 dollari (−0,5%) e bitcoin sopra 48.000. Da qui conta la seduta corta di Wall Street (15:30-19:00), un possibile intervento della governatrice Fed Cook alle 15:30 (indicato da TipRanks, da confermare) e qualsiasi notizia su firma o veto della legge sui chip, che Trump deve decidere entro il 1° gennaio. Correzione rispetto al giro delle 08:45: il Brent non è a 87,9 ma intorno a 90,2 dollari (contratto di febbraio). Fonte non raggiungibile: il feed prezzi del sito è fermo all'01:21, i livelli vengono dalle fonti web citate. Bedroomtrader letto in questo giro: 35 titoli in prima pagina, tutti coperti.",
+ "aggiornato": "2026-12-24T14:55:00Z",
+ "titolo": "Wall Street apre la vigilia in rialzo (Nasdaq +0,7%), oro sopra 3.650 e nessuna notizia sulla legge sui chip: seduta corta fino alle 19:00.",
+ "sintesi": "Wall Street ha aperto la seduta corta in rialzo: alle 15:48 italiane Nasdaq +0,7%, S&P 500 +0,5% e Dow +0,6%, con Nvidia +1% e Anthropic +3,5% (TT via Sweden Herald); prima dell'apertura salivano Microsoft e Oracle, l'energia restava indietro (24/7 Wall St.). Il Treasury a 10 anni resta al 5,03% e il VIX a 15,6, il mercato prezza all'83-86% un rialzo Fed a gennaio; l'oro future è intorno a 3.656 (+1,0%) dopo il massimo del mattino a 3.670, il Brent sotto 90-90,2 dollari e bitcoin a 48.200 (+2,1%) (Yahoo Finance). Da qui alle 19:00 conta solo un eventuale annuncio di Trump su firma o veto della legge sui chip (scadenza 1° gennaio): finora nessuna novità. Il discorso di Cook delle 15:30 non risulta nel calendario Fed: probabilmente non c'è. Massimi e minimi della seduta USA non verificabili: il feed prezzi del sito è fermo all'01:21 e le fonti web danno solo le variazioni. Bedroomtrader non raggiungibile in questo giro (richiesta non autorizzata in tempo): restano coperti i 35 titoli letti alle 14:45.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "rialzista nel breve · ritraccia dal massimo del mattino",
-   "nota": "Salito fino a 3.670 in mattinata con dollaro fermo (DXY intorno a 106,3) e rendimenti al 5,02-5,03%, poi ha restituito circa 13 dollari. Finché tiene 3.640 il quadro della rimonta resta valido; con la liquidità di Natale gli strappi possono essere finti. Livelli sul future di febbraio, lo spot è circa 7-15 dollari più basso. Fonti: Yahoo Finance, Daily Letter, Reuters.",
-   "prezzo": "Future 3.670 (+1,42%) verso le 10:00 e 3.656,6 (+1,05%) a inizio pomeriggio (Yahoo Finance); spot 3.663 (+1,2%) alle 11:11 (Daily Letter)",
+   "direzione": "rialzista nel breve · laterale sotto il massimo del mattino",
+   "nota": "Dopo il massimo a 3.670 l'oro resta in un range stretto fra 3.645 e 3.670 sul future. Finché tiene 3.640 la rimonta resta valida; con i metalli che chiudono verso le 19:30 gli strappi a mercato sottile possono essere finti. Livelli sul future di febbraio, lo spot è circa 8-15 dollari più basso. Fonti: Yahoo Finance, Daily Letter, Mitrade.",
+   "prezzo": "Future 3.656,2 (+1,04%) e spot 3.647,4 (+0,84%) secondo Yahoo Finance; massimo del giorno sul future 3.670 in mattinata",
    "resistenze": [
     "3.670 (massimo del mattino sul future)",
     "3.680 circa (stima)",
@@ -23,9 +23,9 @@
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "rialzista nel breve · fermo in un range stretto prima dell'apertura",
-   "nota": "Mattina piatta dopo il rimbalzo di ieri. Trump continua a dire che la legge sui chip rischia una guerra commerciale e propone di proteggere solo i chip Blackwell e successivi: una notizia di veto sarebbe positiva per i chip, una firma negativa. Seduta di sole tre ore e mezza: volumi bassi. Fonti: Yahoo Finance, TipRanks, Social News XYZ (IANS).",
-   "prezzo": "Future 28.185 (+0,15%) verso le 10:00 (Yahoo Finance); Nasdaq 100 future +0,14% alle 12:41 (TipRanks)",
+   "direzione": "rialzista nel breve · apertura positiva, chip in rialzo",
+   "nota": "Apertura sopra la chiusura di ieri con Nvidia +1% e Anthropic +3,5%. Il massimo di martedì a 28.278 è la prima soglia: sopra, la seduta corta può allungare. Nessuna notizia sulla legge sui chip. Massimo e minimo della seduta non verificati (feed del sito fermo). Fonti: Sweden Herald (TT), Yahoo Finance, 24/7 Wall St.",
+   "prezzo": "Nasdaq Composite +0,7% alle 15:48 (TT); future Nasdaq 100 in premercato 28.229 (+0,31%, Yahoo Finance)",
    "resistenze": [
     "28.257,25 (massimo della notte, 00:25)",
     "28.278 (massimo di martedì)"
@@ -39,8 +39,8 @@
   {
    "asset": "ES (S&P 500)",
    "direzione": "rialzista nel breve · sopra i massimi della settimana",
-   "nota": "VIX a 15,6 stamattina (Yahoo Finance): poca paura e poca liquidità, rally di Natale con movimenti piccoli. Dow future +0,29%. Fonti: MLQ, Yahoo Finance.",
-   "prezzo": "Future 7.459 (+0,24%) alle 13:38 italiane (MLQ su dati CNBC); 7.453,75 (+0,16%) verso le 10:00 (Yahoo Finance)",
+   "nota": "VIX a 15,6, poca paura e poca liquidità: rally di Natale con movimenti piccoli. Dow +0,6% in avvio. Massimo e minimo della seduta non verificati. Fonti: Sweden Herald (TT), Yahoo Finance.",
+   "prezzo": "S&P 500 +0,5% alle 15:48 (TT); future 7.460 (+0,25%) in premercato (Yahoo Finance)",
    "resistenze": [
     "7.464,5 (massimo della notte, 00:25)",
     "7.480 circa (stima)"
@@ -54,7 +54,7 @@
   {
    "asset": "DXY",
    "direzione": "rialzista · leggermente più debole oggi, sotto i massimi da 21 mesi",
-   "nota": "Il dollaro cede un paio di decimi su euro e sterlina in una giornata senza dati; resta verso il rialzo annuo più forte da quattro anni (oltre +8%). Fonti: Reuters, MLQ, Business Recorder.",
+   "nota": "Nessun dato nuovo sul dollaro dopo l'apertura di New York: resta poco mosso intorno a 106,3, con euro e sterlina +0,2%. Fonti: Reuters, MLQ.",
    "prezzo": "Circa 106,3 (Reuters, mattina); euro a 1,0693 e sterlina a 1,2778, entrambe +0,2% alle 13:48 (MLQ)",
    "resistenze": [
     "106,47 (massimo di ieri)",
@@ -73,79 +73,94 @@
      "condizione": "Notizia di veto o di modifiche alla legge sui chip",
      "effetto": "Chip in rialzo: NQ sopra 28.278 verso 28.400 (stima), ES sopra 7.464,5; oro poco mosso, sopra 3.640.",
      "nome": "Trump annuncia il veto o un rinvio",
-     "prob": "~12% (stima) che arrivi oggi",
+     "prob": "~10% (stima) che arrivi oggi",
      "tipo": "caldo"
     },
     {
      "condizione": "Nessun annuncio sulla legge, mercato tranquillo",
      "effetto": "Movimenti stretti: NQ fra 28.000 e 28.278, ES fra 7.434,5 e 7.480 (stima), oro fra 3.640 e 3.670 (future).",
      "nome": "Nessuna notizia, rally di Natale a volumi bassi",
-     "prob": "~75% (stima)",
+     "prob": "~80% (stima)",
      "tipo": "linea"
     },
     {
      "condizione": "Firma della legge o contromisura cinese ufficiale",
      "effetto": "Vendite sui chip: NQ sotto 28.000 verso 27.936 e 27.701, ES verso 7.407,75; oro in rialzo come bene rifugio sopra 3.680.",
      "nome": "Trump firma la legge o la Cina annuncia il blocco delle terre rare",
-     "prob": "~13% (stima) che arrivi oggi",
+     "prob": "~10% (stima) che arrivi oggi",
      "tipo": "freddo"
     }
    ],
-   "contesto": "Oggi non escono dati USA ad alto impatto: questo scenario serve solo a inquadrare la seduta corta. Alle 14:45 il mercato è ancora sui massimi della settimana con movimenti piccoli (S&P 500 future +0,24%, NQ +0,15%), l'oro ha ritracciato da 3.670 a circa 3.657 e il dollaro è poco mosso. L'unico rischio di notizia resta la decisione di Trump sulla legge sui chip (scadenza 1° gennaio), più l'eventuale intervento di Cook alle 15:30.",
+   "contesto": "Oggi non escono dati USA ad alto impatto: lo scenario serve a inquadrare la seduta corta. All'apertura vale il caso centrale: Wall Street sale poco (Nasdaq +0,7%, S&P 500 +0,5% alle 15:48), oro fermo fra 3.645 e 3.670, dollaro poco mosso. L'unico rischio di notizia resta la decisione di Trump sulla legge sui chip (scadenza 1° gennaio); dell'intervento di Cook non c'è conferma.",
    "quando": "Gio 24 · 15:30–19:15 (nessun dato USA in calendario)",
    "titolo": "Seduta corta di vigilia e legge sui chip"
   }
  ],
  "news": [
   {
-   "ora": "14:00",
-   "titolo": "Future USA in lieve rialzo prima della seduta corta: S&P 500 +0,24% a 7.459, Dow +0,29%",
-   "fonte": "MLQ (dati CNBC)"
+   "ora": "15:48",
+   "titolo": "Wall Street apre in rialzo la seduta corta: Nasdaq +0,7%, S&P 500 +0,5%, Dow +0,6%; Nvidia +1%, Anthropic +3,5%",
+   "fonte": "TT (via Sweden Herald)"
   },
   {
-   "ora": "13:38",
-   "titolo": "Petrolio, Brent di febbraio a 90,21 dollari (−0,49%); WTI a 81,0",
-   "fonte": "MLQ, Yahoo Finance"
+   "ora": "15:18",
+   "titolo": "Premercato: Microsoft e Oracle in rialzo, energia indietro; VIX sotto 16",
+   "fonte": "24/7 Wall St."
   },
   {
-   "ora": "13:30",
-   "titolo": "Londra chiude la mezza seduta: FTSE 100 +0,36% a 10.946,32, sesto rialzo di fila; Stoxx 600 +0,22% a 658,49, CAC 40 +0,32%",
-   "fonte": "MLQ, MT Newswires (Yahoo Finance)"
-  },
-  {
-   "ora": "13:30",
-   "titolo": "Imperial Brands +4,9%: il consiglio è pronto a raccomandare l'offerta finale da 40 sterline di Altria e Japan Tobacco (30,2 miliardi di sterline)",
-   "fonte": "MT Newswires (Yahoo Finance), MLQ"
-  },
-  {
-   "ora": "13:30",
-   "titolo": "Anglo American +1,2%: prorogata di 15 giorni lavorativi la sospensione della miniera di rame Los Bronces in Cile",
-   "fonte": "MT Newswires (Yahoo Finance), MLQ"
-  },
-  {
-   "ora": "13:37",
-   "titolo": "Legge sui chip: Trump teme una «guerra commerciale su larga scala», propone di bloccare solo i Blackwell e i chip futuri; decisione entro il 1° gennaio",
-   "fonte": "Social News XYZ (IANS), TechSpot"
-  },
-  {
-   "ora": "12:41",
-   "titolo": "Fed, il FedWatch del CME vede all'83% un rialzo a gennaio a 4,25-4,50%; Treasury a 10 anni al 5,02%",
-   "fonte": "TipRanks"
-  },
-  {
-   "ora": "11:11",
-   "titolo": "Oro spot a 3.663 dollari (+1,2%); il future di febbraio tocca 3.670 (+1,4%)",
-   "fonte": "Daily Letter, Yahoo Finance"
-  },
-  {
-   "ora": "10:00",
-   "titolo": "Bitcoin a 48.043 dollari (+1,7%); VIX a 15,6",
+   "ora": "13:19",
+   "titolo": "Treasury a 10 anni al 5,03%, bitcoin a 48.197 dollari (+2,1%), oro future 3.656 (+1,0%), WTI 81,05",
    "fonte": "Yahoo Finance"
   },
   {
+   "fonte": "MLQ (dati CNBC)",
+   "ora": "14:00",
+   "titolo": "Future USA in lieve rialzo prima della seduta corta: S&P 500 +0,24% a 7.459, Dow +0,29%"
+  },
+  {
+   "fonte": "MLQ, Yahoo Finance",
+   "ora": "13:38",
+   "titolo": "Petrolio, Brent di febbraio a 90,21 dollari (−0,49%); WTI a 81,0"
+  },
+  {
+   "fonte": "MLQ, MT Newswires (Yahoo Finance)",
+   "ora": "13:30",
+   "titolo": "Londra chiude la mezza seduta: FTSE 100 +0,36% a 10.946,32, sesto rialzo di fila; Stoxx 600 +0,22% a 658,49, CAC 40 +0,32%"
+  },
+  {
+   "fonte": "MT Newswires (Yahoo Finance), MLQ",
+   "ora": "13:30",
+   "titolo": "Imperial Brands +4,9%: il consiglio è pronto a raccomandare l'offerta finale da 40 sterline di Altria e Japan Tobacco (30,2 miliardi di sterline)"
+  },
+  {
+   "fonte": "MT Newswires (Yahoo Finance), MLQ",
+   "ora": "13:30",
+   "titolo": "Anglo American +1,2%: prorogata di 15 giorni lavorativi la sospensione della miniera di rame Los Bronces in Cile"
+  },
+  {
+   "fonte": "Social News XYZ (IANS), TechSpot",
+   "ora": "13:37",
+   "titolo": "Legge sui chip: Trump teme una «guerra commerciale su larga scala», propone di bloccare solo i Blackwell e i chip futuri; decisione entro il 1° gennaio"
+  },
+  {
+   "fonte": "TipRanks",
+   "ora": "12:41",
+   "titolo": "Fed, il FedWatch del CME vede all'83% un rialzo a gennaio a 4,25-4,50%; Treasury a 10 anni al 5,02%"
+  },
+  {
+   "fonte": "Daily Letter, Yahoo Finance",
+   "ora": "11:11",
+   "titolo": "Oro spot a 3.663 dollari (+1,2%); il future di febbraio tocca 3.670 (+1,4%)"
+  },
+  {
+   "fonte": "Yahoo Finance",
    "ora": "10:00",
-   "titolo": "Ucraina e Russia, tregua di Natale di tre giorni fino al 26 dicembre",
-   "fonte": "MT Newswires (Yahoo Finance)"
+   "titolo": "Bitcoin a 48.043 dollari (+1,7%); VIX a 15,6"
+  },
+  {
+   "fonte": "MT Newswires (Yahoo Finance)",
+   "ora": "10:00",
+   "titolo": "Ucraina e Russia, tregua di Natale di tre giorni fino al 26 dicembre"
   },
   {
    "fonte": "FXStreet, Investing.com",
@@ -418,6 +433,26 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "Sweden Herald (TT) — Wall Street stocks rise in early Christmas Eve trading",
+   "url": "https://swedenherald.com/article/wall-street-stocks-rise-in-early-christmas-eve-trading-with-markets-open-for-a-half-day"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today, 24 dicembre 2026",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+  },
+  {
+   "titolo": "24/7 Wall St. — Nasdaq Composite today: trade truce spurs tech before the opening bell",
+   "url": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/"
+  },
+  {
+   "titolo": "Yahoo Finance — Gold price today on December 24, 2026",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-24-110915832.html"
+  },
+  {
+   "titolo": "Mitrade — Gold price analysis, 24 dicembre 2026",
+   "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-rebounds-mixed-us-data-christmas"
+  },
   {
    "titolo": "MLQ — FTSE 100 and STOXX 600 edge higher in Christmas Eve half day as Xetra shuts",
    "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"

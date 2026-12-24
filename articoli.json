@@ -1,6 +1,41 @@
 {
- "aggiornato": "2026-12-24T13:58:00Z",
+ "aggiornato": "2026-12-24T14:55:00Z",
  "articoli": [
+  {
+   "id": "2026-12-24-apertura-wall-street",
+   "t": "2026-12-24T14:48:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street apre la vigilia in rialzo, il Nasdaq guida",
+   "sottotitolo": "Seduta corta fino alle 19:00 italiane: Nvidia +1%, Anthropic +3,5%",
+   "testo": [
+    "Wall Street ha aperto in rialzo la seduta di vigilia, che dura solo tre ore e mezza. Alle 15:48 italiane il Nasdaq Composite saliva dello 0,7%, l'S&P 500 dello 0,5% e il Dow dello 0,6%, secondo l'agenzia svedese TT. Nvidia guadagnava l'1% e Anthropic il 3,5%.",
+    "Prima della campanella i future erano già positivi di due-tre decimi (S&P 500 a 7.460, Nasdaq 100 a 28.229 secondo Yahoo Finance), con Microsoft e Oracle in rialzo e l'energia indietro (24/7 Wall St.). Il clima resta quello della tregua commerciale con la Cina prorogata fino a luglio 2027.",
+    "Sullo sfondo, il Treasury a 10 anni resta al 5,03% e il VIX a 15,6: tassi alti ma poca paura. La legge sui chip è ancora sul tavolo di Trump, che deve decidere entro il 1° gennaio; finora nessuna novità."
+   ],
+   "perche": "Con volumi bassi e chiusura alle 19:00 (future su indici fermi verso le 19:15) i movimenti sono piccoli ma una notizia sulla legge sui chip potrebbe muovere molto NQ. Gli indici entrano nel ponte di Natale vicino ai massimi della settimana.",
+   "livelli": [
+    "NQ: 28.278 (massimo di martedì) sopra, 28.156,75 e 28.000 sotto",
+    "ES: 7.464,5 e 7.480 (stima) sopra, 7.447,25 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Sweden Herald (TT) — Wall Street stocks rise in early Christmas Eve trading",
+     "url": "https://swedenherald.com/article/wall-street-stocks-rise-in-early-christmas-eve-trading-with-markets-open-for-a-half-day"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 24 dicembre 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+     "titolo": "24/7 Wall St. — Nasdaq Composite today: trade truce spurs tech",
+     "url": "https://247wallst.com/investing/2026/12/24/nasdaq-composite-today-trade-truce-spurs-tech-before-the-opening-bell/"
+    }
+   ]
+  },
   {
    "id": "2026-12-24-legge-chip-veto",
    "t": "2026-12-24T13:37:00Z",
