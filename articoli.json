@@ -1,6 +1,143 @@
 {
- "aggiornato": "2026-12-24T07:56:58Z",
+ "aggiornato": "2026-12-24T13:58:00Z",
  "articoli": [
+  {
+   "id": "2026-12-24-legge-chip-veto",
+   "t": "2026-12-24T13:37:00Z",
+   "categoria": "macro",
+   "titolo": "Legge sui chip: Trump verso il veto? La Cina tiene pronte le terre rare",
+   "sottotitolo": "Il presidente propone di proteggere solo i chip Blackwell e successivi; decisione entro il 1° gennaio",
+   "testo": [
+    "La legge sui controlli all'export di chip (Export Controls Modernization Act, che unisce tre provvedimenti fra cui il MATCH Act) è passata all'unanimità al Senato il 20 dicembre e alla Camera 331 a 0 il 21. Trump non l'ha né firmata né bloccata: ha tempo fino alle 23:59 del 1° gennaio.",
+    "Al Wall Street Journal Trump ha scritto che firmarla porterebbe probabilmente a una «guerra commerciale su larga scala». La sua alternativa: proteggere solo i chip Blackwell e quelli più avanzati che verranno, e vendere il resto alla Cina. Un voto per superare un eventuale veto è considerato improbabile: il Congresso è fermo fino al 3 gennaio.",
+    "Dall'altra parte la Cina, secondo Reuters, valuta un blocco totale dell'export di terre rare se la legge entra in vigore, e il ministero del Commercio ha minacciato ritorsioni."
+   ],
+   "perche": "È l'unico grande rischio di notizia nei giorni di festa: un veto spingerebbe i chip e NQ, una firma potrebbe far scattare la risposta cinese, con vendite sui chip e acquisti di oro come rifugio.",
+   "livelli": [
+    "NQ: 28.278 (sopra, scenario veto), 28.000 e 27.701 (sotto, scenario firma)",
+    "XAUUSD (future): 3.670 e 3.700 in caso di tensione"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Social News XYZ (IANS) — Trump signals he may veto AI chip export curbs",
+     "url": "https://www.socialnews.xyz/2026/12/24/trump-signals-he-may-veto-ai-chip-export-curbs-warning-of-large-scale-trade-war/"
+    },
+    {
+     "titolo": "TechSpot — Trump pushes back against chip export bill",
+     "url": "https://www.techspot.com/news/115099-trump-pushes-back-against-chip-export-bill-china.html"
+    },
+    {
+     "titolo": "Chip Dispatch — Trump weighs veto path as China threatens rare earth ban",
+     "url": "https://chipdispatch.com/articles/trump-weighs-veto-path-as-china-threatens-rare-earth-ban-over-chip-bill"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-premercato-usa",
+   "t": "2026-12-24T12:38:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street verso una seduta corta in lieve rialzo",
+   "sottotitolo": "Future S&P 500 +0,24%, Treasury al 5,02%: oggi si chiude alle 19:00 italiane",
+   "testo": [
+    "Alle 13:38 italiane il future sull'S&P 500 è a 7.459 (+0,24%) e quello sul Dow sale dello 0,29%, secondo i dati CNBC riportati da MLQ. Il future sul Nasdaq 100 era a 28.185 (+0,15%) verso le 10:00 (Yahoo Finance). Il VIX è a 15,6.",
+    "La spinta arriva ancora dalla proroga di sei mesi della tregua commerciale con la Cina e dal rimbalzo dei chip di ieri. Il freno sono i tassi: il Treasury a 10 anni resta al 5,02-5,03% e il FedWatch del CME vede all'83% un rialzo a gennaio (TipRanks).",
+    "Oggi Wall Street chiude alle 13:00 di New York (19:00 italiane) e i future su indici si fermano poco dopo; domani mercati chiusi per Natale. TipRanks segnala un intervento della governatrice Fed Lisa Cook alle 15:30 italiane."
+   ],
+   "perche": "Con tre ore e mezza di seduta e volumi bassi i movimenti sono piccoli ma le finte rotture sono frequenti. Il rendimento al 5% resta il tetto per indici e oro.",
+   "livelli": [
+    "ES: 7.464,5 massimo della notte, 7.447,25 supporto",
+    "NQ: 28.257 e 28.278 resistenze, 28.000 supporto"
+   ],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — FTSE 100 and STOXX 600 edge higher in Christmas Eve half day",
+     "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+    },
+    {
+     "titolo": "TipRanks — Wall Street enters 3.5-hour Christmas Eve session",
+     "url": "https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs"
+    },
+    {
+     "titolo": "Yahoo Finance (Investing.com) — quotazioni di mercato",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-petrolio",
+   "t": "2026-12-24T12:38:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio ancora debole: Brent poco sopra 90 dollari",
+   "sottotitolo": "Dopo il −3,5% di ieri il greggio scende ancora di mezzo punto nella mattina di vigilia",
+   "testo": [
+    "Il Brent di febbraio è a 90,21 dollari al barile alle 13:38 italiane, in calo di 44 centesimi (−0,49%), secondo i dati raccolti da MLQ. Il WTI è intorno a 81 dollari (−0,3% verso le 10:00, Yahoo Finance). Ieri il Brent aveva chiuso a 90,65 dollari, giù del 3,5%.",
+    "Il calo continua dopo che Trump ha escluso nuove azioni militari immediate contro l'Iran, e dopo che le scorte USA sono salite invece di scendere. Nella mattina di oggi un primo dato riportato qui indicava il Brent vicino a 88 dollari: il valore verificato sul contratto di febbraio è invece intorno a 90.",
+    "A Londra BP perde lo 0,4% nella mezza seduta di vigilia."
+   ],
+   "perche": "Il petrolio più basso raffredda le attese di inflazione e aiuta i titoli di crescita. Un nuovo incidente nel Golfo può invertire il movimento anche a mercati chiusi.",
+   "livelli": [
+    "Brent: 90,65 (chiusura di ieri), 90 (tondo), 88 circa (stima)",
+    "WTI: 81 (area di oggi), 80 (tondo, stima)"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — FTSE 100 and STOXX 600 edge higher in Christmas Eve half day",
+     "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+    },
+    {
+     "titolo": "Yahoo Finance (Investing.com) — British stocks rise in Christmas Eve half-day trade",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html"
+    },
+    {
+     "titolo": "Reuters (via House of Saud) — Brent crude settles at $90.65",
+     "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-europa-vigilia",
+   "t": "2026-12-24T12:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Londra chiude la vigilia al sesto rialzo di fila",
+   "sottotitolo": "FTSE 100 +0,36% nella mezza seduta, Stoxx 600 +0,22%; Francoforte e Milano chiuse",
+   "testo": [
+    "Il FTSE 100 ha chiuso la mezza seduta di vigilia a 10.946,32 punti, in rialzo di 38,9 punti (+0,36%): è il sesto rialzo consecutivo. Il FTSE 250 ha guadagnato lo 0,42%. Lo Stoxx 600 è salito dello 0,22% a 658,49, il CAC 40 dello 0,32% a 8.382,20; Xetra, la Borsa svizzera e Piazza Affari erano chiuse.",
+    "In testa Imperial Brands (+4,9%) per l'offerta di Altria e Japan Tobacco; bene anche Endeavour Mining (+1,8%), sostenuta dall'oro, e Anglo American (+1,2%), nonostante la proroga di altri 15 giorni lavorativi dello stop alla miniera di rame Los Bronces in Cile. HSBC +1,0%; in calo BT, Experian e BP.",
+    "Il rendimento del gilt decennale è sceso di 2,2 punti base al 5,036%; la sterlina sale dello 0,2% a 1,278 dollari. Londra riapre martedì 29 dicembre."
+   ],
+   "perche": "L'Europa ai massimi da settimane conferma che il clima di fine anno è positivo: per gli indici USA è un sostegno, ma con volumi molto bassi. La sterlina più forte toglie un po' di spinta al dollaro.",
+   "livelli": [
+    "FTSE 100: 10.946 (chiusura), 11.000 (tondo, stima)",
+    "DXY: 106,3 circa, 106,47 resistenza"
+   ],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "MLQ — FTSE 100 and STOXX 600 edge higher in Christmas Eve half day as Xetra shuts",
+     "url": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+    },
+    {
+     "titolo": "Yahoo Finance (MT Newswires) — UK's FTSE 100 closes holiday week in green",
+     "url": "https://uk.finance.yahoo.com/news/uk-apos-ftse-100-closes-125136613.html"
+    }
+   ]
+  },
   {
    "id": "2026-12-24-oro",
    "t": "2026-12-24T07:25:00Z",
@@ -10,11 +147,13 @@
    "testo": [
     "L'oro ha continuato a salire nella notte: lo spot è arrivato a circa 3.657 dollari l'oncia (+0,9%) e il future di febbraio a 3.672,4 (+1,5%), secondo le quotazioni di Investing.com e FXStreet. Ieri il future aveva toccato il minimo di 3.581,6 alle 16:15 italiane e poi aveva chiuso a 3.639,8.",
     "La salita avviene con il dollaro quasi fermo (DXY 106,25) e i rendimenti del Treasury a 10 anni ancora intorno al 5%. Anche il rame è salito dello 0,5%, a 5,537 dollari la libbra.",
-    "Il quadro dell'anno resta difficile per il metallo: a inizio settimana lo spot era sceso ai minimi da tre settimane, con il dollaro forte e le attese di un rialzo della Fed a gennaio, ora all'86%."
+    "Il quadro dell'anno resta difficile per il metallo: a inizio settimana lo spot era sceso ai minimi da tre settimane, con il dollaro forte e le attese di un rialzo della Fed a gennaio, ora all'86%.",
+    "Aggiornamento delle 14:45: il future di febbraio ha toccato 3.670 dollari verso le 10:00 (+1,42%, Yahoo Finance) e lo spot 3.663 (+1,2%, Daily Letter). A inizio pomeriggio il future è tornato verso 3.656,6 (+1,05%), sempre sopra il massimo di ieri a 3.640,8."
    ],
    "perche": "Con la seduta americana corta e il ponte di Natale, l'oro può muoversi a strappi. Sopra il massimo di ieri il recupero resta valido; un ritorno sotto 3.622 riaprirebbe la strada verso i minimi della settimana.",
    "livelli": [
-    "Oro (future): 3.680 circa e 3.700 sopra (stime); 3.644,3, 3.640,8 e 3.622 sotto"
+    "XAUUSD (future): 3.670 massimo di oggi, 3.680 e 3.700 (stime)",
+    "XAUUSD (future): 3.640,8 massimo di ieri, 3.622 supporto"
    ],
    "asset": [
     "XAUUSD"
@@ -35,6 +174,14 @@
     {
      "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "Daily Letter — Gold rises 1.2 percent to 3,663 dollars",
+     "url": "https://dailyletter.us/story/gold-rises-1-2-percent-3663-dollars-dow-futures-gain-150-points-1-pm-christmas-eve-close"
+    },
+    {
+     "titolo": "Yahoo Finance — quotazioni GC=F",
+     "url": "https://uk.finance.yahoo.com/news/uk-apos-ftse-100-closes-125136613.html"
     }
    ]
   },
@@ -47,7 +194,8 @@
    "testo": [
     "Bitcoin è salito a 47.880 dollari (+1,2%) nella notte, secondo FXStreet, sopra l'area di 46.500 dove si era fermato nel fine settimana.",
     "Venerdì 25 alle 08:00 UTC (09:00 italiane) scadono su Deribit le opzioni trimestrali di Natale: domenica scorsa risultavano aperti circa 209.900 BTC, con più call che put (rapporto 0,73). Le put più grandi sono a 40.000, 35.000 e 45.000 dollari, le call a 80.000 e 60.000.",
-    "Gli ETF su bitcoin hanno avuto sei sedute di uscite fra il 10 e il 17 dicembre, per circa 1,15 miliardi, e un piccolo ingresso il 18. Il sentimento resta di paura estrema."
+    "Gli ETF su bitcoin hanno avuto sei sedute di uscite fra il 10 e il 17 dicembre, per circa 1,15 miliardi, e un piccolo ingresso il 18. Il sentimento resta di paura estrema.",
+    "In mattinata bitcoin è salito a 48.043 dollari (+1,7%) secondo le quotazioni di Yahoo Finance verso le 10:00 italiane."
    ],
    "perche": "Una scadenza così grande con mercati tradizionali chiusi può creare movimenti bruschi. Bitcoin si muove ancora insieme al Nasdaq: un rialzo dei chip lo aiuta.",
    "livelli": [
@@ -68,6 +216,10 @@
     {
      "titolo": "BBN Times — Bitcoin holds near $46,500 as ETF outflows pause",
      "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
+    },
+    {
+     "titolo": "Yahoo Finance (Investing.com) — quotazioni di mercato",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/british-stocks-rise-christmas-eve-085037987.html"
     }
    ]
   },
@@ -119,7 +271,8 @@
    "sottotitolo": "Circa 30 miliardi di sterline in contanti. Scadenza per l'offerta vincolante spostata al 15 gennaio.",
    "testo": [
     "Altria e Japan Tobacco hanno presentato quella che definiscono la proposta finale per Imperial Brands: 40 sterline per azione in contanti, per un valore di circa 30 miliardi di sterline. Per ora non è un'offerta vincolante.",
-    "È il quarto tentativo in poche settimane: le proposte precedenti erano a 36,40 sterline (12 dicembre), 37,40 (15 dicembre) e 38 sterline, e le prime due erano state respinte dal consiglio di Imperial. La scadenza entro cui i due gruppi devono presentare un'offerta formale o rinunciare è stata spostata al 15 gennaio."
+    "È il quarto tentativo in poche settimane: le proposte precedenti erano a 36,40 sterline (12 dicembre), 37,40 (15 dicembre) e 38 sterline, e le prime due erano state respinte dal consiglio di Imperial. La scadenza entro cui i due gruppi devono presentare un'offerta formale o rinunciare è stata spostata al 15 gennaio.",
+    "Nella mezza seduta di oggi il titolo ha guadagnato il 4,87% a 3.835 pence, il migliore del FTSE 100: il consiglio si è detto pronto («minded to recommend») a raccomandare l'offerta in contanti da 40 sterline, che vale l'azienda 30,2 miliardi di sterline. British American Tobacco ha perso lo 0,99%."
    ],
    "perche": "È una delle operazioni più grandi dell'anno in Europa e muove il settore del tabacco a Londra e Altria a Wall Street. Non tocca direttamente oro e indici USA, ma conferma l'appetito per acquisizioni a fine anno.",
    "livelli": [],
@@ -138,38 +291,10 @@
     {
      "titolo": "Morningstar (Alliance News) — Altria, Japan Tobacco raise Imperial Brands offer",
      "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797451843329844600/altria-japan-tobacco-raise-imperial-brands-offer-to-gbp38-per-share"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-24-petrolio",
-   "t": "2026-12-24T07:00:00Z",
-   "categoria": "materie",
-   "titolo": "Petrolio ancora in calo: Brent vicino a 88 dollari",
-   "sottotitolo": "Pesa la frase di Trump sull'Iran. Il rischio Hormuz resta, ma il mercato va verso la pausa di Natale.",
-   "testo": [
-    "Il Brent scambia intorno a 87,9 dollari al barile (−0,6%) e il WTI a 81 (−0,4%), secondo le quotazioni di stamattina riportate da The Market Reporter e Investing.com. Ieri il Brent aveva già perso il 3,5%, chiudendo a 90,65 sul contratto allora di riferimento.",
-    "Il calo è legato alle parole di Trump, che ha escluso nuove azioni militari immediate contro l'Iran, e all'aumento a sorpresa delle scorte USA. A inizio settimana il Brent era tornato a 94 dollari per gli attacchi alle petroliere nelle acque irachene e agli impianti sauditi."
-   ],
-   "perche": "Il petrolio più basso raffredda le attese di inflazione e aiuta i titoli di crescita. Un nuovo incidente nel Golfo può invertire il movimento anche a mercati chiusi.",
-   "livelli": [
-    "Brent: 90,65 sopra (chiusura di ieri); 87 circa sotto (stima)"
-   ],
-   "asset": [
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "The Market Reporter — Asian markets: chip stocks lead Christmas Eve rally",
-     "url": "https://www.themarketreporter.co.uk/a/811cce1d/ftse-100-live-asian-markets-chip-stocks-lead-christmas-eve-rally-as-us-a"
     },
     {
-     "titolo": "Investing.com — Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
-     "url": "https://investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
-    },
-    {
-     "titolo": "OilPrice.com — Brent surges to $94 in pre-Christmas rally",
-     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+     "titolo": "Yahoo Finance (MT Newswires) — UK's FTSE 100 closes holiday week in green",
+     "url": "https://uk.finance.yahoo.com/news/uk-apos-ftse-100-closes-125136613.html"
     }
    ]
   },
