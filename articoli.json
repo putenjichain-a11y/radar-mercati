@@ -1,6 +1,251 @@
 {
- "aggiornato": "2026-12-23T21:55:55Z",
+ "aggiornato": "2026-12-24T07:56:58Z",
  "articoli": [
+  {
+   "id": "2026-12-24-oro",
+   "t": "2026-12-24T07:25:00Z",
+   "categoria": "materie",
+   "titolo": "L'oro allunga la rimonta e torna verso 3.660 dollari",
+   "sottotitolo": "Spot +0,9% stanotte, dopo il minimo di ieri a 3.581,6 sul future. Il dollaro si ferma.",
+   "testo": [
+    "L'oro ha continuato a salire nella notte: lo spot è arrivato a circa 3.657 dollari l'oncia (+0,9%) e il future di febbraio a 3.672,4 (+1,5%), secondo le quotazioni di Investing.com e FXStreet. Ieri il future aveva toccato il minimo di 3.581,6 alle 16:15 italiane e poi aveva chiuso a 3.639,8.",
+    "La salita avviene con il dollaro quasi fermo (DXY 106,25) e i rendimenti del Treasury a 10 anni ancora intorno al 5%. Anche il rame è salito dello 0,5%, a 5,537 dollari la libbra.",
+    "Il quadro dell'anno resta difficile per il metallo: a inizio settimana lo spot era sceso ai minimi da tre settimane, con il dollaro forte e le attese di un rialzo della Fed a gennaio, ora all'86%."
+   ],
+   "perche": "Con la seduta americana corta e il ponte di Natale, l'oro può muoversi a strappi. Sopra il massimo di ieri il recupero resta valido; un ritorno sotto 3.622 riaprirebbe la strada verso i minimi della settimana.",
+   "livelli": [
+    "Oro (future): 3.680 circa e 3.700 sopra (stime); 3.644,3, 3.640,8 e 3.622 sotto"
+   ],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
+    },
+    {
+     "titolo": "FXStreet — CNH rallies on 6-month trade truce extension and stronger CNY fixing",
+     "url": "https://fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725"
+    },
+    {
+     "titolo": "OilPrice.com — Brent surges to $94 in pre-Christmas rally",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-bitcoin",
+   "t": "2026-12-24T07:25:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin risale verso 48.000 dollari prima della scadenza di Natale",
+   "sottotitolo": "+1,2% stanotte. Venerdì alle 09:00 italiane scadono opzioni per circa 210.000 BTC.",
+   "testo": [
+    "Bitcoin è salito a 47.880 dollari (+1,2%) nella notte, secondo FXStreet, sopra l'area di 46.500 dove si era fermato nel fine settimana.",
+    "Venerdì 25 alle 08:00 UTC (09:00 italiane) scadono su Deribit le opzioni trimestrali di Natale: domenica scorsa risultavano aperti circa 209.900 BTC, con più call che put (rapporto 0,73). Le put più grandi sono a 40.000, 35.000 e 45.000 dollari, le call a 80.000 e 60.000.",
+    "Gli ETF su bitcoin hanno avuto sei sedute di uscite fra il 10 e il 17 dicembre, per circa 1,15 miliardi, e un piccolo ingresso il 18. Il sentimento resta di paura estrema."
+   ],
+   "perche": "Una scadenza così grande con mercati tradizionali chiusi può creare movimenti bruschi. Bitcoin si muove ancora insieme al Nasdaq: un rialzo dei chip lo aiuta.",
+   "livelli": [
+    "BTC: 48.002 e 50.000 sopra; 45.900, 45.000 e 44.000 sotto (CryptoTicker, BBN Times)"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXStreet — CNH rallies on 6-month trade truce extension and stronger CNY fixing",
+     "url": "https://fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725"
+    },
+    {
+     "titolo": "CryptoTicker — Christmas options expiry: can Bitcoin hold $46,000?",
+     "url": "https://cryptoticker.io/en/bitcoin-price-christmas-options-expiry-46000/"
+    },
+    {
+     "titolo": "BBN Times — Bitcoin holds near $46,500 as ETF outflows pause",
+     "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-asia-chip",
+   "t": "2026-12-24T07:24:00Z",
+   "categoria": "azionario",
+   "breaking": true,
+   "titolo": "Vigilia di Natale in rialzo in Asia: i chip seguono Nvidia e la tregua con la Cina",
+   "sottotitolo": "Taiwan +1,9% con TSMC +2,7%, Nikkei sopra 60.500. Future USA appena positivi prima della seduta corta.",
+   "testo": [
+    "Le Borse asiatiche hanno aperto la vigilia di Natale in rialzo, spinte dai semiconduttori dopo il rimbalzo di Wall Street di ieri. Il Taiex di Taiwan ha guadagnato l'1,9% con TSMC +2,7%; il Nikkei è salito dello 0,5% a 60.517, il Kospi dello 0,6% e l'Hang Seng dello 0,2%, mentre Shanghai è rimasta quasi ferma (−0,1%).",
+    "Il clima è stato aiutato dalla proroga di sei mesi della tregua commerciale fra Stati Uniti e Cina, ora valida fino al 10 luglio 2027. Ieri a New York Nvidia aveva recuperato il 4,4%, Broadcom il 2,8% e AMD il 2,5%.",
+    "I future americani si muovono poco: S&P 500 +0,2% e Nasdaq 100 tra +0,1% e +0,2% durante la notte. Oggi Wall Street chiude alle 19:00 italiane, Francoforte e Milano restano chiuse e venerdì i mercati sono fermi per Natale."
+   ],
+   "perche": "Con poca liquidità anche notizie piccole possono muovere molto gli indici. Il rimbalzo dei chip regge finché Trump non decide sulla legge che limita l'export verso la Cina (scadenza 1° gennaio).",
+   "livelli": [
+    "NQ (future): 28.257,25 sopra (massimo della notte), poi 28.278; 28.156,75 e 28.000 sotto",
+    "ES (future): 7.464,5 sopra; 7.447,25 e 7.434,5 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Market Reporter — Asian markets: chip stocks lead Christmas Eve rally",
+     "url": "https://www.themarketreporter.co.uk/a/811cce1d/ftse-100-live-asian-markets-chip-stocks-lead-christmas-eve-rally-as-us-a"
+    },
+    {
+     "titolo": "Investing.com — Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
+    },
+    {
+     "titolo": "FXStreet — CNH rallies on 6-month trade truce extension and stronger CNY fixing",
+     "url": "https://fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-imperial-brands",
+   "t": "2026-12-24T07:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Imperial Brands, Altria e Japan Tobacco alzano ancora: proposta finale a 40 sterline",
+   "sottotitolo": "Circa 30 miliardi di sterline in contanti. Scadenza per l'offerta vincolante spostata al 15 gennaio.",
+   "testo": [
+    "Altria e Japan Tobacco hanno presentato quella che definiscono la proposta finale per Imperial Brands: 40 sterline per azione in contanti, per un valore di circa 30 miliardi di sterline. Per ora non è un'offerta vincolante.",
+    "È il quarto tentativo in poche settimane: le proposte precedenti erano a 36,40 sterline (12 dicembre), 37,40 (15 dicembre) e 38 sterline, e le prime due erano state respinte dal consiglio di Imperial. La scadenza entro cui i due gruppi devono presentare un'offerta formale o rinunciare è stata spostata al 15 gennaio."
+   ],
+   "perche": "È una delle operazioni più grandi dell'anno in Europa e muove il settore del tabacco a Londra e Altria a Wall Street. Non tocca direttamente oro e indici USA, ma conferma l'appetito per acquisizioni a fine anno.",
+   "livelli": [],
+   "asset": [
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Market Reporter — Asian markets: chip stocks lead Christmas Eve rally",
+     "url": "https://www.themarketreporter.co.uk/a/811cce1d/ftse-100-live-asian-markets-chip-stocks-lead-christmas-eve-rally-as-us-a"
+    },
+    {
+     "titolo": "FXStreet — CNH rallies on 6-month trade truce extension and stronger CNY fixing",
+     "url": "https://fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725"
+    },
+    {
+     "titolo": "Morningstar (Alliance News) — Altria, Japan Tobacco raise Imperial Brands offer",
+     "url": "https://global.morningstar.com/en-gb/news/alliance-news/1797451843329844600/altria-japan-tobacco-raise-imperial-brands-offer-to-gbp38-per-share"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-petrolio",
+   "t": "2026-12-24T07:00:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio ancora in calo: Brent vicino a 88 dollari",
+   "sottotitolo": "Pesa la frase di Trump sull'Iran. Il rischio Hormuz resta, ma il mercato va verso la pausa di Natale.",
+   "testo": [
+    "Il Brent scambia intorno a 87,9 dollari al barile (−0,6%) e il WTI a 81 (−0,4%), secondo le quotazioni di stamattina riportate da The Market Reporter e Investing.com. Ieri il Brent aveva già perso il 3,5%, chiudendo a 90,65 sul contratto allora di riferimento.",
+    "Il calo è legato alle parole di Trump, che ha escluso nuove azioni militari immediate contro l'Iran, e all'aumento a sorpresa delle scorte USA. A inizio settimana il Brent era tornato a 94 dollari per gli attacchi alle petroliere nelle acque irachene e agli impianti sauditi."
+   ],
+   "perche": "Il petrolio più basso raffredda le attese di inflazione e aiuta i titoli di crescita. Un nuovo incidente nel Golfo può invertire il movimento anche a mercati chiusi.",
+   "livelli": [
+    "Brent: 90,65 sopra (chiusura di ieri); 87 circa sotto (stima)"
+   ],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Market Reporter — Asian markets: chip stocks lead Christmas Eve rally",
+     "url": "https://www.themarketreporter.co.uk/a/811cce1d/ftse-100-live-asian-markets-chip-stocks-lead-christmas-eve-rally-as-us-a"
+    },
+    {
+     "titolo": "Investing.com — Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
+    },
+    {
+     "titolo": "OilPrice.com — Brent surges to $94 in pre-Christmas rally",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-yuan-dollaro",
+   "t": "2026-12-24T05:44:00Z",
+   "categoria": "tassi",
+   "titolo": "Lo yuan al massimo da luglio 2022, il dollaro verso il suo anno migliore dal 2022",
+   "sottotitolo": "Fixing a 6,7040 dopo la tregua con gli USA. Il DXY resta sopra 106.",
+   "testo": [
+    "La banca centrale cinese ha fissato il cambio di riferimento dello yuan a 6,7040 per dollaro, contro 6,7081 del giorno prima: è il livello più forte da luglio 2022. Anche lo yuan scambiato fuori dalla Cina (CNH) si è rafforzato dopo la proroga di sei mesi della tregua commerciale.",
+    "Nel complesso il dollaro resta forte: secondo Reuters è salito di oltre l'8% contro le principali valute nel 2026 e si avvia al rialzo annuo più ampio da quattro anni, sostenuto dall'inflazione USA ancora alta (PCE di fondo al 3,4%) e dalle attese di un nuovo rialzo Fed.",
+    "Stamattina il DXY è a 106,25 (−0,08%), poco sotto i massimi da 21 mesi; l'euro è intorno a 1,069 dollari."
+   ],
+   "perche": "Un dollaro forte frena l'oro e pesa sulle multinazionali USA. Uno yuan in rafforzamento è un segnale di distensione fra Washington e Pechino, utile per i titoli dei chip.",
+   "livelli": [
+    "DXY: 106,47 e 106,65 sopra; 106,00 e 105,97 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXStreet — CNH rallies on 6-month trade truce extension and stronger CNY fixing",
+     "url": "https://fxstreet.com/analysis/cnh-rallies-on-6-month-trade-truce-extension-and-stronger-cny-fixing-202612240725"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — US, China trade truce lends Christmas lift to stocks",
+     "url": "https://www.brecorder.com/news/40455139/us-china-trade-truce-lends-christmas-lift-to-stocks"
+    },
+    {
+     "titolo": "Investing.com — Asia stocks gain as U.S.-China trade truce extension lifts sentiment",
+     "url": "https://investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-ueda-ia",
+   "t": "2026-12-24T03:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Ueda: l'intelligenza artificiale entra nei conti della Bank of Japan",
+   "sottotitolo": "Il governatore non dà date per il prossimo rialzo. Lo yen resta fermo vicino a 162 per dollaro.",
+   "testo": [
+    "Nel discorso alla Keidanren il governatore della Bank of Japan, Kazuo Ueda, ha detto che l'intelligenza artificiale è diventata «one of the important factors» per decidere quando e quanto alzare i tassi. La domanda globale legata all'IA sta spingendo export e investimenti e fa salire i prezzi di chip di memoria e rame; insieme allo yen debole, questo si vede nei prezzi di computer e tablet.",
+    "Ueda ha anche segnalato un rischio: gli investimenti in IA crescono più in fretta dei boom passati e, se gli utili non arrivano, i prezzi degli asset potrebbero correggere. La linea resta quella di continuare ad alzare i tassi se economia e prezzi lo permettono, ma senza indicare tempi. La BoJ ha portato il tasso all'1,50% il 18 dicembre.",
+    "Il mercato ha reagito poco: il dollaro si è mosso intorno a 161,9 yen, sotto la resistenza di 161,92. Prima del discorso i prezzi alla produzione dei servizi giapponesi erano usciti al 3,7% su anno, sotto il 4,0% atteso."
+   ],
+   "perche": "Uno yen debole vicino a 162 tiene alto il dollaro e la zona 163-164 è quella dove si teme un intervento di Tokyo. Venerdì alle 00:30 esce l'inflazione di Tokyo (attesa 3,2%), che può cambiare le attese su un rialzo a gennaio.",
+   "livelli": [
+    "USD/JPY: 161,92 e 162,26 sopra; 161,70 e 161,52 sotto (FX Leaders)",
+    "DXY: 106,47 sopra; 106,00 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Bank of Japan chief: AI now helps decide how fast rates rise",
+     "url": "https://thecompanychronicle.com/story/boj-ueda-ai-rate-hike-pace-december-24-2026"
+    },
+    {
+     "titolo": "MarketIntelLabs — Bank of Japan says AI now a factor in rate hike timing",
+     "url": "https://marketintellabs.com/research/boj-ueda-ai-speech-ai-now-a-factor-in-rate-hike-timing-pace"
+    },
+    {
+     "titolo": "FX Leaders — USD/JPY tests 161,92 after Ueda's AI speech",
+     "url": "https://www.fxleaders.com/news/2026/12/24/usd-jpy-forecast-dollar-tests-161-92-after-uedas-ai-speech/"
+    },
+    {
+     "titolo": "investingLive — Economic and event calendar in Asia, Thursday December 24, 2026",
+     "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
+    }
+   ]
+  },
   {
    "id": "2026-12-23-review",
    "tipo": "review",
@@ -70,7 +315,8 @@
    "testo": [
     "Dopo il −4,6% di martedì Nvidia ha recuperato circa il 4,4% e il fondo sui semiconduttori SMH l'1,8%. Bene anche Broadcom (quasi +3%) e i titoli delle terre rare: Critical Metals +14,3%, USA Rare Earth +4,3%.",
     "La legge sul controllo dell'export di chip è passata all'unanimità al Senato e alla Camera (331 a 0). Trump non l'ha ancora firmata: al Wall Street Journal ha detto che rischia di causare una guerra commerciale su larga scala e martedì che potrebbe far scendere molto questi titoli. A chi gli chiedeva cosa farà ha risposto «We'll see, I'm looking at it now».",
-    "Il ministero del Commercio cinese ha detto martedì che prenderà contromisure se gli USA vanno avanti; secondo Reuters, Pechino valuta restrizioni più ampie sulle terre rare, fino al blocco."
+    "Il ministero del Commercio cinese ha detto martedì che prenderà contromisure se gli USA vanno avanti; secondo Reuters, Pechino valuta restrizioni più ampie sulle terre rare, fino al blocco.",
+    "Trump ha tempo fino al 1° gennaio per firmare o mettere il veto (dieci giorni esclusa la domenica dalla consegna del 21 dicembre). Un veto potrebbe solo rinviare la legge: dal 3 gennaio il Congresso passa ai democratici, che hanno detto di volerla riapprovare."
    ],
    "perche": "La legge colpisce i nomi che pesano di più sul Nasdaq 100. Una firma può riportare vendite sui chip, un veto o un rinvio può alimentare il rimbalzo: in entrambi i casi la notizia può arrivare a mercati chiusi.",
    "livelli": [
@@ -92,6 +338,10 @@
     {
      "titolo": "Invezz — Nasdaq rises 1.1% as Nvidia leads Wall Street rebound",
      "url": "https://invezz.com/news/2026/12/23/nasdaq-rises-1-1-as-nvidia-leads-wall-street-rebound-amid-rate-hike-bets/"
+    },
+    {
+     "titolo": "StockAnalysis — Trump calls chip export bill a trade war risk, veto decision due by January 1",
+     "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
     }
    ]
   },
@@ -266,6 +516,56 @@
     {
      "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-24-sussidi-orari",
+   "t": "2026-12-23T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "Sussidi fermi a 181.000 e calendario di Natale: oggi seduta corta",
+   "sottotitolo": "Dati sul lavoro anticipati a mercoledì. Wall Street chiude alle 19:00, Francoforte e Milano chiuse.",
+   "testo": [
+    "Le richieste settimanali di sussidi di disoccupazione negli Stati Uniti sono uscite mercoledì, anticipate per Natale: 181.000, come la settimana prima e sotto le 190.000 attese. Le richieste continuative sono scese a 1,652 milioni. Il mercato del lavoro resta solido e sostiene l'idea di un nuovo rialzo Fed a gennaio.",
+    "Oggi non ci sono dati USA importanti. La Borsa di New York e il Nasdaq chiudono alle 13:00 locali, le 19:00 italiane; i future CME su indici e tassi si fermano verso le 19:15 italiane, metalli ed energia poco dopo. Il mercato dei Treasury chiude alle 20:00 secondo la raccomandazione SIFMA.",
+    "In Europa Francoforte (Xetra) e Milano sono chiuse, Londra chiude alle 13:30 italiane ed Euronext alle 14:05. Venerdì 25 i mercati sono chiusi; i future riaprono domenica sera alle 00:00 italiane di lunedì."
+   ],
+   "perche": "Con pochi operatori i movimenti possono essere esagerati e le rotture dei livelli meno affidabili. Chi tiene posizioni aperte affronta tre giorni senza poter uscire.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXStreet — US Initial Jobless Claims were unchanged at 181K last week",
+     "url": "https://www.fxstreet.com/news/us-initial-jobless-claims-were-unchanged-at-181k-last-week-202612231352"
+    },
+    {
+     "titolo": "GSM Global News — Jobless claims hold at 181,000; continuing claims 1.652 million",
+     "url": "https://gsmglobalnews.com/article/d20261223-gap0557-claims1.html"
+    },
+    {
+     "titolo": "FinanceCalendar — CME futures: Christmas Eve early close 2026",
+     "url": "https://www.financecalendar.com/event/cme-futures-christmas-eve-2026-early-close/"
+    },
+    {
+     "titolo": "FinanceFeeds — Stock market hours for Christmas Eve 2026",
+     "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
+    },
+    {
+     "titolo": "FinanceCalendar — Xetra chiusa alla vigilia di Natale 2026",
+     "url": "https://www.financecalendar.com/event/xetra-christmas-eve-2026/"
+    },
+    {
+     "titolo": "FinanceCalendar — Euronext half trading day 2026",
+     "url": "https://www.financecalendar.com/event/euronext-christmas-eve-half-trading-day-2026-early-close/"
+    },
+    {
+     "titolo": "FourWeekMBA — London, Toronto and Frankfurt Christmas hours 2026",
+     "url": "https://fourweekmba.com/ai-london-toronto-frankfurt-stock-market-christmas-hours-2026/"
     }
    ]
   },
