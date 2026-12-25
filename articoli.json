@@ -1,6 +1,105 @@
 {
- "aggiornato": "2026-12-25T14:53:00Z",
+ "aggiornato": "2026-12-25T21:55:00Z",
  "articoli": [
+  {
+   "id": "2026-12-25-review-settimana",
+   "tipo": "review",
+   "t": "2026-12-25T21:45:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review della settimana: i chip rimbalzano, Wall Street sale, la legge sulla Cina resta sul tavolo",
+   "sottotitolo": "Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2% in quattro sedute. Oro fermo sopra 3.600, bitcoin di nuovo a 50.000.",
+   "testo": [
+    "Settimana corta, di quattro sedute, chiusa in rialzo: il Dow ha guadagnato l'1,9% a 50.539,15, l'S&P 500 l'1,8% a 7.430,93 e il Nasdaq l'1,2% a 25.187,15 (The Company Chronicle). Il percorso è stato a strappi: martedì Nvidia ha perso il 4,6% dopo il taglio del rating, mercoledì ha recuperato il 4,4% con la proroga di sei mesi della tregua commerciale USA-Cina. Giovedì Trump ha detto che firmerà la legge sui controlli all'export di chip: nel finale l'indice dei semiconduttori ha chiuso a −0,9%, mentre i titoli delle terre rare sono saliti (MP Materials +3,7%).",
+    "Sul fronte dei dati, il PIL del terzo trimestre è stato confermato al 4,3% e l'inflazione PCE di fondo è salita al 3,4% su anno, il livello più alto da fine 2023; i sussidi di disoccupazione sono rimasti a 181.000. Il Treasury a 10 anni ha chiuso la settimana intorno al 5,03% e il mercato prezza circa all'85% un rialzo della Fed a gennaio. Il dollaro (DXY) è rimasto vicino a 106, a un passo dal massimo da 21 mesi; lo yen a circa 161,8 per dollaro anche dopo l'inflazione di Tokyo al 3,1%.",
+    "L'oro ha toccato 3.581,6 mercoledì sul future e poi ha recuperato: lo spot ha chiuso giovedì a 3.636,9, quasi dove era a metà seduta venerdì scorso, ma resta circa il 19% sotto un anno fa. Il petrolio ha perso terreno dopo che Trump ha escluso attacchi immediati all'Iran: Brent da 93,90 dollari di martedì a circa 90. Bitcoin è passato da circa 43.900 dollari di venerdì scorso a oltre 50.000 a Natale, dopo la scadenza delle opzioni su Deribit (MQL5, Reuters, CryptoTicker)."
+   ],
+   "perche": "Settimana prossima corta e sottile: domenica alle 00:00 italiane riapre Globex con il rischio di gap sui chip (firma della legge e risposta cinese sulle terre rare); lunedì e martedì aste Treasury per 183 miliardi; mercoledì 30 alle 20:00 i verbali della Fed; giovedì 31 sussidi alle 14:30 e PMI cinesi, con molte Borse europee chiuse; venerdì 1° gennaio tutto chiuso.",
+   "livelli": [
+    "NQ (future): 28.389,5 sopra; 28.156,75 e 28.057,75 sotto",
+    "ES (future): 7.499,75 e 7.500 sopra; 7.464,5 e 7.440 sotto",
+    "Oro (spot): 3.660–3.666 sopra; 3.627–3.630 e 3.605 sotto",
+    "DXY: 106,47 e 106,65 sopra; 105,97 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The Company Chronicle — Stocks end the Christmas Eve half-day higher",
+     "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+    },
+    {
+     "titolo": "24/7 Wall St. — Trump folds on the China chip bill",
+     "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/"
+    },
+    {
+     "titolo": "FinancialMarkets.com — Rare-earth stocks jump as Trump signals he will sign chip bill",
+     "url": "https://www.financialmarkets.com/article/rare-earth-stocks-jump-as-trump-signals-he-will-sign-chip-bill"
+    },
+    {
+     "titolo": "MQL5 — Gold price forecast & XAUUSD analysis (25 dicembre)",
+     "url": "https://www.mql5.com/en/blogs/post/786406"
+    },
+    {
+     "titolo": "FX Leaders — USD/JPY capped at 161,98 after Tokyo CPI",
+     "url": "https://www.fxleaders.com/news/2026/12/25/usd-jpy-forecast-dollar-capped-at-161-98-as-record-budget-offsets-tokyo-cpi/"
+    },
+    {
+     "titolo": "House of Saud (Reuters) — Brent crude falls $3.25 to settle at $90.65",
+     "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+    },
+    {
+     "titolo": "Business Explainer — Oil falls as Trump holds off on Iran strikes",
+     "url": "https://businessexplainer.co.za/global/2026/12/24/oil-falls-as-trump-holds-off-on-iran-strikes/"
+    },
+    {
+     "titolo": "CryptoTicker — Crypto market December 25, 2026",
+     "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+    },
+    {
+     "titolo": "Kalkine — The week ahead after Christmas: Treasury auctions and Fed minutes",
+     "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+     "titolo": "Newsquawk — Weekly economic calendar 28th - 1st January 2027",
+     "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-settimana-verbali-fed",
+   "t": "2026-12-25T21:30:00Z",
+   "categoria": "tassi",
+   "titolo": "Settimana corta di fine anno: aste per 183 miliardi e verbali della Fed",
+   "sottotitolo": "Mercoledì 30 alle 20:00 i verbali della riunione di dicembre, venerdì 1° gennaio tutto chiuso.",
+   "testo": [
+    "Lunedì 28 Wall Street riapre dopo Natale, mentre Londra, Canada e Australia restano chiuse per Santo Stefano. Il Tesoro americano mette all'asta titoli a 2 anni (69 miliardi) e a 5 anni (70 miliardi), martedì a 7 anni (44 miliardi): 183 miliardi in tutto (Kalkine). Con il 10 anni intorno al 5,03% e il 2 anni al 4,86%, la domanda alle aste conta per i rendimenti.",
+    "Mercoledì 30 alle 20:00 italiane escono i verbali della riunione dell'8-9 dicembre, quando la Fed ha alzato i tassi al 4,00-4,25%. Il mercato dà circa l'80-85% a un altro rialzo il 26-27 gennaio. Giovedì 31 alle 14:30 i sussidi di disoccupazione e in mattinata i PMI cinesi; Milano, Francoforte e Tokyo sono chiuse (Newsquawk). Venerdì 1° gennaio è festa ovunque."
+   ],
+   "perche": "In una settimana a volumi bassi i verbali Fed sono l'unico evento americano di peso: un tono più duro sui rialzi del 2027 può spingere dollaro e rendimenti e pesare su oro e Nasdaq.",
+   "livelli": [
+    "DXY: 106,47 e 106,65 sopra (massimo da 21 mesi); 105,97 sotto"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Kalkine — The week ahead after Christmas: Treasury auctions and Fed minutes",
+     "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+    },
+    {
+     "titolo": "Newsquawk — Weekly economic calendar 28th - 1st January 2027",
+     "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+   ]
+  },
   {
    "id": "2026-12-25-yen-bilancio-giappone",
    "t": "2026-12-25T13:06:00Z",
@@ -39,7 +138,8 @@
    "sottotitolo": "Circa +4% in 24 ore, a mercati tradizionali chiusi",
    "testo": [
     "Il giorno di Natale bitcoin è risalito intorno a 50.200 dollari, circa il 4% in più rispetto a 24 ore prima, secondo FX Leaders. Giovedì pomeriggio era vicino a 49.000.",
-    "Alle 09:00 italiane sono scadute su Deribit le opzioni trimestrali di Natale, per un valore di circa 9 miliardi di dollari: circa il 41% di tutte le opzioni bitcoin aperte sulla piattaforma. Dopo la scadenza il prezzo si è mosso verso l'alto e la candela a 4 ore delle 13:00 italiane ha chiuso sopra 49.957."
+    "Alle 09:00 italiane sono scadute su Deribit le opzioni trimestrali di Natale, per un valore di circa 9 miliardi di dollari: circa il 41% di tutte le opzioni bitcoin aperte sulla piattaforma. Dopo la scadenza il prezzo si è mosso verso l'alto e la candela a 4 ore delle 13:00 italiane ha chiuso sopra 49.957.",
+    "Aggiornamento della sera: secondo CryptoTicker alla scadenza delle 09:00 italiane sono finiti circa 195.000 bitcoin di opzioni, quasi il 40% dei contratti aperti, per circa 9,6 miliardi di dollari; le call erano quasi il doppio delle put (rapporto 0,58). Nelle 24 ore bitcoin si è mosso fra poco più di 48.000 e poco più di 50.400 dollari su Coinbase; ether a 1.595 dollari. Particle riferisce che dopo il massimo bitcoin è tornato sotto 50.000 nel giro di qualche ora. L'indice Fear & Greed resta a 15, paura estrema."
    ],
    "perche": "Con Borse e future chiusi, bitcoin è uno dei pochi termometri del rischio aperti oggi. Una tenuta sopra 50.000 sarebbe un segnale di appetito per il rischio prima della riapertura degli indici di domenica sera.",
    "livelli": [
@@ -53,6 +153,14 @@
     {
      "titolo": "FX Leaders — Bitcoin price tests $50,000 after $9bn Christmas options expiry",
      "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+    },
+    {
+     "titolo": "CryptoTicker — Crypto market December 25, 2026",
+     "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+    },
+    {
+     "titolo": "Particle — Bitcoin briefly tops $50,000 on Christmas Day then falls back",
+     "url": "https://particle.news/story/bitcoin-briefly-tops-50000-on-christmas-day-then-falls-back"
     }
    ],
    "breaking": true
@@ -66,7 +174,9 @@
    "testo": [
     "Trump ha detto giovedì che firmerà la legge sui controlli all'export di chip «as soon as the bill is delivered», ma il giorno di Natale la firma non risultava ancora (Seoul Economic Daily, Chip Dispatch). Il pacchetto unisce l'AI Overwatch Act, il Chip Security Act e il MATCH Act ed è passato senza voti contrari in entrambe le Camere.",
     "L'ambasciata cinese a Washington ha avvertito che la Cina prenderà «resolute countermeasures» se la legge va avanti. Secondo Reuters, Pechino valuta limiti fino al blocco totale dell'export di terre rare. Le regole possono colpire le vendite all'estero di AMD, Broadcom e ASML (Chip Dispatch).",
-    "Aggiornamento delle 15:45: la firma non c'è ancora. La legge, chiamata Export Controls Modernization Act, è passata all'unanimità in Senato domenica e 331 a 0 alla Camera lunedì; mantiene per almeno 18 mesi il divieto di export verso la Cina dei chip Nvidia Blackwell e di quelli simili, con controlli su dove finiscono i chip venduti. Pechino, nel rapporto annuale sul WTO, accusa gli USA di usare dazi e controlli all'export come armi, e lo yuan cede un po' sul dollaro (Al Jazeera, che cita AFP e Reuters)."
+    "Aggiornamento delle 15:45: la firma non c'è ancora. La legge, chiamata Export Controls Modernization Act, è passata all'unanimità in Senato domenica e 331 a 0 alla Camera lunedì; mantiene per almeno 18 mesi il divieto di export verso la Cina dei chip Nvidia Blackwell e di quelli simili, con controlli su dove finiscono i chip venduti. Pechino, nel rapporto annuale sul WTO, accusa gli USA di usare dazi e controlli all'export come armi, e lo yuan cede un po' sul dollaro (Al Jazeera, che cita AFP e Reuters).",
+    "Aggiornamento della sera: la firma non risulta ancora arrivata. Il testo vieta al Dipartimento del Commercio di dare licenze per i chip più avanzati, come i Blackwell di Nvidia, a società di Paesi come la Cina; per chip più vecchi come l'H200 le licenze restano possibili, ma con 15 giorni di preavviso al Congresso e un tetto: le spedizioni verso Cina e Macao non possono superare la metà di quelle verso clienti americani. La multa civile massima sale da 300.000 a 1,2 milioni di dollari (24/7 Wall St.).",
+    "In Borsa, negli ultimi 20 minuti di giovedì, sono saliti i titoli delle terre rare, visti come beneficiari di un eventuale blocco cinese: MP Materials ha chiuso a +3,7% a 41,56 dollari, USA Rare Earth a +4,7%. La pausa cinese su una parte dei controlli sulle terre rare scade il 10 gennaio (FinancialMarkets.com)."
    ],
    "perche": "Giovedì i chip hanno avuto solo pochi minuti per reagire (SOX −0,9%). La firma o una risposta cinese durante il ponte possono far aprire NQ in gap domenica sera; l'oro potrebbe beneficiare di una nuova tensione commerciale.",
    "livelli": [
@@ -94,8 +204,17 @@
     {
      "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "24/7 Wall St. — Trump folds on the China chip bill",
+     "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/"
+    },
+    {
+     "titolo": "FinancialMarkets.com — Rare-earth stocks jump as Trump signals he will sign chip bill",
+     "url": "https://www.financialmarkets.com/article/rare-earth-stocks-jump-as-trump-signals-he-will-sign-chip-bill"
     }
-   ]
+   ],
+   "t_agg": "2026-12-25T21:55:00Z"
   },
   {
    "id": "2026-12-25-oro-natale",

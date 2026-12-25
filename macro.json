@@ -1,13 +1,13 @@
 {
  "data": "2026-12-25",
  "etichetta": "Ven 25 · Natale, mercati chiusi",
- "aggiornato": "2026-12-25T14:53:00Z",
- "titolo": "Natale a Borse chiuse: bitcoin torna sopra 50.000, Tokyo sopra il 3%; lunedì occhio alla legge sui chip e alla risposta cinese.",
- "sintesi": "Oggi Borse USA ed europee e future CME sono chiusi per Natale: alle 15:30 New York non ha aperto, quindi niente massimi e minimi del giorno; NQ, ES e oro restano ai livelli di giovedì (oro spot 3.636,9, S&P 500 7.430,93, seduta corta con volumi bassi, 10,4 miliardi di azioni contro una media di 18,6). Nella notte l'inflazione di fondo di Tokyo è salita al 3,1% (attesa 3,2%), lo yen resta intorno a 161,8 per dollaro e bitcoin è tornato sopra 50.000 dollari dopo la scadenza delle opzioni di Natale. La legge sui chip (Export Controls Modernization Act, approvata 331 a 0 alla Camera) non è ancora firmata; Pechino accusa gli USA di usare il commercio come arma e promette contromisure: è il rischio principale per la riapertura di domenica alle 00:00 italiane. Gli scenari del mattino non si applicano: nessun dato USA oggi. Giro delle 15:45 fatto senza due fonti: il calendario Forex Factory e bedroomtrader non sono stati letti (permesso di lettura non concesso in tempo).",
+ "aggiornato": "2026-12-25T21:55:00Z",
+ "titolo": "Natale a Borse chiuse chiude una settimana positiva (S&P 500 +1,8%): legge sui chip ancora da firmare, lunedì si riapre con il rischio Cina e mercoledì i verbali Fed.",
+ "sintesi": "Oggi Borse USA ed europee e future CME sono rimasti chiusi per Natale: nessuna chiusura nuova, valgono i livelli di giovedì (S&P 500 7.430,93, Nasdaq 25.187,15, Dow 50.539,15; oro spot 3.636,9). La settimana si chiude in rialzo: Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2%, VIX a 14,86; il Treasury a 10 anni resta intorno al 5,03% e il mercato prezza circa all'85% un rialzo Fed a gennaio. Nella giornata bitcoin ha superato 50.000 dollari (massimo circa 50.400 su Coinbase) dopo la scadenza delle opzioni di Natale su Deribit (circa 9,6–10 miliardi), poi è tornato sotto 50.000 per qualche ora (CryptoTicker, Particle). La legge sui chip non risulta ancora firmata e Pechino promette «resolute countermeasures»: nessuna contromisura ufficiale finora. Nessuno dei due scenari si è giocato oggi, a mercati chiusi. Limiti del giro delle 22:45: calendario Forex Factory e bedroomtrader non letti (permesso di lettura non concesso in tempo); calendario della settimana preso da Newsquawk e Kalkine. Per domani: weekend, Globex riapre domenica 27 alle 00:00 italiane; aperti la firma della legge sui chip (blocco delle licenze per i Blackwell verso la Cina) e la risposta cinese sulle terre rare, che può far aprire NQ in gap; lunedì aste Treasury a 2 e 5 anni e martedì a 7 anni (183 miliardi in tutto),mercoledì 30 alle 20:00 i verbali Fed, giovedì 31 sussidi alle 14:30 e venerdì 1° gennaio tutto chiuso.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "neutrale · fermo per Natale, rimonta da verificare alla riapertura",
+   "direzione": "neutrale · fermo per Natale, settimana quasi piatta sopra 3.600",
    "nota": "Livelli spot da MQL5 (chiusura giornaliera del 24/12: massimo 3.663,2, minimo 3.605,1); sul future aggiungere circa 10 dollari. Globex riapre domenica 27 alle 00:00 italiane.",
    "prezzo": "Spot 3.636,9 in chiusura di giovedì (MQL5); future 3.647,2 sull'ultimo dato del feed. Oggi nessuna quotazione: mercati chiusi",
    "resistenze": [
@@ -23,7 +23,7 @@
   {
    "asset": "NQ (Nasdaq 100)",
    "direzione": "neutrale · rischio di gap sui chip alla riapertura",
-   "nota": "Trump non ha ancora firmato la legge sui chip; l'ambasciata cinese promette «resolute countermeasures» (Seoul Economic Daily, Chip Dispatch). Fonte prezzi: feed del sito.",
+   "nota": "Legge sui chip non ancora firmata; giovedì nel finale SOX −0,9%, ASML e Applied Materials −1,5%, Nvidia +0,7% a 141,83 (24/7 Wall St.). Titoli delle terre rare in rialzo sulla notizia (MP Materials +3,7%). Lunedì possibile gap: occhio a 28.156,75 sotto. Fonte prezzi: feed del sito.",
    "prezzo": "Future 28.260,75 (ultimo dato del feed, giovedì 18:41). Oggi chiuso",
    "resistenze": [
     "28.389,5 (massimo di giovedì)",
@@ -69,18 +69,43 @@
  "scenari": [],
  "news": [
   {
-   "ora": "15:45",
+   "ora": "22:45",
+   "titolo": "Settimana di Natale chiusa in rialzo: Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2%; VIX a 14,86",
+   "fonte": "The Company Chronicle"
+  },
+  {
+   "ora": "22:45",
+   "titolo": "Legge sui chip ancora senza firma: vieta le licenze per i Blackwell verso la Cina, tetto all'export al 50% dei volumi venduti negli USA, multe massime a 1,2 milioni",
+   "fonte": "24/7 Wall St."
+  },
+  {
+   "ora": "22:45",
+   "titolo": "Terre rare in rialzo dopo il sì di Trump alla legge: MP Materials +3,7% a 41,56, USA Rare Earth +4,7%; la pausa cinese su alcuni controlli scade il 10 gennaio",
+   "fonte": "FinancialMarkets.com"
+  },
+  {
+   "ora": "22:45",
+   "titolo": "Bitcoin tocca circa 50.400 dollari dopo la scadenza Deribit, poi torna sotto 50.000; ether a 1.595, indice Fear & Greed a 15",
+   "fonte": "CryptoTicker, Particle"
+  },
+  {
+   "ora": "22:45",
+   "titolo": "Settimana corta: aste Treasury per 183 miliardi, verbali Fed mercoledì 30 alle 20:00, mercati chiusi il 1° gennaio",
+   "fonte": "Kalkine, Newsquawk"
+  },
+  {
    "fonte": "VuFine",
+   "ora": "15:45",
    "titolo": "Wall Street chiusa per Natale, riapre lunedì 28; giovedì volumi a 10,4 miliardi di azioni contro una media di 18,6"
   },
   {
-   "ora": "15:45",
    "fonte": "Al Jazeera",
+   "ora": "15:45",
    "titolo": "Legge sui chip ancora da firmare: blocca l'export di Nvidia Blackwell verso la Cina per almeno 18 mesi; passata 331 a 0 alla Camera e all'unanimità in Senato"
   },
   {
-   "ora": "15:45",
    "fonte": "Al Jazeera",
+   "ora": "15:45",
    "titolo": "Pechino accusa gli USA di usare il commercio come arma nel rapporto annuale sul WTO; lo yuan cede un po' sul dollaro"
   },
   {
@@ -252,6 +277,30 @@
   {
    "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
    "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+  },
+  {
+   "titolo": "24/7 Wall St. — Trump folds on the China chip bill",
+   "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/"
+  },
+  {
+   "titolo": "FinancialMarkets.com — Rare-earth stocks jump as Trump signals he will sign chip bill",
+   "url": "https://www.financialmarkets.com/article/rare-earth-stocks-jump-as-trump-signals-he-will-sign-chip-bill"
+  },
+  {
+   "titolo": "CryptoTicker — Crypto market December 25, 2026: Bitcoin back above $50K",
+   "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
+  },
+  {
+   "titolo": "Particle — Bitcoin briefly tops $50,000 on Christmas Day then falls back",
+   "url": "https://particle.news/story/bitcoin-briefly-tops-50000-on-christmas-day-then-falls-back"
+  },
+  {
+   "titolo": "Newsquawk — Weekly economic calendar 28th - 1st January 2027",
+   "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+  },
+  {
+   "titolo": "Kalkine — The week ahead after Christmas: USD 183 billion of Treasury auctions and Fed minutes",
+   "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
   }
  ]
 }
