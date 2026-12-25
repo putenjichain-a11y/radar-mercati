@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-25T13:55:00Z",
+ "aggiornato": "2026-12-25T14:53:00Z",
  "articoli": [
   {
    "id": "2026-12-25-yen-bilancio-giappone",
@@ -65,7 +65,8 @@
    "sottotitolo": "Per i semiconduttori il rischio si sposta alla riapertura di domenica",
    "testo": [
     "Trump ha detto giovedì che firmerà la legge sui controlli all'export di chip «as soon as the bill is delivered», ma il giorno di Natale la firma non risultava ancora (Seoul Economic Daily, Chip Dispatch). Il pacchetto unisce l'AI Overwatch Act, il Chip Security Act e il MATCH Act ed è passato senza voti contrari in entrambe le Camere.",
-    "L'ambasciata cinese a Washington ha avvertito che la Cina prenderà «resolute countermeasures» se la legge va avanti. Secondo Reuters, Pechino valuta limiti fino al blocco totale dell'export di terre rare. Le regole possono colpire le vendite all'estero di AMD, Broadcom e ASML (Chip Dispatch)."
+    "L'ambasciata cinese a Washington ha avvertito che la Cina prenderà «resolute countermeasures» se la legge va avanti. Secondo Reuters, Pechino valuta limiti fino al blocco totale dell'export di terre rare. Le regole possono colpire le vendite all'estero di AMD, Broadcom e ASML (Chip Dispatch).",
+    "Aggiornamento delle 15:45: la firma non c'è ancora. La legge, chiamata Export Controls Modernization Act, è passata all'unanimità in Senato domenica e 331 a 0 alla Camera lunedì; mantiene per almeno 18 mesi il divieto di export verso la Cina dei chip Nvidia Blackwell e di quelli simili, con controlli su dove finiscono i chip venduti. Pechino, nel rapporto annuale sul WTO, accusa gli USA di usare dazi e controlli all'export come armi, e lo yuan cede un po' sul dollaro (Al Jazeera, che cita AFP e Reuters)."
    ],
    "perche": "Giovedì i chip hanno avuto solo pochi minuti per reagire (SOX −0,9%). La firma o una risposta cinese durante il ponte possono far aprire NQ in gap domenica sera; l'oro potrebbe beneficiare di una nuova tensione commerciale.",
    "livelli": [
@@ -78,6 +79,10 @@
     "XAUUSD"
    ],
    "fonti": [
+    {
+     "titolo": "Al Jazeera — China accuses US of 'weaponising' trade as Trump to sign chip export bill",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+    },
     {
      "titolo": "Seoul Economic Daily — Trump to sign China chip curbs; Beijing warns of strong retaliation",
      "url": "https://en.sedaily.com/world/2026/12/25/trump-to-sign-china-chip-curbs-beijing-warns-of-strong"
