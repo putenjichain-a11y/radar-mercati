@@ -1,6 +1,156 @@
 {
- "aggiornato": "2026-12-24T21:55:55Z",
+ "aggiornato": "2026-12-25T13:55:00Z",
  "articoli": [
+  {
+   "id": "2026-12-25-yen-bilancio-giappone",
+   "t": "2026-12-25T13:06:00Z",
+   "categoria": "tassi",
+   "titolo": "Yen fermo a 161,8 per dollaro mentre Tokyo approva un bilancio record",
+   "sottotitolo": "Il cambio non riesce a superare 161,98",
+   "testo": [
+    "Il dollaro/yen si è mosso poco anche dopo il dato sull'inflazione di Tokyo: intorno a 161,8 il giorno di Natale, dopo essersi fermato a 161,98, secondo FX Leaders. Il massimo di giovedì era vicino a 162,03.",
+    "Il governo della premier Sanae Takaichi ha approvato un bilancio record da circa 151.700 miliardi di yen, con le nuove emissioni di titoli di Stato limitate a 39.500 miliardi (FX Leaders). Più spesa pubblica e più debito pesano sullo yen e compensano l'effetto dell'inflazione più alta."
+   ],
+   "perche": "Lo yen debole tiene alto il dollaro. Sopra 162 il mercato inizierà a guardare a possibili interventi di Tokyo, che di solito fanno scendere il dollaro su tutte le valute e possono muovere anche l'oro.",
+   "livelli": [
+    "USD/JPY: 161,98 e 162,03 sopra; 161,70 e 161,34 sotto (FX Leaders)",
+    "DXY: 106,35 sopra, 105,97 sotto (feed del sito, giovedì)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "FX Leaders — USD/JPY capped at 161,98 after Tokyo CPI",
+     "url": "https://www.fxleaders.com/news/2026/12/25/usd-jpy-forecast-dollar-capped-at-161-98-as-record-budget-offsets-tokyo-cpi/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-bitcoin-50000",
+   "t": "2026-12-25T12:24:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin torna sopra 50.000 dollari dopo la scadenza di Natale",
+   "sottotitolo": "Circa +4% in 24 ore, a mercati tradizionali chiusi",
+   "testo": [
+    "Il giorno di Natale bitcoin è risalito intorno a 50.200 dollari, circa il 4% in più rispetto a 24 ore prima, secondo FX Leaders. Giovedì pomeriggio era vicino a 49.000.",
+    "Alle 09:00 italiane sono scadute su Deribit le opzioni trimestrali di Natale, per un valore di circa 9 miliardi di dollari: circa il 41% di tutte le opzioni bitcoin aperte sulla piattaforma. Dopo la scadenza il prezzo si è mosso verso l'alto e la candela a 4 ore delle 13:00 italiane ha chiuso sopra 49.957."
+   ],
+   "perche": "Con Borse e future chiusi, bitcoin è uno dei pochi termometri del rischio aperti oggi. Una tenuta sopra 50.000 sarebbe un segnale di appetito per il rischio prima della riapertura degli indici di domenica sera.",
+   "livelli": [
+    "BTC: supporti 49.957, 47.815 e 46.510; resistenze 52.751 e 55.359 (livelli indicati da FX Leaders)"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "FX Leaders — Bitcoin price tests $50,000 after $9bn Christmas options expiry",
+     "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+    }
+   ],
+   "breaking": true
+  },
+  {
+   "id": "2026-12-25-chip-cina-contromisure",
+   "t": "2026-12-25T07:18:00Z",
+   "categoria": "azionario",
+   "titolo": "Legge sui chip: la firma di Trump non c'è ancora, Pechino promette contromisure",
+   "sottotitolo": "Per i semiconduttori il rischio si sposta alla riapertura di domenica",
+   "testo": [
+    "Trump ha detto giovedì che firmerà la legge sui controlli all'export di chip «as soon as the bill is delivered», ma il giorno di Natale la firma non risultava ancora (Seoul Economic Daily, Chip Dispatch). Il pacchetto unisce l'AI Overwatch Act, il Chip Security Act e il MATCH Act ed è passato senza voti contrari in entrambe le Camere.",
+    "L'ambasciata cinese a Washington ha avvertito che la Cina prenderà «resolute countermeasures» se la legge va avanti. Secondo Reuters, Pechino valuta limiti fino al blocco totale dell'export di terre rare. Le regole possono colpire le vendite all'estero di AMD, Broadcom e ASML (Chip Dispatch)."
+   ],
+   "perche": "Giovedì i chip hanno avuto solo pochi minuti per reagire (SOX −0,9%). La firma o una risposta cinese durante il ponte possono far aprire NQ in gap domenica sera; l'oro potrebbe beneficiare di una nuova tensione commerciale.",
+   "livelli": [
+    "NQ (future): 28.156,75 e 28.057,75 sotto, 28.389,5 sopra (feed del sito, giovedì)",
+    "XAUUSD (spot): 3.660–3.666 sopra, 3.627–3.630 sotto (MQL5)"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Seoul Economic Daily — Trump to sign China chip curbs; Beijing warns of strong retaliation",
+     "url": "https://en.sedaily.com/world/2026/12/25/trump-to-sign-china-chip-curbs-beijing-warns-of-strong"
+    },
+    {
+     "titolo": "Chip Dispatch — Trump to sign chip export bill as Beijing threatens countermeasures",
+     "url": "https://chipdispatch.com/articles/trump-to-sign-chip-export-bill-as-beijing-threatens-countermeasures"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-oro-natale",
+   "t": "2026-12-25T06:10:00Z",
+   "categoria": "materie",
+   "titolo": "Oro fermo per Natale a 3.637 dollari dopo la rimonta della vigilia",
+   "sottotitolo": "Mercati chiusi oggi: i livelli restano quelli di giovedì",
+   "testo": [
+    "L'oro spot ha chiuso giovedì a 3.636,9 dollari, in rialzo di 26,4 dollari (+0,7%), dopo aver toccato un massimo di 3.663,2 e un minimo di 3.605,1, secondo i dati riportati da MQL5. Oggi non ci sono quotazioni attive per Natale.",
+    "Sulla settimana il metallo è passato da circa 3.617 dollari di lunedì a 3.636 di giovedì, con il Treasury a 10 anni sopra il 5% e il dollaro forte a frenarlo (GSI Exchange). L'argento ha chiuso a 42,50 dollari."
+   ],
+   "perche": "Con rendimenti sopra il 5% e una Fed attesa in rialzo a gennaio, l'oro fatica a salire; una nuova tensione USA-Cina sui chip è il fattore che può spingerlo come bene rifugio alla riapertura.",
+   "livelli": [
+    "XAUUSD (spot): resistenze 3.660–3.666 e 3.688–3.690; supporti 3.627–3.630, 3.605–3.608 e 3.568–3.571 (MQL5)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "MQL5 — Gold price forecast & XAUUSD analysis (25 dicembre)",
+     "url": "https://www.mql5.com/en/blogs/post/786406"
+    },
+    {
+     "titolo": "GSI Exchange — Treasury yields hold above 5% (settimana al 24/12)",
+     "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-25-tokyo-inflazione",
+   "t": "2026-12-24T23:30:00Z",
+   "categoria": "macro",
+   "titolo": "Tokyo, inflazione di fondo al 3,1%: sopra il 3% per la prima volta da giugno 2025",
+   "sottotitolo": "Poco sotto il 3,2% atteso, ma tiene aperta la strada a nuovi rialzi della BoJ",
+   "testo": [
+    "L'inflazione di Tokyo senza alimentari freschi è salita al 3,1% su anno a dicembre, dal 2,9% di novembre; le attese erano al 3,2%. Anche l'indice generale è al 3,1%, mentre quello senza alimentari freschi ed energia è al 2,6%, come previsto (investingLive).",
+    "Il dato arriva una settimana dopo il rialzo della Banca del Giappone all'1,50% del 18 dicembre. Lo stesso giorno la disoccupazione di novembre è salita al 2,5%, un decimo sopra le attese. Il dato di Tokyo anticipa di circa un mese quello nazionale."
+   ],
+   "perche": "Un'inflazione giapponese sopra il 3% rende più probabili altri rialzi della BoJ nel 2027: è un fattore per lo yen e, attraverso lo yen, per il dollaro e per la liquidità globale che sostiene gli indici.",
+   "livelli": [
+    "USD/JPY: supporti 161,70 e 161,34, resistenza 161,98 (FX Leaders)"
+   ],
+   "asset": [
+    "DXY",
+    "NQ",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Tokyo core inflation tops 3% in December but falls just short of forecast",
+     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+    },
+    {
+     "titolo": "FX Leaders — USD/JPY capped at 161,98 after Tokyo CPI",
+     "url": "https://www.fxleaders.com/news/2026/12/25/usd-jpy-forecast-dollar-capped-at-161-98-as-record-budget-offsets-tokyo-cpi/"
+    }
+   ]
+  },
   {
    "id": "2026-12-24-review",
    "tipo": "review",
