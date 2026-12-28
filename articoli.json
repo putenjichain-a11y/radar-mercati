@@ -1,6 +1,300 @@
 {
- "aggiornato": "2026-12-28T07:58:39Z",
+ "aggiornato": "2026-12-28T13:54:07Z",
  "articoli": [
+  {
+   "id": "2026-12-28-attacco-cuba",
+   "t": "2026-12-28T07:00:00Z",
+   "categoria": "macro",
+   "titolo": "Gli Stati Uniti colpiscono Cuba: raid sul porto dell'Avana",
+   "sottotitolo": "Petrolio e oro quasi fermi, scendono compagnie aeree e crociere",
+   "testo": [
+    "Nella notte tra domenica e lunedì aerei F-35 americani hanno colpito un cantiere navale militare nel porto dell'Avana. L'operazione è iniziata intorno alle 2 di notte di New York, le 8 in Italia. Secondo Trump il sito serviva al programma cubano di droni e missili. Il presidente ha minacciato un attacco «much more powerful» se Cuba dovesse reagire, mentre funzionari USA hanno detto a CBS che altri raid non sono previsti.",
+    "L'Avana parla di violazione del diritto internazionale e, secondo il presidente cubano, c'è un ferito. L'autorità dell'aviazione americana ha vietato i voli nello spazio aereo gestito da Cuba fino alle 20 italiane, e American Airlines ha cancellato i suoi 24 voli verso l'isola.",
+    "Sui mercati l'effetto si vede sui titoli legati ai viaggi: in premercato Royal Caribbean e Carnival perdono il 3,1%, American Airlines il 2%, Delta l'1,5%. Petrolio e oro invece non lo trattano come uno shock: il Brent resta intorno a 90-91 dollari e l'oro scende dell'1% verso 3.600."
+   ],
+   "perche": "Per ora è un rischio di titoli improvvisi più che un fattore di prezzo: se Cuba risponde e gli USA colpiscono di nuovo, la volatilità può salire in fretta su indici e dollaro in giornate già a bassa liquidità.",
+   "livelli": [
+    "NQ: 27.861 minimo del giorno, 28.283 massimo della notte",
+    "ES: 7.443,5 minimo del giorno",
+    "Oro future: 3.594 minimo del giorno"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "RankiaPro — US strikes Cuba: what we know and market reaction",
+     "url": "https://rankiapro.com/en/news/us-strikes-cuba-markets/"
+    },
+    {
+     "titolo": "The National — Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+    },
+    {
+     "titolo": "The Company Chronicle — Before the bell, 28 dicembre 2026",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-28-2026"
+    },
+    {
+     "titolo": "Investing.com — Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+     "url": "https://ca.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5029440"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-trump-taiwan",
+   "t": "2026-12-27T18:31:00Z",
+   "categoria": "macro",
+   "titolo": "Trump: con la legge sui chip un attacco cinese a Taiwan diventa «inevitable»",
+   "sottotitolo": "Il messaggio ai repubblicani parla di terza guerra mondiale; Taipei protesta",
+   "testo": [
+    "In un messaggio inviato durante le feste ai parlamentari repubblicani, e pubblicato da Axios domenica, Trump sostiene che la legge sull'export di chip renda ormai «inevitable» un attacco della Cina a Taiwan. Nel testo definisce l'isola parte della Cina e chiede una riunione d'urgenza con Camera e Senato, avvertendo che la vicenda potrebbe finire in una terza guerra mondiale.",
+    "Nonostante questo, Trump ha detto che non firmerà la legge ma non ha annunciato un veto: così il testo, approvato all'unanimità dal Congresso, diventa legge il 1° gennaio. Lunedì il ministero degli Esteri di Taiwan ha respinto le sue parole: «Taiwan is Taiwan».",
+    "Il mercato finora prezza la stretta sui chip, non un rischio di guerra: i future sul Nasdaq perdono meno dell'1% e i titoli di Taiwan lo 0,5%."
+   ],
+   "perche": "Un'escalation su Taiwan colpirebbe direttamente i semiconduttori, che pesano molto su Nasdaq 100 e S&P 500. Per ora resta un rischio di coda, ma rende gli indici più sensibili a ogni dichiarazione da Pechino o Washington.",
+   "livelli": [
+    "NQ: 27.577,75 minimo del 22/12 come supporto chiave (feed del sito)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Axios — Trump warns chip bill could lead to World War III",
+     "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion"
+    },
+    {
+     "titolo": "TechCrunch — Trump warns Republicans that chip export bill would make attack on Taiwan inevitable",
+     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "titolo": "Taipei Times — Taiwan protests Trump's 'part of China' claim",
+     "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227"
+    },
+    {
+     "titolo": "AP (ABC News) — World shares are mixed and US futures slip after US launches strikes on Cuba",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-mt-gox",
+   "t": "2026-12-28T04:36:00Z",
+   "categoria": "crypto",
+   "titolo": "Mt. Gox sposta 34.358 bitcoin, il prezzo scende sotto 48.000",
+   "sottotitolo": "Circa 1,66 miliardi di dollari mossi dopo sei mesi, nessuna spiegazione dal curatore",
+   "testo": [
+    "Nella notte i portafogli del vecchio exchange Mt. Gox hanno trasferito 34.358 bitcoin, circa 1,66 miliardi di dollari, verso indirizzi nuovi e senza etichetta. Le due transazioni principali, da circa 24.052 e 10.306 BTC, sono avvenute a dieci minuti di distanza tra le 05:27 e le 05:36 italiane (dati Arkham riportati da CoinDesk).",
+    "Il curatore non ha spiegato il motivo. I rimborsi ai creditori sono iniziati a luglio 2024 e la scadenza è stata prorogata dal tribunale al 31 ottobre 2027. Un trasferimento così grande fa temere che parte delle monete arrivi sul mercato.",
+    "Il bitcoin ha aperto la settimana a 49.249 dollari su Coinbase ed è sceso sotto 48.000 in mattinata, ma il calo più forte è arrivato insieme a quello dei future USA dopo l'attacco a Cuba: nel pomeriggio europeo era a 47.886 dollari, −3,7% (The National)."
+   ],
+   "perche": "Il bitcoin si muove sempre più insieme al Nasdaq: un calo sotto 47.000 segnalerebbe che la propensione al rischio di fine anno resta debole anche sugli indici.",
+   "livelli": [
+    "Bitcoin: 50.256 massimo recente, 47.000 soglia psicologica (stima)"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "CoinDesk — Mt. Gox moves $1.6 billion in BTC, ending six months of inactivity",
+     "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+    },
+    {
+     "titolo": "Cryptonomist — Mt. Gox transfer moves $1.66B; repayments unconfirmed",
+     "url": "https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/"
+    },
+    {
+     "titolo": "The National — Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-deficit-commerciale",
+   "t": "2026-12-28T13:30:00Z",
+   "categoria": "macro",
+   "titolo": "USA, deficit commerciale dei beni al record di 162,7 miliardi",
+   "sottotitolo": "Export −3%, import +1,8%: quinto peggioramento di fila. Il mercato quasi non reagisce",
+   "testo": [
+    "Secondo il dato anticipato del Census Bureau, uscito alle 14:30 italiane, a novembre il deficit degli Stati Uniti nel commercio di beni è salito a 162,7 miliardi di dollari, il più ampio da quando esiste la serie (1989). Ottobre è stato rivisto a 149,7 miliardi; le attese del calendario Forex Factory erano intorno a 145,7.",
+    "Le esportazioni sono scese del 3% a 210,9 miliardi, le importazioni sono salite dell'1,8% a 373,6 miliardi, spinte dai beni capitali (+5,2%). Le scorte all'ingrosso sono cresciute dello 0,2% (attese 0,5%), quelle al dettaglio sono scese dello 0,1%.",
+    "La reazione è stata minima: il future Nasdaq è passato da 28.031 a 28.050, l'oro ha toccato il minimo del giorno a 3.594 e il dollaro è rimasto a 106,38 (feed del sito)."
+   ],
+   "perche": "Un deficit così ampio può togliere qualche decimale alla crescita del quarto trimestre, ma oggi il mercato guarda a chip, Cuba e verbali Fed. Il dato completo di novembre esce il 7 gennaio.",
+   "livelli": [
+    "NQ: 28.051,75 massimo dalle 09:00",
+    "Oro future: 3.594,1 minimo del giorno",
+    "DXY: 106,47 massimo del giorno"
+   ],
+   "asset": [
+    "DXY",
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "StockAnalysis — US goods trade deficit widens to $162.7B in November, the widest on record",
+     "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"
+    },
+    {
+     "titolo": "Forex Factory — calendario della settimana (JSON)",
+     "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-chip-premercato",
+   "t": "2026-12-28T12:28:00Z",
+   "categoria": "azionario",
+   "titolo": "Chip in calo prima dell'apertura: Micron −3,3%, Nvidia −2,6%",
+   "sottotitolo": "La legge sull'export entra in vigore il 1° gennaio; USA Rare Earth +10% sulle terre rare",
+   "testo": [
+    "Nel premercato di lunedì i semiconduttori sono i titoli più deboli: Micron −3,3%, Intel −2,7%, Nvidia e AMD −2,6%, Arm e Marvell −3,3/−3,4%, Broadcom −1% (Investing.com e StockAnalysis). L'ETF sui semiconduttori SMH perde l'1,9%.",
+    "Pesa l'Export Controls Modernization Act, che diventa legge il 1° gennaio senza la firma di Trump: vieta le licenze per vendere alla Cina i chip di intelligenza artificiale più potenti e colpisce anche i macchinari per produrli. Pechino promette contromisure e, secondo Reuters, valuta limiti all'export di terre rare: per questo USA Rare Earth sale di quasi il 10%.",
+    "Pesa anche un articolo del Financial Times, ripreso da TipRanks, secondo cui OpenAI avrebbe mancato gli obiettivi di ricavo del quarto trimestre. Coinbase perde il 4,3% dopo l'attacco informatico di Natale."
+   ],
+   "perche": "I chip guidano il Nasdaq 100 da settimane: finché la risposta cinese resta incerta, ogni titolo su terre rare o Taiwan può muovere NQ di 100-200 punti in pochi minuti.",
+   "livelli": [
+    "NQ: 27.861 minimo del giorno, 28.051,75 massimo dalle 09:00, 28.156,75 chiusura di mercoledì"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+     "url": "https://ca.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5029440"
+    },
+    {
+     "titolo": "StockAnalysis — Chip stocks slide premarket as China export bill nears law",
+     "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+    },
+    {
+     "titolo": "TipRanks — Chip stocks are falling in premarket on December 28",
+     "url": "https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-are-falling-in-premarket-on-december-28-heres-why"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-europa-energia",
+   "t": "2026-12-28T08:19:00Z",
+   "categoria": "azionario",
+   "titolo": "Europa piatta: l'energia compensa il calo della tecnologia",
+   "sottotitolo": "STOXX 600 +0,1% a 659; ASML −1,7% per la legge USA sui chip",
+   "testo": [
+    "Le Borse europee hanno riaperto dopo il lungo weekend di Natale quasi ferme: alle 09:19 italiane lo STOXX 600 saliva dello 0,09% a 659,18 punti (Reuters). Il DAX guadagnava lo 0,3% a 26.388 e il CAC 40 lo 0,1% (AP). Londra è chiusa.",
+    "L'energia sale dello 0,4% grazie al petrolio, mentre la tecnologia perde lo 0,6%: ASML è il titolo peggiore del listino con −1,7%, perché la legge americana sui chip colpisce anche i macchinari per produrli. Prysmian cede lo 0,2% dopo l'accordo per comprare le attività di fibra ottica di TKH per 225 milioni di euro.",
+    "L'Europa regge meglio di Wall Street perché pesa meno nei semiconduttori e di più in banche ed energia, settori che beneficiano di tassi e petrolio alti."
+   ],
+   "perche": "Un'Europa che tiene mentre i future USA scendono conferma che il problema è settoriale (chip) e non una fuga generale dal rischio: utile per capire se il calo di NQ può allargarsi a ES.",
+   "livelli": [
+    "STOXX 600: 659 area attuale"
+   ],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — European shares muted as energy gains offset tech losses",
+     "url": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses"
+    },
+    {
+     "titolo": "AP (ABC News) — World shares are mixed and US futures slip after US launches strikes on Cuba",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-petrolio-hormuz",
+   "t": "2026-12-28T05:10:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio fermo intorno a 90 dollari: mine a Hormuz contro speranze di dialogo",
+   "sottotitolo": "L'Iran parla di quattro petroliere in fiamme, gli USA propongono colloqui diretti",
+   "testo": [
+    "Alle 06:10 italiane il Brent perdeva 13 centesimi a 90,67 dollari e il WTI ne guadagnava 12 a 81,04 (Reuters). AP indica livelli più bassi, Brent a 88,23, perché le fonti usano contratti e orari diversi. Cuba non ha cambiato il quadro: nel pomeriggio il Brent era a 91,01 (The National).",
+    "Sabato l'esercito iraniano ha detto che quattro petroliere hanno preso fuoco dopo aver urtato mine vicino a Hormuz, mentre usavano rotte non autorizzate da Teheran; domenica l'agenzia britannica UKMTO ha segnalato un'altra nave colpita al largo di Khasab, in Oman. Dall'altra parte, un funzionario iraniano ha detto a Reuters che il vicepresidente Vance ha proposto colloqui diretti; Teheran non ha ancora risposto e pone sette condizioni, tra cui la fine del blocco navale USA.",
+    "Sullo sfondo restano i dati JODI di ottobre: l'Arabia Saudita ha esportato 6,27 milioni di barili al giorno, il massimo da febbraio (+16,5% su settembre), con una produzione salita a 10,56 milioni. Sono però numeri di prima delle restrizioni di dicembre a Hormuz."
+   ],
+   "perche": "Con il Brent verso un +40% nel 2026, il petrolio tiene alte le attese di inflazione e quindi i rendimenti: è uno dei motivi per cui il mercato prezza un rialzo Fed a gennaio e l'oro non sale.",
+   "livelli": [
+    "Brent: 90-91 area attuale; 84-102 il range indicato da un'analista citata da Reuters"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+     "url": "https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
+    },
+    {
+     "titolo": "The National — Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+    },
+    {
+     "titolo": "Business Recorder (Reuters) — Saudi crude oil exports hit eight-month high in October",
+     "url": "https://www.brecorder.com/news/40454646"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-boj-yen",
+   "t": "2026-12-28T04:47:00Z",
+   "categoria": "tassi",
+   "titolo": "Bank of Japan preoccupata dallo yen debole, ma lo yen scende ancora",
+   "sottotitolo": "Sintesi delle opinioni di dicembre: consiglio diviso; dollaro/yen sopra 162,7",
+   "testo": [
+    "La sintesi delle opinioni della riunione del 18 dicembre, quando la Bank of Japan ha alzato i tassi all'1,5% con sette voti a favore e due contrari, mostra un consiglio diviso. Un membro ha indicato i movimenti dello yen come uno dei fattori più importanti per i prezzi interni, altri hanno citato la domanda legata all'intelligenza artificiale e i costi di trasporto del petrolio. I più prudenti temono consumi deboli e volatilità.",
+    "Il documento fa pensare ad altri rialzi, ma senza date. Il mercato non si è fatto impressionare: il dollaro/yen è passato da 161,86 a 162,77 (AP), vicino ai livelli dove in passato Tokyo è intervenuta."
+   ],
+   "perche": "Uno yen sopra 162 tiene alto il dollaro e quindi il DXY; un eventuale intervento di Tokyo farebbe scendere il dollaro in pochi minuti, con effetto positivo sull'oro.",
+   "livelli": [
+    "Dollaro/yen: 162,77 (AP); DXY: 106,47 massimo del giorno, 106,65 massimo da 21 mesi"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Bank of Japan debated inflationary impact of weak yen, December summary shows",
+     "url": "https://www.brecorder.com/news/40455605/bank-of-japan-debated-inflationary-impact-of-weak-yen-december-summary-shows"
+    },
+    {
+     "titolo": "FXStreet — Japanese Yen steadies as BoJ Summary signals split risks",
+     "url": "https://www.fxstreet.com/news/japanese-yen-steadies-as-boj-summary-signals-split-risks-202612280146"
+    },
+    {
+     "titolo": "AP (ABC News) — World shares are mixed and US futures slip after US launches strikes on Cuba",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-riapertura-future-asia",
    "t": "2026-12-28T07:33:00Z",
@@ -44,22 +338,26 @@
    "id": "2026-12-28-oro-verso-3600",
    "t": "2026-12-28T06:54:00Z",
    "categoria": "materie",
-   "titolo": "Oro −1% verso 3.600 dollari: pesano dollaro e rialzo Fed atteso",
-   "sottotitolo": "Argento −1,2%; il 2026 è il peggior anno per l'oro dal 2013. Rame, stop di Los Bronces prorogato",
+   "titolo": "L'oro non si muove con Cuba: scende verso 3.600 con dollaro e rialzo Fed atteso",
+   "sottotitolo": "Minimo del giorno a 3.594 (future) alle 14:30; il 2026 è il peggior anno per l'oro dal 2013",
    "testo": [
-    "Nella notte l'oro spot è sceso dell'1% fino a 3.602–3.604 dollari l'oncia (Reuters), il future di febbraio a circa 3.611–3.615. L'argento ha perso l'1,2% a 41,92 dollari, il platino è rimasto intorno a 1.380.",
-    "Le ragioni indicate sono il dollaro forte e le attese di un rialzo dei tassi Fed a gennaio, prezzato all'85% su CME FedWatch, più prese di profitto in un mercato sottile. L'oro è sceso per tre settimane di fila, perde oltre il 13% nel trimestre e oltre il 16% nel 2026.",
-    "Sul petrolio le fonti danno livelli diversi: AP indica Brent a 88,24 e WTI a 80,97 dollari, in lieve rialzo. Sul rame, un tribunale cileno ha prorogato al 15 gennaio lo stop della miniera Los Bronces di Anglo American (Saxo)."
+    "Nella notte l'oro spot è sceso dell'1% fino a 3.602–3.604 dollari l'oncia (Reuters) e nel pomeriggio era a 3.601 (−1,1%, The National). Il future di febbraio ha toccato il minimo del giorno a 3.594,1 alle 14:30 e alle 14:33 valeva 3.597 (feed del sito). L'argento ha perso l'1,2% a 41,92 dollari.",
+    "L'attacco USA a Cuba e le mine a Hormuz non hanno portato acquisti da rifugio: contano il dollaro vicino ai massimi da 21 mesi (106,38) e il rialzo Fed di gennaio, prezzato all'85% su CME FedWatch, con il Treasury a 10 anni intorno al 5%. L'oro è sceso per tre settimane di fila e perde oltre il 16% nel 2026.",
+    "Sul rame, un tribunale cileno ha prorogato al 15 gennaio lo stop della miniera Los Bronces di Anglo American (Saxo)."
    ],
-   "perche": "Con tassi reali alti e dollaro vicino ai massimi da 21 mesi, l'oro non riesce a fare da rifugio nemmeno sulle tensioni USA-Cina. Una rottura sotto 3.600 spot apre ai minimi della settimana scorsa.",
+   "perche": "Con tassi reali alti e dollaro forte l'oro non riesce a fare da rifugio nemmeno sulle tensioni geopolitiche. Una rottura sotto 3.594 future apre al minimo del 23/12 a 3.581,6.",
    "livelli": [
-    "Oro future: 3.597,5 (minimo notte), 3.581,6 (minimo 23/12); sopra 3.647 e 3.660",
+    "Oro future: 3.594,1 (minimo del giorno), 3.581,6 (minimo 23/12); sopra 3.618, 3.647 e 3.660",
     "Oro spot: 3.568–3.571 supporto, 3.627–3.630 resistenza"
    ],
    "asset": [
     "XAUUSD"
    ],
    "fonti": [
+    {
+     "titolo": "The National — Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+    },
     {
      "titolo": "Business Recorder (Reuters) — Gold slips as firm dollar, Fed rate-hike bets weigh",
      "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
