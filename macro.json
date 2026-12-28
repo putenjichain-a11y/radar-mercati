@@ -1,19 +1,19 @@
 {
  "data": "2026-12-28",
  "etichetta": "Lun 28 · legge sui chip e attacco USA a Cuba",
- "aggiornato": "2026-12-28T13:54:07Z",
- "titolo": "Chip e Cuba pesano sui future: Nasdaq ancora in rosso prima dell'apertura, oro fermo sui minimi a 3.597 nonostante l'attacco USA all'Avana; dato commerciale record senza effetti.",
- "sintesi": "Nella notte gli Stati Uniti hanno colpito con F-35 un cantiere navale militare nel porto dell'Avana (dalle 08:00 italiane); Trump minaccia un attacco più duro se Cuba risponde. Insieme alla legge sui chip che entra in vigore il 1° gennaio, questo tiene in rosso i future: alle 14:33 il Nasdaq 100 è a 28.038 (−0,8% da giovedì, dopo un minimo a 27.861 alle 08:50), l'S&P a 7.452 (−0,5%); in premercato Micron −3,3%, Nvidia e AMD −2,6%, compagnie aeree e crociere in calo. L'oro non fa da rifugio: future a 3.597, minimo del giorno 3.594 proprio alle 14:30, con il dollaro a 106,38 e il VIX a 17. Alle 14:30 il deficit commerciale dei beni di novembre è salito al record di 162,7 miliardi (attese circa 145,7), ma il mercato quasi non ha reagito: NQ +20 punti, DXY fermo. Oggi nessun dato rosso: conta l'apertura cash delle 15:30, la risposta cinese e le aste a 2 e 5 anni delle 19:00. Limiti: Forex Factory letto da una copia delle 02:53, senza valori effettivi; bedroomtrader letto (36 titoli, tutti coperti).",
+ "aggiornato": "2026-12-28T14:54:53Z",
+ "titolo": "Wall Street apre in calo: Nasdaq 100 cash −1,2% con i chip venduti, il future scende a 27.960; oro fermo vicino al minimo a 3.600, Treasury sopra il 5% prima delle aste.",
+ "sintesi": "Nella notte gli Stati Uniti hanno colpito con F-35 obiettivi militari nel porto dell'Avana; Trump minaccia un attacco più duro se Cuba risponde. Con la legge sui chip in vigore dal 1° gennaio, Wall Street ha aperto in rosso alle 15:30: alle 15:43 il Nasdaq 100 cash è a 27.674 (−1,2% da giovedì) e l'S&P 500 a 7.382 (−0,7%); Micron −3,5%, AMD −2,8%, Nvidia −2,4% (feed del sito). Il future Nasdaq ha fatto il massimo dell'apertura a 28.097 alle 15:30 e poi è sceso fino a 27.960 alle 15:41; l'ES è tornato sul minimo del giorno (7.444). L'oro non fa da rifugio: future a 3.599, vicino al minimo di 3.594 delle 14:30, con il dollaro a 106,39 e il Treasury a 10 anni intorno al 5,02%. Il deficit commerciale record delle 14:30 (162,7 miliardi) non ha mosso niente. Da qui contano la risposta cinese (nessuna misura annunciata finora), l'asta a 2 anni delle 17:30 e quella a 5 anni delle 19:00. Limiti: Forex Factory letto da una copia delle 02:53, senza valori effettivi; bedroomtrader letto (37 titoli, tutti coperti).",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "ribassista · minimo del giorno sul dato delle 14:30, l'attacco a Cuba non ha portato acquisti",
-   "nota": "Dollaro a 106,38 e rialzo Fed atteso a gennaio (85% su CME FedWatch) contano più di Cuba e Hormuz; oro −16% nel 2026 (Reuters). Prezzi future dal feed del sito, spot da The National: lo spot è circa 4-10 dollari sotto.",
-   "prezzo": "Future 3.597,0 alle 14:33 (feed del sito, −1,3% da 3.646 di giovedì); spot 3.601 nel pomeriggio (The National)",
+   "direzione": "ribassista · nessun acquisto da rifugio nemmeno all'apertura di New York, resta vicino al minimo del giorno",
+   "nota": "Dollaro a 106,39 e Treasury a 10 anni al 5,02% (TheStreet, Investing.com) contano più di Cuba e Hormuz; rialzo Fed a gennaio atteso all'85% (CME FedWatch); oro −16% nel 2026 (Reuters). Prezzi future dal feed del sito; lo spot è qualche dollaro sotto.",
+   "prezzo": "Future 3.599,3 alle 15:41 (feed del sito, −1,3% da 3.646 di giovedì); apertura NY 3.605,3",
    "resistenze": [
+    "3.606 (massimo dall'apertura NY, future)",
     "3.618 (massimo dalle 09:00, future)",
-    "3.647 (chiusura di giovedì, future)",
-    "3.660 (apertura della notte, future)"
+    "3.647 (chiusura di giovedì, future)"
    ],
    "supporti": [
     "3.594,1 (minimo del giorno, 14:30, future)",
@@ -23,32 +23,32 @@
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "ribassista nel breve · rimbalzo dal minimo del mattino, ma chip deboli in premercato",
-   "nota": "Legge sui chip in vigore dal 1° gennaio e attacco a Cuba; in premercato Micron −3,3%, Nvidia −2,6%, Intel −2,7% (Investing.com, StockAnalysis). Dal minimo delle 08:50 il future ha recuperato circa 190 punti. Fonte prezzi: feed del sito.",
-   "prezzo": "Future 28.038,5 alle 14:33 (feed del sito, −0,8% da 28.267 di giovedì); minimo 27.861 alle 08:50",
+   "direzione": "ribassista · venduto subito dopo l'apertura cash, chip deboli",
+   "nota": "Apertura cash in calo con i chip: alle 15:43 Micron 733 (−3,5%), AMD 469 (−2,8%), Nvidia 138,5 (−2,4%), Broadcom −0,8% (feed del sito, confronto con il 24/12). In premercato salivano i titoli delle terre rare: MP Materials +4%, USA Rare Earth +8,5% (Reuters via Kitco). Fonte prezzi: feed del sito.",
+   "prezzo": "Future 27.980,25 alle 15:41 (feed del sito, −1,0% da 28.267 di giovedì); Nasdaq 100 cash 27.674 alle 15:43 (−1,2%)",
    "resistenze": [
-    "28.051,75 (massimo dalle 09:00, 14:30)",
+    "28.097 (massimo dell'apertura, 15:30)",
     "28.156,75 (chiusura di mercoledì)",
     "28.283 (massimo della notte)"
    ],
    "supporti": [
-    "27.906 (minimo dalle 09:00)",
+    "27.959,75 (minimo dall'apertura NY, 15:41)",
     "27.861 (minimo del giorno, 08:50)",
     "27.577,75 (minimo del 22/12)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale · range stretto 7.444–7.464 dalle 09:00",
-   "nota": "VIX a 17,06 da 14,82 di giovedì (feed del sito). S&P 500 cash chiuso giovedì a 7.430,93. Fonte prezzi: feed del sito.",
-   "prezzo": "Future 7.452 alle 14:33 (feed del sito, −0,6% da 7.493,5 di giovedì); minimo 7.443,5 alle 08:50",
+   "direzione": "neutrale-ribassista · dopo l'apertura è tornato sul minimo del giorno",
+   "nota": "Una chiusura a 15 minuti sotto 7.443 aprirebbe la strada verso 7.400 (stima). VIX 16,9 alle 15:25 da 14,82 di giovedì (feed del sito). S&P 500 cash chiuso giovedì a 7.430,93.",
+   "prezzo": "Future 7.445,75 alle 15:41 (feed del sito, −0,6% da 7.493,5 di giovedì); S&P 500 cash 7.382 alle 15:43 (−0,7%)",
    "resistenze": [
-    "7.463,5 (massimo dalle 09:00)",
+    "7.467,5 (massimo dell'apertura, 15:31)",
     "7.486,75–7.493,5 (chiusura di giovedì)",
     "7.498 (massimo della notte)"
    ],
    "supporti": [
-    "7.443,5 (minimo del giorno)",
+    "7.443,5–7.444,25 (minimo del giorno, 08:50 e 15:41)",
     "7.400 (tondo, stima)",
     "7.344,25 (minimo del 22/12)"
    ]
@@ -56,8 +56,8 @@
   {
    "asset": "DXY",
    "direzione": "rialzista · sui massimi da 21 mesi, il dato commerciale non lo ha mosso",
-   "nota": "Dollaro/yen a 162,7-162,8 (AP), euro/dollaro 1,068. Treasury a 10 anni intorno al 5,02% (Bloomberg via RankiaPro), in lieve calo al rientro dalle feste. Fonte prezzi DXY: feed del sito.",
-   "prezzo": "106,38 alle 14:33 (feed del sito); massimo del giorno 106,47 alle 13:15",
+   "nota": "Treasury a 10 anni 5,02%, 2 anni 4,85% (TheStreet, Investing.com); dollaro/yen a 162,7-162,8 (AP), euro/dollaro 1,068. Aste a 2 anni (69 mld) alle 17:30 e a 5 anni (70 mld) alle 19:00: un'asta debole spingerebbe i rendimenti e il dollaro. Fonte prezzi DXY: feed del sito.",
+   "prezzo": "106,39 alle 15:33 (feed del sito); massimo del giorno 106,47 alle 13:15",
    "resistenze": [
     "106,47 (massimo del giorno e del 23/12)",
     "106,65 (massimo da 21 mesi)"
@@ -76,79 +76,104 @@
      "condizione": "Pechino annuncia limiti all'export di terre rare o misure contro aziende USA, oppure Cuba risponde e gli USA colpiscono ancora",
      "effetto": "NQ sotto 27.861 verso 27.800–27.577; ES sotto 7.443 verso 7.400; oro: rimbalzo da rifugio verso 3.618–3.647 (future) solo se il dollaro cede da 106,4",
      "nome": "Contromisura concreta (terre rare) o escalation su Cuba",
-     "prob": "~20% (stima)",
+     "prob": "~25% (stima)",
      "tipo": "caldo"
     },
     {
      "condizione": "Proteste verbali, nessuna misura; il mercato aspetta i verbali Fed di mercoledì",
-     "effetto": "NQ in range 27.900–28.160; ES 7.443–7.490; oro debole fra 3.581 e 3.618 (future) finché il DXY tiene 106,3",
+     "effetto": "NQ in range 27.861–28.160 (ora nella parte bassa); ES 7.443–7.490; oro debole fra 3.581 e 3.618 (future) finché il DXY tiene 106,3",
      "nome": "Solo parole",
      "prob": "~60% (stima)",
      "tipo": "linea"
     },
     {
      "condizione": "Segnali di dialogo (tregua confermata, acquisti agricoli non cancellati)",
-     "effetto": "NQ recupera 28.157 e punta 28.283; ES torna a 7.487–7.498; oro poco mosso, legato a dollaro e rendimenti",
+     "effetto": "NQ torna sopra 28.097 (massimo dell'apertura) e punta 28.157–28.283; ES torna a 7.467–7.493; oro poco mosso, legato a dollaro e rendimenti",
      "nome": "Distensione",
-     "prob": "~20% (stima)",
+     "prob": "~15% (stima)",
      "tipo": "freddo"
     }
    ],
-   "contesto": "Trump non firma ma lascia passare la legge (in vigore dal 1° gennaio) e in un messaggio ai repubblicani dice che rende «inevitable» un attacco cinese a Taiwan. Pechino ha promesso contromisure senza dire quali; Reuters scrive che valuta limiti alle terre rare. Nella notte gli USA hanno colpito Cuba: per ora effetto su compagnie aeree e crociere, non su petrolio e oro. Alle 14:33 NQ 28.038, ES 7.452, oro future 3.597 (feed del sito).",
-   "quando": "Possibile in qualsiasi momento; prima reazione del cash USA alle 15:30, aste Treasury alle 19:00",
+   "contesto": "Trump non firma ma lascia passare la legge sui chip (in vigore dal 1° gennaio). Pechino ha promesso contromisure senza dire quali; Reuters scrive che valuta limiti alle terre rare. Gli USA hanno colpito Cuba nella notte. All'apertura cash i chip sono stati venduti: alle 15:41 NQ 27.980, ES 7.446 (sul minimo del giorno), oro future 3.599. Lo scenario 'solo parole' regge ancora, ma con NQ e ES nella parte bassa del range.",
+   "quando": "Possibile in qualsiasi momento; aste Treasury alle 17:30 (2 anni) e 19:00 (5 anni)",
    "titolo": "Risposta cinese alla legge sui chip e rischio Cuba (nessun dato USA rosso oggi)"
   }
  ],
  "news": [
   {
-   "ora": "14:38",
-   "titolo": "USA, deficit commerciale dei beni di novembre a 162,7 miliardi: il più ampio mai registrato (attese circa 145,7); export −3%, import +1,8%. Scorte all'ingrosso +0,2%",
-   "fonte": "Census Bureau (StockAnalysis)"
-  },
-  {
-   "ora": "14:33",
-   "titolo": "Reazione minima al dato: NQ da 28.031 a 28.050, oro al minimo del giorno 3.594, DXY fermo a 106,38",
+   "ora": "15:43",
+   "titolo": "Wall Street apre in calo: Nasdaq 100 cash a 27.674 (−1,2%), S&P 500 a 7.382 (−0,7%); Micron −3,5%, AMD −2,8%, Nvidia −2,4%",
    "fonte": "Feed prezzi del sito"
   },
   {
+   "ora": "15:41",
+   "titolo": "Future: NQ dal massimo dell'apertura 28.097 a 27.960; ES di nuovo sul minimo del giorno a 7.444; oro future 3.596–3.606",
+   "fonte": "Feed prezzi del sito"
+  },
+  {
+   "ora": "15:30",
+   "titolo": "Treasury a 10 anni al 5,02%, 2 anni al 4,85%, DXY 106,4; oggi aste da 69 miliardi a 2 anni (17:30) e 70 miliardi a 5 anni (19:00)",
+   "fonte": "TheStreet, Investing.com"
+  },
+  {
+   "ora": "15:30",
+   "titolo": "Cuba: Trump al WSJ, nuovi attacchi non previsti se Cuba non risponde; voli USA vietati nello spazio aereo cubano fino alle 20:00 italiane",
+   "fonte": "TheStreet, Yahoo Finance"
+  },
+  {
+   "ora": "14:36",
+   "titolo": "Premercato: titoli delle terre rare in rialzo (MP Materials +4%, Critical Metals +13,6%, USA Rare Earth +8,5%); crociere oltre −3%. Pechino promette contromisure ma non ha ancora annunciato misure",
+   "fonte": "Reuters (Kitco), Investing.com"
+  },
+  {
+   "fonte": "Census Bureau (StockAnalysis)",
+   "ora": "14:38",
+   "titolo": "USA, deficit commerciale dei beni di novembre a 162,7 miliardi: il più ampio mai registrato (attese circa 145,7); export −3%, import +1,8%. Scorte all'ingrosso +0,2%"
+  },
+  {
+   "fonte": "Feed prezzi del sito",
+   "ora": "14:33",
+   "titolo": "Reazione minima al dato: NQ da 28.031 a 28.050, oro al minimo del giorno 3.594, DXY fermo a 106,38"
+  },
+  {
+   "fonte": "Investing.com, StockAnalysis",
    "ora": "13:28",
-   "titolo": "Premercato: Micron −3,3%, Intel −2,7%, Nvidia e AMD −2,6%; crociere −3%, compagnie aeree in calo per Cuba; USA Rare Earth +10% sulle attese di stretta cinese sulle terre rare",
-   "fonte": "Investing.com, StockAnalysis"
+   "titolo": "Premercato: Micron −3,3%, Intel −2,7%, Nvidia e AMD −2,6%; crociere −3%, compagnie aeree in calo per Cuba; USA Rare Earth +10% sulle attese di stretta cinese sulle terre rare"
   },
   {
+   "fonte": "The National",
    "ora": "12:52",
-   "titolo": "Oro spot −1,1% a 3.601 dollari: l'attacco a Cuba non porta acquisti da rifugio; bitcoin −3,7% a 47.886",
-   "fonte": "The National"
+   "titolo": "Oro spot −1,1% a 3.601 dollari: l'attacco a Cuba non porta acquisti da rifugio; bitcoin −3,7% a 47.886"
   },
   {
+   "fonte": "Reuters (Business Recorder)",
    "ora": "09:19",
-   "titolo": "Europa piatta: STOXX 600 +0,1% a 659, energia +0,4%, tecnologia −0,6%, ASML −1,7% per la legge sui chip",
-   "fonte": "Reuters (Business Recorder)"
+   "titolo": "Europa piatta: STOXX 600 +0,1% a 659, energia +0,4%, tecnologia −0,6%, ASML −1,7% per la legge sui chip"
   },
   {
+   "fonte": "Taipei Times, Axios",
    "ora": "09:35",
-   "titolo": "Taiwan respinge le parole di Trump: «Taiwan is Taiwan»; nel messaggio ai repubblicani Trump scrive che con la legge sui chip un attacco cinese è «inevitable»",
-   "fonte": "Taipei Times, Axios"
+   "titolo": "Taiwan respinge le parole di Trump: «Taiwan is Taiwan»; nel messaggio ai repubblicani Trump scrive che con la legge sui chip un attacco cinese è «inevitable»"
   },
   {
+   "fonte": "CoinDesk, Cryptonomist",
    "ora": "09:35",
-   "titolo": "Mt. Gox sposta 34.358 bitcoin (circa 1,66 miliardi) dopo sei mesi fermi, senza spiegazioni; scadenza dei rimborsi a ottobre 2027",
-   "fonte": "CoinDesk, Cryptonomist"
+   "titolo": "Mt. Gox sposta 34.358 bitcoin (circa 1,66 miliardi) dopo sei mesi fermi, senza spiegazioni; scadenza dei rimborsi a ottobre 2027"
   },
   {
+   "fonte": "RankiaPro (CBS, ABC), The National",
    "ora": "08:00",
-   "titolo": "Attacco USA a Cuba: F-35 colpiscono un cantiere navale militare nel porto dell'Avana; Trump minaccia un attacco «much more powerful» se Cuba reagisce",
-   "fonte": "RankiaPro (CBS, ABC), The National"
+   "titolo": "Attacco USA a Cuba: F-35 colpiscono un cantiere navale militare nel porto dell'Avana; Trump minaccia un attacco «much more powerful» se Cuba reagisce"
   },
   {
+   "fonte": "Reuters (Business Recorder)",
    "ora": "06:10",
-   "titolo": "Petrolio: Brent a 90,67 (−0,1%) e WTI a 81,04 (Reuters); l'Iran parla di quattro petroliere in fiamme su mine vicino a Hormuz, gli USA propongono colloqui diretti",
-   "fonte": "Reuters (Business Recorder)"
+   "titolo": "Petrolio: Brent a 90,67 (−0,1%) e WTI a 81,04 (Reuters); l'Iran parla di quattro petroliere in fiamme su mine vicino a Hormuz, gli USA propongono colloqui diretti"
   },
   {
+   "fonte": "Reuters (Business Recorder), FXStreet",
    "ora": "05:47",
-   "titolo": "BoJ, sintesi delle opinioni di dicembre: lo yen debole è tra i fattori più importanti per i prezzi; consiglio diviso, dollaro/yen sopra 162",
-   "fonte": "Reuters (Business Recorder), FXStreet"
+   "titolo": "BoJ, sintesi delle opinioni di dicembre: lo yen debole è tra i fattori più importanti per i prezzi; consiglio diviso, dollaro/yen sopra 162"
   },
   {
    "fonte": "Feed prezzi del sito",
@@ -229,7 +254,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "CME FedWatch: circa 85% per un rialzo a gennaio. Treasury a 10 anni intorno al 5,02%. Verbali della riunione di dicembre mercoledì 30 alle 20:00; aste a 2 e 5 anni oggi alle 19:00.",
+   "nota": "CME FedWatch: circa 85% per un rialzo a gennaio. Treasury a 10 anni al 5,02%, 2 anni al 4,85%. Aste a 2 anni oggi alle 17:30 e a 5 anni alle 19:00; verbali della riunione di dicembre mercoledì 30 alle 20:00.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri rialzi nelle proiezioni 2027"
@@ -271,6 +296,26 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "Reuters (Kitco) — Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle"
+  },
+  {
+   "titolo": "TheStreet Pro — Stock Market Today, 28 dicembre 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+  },
+  {
+   "titolo": "Investing.com — Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes",
+   "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+  },
+  {
+   "titolo": "TipRanks — Stock Market Today, Dec. 28",
+   "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+  },
   {
    "titolo": "StockAnalysis — US goods trade deficit widens to $162.7B in November, the widest on record",
    "url": "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/"

@@ -1,6 +1,79 @@
 {
- "aggiornato": "2026-12-28T13:54:07Z",
+ "aggiornato": "2026-12-28T14:54:53Z",
  "articoli": [
+  {
+   "id": "2026-12-28-apertura-wall-street-chip",
+   "t": "2026-12-28T14:30:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street apre in calo: il Nasdaq perde l'1,2% con i chip",
+   "sottotitolo": "Micron, AMD e Nvidia guidano le vendite all'apertura; salgono i titoli delle terre rare",
+   "testo": [
+    "Prima seduta dopo Natale in rosso per la Borsa americana. Alle 15:43 italiane il Nasdaq 100 era a 27.674 punti, in calo dell'1,2% rispetto alla chiusura di giovedì (28.003), e l'S&P 500 a 7.382, −0,7% da 7.430,9. Pesano la legge sull'export di chip verso la Cina, che entra in vigore il 1° gennaio senza la firma di Trump, e l'attacco americano a Cuba della notte.",
+    "I semiconduttori sono il settore più colpito: nei primi minuti Micron scendeva a 733 dollari (−3,5% dal 24 dicembre), AMD a 469 (−2,8%), Nvidia a 138,5 (−2,4%), Broadcom −0,8%. Già prima dell'apertura Reuters segnalava cali di oltre il 3% per le compagnie di crociera e rialzi per le società delle terre rare: MP Materials +4%, USA Rare Earth +8,5%, Critical Metals +13,6%, perché il mercato si aspetta che Pechino risponda limitando l'export di questi metalli.",
+    "Sui future, il Nasdaq 100 ha toccato 28.097 proprio alle 15:30 e poi è sceso fino a 27.960 in undici minuti; l'S&P 500 future è tornato sul minimo del giorno, intorno a 7.444. La Cina ha promesso contromisure, ma finora non ha annunciato misure concrete."
+   ],
+   "perche": "Il calo è concentrato sui chip, che pesano molto nel Nasdaq: finché Pechino non dice cosa farà, ogni titolo su terre rare o Taiwan può muovere NQ di decine di punti in pochi minuti, con volumi bassi da fine anno.",
+   "livelli": [
+    "NQ: 27.861 (minimo del giorno) e 27.960 sotto; 28.097 (massimo dell'apertura) e 28.157 sopra",
+    "ES: 7.443,5 (minimo del giorno); sotto, 7.400 (stima); sopra 7.467,5 e 7.493,5",
+    "Prezzi dal feed future CME del sito, 15:41"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (Kitco) — Wall St set for lower open as China AI chip bill, Cuba strikes rattle investors",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-12-28/wall-st-set-lower-open-china-ai-chip-bill-cuba-strikes-rattle"
+    },
+    {
+     "titolo": "TheStreet Pro — Stock Market Today, 28 dicembre 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-treasury-aste",
+   "t": "2026-12-28T14:30:00Z",
+   "categoria": "tassi",
+   "titolo": "Treasury sopra il 5% e due aste da 139 miliardi in un giorno",
+   "sottotitolo": "Il 10 anni resta al 5,02%, il dollaro sui massimi: alle 17:30 e alle 19:00 il test della domanda",
+   "testo": [
+    "I rendimenti americani restano alti al rientro dalle feste: il Treasury a 10 anni è intorno al 5,02% e quello a 2 anni al 4,85%, con la differenza fra i due salita a circa 17,5 punti base da 16 della vigilia di Natale (Investing.com, TheStreet). L'indice del dollaro è a 106,4, vicino ai massimi da 21 mesi.",
+    "Oggi il Tesoro vende 69 miliardi di titoli a 2 anni (17:30 italiane) e 70 miliardi a 5 anni (19:00), in un calendario compresso prima di fine anno; martedì tocca ai 7 anni. Con il mercato che dà circa l'85% di probabilità a un nuovo rialzo Fed a gennaio (CME FedWatch), una domanda debole alle aste spingerebbe ancora su i rendimenti.",
+    "La tensione fra tecnologia e tassi è il tema della giornata: i chip scendono per la legge sull'export e, con il 10 anni sopra il 5%, il costo del denaro resta alto proprio mentre il settore che ha trainato le Borse nel 2026 perde forza."
+   ],
+   "perche": "Rendimenti più alti dopo le aste significano di solito dollaro più forte e pressione su oro e Nasdaq; un'asta ben accolta può invece dare respiro a entrambi.",
+   "livelli": [
+    "DXY: 106,47 (massimo del giorno) e 106,65 (massimo da 21 mesi) sopra; 106,30 e 106,06 sotto",
+    "Treasury 10 anni: 5,00% (tondo) come soglia da guardare (stima)",
+    "Oro future: 3.594 (minimo del giorno) e 3.618 (massimo dalle 09:00)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Investing.com — Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes",
+     "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+     "titolo": "TheStreet Pro — Stock Market Today, 28 dicembre 2026",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    },
+    {
+     "titolo": "Seoul Economic Daily — Final three sessions of 2026: eyes on US yields, chip curbs",
+     "url": "https://en.sedaily.com/market/2026/12/28/final-three-sessions-of-2026-eyes-on-us-yields-chip-curbs"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-attacco-cuba",
    "t": "2026-12-28T07:00:00Z",
