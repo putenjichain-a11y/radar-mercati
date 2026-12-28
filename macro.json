@@ -1,198 +1,187 @@
 {
- "data": "2026-12-25",
- "etichetta": "Ven 25 · Natale, mercati chiusi",
- "aggiornato": "2026-12-25T21:55:00Z",
- "titolo": "Natale a Borse chiuse chiude una settimana positiva (S&P 500 +1,8%): legge sui chip ancora da firmare, lunedì si riapre con il rischio Cina e mercoledì i verbali Fed.",
- "sintesi": "Oggi Borse USA ed europee e future CME sono rimasti chiusi per Natale: nessuna chiusura nuova, valgono i livelli di giovedì (S&P 500 7.430,93, Nasdaq 25.187,15, Dow 50.539,15; oro spot 3.636,9). La settimana si chiude in rialzo: Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2%, VIX a 14,86; il Treasury a 10 anni resta intorno al 5,03% e il mercato prezza circa all'85% un rialzo Fed a gennaio. Nella giornata bitcoin ha superato 50.000 dollari (massimo circa 50.400 su Coinbase) dopo la scadenza delle opzioni di Natale su Deribit (circa 9,6–10 miliardi), poi è tornato sotto 50.000 per qualche ora (CryptoTicker, Particle). La legge sui chip non risulta ancora firmata e Pechino promette «resolute countermeasures»: nessuna contromisura ufficiale finora. Nessuno dei due scenari si è giocato oggi, a mercati chiusi. Limiti del giro delle 22:45: calendario Forex Factory e bedroomtrader non letti (permesso di lettura non concesso in tempo); calendario della settimana preso da Newsquawk e Kalkine. Per domani: weekend, Globex riapre domenica 27 alle 00:00 italiane; aperti la firma della legge sui chip (blocco delle licenze per i Blackwell verso la Cina) e la risposta cinese sulle terre rare, che può far aprire NQ in gap; lunedì aste Treasury a 2 e 5 anni e martedì a 7 anni (183 miliardi in tutto),mercoledì 30 alle 20:00 i verbali Fed, giovedì 31 sussidi alle 14:30 e venerdì 1° gennaio tutto chiuso.",
+ "data": "2026-12-28",
+ "etichetta": "Lun 28 · riapertura dopo Natale, legge sui chip",
+ "aggiornato": "2026-12-28T07:58:10Z",
+ "titolo": "Si riapre in rosso sui chip: Trump lascia passare la legge senza firmarla, Pechino promette contromisure; oro −1% sotto 3.620 e verbali Fed mercoledì.",
+ "sintesi": "Nel weekend Trump ha detto che non firmerà la legge sui chip ma la lascerà diventare legge il 1° gennaio, e che l'aumento degli acquisti agricoli cinesi è saltato; Pechino promette contromisure senza dire quali. Alla riapertura di domenica sera il future Nasdaq ha perso l'1,1% (27.945 alle 08:33), l'S&P lo 0,5%, le Borse asiatiche sono scese (Kospi −1,6%, Hang Seng −1%) e l'oro ha ceduto l'1% verso 3.600 con il dollaro a 106,30 e lo yen a 162. Il mercato prezza all'85% un rialzo Fed a gennaio e il Treasury a 10 anni resta al 5%. Oggi nessun dato USA rosso (solo bilancia commerciale anticipata alle 14:30 e aste a 2 e 5 anni) e Londra è chiusa: liquidità bassa, conta la risposta cinese. Limiti di questo giro: calendario Forex Factory e pagina di bedroomtrader non letti (permesso di lettura non concesso in tempo); calendario preso da Thrive in Markets, Newsquawk e Trading Economics.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "neutrale · fermo per Natale, settimana quasi piatta sopra 3.600",
-   "nota": "Livelli spot da MQL5 (chiusura giornaliera del 24/12: massimo 3.663,2, minimo 3.605,1); sul future aggiungere circa 10 dollari. Globex riapre domenica 27 alle 00:00 italiane.",
-   "prezzo": "Spot 3.636,9 in chiusura di giovedì (MQL5); future 3.647,2 sull'ultimo dato del feed. Oggi nessuna quotazione: mercati chiusi",
-   "resistenze": [
-    "3.660–3.666 (spot, massimo di giovedì)",
-    "3.688–3.690 (spot)"
-   ],
+   "prezzo": "Future 3.611,1 alle 08:33 (feed del sito, −1,0% dalla chiusura di giovedì 3.647,2); spot 3.604,5 alle 06:54 (Reuters)",
+   "direzione": "ribassista nel breve · −1% alla riapertura, terza settimana in calo",
    "supporti": [
-    "3.627–3.630 (spot)",
-    "3.605–3.608 (spot, minimo di giovedì)",
+    "3.597,5 (minimo della notte, future, ore 05:00)",
+    "3.581,6 (minimo del 23/12, future)",
     "3.568–3.571 (spot)"
-   ]
+   ],
+   "resistenze": [
+    "3.627–3.630 (spot)",
+    "3.647 (chiusura di giovedì, future)",
+    "3.660 (apertura e massimo della notte, future)"
+   ],
+   "nota": "Pesano dollaro forte e il rialzo Fed atteso a gennaio (85% su CME FedWatch); oro −16% nel 2026, peggior anno dal 2013 (Reuters via Business Recorder e MarketScreener). Argento −1,2% a 41,92. Livelli future dal feed prezzi del sito: lo spot è circa 10 dollari sotto."
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale · rischio di gap sui chip alla riapertura",
-   "nota": "Legge sui chip non ancora firmata; giovedì nel finale SOX −0,9%, ASML e Applied Materials −1,5%, Nvidia +0,7% a 141,83 (24/7 Wall St.). Titoli delle terre rare in rialzo sulla notizia (MP Materials +3,7%). Lunedì possibile gap: occhio a 28.156,75 sotto. Fonte prezzi: feed del sito.",
-   "prezzo": "Future 28.260,75 (ultimo dato del feed, giovedì 18:41). Oggi chiuso",
-   "resistenze": [
-    "28.389,5 (massimo di giovedì)",
-    "28.400 (tondo, stima)"
-   ],
+   "prezzo": "Future 27.945,25 alle 08:33 (feed del sito, −1,1% da 28.260,75 di giovedì)",
+   "direzione": "ribassista nel breve · chip sotto pressione per la legge sull'export",
    "supporti": [
-    "28.156,75 (chiusura di mercoledì)",
+    "27.911,5 (minimo della notte, 08:25)",
+    "27.800 (tondo, stima)",
+    "27.577,75 (minimo del 22/12)"
+   ],
+   "resistenze": [
     "28.057,75 (minimo di giovedì)",
-    "27.936"
-   ]
+    "28.156,75 (chiusura di mercoledì)",
+    "28.283 (massimo all'apertura di domenica sera)"
+   ],
+   "nota": "Trump lascia passare la legge sui chip senza firmarla, Pechino promette contromisure: i chip sono il punto debole (giovedì SOX −0,9%). Il future ha aperto a 28.240 e ha venduto per tutta la notte. Fonte prezzi: feed del sito."
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "rialzista · in pausa per Natale",
-   "nota": "Seconda settimana di rialzo, VIX a 14,86 (The Company Chronicle). Fonte prezzi: feed del sito.",
-   "prezzo": "Future 7.486,75 (feed, giovedì 18:41); S&P 500 chiuso a 7.430,93. Oggi chiuso",
-   "resistenze": [
-    "7.499,75 (massimo di giovedì)",
-    "7.500 (tondo)"
-   ],
+   "prezzo": "Future 7.453,25 alle 08:33 (feed del sito, −0,5% da 7.486,75); S&P 500 cash chiuso giovedì a 7.430,93",
+   "direzione": "neutrale · calo più contenuto del Nasdaq",
    "supporti": [
+    "7.449 (minimo della notte)",
+    "7.440 (minimo di giovedì)",
+    "7.400 (tondo, stima)",
+    "7.344,25 (minimo del 22/12)"
+   ],
+   "resistenze": [
     "7.464,5",
-    "7.447,25",
-    "7.440 (minimo di giovedì)"
-   ]
+    "7.486,75 (chiusura di giovedì)",
+    "7.498–7.500 (massimo della notte e tondo)"
+   ],
+   "nota": "S&P 500 verso un +8% circa nel 2026, ancora più del 5% sotto il record del 6 ottobre (Reuters via Devdiscourse). VIX a 14,82 giovedì. Fonte prezzi: feed del sito."
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista nel medio · pausa di fine anno",
-   "nota": "Dollaro/yen intorno a 161,8 oggi, frenato a 161,98 (FX Leaders). Fonte prezzi DXY: feed del sito.",
-   "prezzo": "106,04 (feed, giovedì 18:33). Oggi mercato valutario sottile",
+   "prezzo": "106,30 alle 08:33 (feed del sito); range della notte 106,06–106,39",
+   "direzione": "rialzista · vicino al massimo da 21 mesi",
+   "supporti": [
+    "106,06 (minimo della notte)",
+    "105,97 (minimo di giovedì)",
+    "105,50 (stima)"
+   ],
    "resistenze": [
-    "106,35",
+    "106,39 (massimo della notte)",
     "106,47",
     "106,65 (massimo da 21 mesi)"
    ],
-   "supporti": [
-    "105,97 (minimo di giovedì)",
-    "105,50 (stima)"
+   "nota": "Dollaro/yen a 162,24 da 161,86, euro/dollaro 1,0684 (AP). Treasury a 10 anni al 5,02% (Saxo). Fonte prezzi DXY: feed del sito."
+  }
+ ],
+ "scenari": [
+  {
+   "titolo": "Risposta cinese alla legge sui chip (nessun dato USA rosso oggi)",
+   "quando": "Possibile in qualsiasi momento; prima reazione del cash USA alle 15:30",
+   "contesto": "Trump non firma ma lascia passare la legge, che diventa legge il 1° gennaio. Pechino ha promesso contromisure senza dire quali; Reuters scrive che valuta limiti all'export di terre rare. Oggi il calendario USA è leggero e Londra è chiusa: liquidità bassa, titoli improvvisi pesano di più.",
+   "casi": [
+    {
+     "tipo": "caldo",
+     "nome": "Contromisura concreta (terre rare)",
+     "condizione": "Pechino annuncia limiti o stop all'export di terre rare o misure contro aziende USA",
+     "effetto": "NQ sotto 27.911 e verso 27.800–27.577; ES sotto 7.440 verso 7.400; oro rimbalzo da rifugio verso 3.647–3.660 (future), ma con il dollaro forte il rimbalzo può essere corto",
+     "prob": "~20% (stima)"
+    },
+    {
+     "tipo": "linea",
+     "nome": "Solo parole",
+     "condizione": "Proteste verbali, nessuna misura; mercato guarda ai verbali Fed di mercoledì",
+     "effetto": "NQ in range 27.900–28.160; ES 7.440–7.490; oro debole fra 3.597 e 3.630 (future) finché il dollaro tiene 106",
+     "prob": "~60% (stima)"
+    },
+    {
+     "tipo": "freddo",
+     "nome": "Distensione",
+     "condizione": "Segnali di dialogo (tregua confermata, acquisti agricoli non cancellati)",
+     "effetto": "NQ recupera 28.157 e punta 28.283; ES torna a 7.487–7.500; oro poco mosso, legato a dollaro e rendimenti",
+     "prob": "~20% (stima)"
+    }
    ]
   }
  ],
- "scenari": [],
  "news": [
   {
-   "ora": "22:45",
-   "titolo": "Settimana di Natale chiusa in rialzo: Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2%; VIX a 14,86",
-   "fonte": "The Company Chronicle"
+   "ora": "08:33",
+   "titolo": "Riapertura dopo Natale in rosso: future Nasdaq 100 −1,1% a 27.945, S&P 500 −0,5% a 7.453; oro future −1% a 3.611, DXY a 106,30",
+   "fonte": "Feed prezzi del sito"
   },
   {
-   "ora": "22:45",
-   "titolo": "Legge sui chip ancora senza firma: vieta le licenze per i Blackwell verso la Cina, tetto all'export al 50% dei volumi venduti negli USA, multe massime a 1,2 milioni",
-   "fonte": "24/7 Wall St."
+   "ora": "07:30",
+   "titolo": "Oro spot −1% a 3.602–3.604 dollari: dollaro forte e rialzo Fed atteso a gennaio (85%); argento −1,2% a 41,92; oro −16% nel 2026, peggior anno dal 2013",
+   "fonte": "Reuters (Business Recorder, MarketScreener)"
   },
   {
-   "ora": "22:45",
-   "titolo": "Terre rare in rialzo dopo il sì di Trump alla legge: MP Materials +3,7% a 41,56, USA Rare Earth +4,7%; la pausa cinese su alcuni controlli scade il 10 gennaio",
-   "fonte": "FinancialMarkets.com"
+   "ora": "06:00",
+   "titolo": "Asia in calo per la stretta sui chip: Kospi −1,6% a 5.160, Hang Seng −1% a 22.462, Nikkei −0,4% a 60.031; Shanghai −0,1%",
+   "fonte": "AP"
   },
   {
-   "ora": "22:45",
-   "titolo": "Bitcoin tocca circa 50.400 dollari dopo la scadenza Deribit, poi torna sotto 50.000; ether a 1.595, indice Fear & Greed a 15",
-   "fonte": "CryptoTicker, Particle"
+   "ora": "06:00",
+   "titolo": "Dollaro/yen sale a 162,24 da 161,86; euro/dollaro a 1,0684. Brent 88,24 (+0,1%), WTI 80,97 (le fonti divergono di 1-2 dollari sui livelli)",
+   "fonte": "AP, Saxo"
   },
   {
-   "ora": "22:45",
-   "titolo": "Settimana corta: aste Treasury per 183 miliardi, verbali Fed mercoledì 30 alle 20:00, mercati chiusi il 1° gennaio",
-   "fonte": "Kalkine, Newsquawk"
+   "ora": "05:00",
+   "titolo": "Treasury a 10 anni al 5,02%, 2 anni al 4,86%, 30 anni al 5,43%; FedWatch: 85% per un rialzo a gennaio, 63% a marzo",
+   "fonte": "Saxo, Asian Market Sense"
   },
   {
-   "fonte": "VuFine",
-   "ora": "15:45",
-   "titolo": "Wall Street chiusa per Natale, riapre lunedì 28; giovedì volumi a 10,4 miliardi di azioni contro una media di 18,6"
+   "ora": "05:00",
+   "titolo": "Bitcoin a 49.590 dollari (+0,4%) nella mattina asiatica, sotto la soglia dei 50.000 superata a Natale",
+   "fonte": "Asian Market Sense"
   },
   {
-   "fonte": "Al Jazeera",
-   "ora": "15:45",
-   "titolo": "Legge sui chip ancora da firmare: blocca l'export di Nvidia Blackwell verso la Cina per almeno 18 mesi; passata 331 a 0 alla Camera e all'unanimità in Senato"
+   "ora": "00:50",
+   "titolo": "Giappone, vendite al dettaglio di novembre +2,2% a/a (attese 2,7%, prima 3,7%)",
+   "fonte": "Saxo"
   },
   {
-   "fonte": "Al Jazeera",
-   "ora": "15:45",
-   "titolo": "Pechino accusa gli USA di usare il commercio come arma nel rapporto annuale sul WTO; lo yuan cede un po' sul dollaro"
+   "ora": "00:00",
+   "titolo": "Globex riapre: NQ da 28.283 scivola fino a 27.911,5; oro future da 3.660 a 3.597,5",
+   "fonte": "Feed prezzi del sito"
   },
   {
-   "fonte": "FX Leaders",
-   "ora": "13:24",
-   "titolo": "Bitcoin torna sopra 50.000 dollari (circa 50.200, +4% in 24 ore) dopo la scadenza delle opzioni di Natale"
+   "ora": "Dom 27",
+   "titolo": "Trump: non firmerà la legge sui chip ma la lascerà passare, «misguided Legislation»; entra in vigore il 1° gennaio",
+   "fonte": "CBS News, Storm Media"
   },
   {
-   "fonte": "Chip Dispatch, Seoul Economic Daily",
-   "ora": "13:24",
-   "titolo": "Legge sui chip: Trump non l'ha ancora firmata, «soon, as soon as the bill is delivered»; Pechino promette contromisure"
+   "ora": "Dom 27",
+   "titolo": "Trump: l'aumento degli acquisti agricoli cinesi ora è «DEAD»; Pechino non conferma cancellazioni",
+   "fonte": "CBS News, Storm Media (AP)"
   },
   {
-   "fonte": "FX Leaders",
-   "ora": "14:06",
-   "titolo": "Dollaro/yen fermo intorno a 161,8 dopo il rifiuto a 161,98; il Giappone approva un bilancio record da 151.700 miliardi di yen"
+   "ora": "Dom 27",
+   "titolo": "Cina: il ministero del Commercio promette contromisure, la legge porterà «chaos» nelle catene di fornitura; Reuters: valutati limiti alle terre rare",
+   "fonte": "Storm Media (AFP), investingLive"
   },
   {
-   "fonte": "FX Leaders",
-   "ora": "09:00",
-   "titolo": "Scadute su Deribit opzioni bitcoin per circa 9 miliardi, circa il 41% delle posizioni aperte"
+   "ora": "Dom 27",
+   "titolo": "Cina, utili industriali di novembre +14,8% a/a (attesi 15,5%, prima 16%); investimenti esteri −4,6% da inizio anno",
+   "fonte": "Asian Market Sense"
   },
   {
-   "fonte": "Seoul Economic Daily, Chip Dispatch",
-   "ora": "08:18",
-   "titolo": "Reuters: la Cina valuta un blocco totale dell'export di terre rare se la legge sui chip entra in vigore"
+   "ora": "Dom 27",
+   "titolo": "Rame: un tribunale cileno proroga al 15 gennaio lo stop della miniera Los Bronces di Anglo American",
+   "fonte": "Saxo"
   },
   {
-   "fonte": "investingLive",
-   "ora": "00:30",
-   "titolo": "Tokyo, inflazione di fondo al 3,1% a dicembre (attesa 3,2%), sopra il 3% per la prima volta da giugno 2025"
+   "ora": "Ven 25",
+   "titolo": "Coinbase: un bug nei depositi sfruttato a Natale; i tracker stimano 80–86 milioni di dollari presi dalla cassa aziendale, clienti non toccati secondo la società",
+   "fonte": "Cointelegraph, StockAnalysis"
   },
   {
-   "fonte": "investingLive",
-   "ora": "00:30",
-   "titolo": "Giappone, disoccupazione al 2,5% a novembre (attesa 2,4%); offerte per candidato a 1,20"
-  },
-  {
-   "fonte": "MQL5",
-   "ora": "Gio 24",
-   "titolo": "Oro spot chiude la vigilia a 3.636,9 dollari (+0,7%), massimo 3.663,2"
-  },
-  {
-   "fonte": "The Company Chronicle",
-   "ora": "Gio 24",
-   "titolo": "Oro spot a 3.635,8 dollari (+0,3%), argento a 42,50 (+1,2%); oro −19% e argento −40% su anno"
-  },
-  {
-   "fonte": "The Company Chronicle, StockTitan",
-   "ora": "Gio 24",
-   "titolo": "Wall Street chiude la vigilia in rialzo: S&P 500 +0,7% a 7.430,93, Nasdaq +0,6% a 25.187,15, Dow +0,9% a 50.539,15; Russell 2000 +0,5%"
-  },
-  {
-   "fonte": "The Company Chronicle",
-   "ora": "Gio 24",
-   "titolo": "Settimana di Natale: Dow +1,9%, S&P 500 +1,8%, Nasdaq +1,2%; VIX a 14,86"
-  },
-  {
-   "fonte": "StockTitan, The Company Chronicle",
-   "ora": "Gio 24",
-   "titolo": "Chip in calo nel finale dopo le parole di Trump: SOX −0,9%, ASML −1,5%, giù anche AMD, Micron, Intel, Arm; Nvidia +0,7%"
-  },
-  {
-   "fonte": "Le Private Banker",
-   "ora": "Gio 24",
-   "titolo": "Megacap in rialzo: Microsoft +1,4%, Alphabet +1,2%, Apple +0,95%, Meta +0,9%; Tesla −0,1%"
-  },
-  {
-   "fonte": "StockTitan",
-   "ora": "Gio 24",
-   "titolo": "Acquisizioni: XPLR Infrastructure +96% (Ares paga 11 dollari per quota), Commerce.com +28% (Haveli a 4,15 dollari)"
-  },
-  {
-   "fonte": "CBS News, AP (PBS), StockTitan",
-   "ora": "Gio 24",
-   "titolo": "Trump a NBC: firmerà la legge sui controlli all'export di chip, «I'm not going to do a veto»; la firma arriverà «soon»"
-  },
-  {
-   "fonte": "AP (PBS), The Company Chronicle",
-   "ora": "Gio 24",
-   "titolo": "Pechino: la legge «deviates from the important common understandings», pronte contromisure; sul tavolo limiti alle terre rare"
+   "ora": "Dom 27",
+   "titolo": "Settimana corta: verbali Fed mercoledì alle 20:00, sussidi giovedì, mercati chiusi il 1° gennaio; S&P 500 verso +8% nel 2026",
+   "fonte": "Reuters (Devdiscourse), Newsquawk"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Probabilità di un rialzo a gennaio intorno all'85% (CME FedWatch, dato di giovedì). Treasury a 10 anni sopra il 5%. Verbali della riunione di dicembre mercoledì 30 alle 20:00 italiane.",
+   "nota": "CME FedWatch: circa 85% per un rialzo a gennaio e 63% a marzo (Asian Market Sense). Treasury a 10 anni al 5,02%. Verbali della riunione di dicembre mercoledì 30 alle 20:00.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri rialzi nelle proiezioni 2027"
@@ -213,7 +202,7 @@
   },
   {
    "nome": "BoJ",
-   "nota": "Inflazione di fondo di Tokyo a dicembre al 3,1% (attesa 3,2%, prima 2,9%), sopra il 3% per la prima volta da giugno 2025: tiene aperta la strada a nuovi rialzi (investingLive). Yen fermo intorno a 161,8 dopo il rifiuto a 161,98 (FX Leaders).",
+   "nota": "Inflazione di fondo di Tokyo al 3,1% a dicembre; vendite al dettaglio di novembre deboli (+2,2% a/a contro 2,7% attese, Saxo). Dollaro/yen sale a 162,24 (AP): zona dove il mercato teme interventi.",
    "prossima": "21–22 gennaio 2027",
    "tasso": "1,50%",
    "tono": "Altri rialzi in arrivo, ma senza tempi"
@@ -227,7 +216,7 @@
   },
   {
    "nome": "PBoC",
-   "nota": "Fixing dello yuan a 6,7040, il più forte da luglio 2022, dopo la proroga della tregua con gli USA (FXStreet). Esito della LPR di dicembre non verificato.",
+   "nota": "Fixing dello yuan a 6,7040 la settimana scorsa, il più forte da luglio 2022 (FXStreet). Utili industriali di novembre +14,8% a/a. PMI ufficiali giovedì 31.",
    "prossima": "gennaio 2027 (LPR)",
    "tasso": "LPR 1 anno 3,0% · 5 anni 3,5% (ultimo dato verificato)",
    "tono": "Accomodante"
@@ -235,72 +224,76 @@
  ],
  "fonti": [
   {
-   "titolo": "Al Jazeera — China accuses US of 'weaponising' trade as Trump to sign chip export bill",
-   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+   "titolo": "CBS News — Trump says he won't sign chip export control bill, but will allow it to move forward",
+   "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
   },
   {
-   "titolo": "VuFine — Stock market today December 25 2026: Wall Street shut for Christmas",
-   "url": "https://vufine.com/stock-market-today-december-25-2026/"
+   "titolo": "Storm Media — Trump lets US chip curbs become law, says China farm deal is now dead",
+   "url": "https://world.storm.mg/articles/1194894"
   },
   {
-   "titolo": "investingLive — Tokyo core inflation tops 3% in December but falls just short of forecast",
-   "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+   "titolo": "investingLive — Beijing's rare earth option hangs over Trump's AI chip decision",
+   "url": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/"
   },
   {
-   "titolo": "FX Leaders — USD/JPY capped at 161,98 after Tokyo CPI",
-   "url": "https://www.fxleaders.com/news/2026/12/25/usd-jpy-forecast-dollar-capped-at-161-98-as-record-budget-offsets-tokyo-cpi/"
+   "titolo": "AP (WSLS) — Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+   "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
   },
   {
-   "titolo": "FX Leaders — Bitcoin price tests $50,000 after $9bn Christmas options expiry",
-   "url": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
+   "titolo": "Saxo — Asia Market Quick Take, 28 dicembre 2026",
+   "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
   },
   {
-   "titolo": "Seoul Economic Daily — Trump to sign China chip curbs; Beijing warns of strong retaliation",
-   "url": "https://en.sedaily.com/world/2026/12/25/trump-to-sign-china-chip-curbs-beijing-warns-of-strong"
+   "titolo": "Asian Market Sense — Data impacting Asia December 28-31",
+   "url": "https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-fa0"
   },
   {
-   "titolo": "Chip Dispatch — Trump to sign chip export bill as Beijing threatens countermeasures",
-   "url": "https://chipdispatch.com/articles/trump-to-sign-chip-export-bill-as-beijing-threatens-countermeasures"
+   "titolo": "HDFC Sky — Global markets today, 28 dicembre 2026",
+   "url": "https://hdfcsky.com/news/global-markets-today-december-28-2026-stocks-cautious-as-china-chip-curbs-weigh-on-sentiment-india-could-open-higher"
   },
   {
-   "titolo": "MQL5 — Gold price forecast & XAUUSD analysis (25 dicembre)",
-   "url": "https://www.mql5.com/en/blogs/post/786406"
+   "titolo": "Business Recorder (Reuters) — Gold slips as firm dollar, Fed rate-hike bets weigh",
+   "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
   },
   {
-   "titolo": "GSI Exchange — Treasury yields hold above 5% (settimana al 24/12)",
-   "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/"
+   "titolo": "MarketScreener (Reuters) — Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+   "url": "https://au.marketscreener.com/news/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-ce7959dbdc8ef325"
   },
   {
-   "titolo": "The Company Chronicle — Stocks end the Christmas Eve half-day higher",
-   "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+   "titolo": "Gulf News — Dubai gold gets cheaper as year-end selling takes over",
+   "url": "https://gulfnews.com/business/retail/dubai-gold-gets-cheaper-as-year-end-selling-takes-over-1.500797902"
   },
   {
-   "titolo": "Radar Mercati — feed prezzi del sito (future CME, DXY, VIX)",
-   "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+   "titolo": "Cointelegraph — Coinbase Christmas Day exploit, user funds safe",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
   },
   {
-   "titolo": "24/7 Wall St. — Trump folds on the China chip bill",
-   "url": "https://247wallst.com/investing/2026/12/25/im-going-to-sign-it-trump-folds-on-the-china-chip-bill-he-said-was-crashing-chip-stocks/"
+   "titolo": "StockAnalysis — Coinbase says deposit bug let attacker take corporate cash",
+   "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/"
   },
   {
-   "titolo": "FinancialMarkets.com — Rare-earth stocks jump as Trump signals he will sign chip bill",
-   "url": "https://www.financialmarkets.com/article/rare-earth-stocks-jump-as-trump-signals-he-will-sign-chip-bill"
+   "titolo": "Thrive in Markets — Calendario settimana del 28 dicembre 2026",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
   },
   {
-   "titolo": "CryptoTicker — Crypto market December 25, 2026: Bitcoin back above $50K",
-   "url": "https://cryptoticker.io/en/crypto-market-december-25-2026/"
-  },
-  {
-   "titolo": "Particle — Bitcoin briefly tops $50,000 on Christmas Day then falls back",
-   "url": "https://particle.news/story/bitcoin-briefly-tops-50000-on-christmas-day-then-falls-back"
-  },
-  {
-   "titolo": "Newsquawk — Weekly economic calendar 28th - 1st January 2027",
+   "titolo": "Newsquawk — Weekly Economic Calendar 28th - 1st January 2027",
    "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
   },
   {
-   "titolo": "Kalkine — The week ahead after Christmas: USD 183 billion of Treasury auctions and Fed minutes",
-   "url": "https://kalkine.com/news/general-news/what-does-the-week-ahead-hold-after-christmas-with-usd-183-billion-of-treasury-auctions-and-fed-minutes"
+   "titolo": "Trading Economics — Week Ahead, 28 dicembre",
+   "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+  },
+  {
+   "titolo": "Devdiscourse (Reuters) — Wall St Week Ahead: investors eye Fed minutes to close out the year",
+   "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+  },
+  {
+   "titolo": "BBN Times — S&P 500 futures: what to expect when markets reopen after Christmas",
+   "url": "https://www.bbntimes.com/financial/s-p-500-futures-rise-0-66-to-7-490-25-as-china-truce-lifts-wall-street-what-to-expect-when-markets-reopen-after-christmas"
+  },
+  {
+   "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+   "url": "https://putenjichain-a11y.github.io/radar-mercati/"
   }
  ]
 }

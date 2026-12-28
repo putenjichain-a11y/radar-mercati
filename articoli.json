@@ -1,6 +1,248 @@
 {
- "aggiornato": "2026-12-25T21:55:00Z",
+ "aggiornato": "2026-12-28T07:58:39Z",
  "articoli": [
+  {
+   "id": "2026-12-28-riapertura-future-asia",
+   "t": "2026-12-28T07:33:00Z",
+   "categoria": "azionario",
+   "titolo": "Riapertura in rosso dopo Natale: future Nasdaq −1,1%, Asia giù con i chip",
+   "sottotitolo": "Kospi −1,6% e Hang Seng −1%; l'S&P 500 parte da una settimana da +1,8%",
+   "testo": [
+    "I future USA hanno riaperto domenica sera in calo e hanno continuato a scendere nella notte: alle 08:33 il future sul Nasdaq 100 era a 27.945,25 (−1,1% dalla chiusura di giovedì), quello sull'S&P 500 a 7.453,25 (−0,5%), secondo il feed prezzi del sito.",
+    "In Asia il Kospi coreano ha perso l'1,6% a 5.160, l'Hang Seng l'1% a 22.462 e il Nikkei lo 0,4% a 60.031 (AP); in Corea gli stranieri vendono da 15 sedute di fila (Saxo).",
+    "Si riparte dai livelli della vigilia: S&P 500 a 7.430,93, Nasdaq a 25.187,15, Dow a 50.539,15. Per Reuters l'S&P va verso un +8% circa nel 2026, ma resta più del 5% sotto il record del 6 ottobre."
+   ],
+   "perche": "Senza dati importanti oggi, la direzione la danno i chip e le notizie dalla Cina. Londra è chiusa e i volumi di fine anno sono bassi: i movimenti possono essere bruschi in entrambi i versi.",
+   "livelli": [
+    "NQ: 27.911,5 (minimo notte), 28.057,75 e 28.156,75 sopra",
+    "ES: 7.449 (minimo notte), 7.486,75 (chiusura giovedì)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (WSLS) — Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+     "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 28 dicembre 2026",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+    },
+    {
+     "titolo": "Devdiscourse (Reuters) — Wall St Week Ahead: investors eye Fed minutes to close out the year",
+     "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-oro-verso-3600",
+   "t": "2026-12-28T06:54:00Z",
+   "categoria": "materie",
+   "titolo": "Oro −1% verso 3.600 dollari: pesano dollaro e rialzo Fed atteso",
+   "sottotitolo": "Argento −1,2%; il 2026 è il peggior anno per l'oro dal 2013. Rame, stop di Los Bronces prorogato",
+   "testo": [
+    "Nella notte l'oro spot è sceso dell'1% fino a 3.602–3.604 dollari l'oncia (Reuters), il future di febbraio a circa 3.611–3.615. L'argento ha perso l'1,2% a 41,92 dollari, il platino è rimasto intorno a 1.380.",
+    "Le ragioni indicate sono il dollaro forte e le attese di un rialzo dei tassi Fed a gennaio, prezzato all'85% su CME FedWatch, più prese di profitto in un mercato sottile. L'oro è sceso per tre settimane di fila, perde oltre il 13% nel trimestre e oltre il 16% nel 2026.",
+    "Sul petrolio le fonti danno livelli diversi: AP indica Brent a 88,24 e WTI a 80,97 dollari, in lieve rialzo. Sul rame, un tribunale cileno ha prorogato al 15 gennaio lo stop della miniera Los Bronces di Anglo American (Saxo)."
+   ],
+   "perche": "Con tassi reali alti e dollaro vicino ai massimi da 21 mesi, l'oro non riesce a fare da rifugio nemmeno sulle tensioni USA-Cina. Una rottura sotto 3.600 spot apre ai minimi della settimana scorsa.",
+   "livelli": [
+    "Oro future: 3.597,5 (minimo notte), 3.581,6 (minimo 23/12); sopra 3.647 e 3.660",
+    "Oro spot: 3.568–3.571 supporto, 3.627–3.630 resistenza"
+   ],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Gold slips as firm dollar, Fed rate-hike bets weigh",
+     "url": "https://www.brecorder.com/news/40455588/gold-slips-as-firm-dollar-fed-rate-hike-bets-weigh"
+    },
+    {
+     "titolo": "MarketScreener (Reuters) — Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+     "url": "https://au.marketscreener.com/news/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh-ce7959dbdc8ef325"
+    },
+    {
+     "titolo": "Gulf News — Dubai gold gets cheaper as year-end selling takes over",
+     "url": "https://gulfnews.com/business/retail/dubai-gold-gets-cheaper-as-year-end-selling-takes-over-1.500797902"
+    },
+    {
+     "titolo": "AP (WSLS) — Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+     "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 28 dicembre 2026",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-settimana-fine-anno",
+   "t": "2026-12-28T06:00:00Z",
+   "categoria": "macro",
+   "titolo": "Settimana corta di fine anno: verbali Fed, PMI cinesi e Borse chiuse a Capodanno",
+   "sottotitolo": "Oggi bilancia commerciale USA e aste a 2 e 5 anni; dalla Cina utili industriali in frenata",
+   "testo": [
+    "Il calendario è leggero: oggi alle 14:30 la bilancia commerciale dei beni di novembre (precedente −149,5 miliardi), alle 16:30 la Fed di Dallas e nel pomeriggio le aste Treasury a 2 e 5 anni per 139 miliardi; martedì l'asta a 7 anni (Thrive in Markets, Newsquawk).",
+    "Mercoledì alle 20:00 i verbali Fed, giovedì alle 02:30 i PMI ufficiali cinesi (attesi 49,4 il manifatturiero e 49,7 i servizi) e alle 14:30 i sussidi di disoccupazione (attesi 185.000). Il 31 molte Borse europee e Tokyo sono chiuse, il 1° gennaio chiude tutto.",
+    "Dalla Cina, gli utili industriali di novembre sono cresciuti del 14,8% su anno, meno del 15,5% atteso e del 16% di ottobre; gli investimenti esteri da inizio anno calano del 4,6% (Asian Market Sense). In Giappone le vendite al dettaglio di novembre salgono del 2,2%, sotto le attese (Saxo)."
+   ],
+   "perche": "Con pochi dati, i prezzi li muovono i titoli su Cina e chip e i verbali Fed. Le aste Treasury contano per i rendimenti, già al 5%: un'asta debole può spingerli su e pesare su oro e Nasdaq.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Thrive in Markets — Calendario settimana del 28 dicembre 2026",
+     "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
+    },
+    {
+     "titolo": "Newsquawk — Weekly Economic Calendar 28th - 1st January 2027",
+     "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+     "titolo": "Trading Economics — Week Ahead, 28 dicembre",
+     "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+    },
+    {
+     "titolo": "Asian Market Sense — Data impacting Asia December 28-31",
+     "url": "https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-fa0"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 28 dicembre 2026",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+    },
+    {
+     "titolo": "Devdiscourse (Reuters) — Wall St Week Ahead: investors eye Fed minutes to close out the year",
+     "url": "https://www.devdiscourse.com/article/international/4025613-wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-dollaro-yen-162",
+   "t": "2026-12-28T05:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro forte, yen a 162 e Treasury al 5%: verbali Fed mercoledì",
+   "sottotitolo": "Il mercato prezza all'85% un rialzo a gennaio e al 63% uno a marzo",
+   "testo": [
+    "Il dollaro apre la settimana forte: l'indice DXY è a 106,30 (feed del sito), vicino al massimo da 21 mesi a 106,65. Il dollaro/yen sale a 162,24 da 161,86 e l'euro scende a 1,0684 (AP).",
+    "Il Treasury a 10 anni resta al 5,02%, il 2 anni al 4,86% e il 30 anni al 5,43% (Saxo). Secondo CME FedWatch la probabilità di un rialzo di 25 punti base a gennaio è intorno all'85%, quella di un altro a marzo al 63%.",
+    "Mercoledì alle 20:00 italiane escono i verbali della riunione dell'8-9 dicembre, in cui la Fed ha alzato i tassi e indicato altri rialzi per il 2027."
+   ],
+   "perche": "Rendimenti al 5% e dollaro forte sono il freno principale per oro e indici. I verbali possono confermare o ridurre le attese di rialzo a gennaio: è l'evento chiave della settimana.",
+   "livelli": [
+    "DXY: 106,39 e 106,65 sopra, 106,06 e 105,97 sotto",
+    "Dollaro/yen: 162 da tenere d'occhio per il rischio di interventi (stima)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (WSLS) — Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+     "url": "https://www.wsls.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+    },
+    {
+     "titolo": "Saxo — Asia Market Quick Take, 28 dicembre 2026",
+     "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-28-december-2026-28122026"
+    },
+    {
+     "titolo": "Asian Market Sense — Data impacting Asia December 28-31",
+     "url": "https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-fa0"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-bitcoin-coinbase",
+   "t": "2026-12-28T05:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin sotto 50.000 dollari; Coinbase colpita da un attacco a Natale",
+   "sottotitolo": "La società parla di una piccola parte della sua cassa, i tracker stimano 80–86 milioni",
+   "testo": [
+    "Nella mattina asiatica bitcoin era a 49.590 dollari (+0,4%), dopo aver superato per poco i 50.000 a Natale con la scadenza delle opzioni su Deribit (Asian Market Sense).",
+    "Il 25 dicembre Coinbase ha confermato che un bug nel sistema dei depositi è stato sfruttato per prelevare «a small amount of our corporate cash», senza toccare i fondi dei clienti, e che il problema è stato corretto. La società non ha detto l'importo: gli analisti on-chain stimano circa 80 milioni di dollari, Lookonchain 86 milioni (via CoinDesk).",
+    "Il titolo COIN oggi tratta per la prima volta dopo la notizia: giovedì aveva chiuso in rialzo del 3,6%."
+   ],
+   "perche": "Bitcoin resta molto debole nel 2026 e si muove insieme al Nasdaq: con i chip sotto pressione il rischio è un nuovo test dei minimi di dicembre. La reazione di COIN all'apertura dirà quanto pesa l'attacco.",
+   "livelli": [
+    "Bitcoin: 50.000 resistenza psicologica (stima)"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Cointelegraph — Coinbase Christmas Day exploit, user funds safe",
+     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe"
+    },
+    {
+     "titolo": "StockAnalysis — Coinbase says deposit bug let attacker take corporate cash",
+     "url": "https://stockanalysis.com/news/coinbase-bug-corporate-cash-theft/"
+    },
+    {
+     "titolo": "Asian Market Sense — Data impacting Asia December 28-31",
+     "url": "https://asianmarketsense.substack.com/p/asian-market-sense-data-impacting-fa0"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-legge-chip-senza-firma",
+   "t": "2026-12-27T22:43:00Z",
+   "categoria": "macro",
+   "titolo": "Trump non firma la legge sui chip ma la lascia passare: Pechino promette contromisure",
+   "sottotitolo": "La legge diventa effettiva il 1° gennaio; il nodo ora è la risposta cinese sulle terre rare",
+   "testo": [
+    "Domenica Trump ha annunciato su Truth Social che non metterà la firma sulla legge che stringe l'export di chip avanzati verso la Cina, ma che non userà nemmeno il veto. La legge, passata all'unanimità in Senato e 331 a 0 alla Camera, entra così in vigore il 1° gennaio. Vieta la vendita in Cina dei chip più avanzati di Nvidia (Blackwell), chiede la verifica della posizione dei chip esportati e dà al Congresso un controllo sulle licenze per gli H200.",
+    "È l'ennesimo cambio di linea: la vigilia di Natale aveva detto che l'avrebbe firmata. Nel messaggio Trump scrive che la legge danneggia il rapporto con la Cina e che il raddoppio degli acquisti agricoli cinesi «is DEAD»; Pechino finora non ha confermato nessuna cancellazione.",
+    "Il ministero del Commercio cinese promette contromisure e parla di possibile «chaos» nelle catene di fornitura. Secondo Reuters, Pechino valuta limiti ampi all'export di terre rare, ma nessuna misura è stata annunciata."
+   ],
+   "perche": "Il rischio di una nuova guerra commerciale colpisce prima i chip e quindi il Nasdaq: alla riapertura di domenica sera il future NQ ha perso oltre l'1%. Una misura concreta sulle terre rare, con volumi bassi di fine anno, può allargare il movimento; l'oro per ora non fa da rifugio perché pesa il dollaro forte.",
+   "livelli": [
+    "NQ: 27.911,5 minimo della notte, poi 27.577,75 (minimo del 22/12); sopra, 28.157 e 28.283",
+    "ES: 7.440 e 7.400 (stima) sotto, 7.487–7.500 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "CBS News — Trump says he won't sign chip export control bill, but will allow it to move forward",
+     "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+    },
+    {
+     "titolo": "Storm Media — Trump lets US chip curbs become law, says China farm deal is now dead",
+     "url": "https://world.storm.mg/articles/1194894"
+    },
+    {
+     "titolo": "investingLive — Beijing's rare earth option hangs over Trump's AI chip decision",
+     "url": "https://investinglive.com/commodities/beijing-s-no-rare-earth-s-for-you-option-hangs-over-trump-s-ai-chip-decision/"
+    }
+   ],
+   "breaking": true
+  },
   {
    "id": "2026-12-25-review-settimana",
    "tipo": "review",
