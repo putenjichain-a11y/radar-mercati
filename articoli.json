@@ -1,6 +1,93 @@
 {
- "aggiornato": "2026-12-28T14:54:53Z",
+ "aggiornato": "2026-12-28T21:54:35Z",
  "articoli": [
+  {
+   "id": "2026-12-28-review",
+   "tipo": "review",
+   "t": "2026-12-28T21:00:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: Wall Street recupera quasi tutto, i macchinari per chip salgono, le aste spingono i rendimenti",
+   "sottotitolo": "S&P 500 −0,16%, Nasdaq 100 −0,28% dopo un'apertura a −1,2%. Oro −1% a 3.608, dollaro a 106,4.",
+   "testo": [
+    "La prima seduta dopo Natale è partita male, con l'attacco americano a Cuba e la legge sui chip che diventa legge senza la firma di Trump: alle 15:40 il Nasdaq 100 perdeva l'1,2% a 27.653. Poi il recupero: chiusura a 27.924,63 (−0,28%), S&P 500 a 7.418,97 (−0,16%), Dow a 50.481,92 (−0,11%), Nasdaq Composite a 25.090,63 (−0,38%) (Yahoo Finance, feed del sito). Hanno guidato i produttori di macchinari per chip: ASML +4,3%, Lam Research +4,1%, Applied Materials +2,3%, KLA +2,3%. Sono rimasti deboli Micron (−1,8%), Tesla (−1,9%), Meta (−1,0%) e Alphabet (−1,0%); Nvidia ha chiuso quasi in pari (−0,1%) dopo il −3% del premercato.",
+    "Il dato commerciale delle 14:30 ha mostrato un deficit dei beni record di 162,7 miliardi, senza effetti sui prezzi. Hanno pesato di più le aste Treasury: il 2 anni è stato venduto al 4,864%, il massimo da maggio 2024, e il 5 anni al 4,888%, entrambi con la domanda più bassa da mesi (StockAnalysis). Il 10 anni resta al 5,04% (AP), l'indice del dollaro ha chiuso a 106,44 e lo yen è sceso a 162,57 per dollaro, il livello più debole da fine luglio (Reuters).",
+    "L'oro non ha fatto da rifugio: il future ha chiuso a 3.607,8 (−1,05%), con la sessione americana chiusa in un range stretto fra 3.595 e 3.611,5 (feed del sito). Il petrolio è sceso, Brent a circa 90 dollari (−0,85%) e WTI sotto 80 (Reuters), perché Cuba non tocca l'offerta. Bitcoin ha chiuso intorno a 48.700 dollari (−1,8%) nel giorno in cui i portafogli di Mt. Gox hanno spostato 34.358 bitcoin (Yahoo Finance, CoinDesk). Il VIX è sceso a 15,46 dal massimo di 17,29 del mattino."
+   ],
+   "perche": "Domani (martedì 29) il calendario è leggero: prezzi delle case alle 15:00 e asta a 7 anni alle 19:00, che dirà se la domanda di Treasury resta debole. Restano aperte la risposta concreta della Cina alla legge sui chip (terre rare) e la situazione con Cuba. L'evento della settimana sono i verbali della Fed di mercoledì alle 20:00; giovedì sussidi e PMI cinesi, venerdì mercati chiusi.",
+   "livelli": [
+    "NQ (future): 28.217 e 28.267–28.283 sopra; 27.918 e 27.861 sotto",
+    "ES (future): 7.485,5 e 7.493,5–7.498 sopra; 7.441 e 7.400 (stima) sotto",
+    "Oro (future): 3.611,5 e 3.618 sopra; 3.594 e 3.581,6 sotto",
+    "DXY: 106,47 e 106,65 sopra; 106,30 e 106,06 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 28 dicembre 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "titolo": "Reuters (Korea Times) — World stocks under pressure, dollar gains after US strike on Cuba",
+     "url": "https://www.koreatimes.co.kr/world/20261229/wall-st-falls-as-china-chip-bill-cuba-strikes-rattle-markets"
+    },
+    {
+     "titolo": "AP (ABC News) — US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "titolo": "StockAnalysis — Treasury sells 2-year notes at 4.864% yield, highest since May 2024",
+     "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY, titoli)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-28-macchinari-chip",
+   "t": "2026-12-28T20:24:00Z",
+   "categoria": "azionario",
+   "titolo": "I macchinari per chip salgono il giorno in cui la legge sulla Cina diventa realtà",
+   "sottotitolo": "ASML +4,3%, Lam +4,1%: il mercato aveva già scontato il peggio, mentre le memorie restano deboli",
+   "testo": [
+    "In premercato Lam Research, Applied Materials e KLA erano indicate in calo di oltre il 2% per la legge sui controlli all'export verso la Cina, che entra in vigore il 1° gennaio. Nel pomeriggio il quadro si è ribaltato (FinancialMarkets.com) e a fine seduta ASML ha chiuso a +4,3%, Lam a +4,1%, Applied e KLA a +2,3% (feed del sito). Ad Amsterdam ASML aveva chiuso a +2,1% (TradingNews).",
+    "La legge non dice ancora quali macchine saranno colpite: il Dipartimento del Commercio dovrà definire nei prossimi mesi i controlli sui macchinari e sull'assistenza agli impianti già in Cina. Per i progettisti come Nvidia e AMD, invece, mette per legge i limiti già in vigore e ne blocca l'allentamento per 18 mesi. Dopo cali del 55-59% dai massimi di un anno per Applied, Lam e KLA (FinancialMarkets.com), una parte del mercato considera la notizia già nei prezzi.",
+    "Le memorie sono rimaste indietro: Micron ha chiuso a −1,8% dopo un −3% in mattinata, quando il Pentagono ha tolto il produttore cinese CXMT dalla lista delle aziende legate all'esercito (Yahoo Finance). Pechino, tramite il ministero degli Esteri, promette contromisure decise senza dire quali."
+   ],
+   "perche": "I chip sono il motore del Nasdaq: il recupero dei macchinari ha riportato il future NQ da 27.918 a 28.200 in poche ore. Finché la Cina non annuncia misure concrete (le terre rare sono l'ipotesi più citata), i ribassi sulla legge possono rientrare in fretta.",
+   "livelli": [
+    "NQ (future): 28.217 massimo della sessione USA, 27.918 minimo",
+    "Nasdaq 100 cash: chiusura 27.924,63, minimo del giorno 27.653"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinancialMarkets.com — Chip toolmakers were marked down before the open, by afternoon they were higher",
+     "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte"
+    },
+    {
+     "titolo": "TradingNews — ASML sale del 3,9% a 1.396 dollari",
+     "url": "https://tradingnews.com/news/asml-stock-forecast-shares-rally-3-9-to-1396-1305-floor-protects-1590-usd-target"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 28 dicembre 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY, titoli)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
   {
    "id": "2026-12-28-apertura-wall-street-chip",
    "t": "2026-12-28T14:30:00Z",
@@ -39,20 +126,20 @@
   },
   {
    "id": "2026-12-28-treasury-aste",
-   "t": "2026-12-28T14:30:00Z",
+   "t": "2026-12-28T18:00:00Z",
    "categoria": "tassi",
-   "titolo": "Treasury sopra il 5% e due aste da 139 miliardi in un giorno",
-   "sottotitolo": "Il 10 anni resta al 5,02%, il dollaro sui massimi: alle 17:30 e alle 19:00 il test della domanda",
+   "titolo": "Aste Treasury deboli: il 2 anni al 4,864%, massimo da maggio 2024",
+   "sottotitolo": "Domanda in calo anche sul 5 anni (4,888%): il 10 anni resta al 5,04%, il dollaro chiude a 106,4",
    "testo": [
-    "I rendimenti americani restano alti al rientro dalle feste: il Treasury a 10 anni è intorno al 5,02% e quello a 2 anni al 4,85%, con la differenza fra i due salita a circa 17,5 punti base da 16 della vigilia di Natale (Investing.com, TheStreet). L'indice del dollaro è a 106,4, vicino ai massimi da 21 mesi.",
-    "Oggi il Tesoro vende 69 miliardi di titoli a 2 anni (17:30 italiane) e 70 miliardi a 5 anni (19:00), in un calendario compresso prima di fine anno; martedì tocca ai 7 anni. Con il mercato che dà circa l'85% di probabilità a un nuovo rialzo Fed a gennaio (CME FedWatch), una domanda debole alle aste spingerebbe ancora su i rendimenti.",
-    "La tensione fra tecnologia e tassi è il tema della giornata: i chip scendono per la legge sull'export e, con il 10 anni sopra il 5%, il costo del denaro resta alto proprio mentre il settore che ha trainato le Borse nel 2026 perde forza."
+    "Il Tesoro americano ha venduto 69 miliardi di titoli a 2 anni al 4,864%, contro il 4,700% di novembre: è il rendimento d'asta più alto da maggio 2024. La domanda è stata di 2,47 volte l'offerta, in calo da 2,65 e la più bassa da marzo; i primary dealer, che comprano quello che resta, hanno preso il 9,7% (StockAnalysis su dati del Tesoro).",
+    "Alle 19:00 italiane è andata peggio l'asta a 5 anni: 70 miliardi al 4,888% (4,719% a novembre) con una domanda di 2,26 volte, la più bassa da settembre. Il 2 anni sul mercato è rimasto intorno al 4,86% e il 10 anni al 5,04% (AP).",
+    "Con circa l'80-85% di probabilità di un rialzo della Fed a gennaio già nei prezzi (CME FedWatch), gli investitori chiedono rendimenti più alti per assorbire l'offerta di fine anno. L'indice del dollaro ha chiuso a 106,44 e l'oro future a 3.607,8 (−1,05%) (feed del sito). Martedì alle 19:00 c'è l'ultima asta della settimana, 44 miliardi a 7 anni."
    ],
-   "perche": "Rendimenti più alti dopo le aste significano di solito dollaro più forte e pressione su oro e Nasdaq; un'asta ben accolta può invece dare respiro a entrambi.",
+   "perche": "Aste deboli tengono alti i rendimenti: è il motivo principale per cui l'oro non sale nemmeno con l'attacco a Cuba e per cui il dollaro resta vicino ai massimi da 21 mesi. L'asta a 7 anni di martedì è il prossimo test.",
    "livelli": [
     "DXY: 106,47 (massimo del giorno) e 106,65 (massimo da 21 mesi) sopra; 106,30 e 106,06 sotto",
-    "Treasury 10 anni: 5,00% (tondo) come soglia da guardare (stima)",
-    "Oro future: 3.594 (minimo del giorno) e 3.618 (massimo dalle 09:00)"
+    "Treasury 10 anni: 5,00% come soglia da guardare (stima)",
+    "Oro future: 3.594 (minimo del giorno) e 3.611,5 (massimo della sessione USA)"
    ],
    "asset": [
     "DXY",
@@ -61,16 +148,20 @@
    ],
    "fonti": [
     {
+     "titolo": "StockAnalysis — Treasury sells 2-year notes at 4.864% yield, highest since May 2024",
+     "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+    },
+    {
+     "titolo": "AP (ABC News) — US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY, titoli)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
      "titolo": "Investing.com — Treasury yields hold above 5% as dollar draws demand from chip curbs, Cuba strikes",
      "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
-    },
-    {
-     "titolo": "TheStreet Pro — Stock Market Today, 28 dicembre 2026",
-     "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-    },
-    {
-     "titolo": "Seoul Economic Daily — Final three sessions of 2026: eyes on US yields, chip curbs",
-     "url": "https://en.sedaily.com/market/2026/12/28/final-three-sessions-of-2026-eyes-on-us-yields-chip-curbs"
     }
    ]
   },
@@ -79,17 +170,18 @@
    "t": "2026-12-28T07:00:00Z",
    "categoria": "macro",
    "titolo": "Gli Stati Uniti colpiscono Cuba: raid sul porto dell'Avana",
-   "sottotitolo": "Petrolio e oro quasi fermi, scendono compagnie aeree e crociere",
+   "sottotitolo": "Cuba rompe i rapporti diplomatici con gli USA; petrolio e oro non lo trattano come uno shock",
    "testo": [
     "Nella notte tra domenica e lunedì aerei F-35 americani hanno colpito un cantiere navale militare nel porto dell'Avana. L'operazione è iniziata intorno alle 2 di notte di New York, le 8 in Italia. Secondo Trump il sito serviva al programma cubano di droni e missili. Il presidente ha minacciato un attacco «much more powerful» se Cuba dovesse reagire, mentre funzionari USA hanno detto a CBS che altri raid non sono previsti.",
     "L'Avana parla di violazione del diritto internazionale e, secondo il presidente cubano, c'è un ferito. L'autorità dell'aviazione americana ha vietato i voli nello spazio aereo gestito da Cuba fino alle 20 italiane, e American Airlines ha cancellato i suoi 24 voli verso l'isola.",
-    "Sui mercati l'effetto si vede sui titoli legati ai viaggi: in premercato Royal Caribbean e Carnival perdono il 3,1%, American Airlines il 2%, Delta l'1,5%. Petrolio e oro invece non lo trattano come uno shock: il Brent resta intorno a 90-91 dollari e l'oro scende dell'1% verso 3.600."
+    "Sui mercati l'effetto si vede sui titoli legati ai viaggi: in premercato Royal Caribbean e Carnival perdono il 3,1%, American Airlines il 2%, Delta l'1,5%. Petrolio e oro invece non lo trattano come uno shock: il Brent resta intorno a 90-91 dollari e l'oro scende dell'1% verso 3.600.",
+    "Nel pomeriggio Cuba ha condannato l'attacco, ha rotto i rapporti diplomatici che restavano con gli Stati Uniti e ha ordinato ai diplomatici americani di lasciare il Paese (AP). Non ci sono state risposte militari: a fine seduta il Brent era a circa 90 dollari (−0,85%, Reuters), l'S&P 500 ha chiuso a −0,16% e i titoli delle crociere hanno perso fra il 2% e il 3% (AP)."
    ],
    "perche": "Per ora è un rischio di titoli improvvisi più che un fattore di prezzo: se Cuba risponde e gli USA colpiscono di nuovo, la volatilità può salire in fretta su indici e dollaro in giornate già a bassa liquidità.",
    "livelli": [
-    "NQ: 27.861 minimo del giorno, 28.283 massimo della notte",
-    "ES: 7.443,5 minimo del giorno",
-    "Oro future: 3.594 minimo del giorno"
+    "NQ: 27.861 minimo del giorno, 28.283 massimo della notte, chiusura future 28.201",
+    "ES: 7.441 minimo del giorno, chiusura future 7.482,5",
+    "Oro future: 3.594 minimo del giorno, chiusura 3.607,8"
    ],
    "asset": [
     "NQ",
@@ -98,6 +190,14 @@
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "AP (ABC News) — US stocks fall following US strikes on Cuba, pullback in big tech stocks",
+     "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696"
+    },
+    {
+     "titolo": "Reuters (Korea Times) — World stocks under pressure, dollar gains after US strike on Cuba",
+     "url": "https://www.koreatimes.co.kr/world/20261229/wall-st-falls-as-china-chip-bill-cuba-strikes-rattle-markets"
+    },
     {
      "titolo": "RankiaPro — US strikes Cuba: what we know and market reaction",
      "url": "https://rankiapro.com/en/news/us-strikes-cuba-markets/"

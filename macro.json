@@ -1,18 +1,18 @@
 {
  "data": "2026-12-28",
  "etichetta": "Lun 28 · legge sui chip e attacco USA a Cuba",
- "aggiornato": "2026-12-28T14:54:53Z",
- "titolo": "Wall Street apre in calo: Nasdaq 100 cash −1,2% con i chip venduti, il future scende a 27.960; oro fermo vicino al minimo a 3.600, Treasury sopra il 5% prima delle aste.",
- "sintesi": "Nella notte gli Stati Uniti hanno colpito con F-35 obiettivi militari nel porto dell'Avana; Trump minaccia un attacco più duro se Cuba risponde. Con la legge sui chip in vigore dal 1° gennaio, Wall Street ha aperto in rosso alle 15:30: alle 15:43 il Nasdaq 100 cash è a 27.674 (−1,2% da giovedì) e l'S&P 500 a 7.382 (−0,7%); Micron −3,5%, AMD −2,8%, Nvidia −2,4% (feed del sito). Il future Nasdaq ha fatto il massimo dell'apertura a 28.097 alle 15:30 e poi è sceso fino a 27.960 alle 15:41; l'ES è tornato sul minimo del giorno (7.444). L'oro non fa da rifugio: future a 3.599, vicino al minimo di 3.594 delle 14:30, con il dollaro a 106,39 e il Treasury a 10 anni intorno al 5,02%. Il deficit commerciale record delle 14:30 (162,7 miliardi) non ha mosso niente. Da qui contano la risposta cinese (nessuna misura annunciata finora), l'asta a 2 anni delle 17:30 e quella a 5 anni delle 19:00. Limiti: Forex Factory letto da una copia delle 02:53, senza valori effettivi; bedroomtrader letto (37 titoli, tutti coperti).",
+ "aggiornato": "2026-12-28T21:54:35Z",
+ "titolo": "Chiusura in lieve calo dopo il recupero: Nasdaq 100 −0,3%, S&P 500 −0,2%, i produttori di macchinari per chip salgono; aste Treasury deboli, oro −1% a 3.608 con il dollaro a 106,4.",
+ "sintesi": "Giornata partita in rosso per l'attacco USA a Cuba e la legge sui chip, ma chiusa quasi in pari: il Nasdaq 100 ha recuperato dal minimo di 27.653 delle 15:40 a 27.924,63 (−0,28%), l'S&P 500 ha chiuso a 7.418,97 (−0,16%), il Dow a 50.481,92 (−0,11%) (Yahoo Finance, feed del sito). Nel pomeriggio sono saliti i produttori di macchinari per chip (ASML +4,3%, Lam +4,1%, Applied +2,3%): il mercato legge la legge come già nei prezzi, mentre Micron (−1,8%) e i titoli delle memorie sono rimasti deboli. Le aste Treasury sono andate male: 2 anni al 4,864% (massimo da maggio 2024, domanda 2,47 volte) e 5 anni al 4,888% (2,26 volte, la più bassa da settembre) (StockAnalysis); il 10 anni resta al 5,04%, il dollaro a 106,44 e l'oro future chiude a 3.607,8 (−1,05%). Cuba ha rotto i rapporti diplomatici con gli USA (AP); dalla Cina solo parole, nessuna misura. Limiti: Forex Factory letto da una copia delle 02:53 senza valori effettivi; bedroomtrader letto da una copia delle 14:49 (36 titoli, tutti coperti). Per domani: risposta concreta di Pechino (terre rare) ancora aperta, asta a 7 anni alle 19:00, prezzi delle case alle 15:00; i verbali Fed di mercoledì alle 20:00 sono l'evento della settimana.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "ribassista · nessun acquisto da rifugio nemmeno all'apertura di New York, resta vicino al minimo del giorno",
-   "nota": "Dollaro a 106,39 e Treasury a 10 anni al 5,02% (TheStreet, Investing.com) contano più di Cuba e Hormuz; rialzo Fed a gennaio atteso all'85% (CME FedWatch); oro −16% nel 2026 (Reuters). Prezzi future dal feed del sito; lo spot è qualche dollaro sotto.",
-   "prezzo": "Future 3.599,3 alle 15:41 (feed del sito, −1,3% da 3.646 di giovedì); apertura NY 3.605,3",
+   "direzione": "ribassista · chiusura sotto 3.618, il rifugio non ha funzionato",
+   "nota": "Aste Treasury deboli (2 anni 4,864%, 5 anni 4,888%) e 10 anni al 5,04% pesano più di Cuba (StockAnalysis, AP). Range della sessione USA solo 3.595–3.611,5: compressione prima dei verbali Fed. Prezzi future dal feed del sito.",
+   "prezzo": "Future 3.607,8 alle 22:00 (feed del sito, −1,05% da 3.646,1 di giovedì); spot circa 3.589 nel pomeriggio (Reuters)",
    "resistenze": [
-    "3.606 (massimo dall'apertura NY, future)",
-    "3.618 (massimo dalle 09:00, future)",
+    "3.611,5 (massimo della sessione USA, future)",
+    "3.618 (massimo europeo, future)",
     "3.647 (chiusura di giovedì, future)"
    ],
    "supporti": [
@@ -23,41 +23,41 @@
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "ribassista · venduto subito dopo l'apertura cash, chip deboli",
-   "nota": "Apertura cash in calo con i chip: alle 15:43 Micron 733 (−3,5%), AMD 469 (−2,8%), Nvidia 138,5 (−2,4%), Broadcom −0,8% (feed del sito, confronto con il 24/12). In premercato salivano i titoli delle terre rare: MP Materials +4%, USA Rare Earth +8,5% (Reuters via Kitco). Fonte prezzi: feed del sito.",
-   "prezzo": "Future 27.980,25 alle 15:41 (feed del sito, −1,0% da 28.267 di giovedì); Nasdaq 100 cash 27.674 alle 15:43 (−1,2%)",
+   "direzione": "neutrale · forte recupero dal minimo, ma resta sotto la chiusura di giovedì",
+   "nota": "Rimbalzo guidato dai macchinari per chip: ASML +4,3%, Lam +4,1%, Applied +2,3%, KLA +2,3%, Broadcom +1,6%; deboli Micron −1,8%, Tesla −1,9%, Meta −1,0% (feed del sito, chiusure contro il 24/12). Fonte prezzi: feed del sito.",
+   "prezzo": "Future 28.201,25 alle 22:00 (feed del sito, −0,23%); Nasdaq 100 cash chiuso a 27.924,63 (−0,28%)",
    "resistenze": [
-    "28.097 (massimo dell'apertura, 15:30)",
-    "28.156,75 (chiusura di mercoledì)",
+    "28.217 (massimo della sessione USA)",
+    "28.267 (chiusura di giovedì)",
     "28.283 (massimo della notte)"
    ],
    "supporti": [
-    "27.959,75 (minimo dall'apertura NY, 15:41)",
+    "27.918 (minimo della sessione USA, future)",
     "27.861 (minimo del giorno, 08:50)",
     "27.577,75 (minimo del 22/12)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale-ribassista · dopo l'apertura è tornato sul minimo del giorno",
-   "nota": "Una chiusura a 15 minuti sotto 7.443 aprirebbe la strada verso 7.400 (stima). VIX 16,9 alle 15:25 da 14,82 di giovedì (feed del sito). S&P 500 cash chiuso giovedì a 7.430,93.",
-   "prezzo": "Future 7.445,75 alle 15:41 (feed del sito, −0,6% da 7.493,5 di giovedì); S&P 500 cash 7.382 alle 15:43 (−0,7%)",
+   "direzione": "neutrale · il minimo 7.441 ha tenuto, chiusura vicino ai massimi della sessione",
+   "nota": "VIX sceso a 15,46 dal massimo di 17,29 (feed del sito). Dow 50.481,92 (−0,11%), Russell 2000 −0,34% (Yahoo Finance).",
+   "prezzo": "Future 7.482,5 alle 22:00 (feed del sito, −0,15%); S&P 500 cash chiuso a 7.418,97 (−0,16%, Yahoo Finance)",
    "resistenze": [
-    "7.467,5 (massimo dell'apertura, 15:31)",
-    "7.486,75–7.493,5 (chiusura di giovedì)",
+    "7.485,5 (massimo della sessione USA)",
+    "7.493,5 (chiusura di giovedì)",
     "7.498 (massimo della notte)"
    ],
    "supporti": [
-    "7.443,5–7.444,25 (minimo del giorno, 08:50 e 15:41)",
+    "7.441 (minimo del giorno, 15:40)",
     "7.400 (tondo, stima)",
     "7.344,25 (minimo del 22/12)"
    ]
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista · sui massimi da 21 mesi, il dato commerciale non lo ha mosso",
-   "nota": "Treasury a 10 anni 5,02%, 2 anni 4,85% (TheStreet, Investing.com); dollaro/yen a 162,7-162,8 (AP), euro/dollaro 1,068. Aste a 2 anni (69 mld) alle 17:30 e a 5 anni (70 mld) alle 19:00: un'asta debole spingerebbe i rendimenti e il dollaro. Fonte prezzi DXY: feed del sito.",
-   "prezzo": "106,39 alle 15:33 (feed del sito); massimo del giorno 106,47 alle 13:15",
+   "direzione": "rialzista · chiusura vicino al massimo del giorno",
+   "nota": "Dollaro/yen a 162,57, yen al minimo da fine luglio quando ci furono interventi (Reuters); aste deboli sostengono i rendimenti. Fonte prezzi DXY: feed del sito.",
+   "prezzo": "106,44 alle 22:00 (feed del sito, +0,4% da 106,05 di giovedì)",
    "resistenze": [
     "106,47 (massimo del giorno e del 23/12)",
     "106,65 (massimo da 21 mesi)"
@@ -94,36 +94,81 @@
      "tipo": "freddo"
     }
    ],
-   "contesto": "Trump non firma ma lascia passare la legge sui chip (in vigore dal 1° gennaio). Pechino ha promesso contromisure senza dire quali; Reuters scrive che valuta limiti alle terre rare. Gli USA hanno colpito Cuba nella notte. All'apertura cash i chip sono stati venduti: alle 15:41 NQ 27.980, ES 7.446 (sul minimo del giorno), oro future 3.599. Lo scenario 'solo parole' regge ancora, ma con NQ e ES nella parte bassa del range.",
+   "contesto": "Trump non firma ma lascia passare la legge sui chip (in vigore dal 1° gennaio). Pechino ha promesso contromisure senza dire quali; Reuters scrive che valuta limiti alle terre rare. Gli USA hanno colpito Cuba nella notte. All'apertura cash i chip sono stati venduti: alle 15:41 NQ 27.980, ES 7.446 (sul minimo del giorno), oro future 3.599. Lo scenario 'solo parole' regge ancora, ma con NQ e ES nella parte bassa del range. ESITO (22:45): ha vinto 'Solo parole'. Pechino non ha annunciato misure (il ministero degli Esteri promette «resolute countermeasures» senza dettagli), Cuba ha rotto i rapporti diplomatici ma senza risposta militare. NQ è tornato da 27.918 a 28.217 e ha chiuso a 28.201, ES da 7.441 a 7.482,5; l'oro è rimasto debole fra 3.595 e 3.611,5, come previsto con il DXY sopra 106,3.",
    "quando": "Possibile in qualsiasi momento; aste Treasury alle 17:30 (2 anni) e 19:00 (5 anni)",
    "titolo": "Risposta cinese alla legge sui chip e rischio Cuba (nessun dato USA rosso oggi)"
   }
  ],
  "news": [
   {
+   "ora": "22:00",
+   "titolo": "Chiusura: S&P 500 7.418,97 (−0,16%), Nasdaq Composite 25.090,63 (−0,38%), Nasdaq 100 27.924,63 (−0,28%), Dow 50.481,92 (−0,11%); recupero di quasi 300 punti dal minimo del Nasdaq 100",
+   "fonte": "Yahoo Finance, feed del sito"
+  },
+  {
+   "ora": "22:00",
+   "titolo": "Macchinari per chip in rialzo nonostante la legge: ASML +4,3%, Lam +4,1%, Applied +2,3%, KLA +2,3%; il Commercio ha mesi per decidere quali macchine colpire",
+   "fonte": "FinancialMarkets.com, feed del sito"
+  },
+  {
+   "ora": "22:00",
+   "titolo": "Oro future 3.607,8 (−1,05%), DXY 106,44, VIX 15,46; bitcoin intorno a 48.700 (−1,8%)",
+   "fonte": "Feed del sito, Yahoo Finance"
+  },
+  {
+   "ora": "20:58",
+   "titolo": "Petrolio in calo: Brent 90,01 (−0,85%), WTI 79,88 (−1,3%); dollaro/yen a 162,57, yen al minimo da fine luglio",
+   "fonte": "Reuters (Korea Times)"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Asta a 5 anni da 70 miliardi al 4,888% (prima 4,719%): domanda 2,26 volte, la più bassa da settembre",
+   "fonte": "StockAnalysis (Tesoro USA)"
+  },
+  {
+   "ora": "19:00",
+   "titolo": "Cuba condanna l'attacco, rompe i rapporti diplomatici rimasti con gli USA e ordina ai diplomatici americani di partire",
+   "fonte": "AP (ABC News)"
+  },
+  {
+   "ora": "17:30",
+   "titolo": "Asta a 2 anni da 69 miliardi al 4,864%, massimo da maggio 2024: domanda 2,47 volte (2,65 a novembre), la più bassa da marzo",
+   "fonte": "StockAnalysis (Tesoro USA)"
+  },
+  {
+   "ora": "17:29",
+   "titolo": "Memorie deboli: Micron −3% e SK Hynix −4% dopo che il Pentagono ha tolto il cinese CXMT dalla lista delle aziende militari; giù anche Sandisk e Western Digital",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "ora": "17:00",
+   "titolo": "Cina, ministero degli Esteri: chiede a Washington di fermare la legge, altrimenti «resolute countermeasures», senza dire quali",
+   "fonte": "FinancialMarkets.com"
+  },
+  {
+   "fonte": "Feed prezzi del sito",
    "ora": "15:43",
-   "titolo": "Wall Street apre in calo: Nasdaq 100 cash a 27.674 (−1,2%), S&P 500 a 7.382 (−0,7%); Micron −3,5%, AMD −2,8%, Nvidia −2,4%",
-   "fonte": "Feed prezzi del sito"
+   "titolo": "Wall Street apre in calo: Nasdaq 100 cash a 27.674 (−1,2%), S&P 500 a 7.382 (−0,7%); Micron −3,5%, AMD −2,8%, Nvidia −2,4%"
   },
   {
+   "fonte": "Feed prezzi del sito",
    "ora": "15:41",
-   "titolo": "Future: NQ dal massimo dell'apertura 28.097 a 27.960; ES di nuovo sul minimo del giorno a 7.444; oro future 3.596–3.606",
-   "fonte": "Feed prezzi del sito"
+   "titolo": "Future: NQ dal massimo dell'apertura 28.097 a 27.960; ES di nuovo sul minimo del giorno a 7.444; oro future 3.596–3.606"
   },
   {
+   "fonte": "TheStreet, Investing.com",
    "ora": "15:30",
-   "titolo": "Treasury a 10 anni al 5,02%, 2 anni al 4,85%, DXY 106,4; oggi aste da 69 miliardi a 2 anni (17:30) e 70 miliardi a 5 anni (19:00)",
-   "fonte": "TheStreet, Investing.com"
+   "titolo": "Treasury a 10 anni al 5,02%, 2 anni al 4,85%, DXY 106,4; oggi aste da 69 miliardi a 2 anni (17:30) e 70 miliardi a 5 anni (19:00)"
   },
   {
+   "fonte": "TheStreet, Yahoo Finance",
    "ora": "15:30",
-   "titolo": "Cuba: Trump al WSJ, nuovi attacchi non previsti se Cuba non risponde; voli USA vietati nello spazio aereo cubano fino alle 20:00 italiane",
-   "fonte": "TheStreet, Yahoo Finance"
+   "titolo": "Cuba: Trump al WSJ, nuovi attacchi non previsti se Cuba non risponde; voli USA vietati nello spazio aereo cubano fino alle 20:00 italiane"
   },
   {
+   "fonte": "Reuters (Kitco), Investing.com",
    "ora": "14:36",
-   "titolo": "Premercato: titoli delle terre rare in rialzo (MP Materials +4%, Critical Metals +13,6%, USA Rare Earth +8,5%); crociere oltre −3%. Pechino promette contromisure ma non ha ancora annunciato misure",
-   "fonte": "Reuters (Kitco), Investing.com"
+   "titolo": "Premercato: titoli delle terre rare in rialzo (MP Materials +4%, Critical Metals +13,6%, USA Rare Earth +8,5%); crociere oltre −3%. Pechino promette contromisure ma non ha ancora annunciato misure"
   },
   {
    "fonte": "Census Bureau (StockAnalysis)",
@@ -254,7 +299,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "CME FedWatch: circa 85% per un rialzo a gennaio. Treasury a 10 anni al 5,02%, 2 anni al 4,85%. Aste a 2 anni oggi alle 17:30 e a 5 anni alle 19:00; verbali della riunione di dicembre mercoledì 30 alle 20:00.",
+   "nota": "Aste deboli oggi: 2 anni al 4,864% (domanda 2,47) e 5 anni al 4,888% (2,26) (StockAnalysis). Treasury a 10 anni al 5,04% (AP). CME FedWatch sopra l'80% per un rialzo a gennaio. Asta a 7 anni domani alle 19:00; verbali della riunione di dicembre mercoledì 30 alle 20:00.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre, altri rialzi nelle proiezioni 2027"
@@ -459,6 +504,26 @@
   {
    "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
    "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today, 28 dicembre: chiusure",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+  },
+  {
+   "titolo": "Reuters (Korea Times) — World stocks under pressure, dollar gains after US strike on Cuba",
+   "url": "https://www.koreatimes.co.kr/world/20261229/wall-st-falls-as-china-chip-bill-cuba-strikes-rattle-markets"
+  },
+  {
+   "titolo": "StockAnalysis — Treasury sells 2-year notes at 4.864% yield, highest since May 2024",
+   "url": "https://stockanalysis.com/news/two-year-treasury-auction-december-2026/"
+  },
+  {
+   "titolo": "FinancialMarkets.com — Chip toolmakers marked down before the open, higher by afternoon",
+   "url": "https://www.financialmarkets.com/article/chip-toolmakers-were-marked-down-before-the-open-on-the-china-export-law-by-afte"
+  },
+  {
+   "titolo": "TradingNews — ASML sale del 3,9% a 1.396 dollari",
+   "url": "https://tradingnews.com/news/asml-stock-forecast-shares-rally-3-9-to-1396-1305-floor-protects-1590-usd-target"
   }
  ]
 }
