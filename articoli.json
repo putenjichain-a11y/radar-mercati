@@ -1,6 +1,127 @@
 {
- "aggiornato": "2026-12-29T07:56:53Z",
+ "aggiornato": "2026-12-29T14:05:00Z",
  "articoli": [
+  {
+   "id": "2026-12-29-treasury-5-10",
+   "t": "2026-12-29T13:36:00Z",
+   "categoria": "tassi",
+   "breaking": false,
+   "titolo": "Il Treasury a 10 anni sale fino al 5,10%, massimo da quasi un mese",
+   "sottotitolo": "Prima dell'asta a 7 anni delle 19:00 il mercato vende titoli di Stato; il dollaro tocca 106,51",
+   "testo": [
+    "Il rendimento del Treasury a 10 anni è salito fino al 5,10%, il livello più alto da quasi quattro settimane, dal 5,03% di lunedì sera (AP). Reuters lo indicava a 5,099%, +6 punti base, sopra il 5% per la prima volta dal 4 dicembre.",
+    "Il movimento arriva dopo le aste deboli di lunedì su 2 e 5 anni e prima dei 44 miliardi a 7 anni che il Tesoro vende stasera alle 19:00 italiane. Secondo Reuters i mercati monetari prezzano almeno altri due rialzi Fed nel 2027; il FedWatch del CME dà circa l'82% a un rialzo a gennaio (Yahoo Finance).",
+    "Il dollaro resta forte: il DXY ha toccato 106,51 ed era a 106,47 alle 14:33 (feed del sito), con il dollaro/yen a 162,75 e l'euro a 1,068 (Reuters, AP)."
+   ],
+   "perche": "Rendimenti sopra il 5% sono un freno per oro e Nasdaq e un sostegno per il dollaro: l'asta delle 19:00 può allungare o fermare il movimento.",
+   "livelli": [
+    "DXY: 106,27 (minimo di oggi), 106,51 (massimo di oggi), 106,65 (massimo da 21 mesi)",
+    "10 anni: 5,0% e 5,10%",
+    "Dollaro/yen: 162,75"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (WPTF) — Before the bell: futures point lower, travel and tech lead the way down",
+     "url": "https://www.wptf.com/2026/12/29/20266/"
+    },
+    {
+     "titolo": "Reuters (Yerepouni) — European stocks steady, US futures weaken as AI fears linger",
+     "url": "https://www.yerepouni-news.com/european-stocks-steady-us-futures-weaken-as-ai-fears-linger/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 29 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-chip-premercato-amd",
+   "t": "2026-12-29T13:36:00Z",
+   "categoria": "azionario",
+   "breaking": false,
+   "titolo": "Chip USA di nuovo sotto pressione: AMD perde oltre il 6% prima dell'apertura",
+   "sottotitolo": "La legge che limita i chip verso la Cina entra in vigore venerdì; giù anche crociere e compagnie aeree per Cuba",
+   "testo": [
+    "Il rimbalzo dei chip asiatici della notte non è passato a Wall Street. Nel pre-mercato di oggi AMD cedeva oltre il 6%, Broadcom il 3%, Astera Labs quasi il 4% e Nvidia era in lieve calo (AP). Pesa la legge che restringe l'accesso cinese ai chip avanzati: Trump ha detto che la lascerà diventare legge senza firmarla ed entra in vigore venerdì 1° gennaio.",
+    "Secondo Reuters il timore principale del mercato resta la tenuta del tema dell'intelligenza artificiale. A metà giornata i future sul Nasdaq perdevano lo 0,4% e quelli sull'S&P 500 lo 0,2%. Nel feed del sito il future NQ era a 28.136 alle 14:33, con un minimo a 28.064,5. In controtendenza IonQ (+4,8%), che dal 4 gennaio entra nell'S&P MidCap 400 (Reuters).",
+    "Scendono anche i titoli legati ai viaggi dopo l'attacco USA a Cuba: Norwegian Cruise −3,3%, Carnival e Royal Caribbean −2,2%, American Airlines −1,6%, Delta −1% (AP)."
+   ],
+   "perche": "I chip pesano molto sul Nasdaq 100: se le vendite continuano dopo l'apertura delle 15:30 il NQ rischia di tornare verso i minimi di lunedì, mentre l'ES tiene meglio.",
+   "livelli": [
+    "NQ: 28.064,5 (minimo di oggi) e 28.262 (massimo di oggi), feed del sito",
+    "NQ: 27.918 e 27.861 (minimi di lunedì)",
+    "ES: 7.467–7.488 (range di oggi)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (WPTF) — Before the bell: futures point lower, travel and tech lead the way down",
+     "url": "https://www.wptf.com/2026/12/29/20266/"
+    },
+    {
+     "titolo": "Reuters (WHTC) — US stock futures slip as AI trade and Cuba jitters persist; yields jump",
+     "url": "https://whtc.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
+    },
+    {
+     "titolo": "Reuters (Yerepouni) — European stocks steady, US futures weaken as AI fears linger",
+     "url": "https://www.yerepouni-news.com/european-stocks-steady-us-futures-weaken-as-ai-fears-linger/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-cuba-nessuna-reazione",
+   "t": "2026-12-29T13:03:00Z",
+   "categoria": "macro",
+   "breaking": false,
+   "titolo": "Cuba non risponde ai raid USA e l'Europa resta vicina ai massimi",
+   "sottotitolo": "Lo STOXX 600 è a un passo dal record; Macron critica l'attacco, l'EASA chiude lo spazio aereo dell'Avana fino al 4 gennaio",
+   "testo": [
+    "Cuba non ha reagito militarmente agli attacchi USA di lunedì sui siti militari dell'Avana, che Trump ha chiamato la «fase uno» della sua campagna (Reuters, Yahoo Finance). Secondo Reuters il Pentagono si era preparato a una risposta e a un'evacuazione rischiosa dei diplomatici. Macron ha definito l'attacco una violazione del diritto internazionale.",
+    "L'agenzia europea per la sicurezza aerea EASA ha consigliato alle compagnie di evitare lo spazio aereo dell'Avana fino al 4 gennaio e diverse compagnie hanno sospeso i voli (Reuters, Invezz).",
+    "In Europa lo STOXX 600 era a 663,13 alle 09:06 (+0,2%), dopo sette rialzi di fila e a meno dello 0,5% dal record di novembre; nel pomeriggio era piatto, sulla strada di un +11% circa nel 2026 (Reuters). Energia in rialzo (BP +1,4%, Shell +1%), viaggi in calo (IAG −1,1%)."
+   ],
+   "perche": "Senza una reazione cubana il rischio immediato si riduce, ma Trump ha parlato di prima fase: nuovi raid restano possibili e ieri il rifugio è stato il dollaro.",
+   "livelli": [
+    "ES: 7.441 (minimo di lunedì) e 7.488 (massimo di oggi)",
+    "DXY: 106,51 (massimo di oggi)"
+   ],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (Global Banking & Finance) — European shares rise as Cuba avoids retaliation",
+     "url": "https://www.globalbankingandfinance.com/european-shares-climb-cuba-retaliate-us-strikes/"
+    },
+    {
+     "titolo": "Reuters (Yerepouni) — European stocks steady, US futures weaken as AI fears linger",
+     "url": "https://www.yerepouni-news.com/european-stocks-steady-us-futures-weaken-as-ai-fears-linger/"
+    },
+    {
+     "titolo": "Invezz — STOXX 600 nears record high as energy and tech lead",
+     "url": "https://invezz.com/news/2026/12/29/stoxx-600-nears-record-high-as-energy-and-tech-stocks-lead-europes-rally/"
+    }
+   ]
+  },
   {
    "id": "2026-12-29-asia-chip-rimbalzo",
    "t": "2026-12-29T07:14:00Z",
@@ -129,13 +250,14 @@
    "testo": [
     "Nella notte il Brent è salito di circa l'1% fino a 91,1 dollari al barile e il WTI dell'1,1% a 80,8 (HDFC Sky), dopo che lunedì avevano chiuso in calo a 90,15 e 79,89. SquawkNews segnalava il Brent a 91,04 poco dopo le 02:00 italiane.",
     "A spingere i prezzi sono gli attacchi alle navi: secondo l'agenzia marittima britannica UKMTO lunedì due petroliere sono state colpite vicino all'Oman mentre attraversavano lo stretto. Un sito che pubblica testi generati in automatico (PiQ Markets) riporta altri due attacchi oggi e almeno nove navi colpite dal 24 dicembre: dato da confermare. Sul fronte diplomatico l'Iran ha detto che non tratterà con Washington se non vengono tolte le sanzioni e il blocco navale, condizioni che l'offerta americana di colloqui diretti non comprendeva.",
-    "Sullo sfondo, la riserva strategica di petrolio degli Stati Uniti è scesa a 255,7 milioni di barili, il livello più basso da quando esistono i dati nel 1982 (dati del Dipartimento dell'Energia citati da HDFC Sky). Il Brent è salito di oltre il 48% nel 2026."
+    "Sullo sfondo, la riserva strategica di petrolio degli Stati Uniti è scesa a 255,7 milioni di barili, il livello più basso da quando esistono i dati nel 1982 (dati del Dipartimento dell'Energia citati da HDFC Sky). Il Brent è salito di oltre il 48% nel 2026.",
+    "Nel corso della mattinata il rialzo si è fermato: alle 12:38 italiane il Brent era a 90,07 dollari (−0,1%) e il WTI a 79,90 (Reuters). Reuters conferma che lunedì due petroliere sono state colpite vicino all'Oman (UKMTO) e riporta che le forze USA hanno distrutto un drone navale iraniano sospettato di voler posare mine nello stretto."
    ],
    "perche": "Petrolio più caro vuol dire più pressione sull'inflazione e quindi su Fed e rendimenti, che restano sopra il 5% sul 10 anni: è un sostegno per il dollaro e un freno per oro e indici. Attenzione ai titoli su Hormuz: possono muovere i prezzi in pochi minuti.",
    "livelli": [
-    "Brent: 90,15 (chiusura di lunedì) e 91,2 (massimo della notte)",
-    "WTI: 79,9 (chiusura di lunedì) e 80,9",
-    "DXY: 106,47 (massimo della notte, feed del sito)"
+    "Brent: 90,0 (livello di metà giornata) e 91,2 (massimo della notte)",
+    "WTI: 79,9 e 80,9",
+    "DXY: 106,51 (massimo di oggi, feed del sito)"
    ],
    "asset": [
     "XAUUSD",
@@ -155,6 +277,10 @@
     {
      "titolo": "SquawkNews — Market LiveCast, 29 dicembre 2026",
      "url": "https://squawknews.com/brief/livecast/2026-12-29"
+    },
+    {
+     "titolo": "Reuters (Yahoo Finance) — Oil prices steady as traders weigh attacks on tankers in Hormuz",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-steady-traders-weigh-125158417.html"
     }
    ]
   },
@@ -162,17 +288,18 @@
    "id": "2026-12-29-oro-rimbalzo",
    "t": "2026-12-29T02:03:00Z",
    "categoria": "materie",
-   "titolo": "L'oro recupera dopo il −1% di lunedì, ma il dollaro resta vicino ai massimi",
-   "sottotitolo": "Spot a 3.602 e future a 3.631 stamattina; il mercato dà all'83% un rialzo Fed a gennaio",
+   "titolo": "L'oro tenta il rimbalzo ma lo restituisce con i rendimenti in salita",
+   "sottotitolo": "Future fino a 3.637,7 stamattina, poi di nuovo verso 3.600; spot a 3.591 nel primo pomeriggio",
    "testo": [
     "Alle 03:03 italiane l'oro spot saliva dello 0,3% a 3.602,22 dollari l'oncia e il future di febbraio a 3.615, dopo un calo di oltre l'1% lunedì (Reuters). Alle 08:33 il future era a 3.631,4, +0,65% rispetto a ieri sera (feed del sito). Argento +0,5% a 42,09, platino +1,6% a 1.397,10.",
     "L'attacco USA a Cuba non ha portato acquisti di oro: il denaro in cerca di riparo è andato sul dollaro, rimasto vicino ai massimi da 21 mesi (Reuters, FX Leaders). I trader vedono all'83% un nuovo rialzo dei tassi Fed a gennaio (CME FedWatch, citato da Reuters) e i verbali della riunione di dicembre escono domani alle 20:00 italiane. Un analista di KCM Trade sintetizza: «gold's immediate upside looks capped».",
-    "Nel 2026 l'oro perde oltre il 16%, il calo annuale più forte dal 2013 (Reuters)."
+    "Nel 2026 l'oro perde oltre il 16%, il calo annuale più forte dal 2013 (Reuters).",
+    "Il rimbalzo non è durato: con il 10 anni salito fino al 5,10% (AP) il future è sceso a un minimo di 3.594,7 ed era a 3.610,6 alle 14:33, dopo un massimo a 3.637,7 (feed del sito). Reuters indicava lo spot a 3.591 dollari, −0,1%."
    ],
    "perche": "Con tassi Fed in salita e Treasury sopra il 5% l'oro fatica: il rimbalzo di stamattina resta tecnico finché il dollaro non scende sotto 106,3.",
    "livelli": [
-    "Future: 3.605,5 (minimo della notte) e 3.634,9 (massimo della notte), feed del sito",
-    "Future: 3.647 (chiusura di giovedì)",
+    "Future: 3.594,7 (minimo di oggi) e 3.637,7 (massimo di oggi), feed del sito",
+    "Future: 3.581,6 (minimo del 23/12) e 3.647 (chiusura di giovedì)",
     "Spot: supporto 3.597, resistenza 3.660 (FX Leaders)"
    ],
    "asset": [
@@ -191,6 +318,14 @@
     {
      "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "AP (WPTF) — Before the bell: futures point lower, travel and tech lead the way down",
+     "url": "https://www.wptf.com/2026/12/29/20266/"
+    },
+    {
+     "titolo": "Reuters (Yerepouni) — European stocks steady, US futures weaken as AI fears linger",
+     "url": "https://www.yerepouni-news.com/european-stocks-steady-us-futures-weaken-as-ai-fears-linger/"
     }
    ],
    "breaking": false
