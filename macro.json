@@ -1,47 +1,47 @@
 {
  "data": "2026-12-29",
- "etichetta": "Mar 29 · rendimenti al 5,10% e chip in calo",
- "aggiornato": "2026-12-29T14:05:00Z",
- "titolo": "Il Treasury a 10 anni sale al 5,10% e i chip scendono nel pre-mercato: NQ sotto 28.150, oro restituisce il rimbalzo; stasera asta a 7 anni alle 19:00.",
- "sintesi": "Ieri Wall Street ha chiuso quasi in pari dopo l'attacco USA a Cuba (S&P 500 −0,16%, Nasdaq 100 −0,28%). Stamattina il rimbalzo dei chip asiatici si è spento: il rendimento del Treasury a 10 anni è salito fino al 5,10%, il più alto da quasi quattro settimane (AP, Reuters), e nel pre-mercato USA AMD perde oltre il 6% e Broadcom il 3% per la legge sui chip verso la Cina (AP). Alle 14:33 il NQ era a 28.136 (−0,2%, minimo 28.064,5), l'ES a 7.475,75, l'oro future a 3.610,6 dopo un massimo a 3.637,7 e il DXY a 106,47 (feed del sito); il Brent si è calmato intorno a 90 dollari e Cuba non ha reagito ai raid (Reuters). Il mercato prezza all'82–83% un rialzo Fed a gennaio e almeno due rialzi nel 2027 (Reuters): oggi alle 14:30 non c'erano dati USA, contano l'asta a 7 anni delle 19:00 e i verbali Fed di domani alle 20:00. Limiti: il calendario Forex Factory e la pagina news di bedroomtrader non hanno risposto (permesso di lettura non concesso in tempo), calendario dalle fonti web; prezzi dal feed del sito.",
+ "etichetta": "Mar 29 · Wall Street piatta, asta a 7 anni",
+ "aggiornato": "2026-12-29T14:52:00Z",
+ "titolo": "Wall Street apre quasi piatta: i chip cedono meno del temuto e il NQ risale a 28.190, mentre l'oro scende al minimo di giornata (3.591) con il dollaro forte; stasera asta a 7 anni alle 19:00.",
+ "sintesi": "Ieri Wall Street ha chiuso quasi in pari dopo l'attacco USA a Cuba (S&P 500 −0,16%, Nasdaq 100 −0,28%). Stamattina il Treasury a 10 anni è salito fino al 5,10%, poi è sceso a 5,06% prima dell'apertura (StockTitan); a New York gli indici hanno aperto quasi piatti: alle 15:44 Nasdaq 100 a 27.911,66 (−0,05%) e S&P 500 a 7.414,39 (−0,06%), con AMD −0,9%, Intel −1,3% e Micron −1,1% ma Nvidia e Broadcom quasi ferme (feed del sito). Il future NQ ha aperto a 28.091,75 e alle 15:37 era a 28.190,5, l'ES a 7.477,5; l'oro future è sceso al nuovo minimo di giornata a 3.591,5 e il DXY resta intorno a 106,35 (feed del sito). Il mercato prezza all'82% un rialzo Fed a gennaio e almeno due rialzi nel 2027 (Reuters, Yahoo): oggi contano l'asta a 7 anni delle 19:00, la riunione d'urgenza dell'ONU su Cuba alle 16:00 e domani i verbali Fed alle 20:00. Fonti: calendario Forex Factory e pagina news di bedroomtrader lette in questo giro; prezzi dal feed del sito.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "neutrale-ribassista · rimbalzo del mattino restituito con il 10 anni al 5,10%",
-   "nota": "Il rialzo dei rendimenti (10 anni fino al 5,10%, AP) ha tolto spinta all'oro: lo spot è tornato a 3.591 (Reuters). Finché il DXY resta sopra 106,3 e il 10 anni sopra il 5% il quadro resta pesante. Asta a 7 anni alle 19:00. Prezzi future dal feed del sito.",
-   "prezzo": "Future 3.610,6 alle 14:33 (feed del sito, +0,1% da 3.607,8 di ieri sera; massimo 3.637,7, minimo 3.594,7); spot 3.591 (−0,1%, Reuters, 14:03)",
+   "direzione": "ribassista · nuovo minimo di giornata dopo l'apertura USA, dollaro e rendimenti come freno",
+   "nota": "Rimbalzo del mattino completamente restituito: con il 10 anni sopra il 5% e il DXY a 106,35 l'oro è sceso sotto i minimi della notte dopo le 15:30. Sotto 3.581,6 si apre spazio verso 3.550 (stima). Asta a 7 anni alle 19:00. Prezzi future dal feed del sito.",
+   "prezzo": "Future 3.592,5 alle 15:37 (feed del sito, −0,4% da 3.607,8 di ieri sera; massimo 3.637,7 alle 09:40, minimo 3.591,5 alle 15:37)",
    "resistenze": [
+    "3.604,5 (massimo dall'apertura USA)",
     "3.637,7 (massimo di oggi, future)",
-    "3.647 (chiusura di giovedì, future)",
-    "3.660 (spot, FX Leaders)"
+    "3.647 (chiusura di giovedì, future)"
    ],
    "supporti": [
-    "3.594,7 (minimo di oggi, future)",
+    "3.591,5 (minimo di oggi, future)",
     "3.581,6 (minimo del 23/12, future)",
     "3.550 (tondo, stima)"
    ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale-ribassista · chip deboli nel pre-mercato per la legge verso la Cina",
-   "nota": "Pre-mercato (AP): AMD oltre −6%, Broadcom −3%, Astera Labs quasi −4%, Nvidia in lieve calo; crociere e compagnie aeree giù per Cuba. Future Nasdaq −0,4% a metà giornata (Reuters). Fonte prezzi: feed del sito.",
-   "prezzo": "Future 28.136,25 alle 14:33 (feed del sito, −0,2% da 28.201,25; minimo 28.064,5, massimo 28.262,25)",
+   "direzione": "neutrale · i chip cedono poco, rimbalzo dall'apertura",
+   "nota": "Il calo forte dei chip annunciato nel pre-mercato non si è visto: all'apertura AMD −0,9%, Intel −1,3%, Micron −1,1%, Qualcomm −0,8%, Nvidia −0,2%, Broadcom −0,1% (feed del sito). Fonte prezzi: feed del sito.",
+   "prezzo": "Future 28.190,5 alle 15:37 (feed del sito, −0,04% da 28.201,25; apertura USA 28.091,75, massimo dall'apertura 28.195,5; giornata 28.064,5–28.262,25). Nasdaq 100 cash 27.911,66 alle 15:44 (−0,05%)",
    "resistenze": [
     "28.262,25 (massimo di oggi)",
     "28.283 (massimo della riapertura di lunedì)",
     "28.400 (tondo, stima)"
    ],
    "supporti": [
+    "28.087,75 (minimo dall'apertura USA)",
     "28.064,5 (minimo di oggi)",
-    "27.918 (minimo della sessione USA di ieri)",
-    "27.861 (minimo di ieri)"
+    "27.918 (minimo della sessione USA di ieri)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale · ancora compresso fra 7.467 e 7.488, rendimenti in salita come freno",
-   "nota": "VIX a 15,79 (feed del sito), poco mosso. L'Europa è vicina ai massimi (STOXX 600 piatto, +11% circa nell'anno; Reuters). Oggi solo dati minori alle 15:00 e asta a 7 anni alle 19:00. Fonte prezzi: feed del sito.",
-   "prezzo": "Future 7.475,75 alle 14:33 (feed del sito, −0,1% da 7.482,5; range di oggi 7.467–7.488)",
+   "direzione": "neutrale · ancora compresso fra 7.467 e 7.488",
+   "nota": "Apertura senza direzione, volumi da fine anno. VIX 15,70 prima dell'apertura (feed del sito). Riunione d'urgenza del Consiglio di sicurezza ONU su Cuba alle 16:00 (StockTitan, da NBC). Fonte prezzi: feed del sito.",
+   "prezzo": "Future 7.477,5 alle 15:37 (feed del sito, −0,07% da 7.482,5; apertura USA 7.469,25; giornata 7.467,25–7.488). S&P 500 cash 7.414,39 alle 15:44 (−0,06%)",
    "resistenze": [
     "7.488 (massimo della notte)",
     "7.493,5 (chiusura di giovedì)",
@@ -55,9 +55,9 @@
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista · nuovo massimo di giornata a 106,51 con i rendimenti in salita",
-   "nota": "Dollaro/yen 162,75 ed euro/dollaro 1,068 (Reuters, AP); 10 anni fino al 5,10%. Fonte prezzi DXY: feed del sito.",
-   "prezzo": "106,47 alle 14:33 (feed del sito; range di oggi 106,27–106,51)",
+   "direzione": "rialzista · fermo vicino ai massimi di giornata",
+   "nota": "Il 10 anni è tornato a 5,06% alle 15:01 dopo il massimo a 5,105% (StockTitan), il 30 anni a 5,46%. Dollaro/yen intorno a 162,75 (Reuters). Fonte prezzi DXY: feed del sito.",
+   "prezzo": "106,35 alle 15:34 (feed del sito; range di oggi 106,27–106,51)",
    "resistenze": [
     "106,51 (massimo di oggi)",
     "106,65 (massimo da 21 mesi)"
@@ -73,81 +73,126 @@
    "casi": [
     {
      "condizione": "Rendimento a 7 anni sopra il livello di mercato con domanda bassa, oppure misure cinesi sulle terre rare o nuovi attacchi nel Golfo",
-     "effetto": "10 anni sopra 5,10%, DXY sopra 106,51 verso 106,65; oro sotto 3.594,7 verso 3.581–3.550 (future); NQ sotto 28.064 verso 27.918; ES sotto 7.467 verso 7.441",
+     "effetto": "10 anni sopra 5,10%, DXY sopra 106,51 verso 106,65; oro sotto 3.591,5 verso 3.581,6–3.550 (future); NQ sotto 28.064 verso 27.918; ES sotto 7.467 verso 7.441",
      "nome": "Asta debole o escalation (Hormuz, terre rare)",
      "prob": "~35% (stima)",
      "tipo": "caldo"
     },
     {
      "condizione": "Asta nella norma, nessuna novità concreta da Pechino o L'Avana",
-     "effetto": "NQ in range 28.064–28.262; ES 7.467–7.488; oro fra 3.594 e 3.638 (future), legato al dollaro",
+     "effetto": "NQ in range 28.064–28.262; ES 7.467–7.488; oro fra 3.581 e 3.605 (future), legato al dollaro",
      "nome": "Giornata di attesa",
      "prob": "~50% (stima)",
      "tipo": "linea"
     },
     {
      "condizione": "Domanda alta all'asta, 10 anni di nuovo sotto il 5%, segnali di dialogo con Iran o Cina",
-     "effetto": "DXY sotto 106,27; oro sopra 3.638 verso 3.647–3.660; NQ sopra 28.262 verso 28.400 (stima); ES sopra 7.488",
+     "effetto": "DXY sotto 106,27; oro sopra 3.605 verso 3.638 (future); NQ sopra 28.262 verso 28.400 (stima); ES sopra 7.488",
      "nome": "Asta forte e dollaro che cede",
      "prob": "~15% (stima)",
      "tipo": "freddo"
     }
    ],
-   "contesto": "Il 10 anni è già salito fino al 5,10% prima dell'asta (AP): un'altra asta debole dopo quelle di ieri (2 anni 4,864%, 5 anni 4,888%) confermerebbe la fuga dai Treasury. Il Brent si è calmato intorno a 90 dollari, Cuba non ha reagito; i chip USA soffrono la legge verso la Cina che entra in vigore venerdì. I verbali Fed di domani alle 20:00 restano l'evento della settimana.",
+   "contesto": "Aggiornamento 15:45: l'apertura USA è stata quasi piatta e i chip hanno perso meno del temuto, quindi il ramo 'giornata di attesa' resta il più probabile; l'oro però ha già rotto il minimo della notte (3.591,5), segno che il ramo 'caldo' sui rendimenti è in parte in corso. Il 10 anni è salito fino al 5,10% e poi è tornato a 5,06% (StockTitan): un'altra asta debole dopo quelle di ieri (2 anni 4,864%, 5 anni 4,888%) confermerebbe la fuga dai Treasury. Brent intorno a 90 dollari, Cuba non ha reagito; ONU riunita alle 16:00. I verbali Fed di domani alle 20:00 restano l'evento della settimana.",
    "quando": "Asta Treasury a 7 anni alle 19:00; notizie possibili in qualsiasi momento",
    "titolo": "Giornata senza dati USA rossi: asta a 7 anni e rischi geopolitici (Hormuz, Cina, Cuba)"
   }
  ],
  "news": [
   {
-   "ora": "14:33",
-   "titolo": "Future: NQ 28.136 (−0,2%, minimo 28.064,5), ES 7.475,75, oro 3.610,6 (massimo 3.637,7, minimo 3.594,7), DXY 106,47 (massimo 106,51), VIX 15,79",
+   "ora": "15:44",
+   "titolo": "Apertura di Wall Street quasi piatta: Nasdaq 100 27.911,66 (−0,05%), S&P 500 7.414,39 (−0,06%); AMD −0,9%, Intel −1,3%, Micron −1,1%, Nvidia −0,2%, Strategy +1%",
    "fonte": "Feed prezzi del sito"
   },
   {
-   "ora": "14:36",
-   "titolo": "Pre-mercato USA: AMD oltre −6%, Broadcom −3%, Astera Labs quasi −4%, Nvidia in lieve calo per la legge sui chip verso la Cina in vigore venerdì",
-   "fonte": "AP (WPTF)"
+   "ora": "15:37",
+   "titolo": "Future: NQ 28.190,5 (aperto a 28.091,75), ES 7.477,5; oro 3.592,5 con nuovo minimo di giornata a 3.591,5; DXY 106,35",
+   "fonte": "Feed prezzi del sito"
   },
   {
-   "ora": "14:36",
-   "titolo": "Treasury a 10 anni fino al 5,10%, massimo da quasi quattro settimane (5,03% lunedì sera)",
-   "fonte": "AP (WPTF)"
+   "ora": "15:03",
+   "titolo": "IonQ +7,4% (entra nell'S&P MidCap 400 dal 4 gennaio); titoli delle terre rare in rialzo: Critical Metals +5,8%, USA Rare Earth +3,1%; Lifezone Metals +5,4% dopo la vendita di Tembo Nickel a Lygend per 831 milioni",
+   "fonte": "StockTitan, Reuters"
   },
   {
-   "ora": "14:36",
-   "titolo": "Crociere e voli in calo per Cuba: Norwegian −3,3%, Carnival e Royal Caribbean −2,2%, American Airlines −1,6%",
-   "fonte": "AP (WPTF)"
+   "ora": "15:01",
+   "titolo": "Treasury a 10 anni a 5,06% dopo il massimo a 5,105%, 30 anni 5,46%; asta a 7 anni da 44 miliardi alle 19:00",
+   "fonte": "StockTitan"
   },
   {
-   "ora": "14:03",
-   "titolo": "Reuters: future Nasdaq −0,4%, S&P −0,2%; mercati monetari prezzano almeno due rialzi Fed nel 2027; DXY 106,36, yen 162,75; oro spot 3.591 (−0,1%)",
-   "fonte": "Reuters (Yerepouni)"
-  },
-  {
-   "ora": "14:03",
-   "titolo": "Cuba non ha reagito ai raid USA; Macron li definisce una violazione del diritto internazionale; l'EASA chiede di evitare lo spazio aereo dell'Avana fino al 4 gennaio",
-   "fonte": "Reuters (Global Banking & Finance, Yerepouni)"
-  },
-  {
-   "ora": "13:51",
-   "titolo": "Petrolio fermo: Brent 90,07 (−0,1%), WTI 79,90 alle 12:38; forze USA distruggono un drone navale iraniano sospettato di posare mine a Hormuz",
-   "fonte": "Reuters (Yahoo Finance)"
-  },
-  {
-   "ora": "13:46",
-   "titolo": "Musk: SpaceX paga i chip Nvidia «same price as everyone else», dopo un articolo del NYT su sconti",
+   "ora": "14:50",
+   "titolo": "Bitcoin a 48.211 dollari (−0,75%) prima dell'apertura USA",
    "fonte": "Yahoo Finance"
   },
   {
-   "ora": "12:25",
-   "titolo": "IonQ +4,8% nel pre-mercato: entra nell'S&P MidCap 400 dal 4 gennaio",
-   "fonte": "Reuters (WHTC)"
+   "ora": "14:50",
+   "titolo": "Cuba: riunione d'urgenza del Consiglio di sicurezza ONU alle 16:00; la FAA proroga il divieto di sorvolo per le compagnie USA, American Airlines sospende i voli fino al 1° gennaio",
+   "fonte": "StockTitan (NBC, CBS)"
   },
   {
+   "ora": "Lun 28",
+   "titolo": "Strategy salta gli acquisti di bitcoin: con 300 milioni di azioni vendute ricompra 242,6 milioni di azioni privilegiate STRC; 855.000 BTC in cassa, riserva in dollari 3,64 miliardi",
+   "fonte": "SEC (8-K di Strategy), 24/7 Wall St."
+  },
+  {
+   "ora": "Sab 26",
+   "titolo": "Gas in Europa: stoccaggi UE al 54,74% il 24 dicembre, poco sopra il minimo storico del 2021 e lontani dalla media di cinque anni (73%); dal 1° gennaio stop al GNL russo",
+   "fonte": "Bloomberg (Energy Connects), Gas Infrastructure Europe"
+  },
+  {
+   "ora": "Lun 28",
+   "titolo": "Gas TTF intorno a 66 euro/MWh, vicino al minimo da quattro mesi",
+   "fonte": "Trading Economics"
+  },
+  {
+   "fonte": "Feed prezzi del sito",
+   "ora": "14:33",
+   "titolo": "Future: NQ 28.136 (−0,2%, minimo 28.064,5), ES 7.475,75, oro 3.610,6 (massimo 3.637,7, minimo 3.594,7), DXY 106,47 (massimo 106,51), VIX 15,79"
+  },
+  {
+   "fonte": "AP (WPTF), Reuters, StockTitan",
+   "ora": "14:36",
+   "titolo": "Pre-mercato USA: AP indicava AMD oltre −6% e Broadcom −3%, ma Reuters e StockTitan riportavano cali intorno all'1% (AMD −1,1%, Intel −1,6% alle 15:03); legge sui chip verso la Cina in vigore venerdì"
+  },
+  {
+   "fonte": "AP (WPTF)",
+   "ora": "14:36",
+   "titolo": "Treasury a 10 anni fino al 5,10%, massimo da quasi quattro settimane (5,03% lunedì sera)"
+  },
+  {
+   "fonte": "AP (WPTF)",
+   "ora": "14:36",
+   "titolo": "Crociere e voli in calo per Cuba: Norwegian −3,3%, Carnival e Royal Caribbean −2,2%, American Airlines −1,6%"
+  },
+  {
+   "fonte": "Reuters (Yerepouni)",
+   "ora": "14:03",
+   "titolo": "Reuters: future Nasdaq −0,4%, S&P −0,2%; mercati monetari prezzano almeno due rialzi Fed nel 2027; DXY 106,36, yen 162,75; oro spot 3.591 (−0,1%)"
+  },
+  {
+   "fonte": "Reuters (Global Banking & Finance, Yerepouni)",
+   "ora": "14:03",
+   "titolo": "Cuba non ha reagito ai raid USA; Macron li definisce una violazione del diritto internazionale; l'EASA chiede di evitare lo spazio aereo dell'Avana fino al 4 gennaio"
+  },
+  {
+   "fonte": "Reuters (Yahoo Finance)",
+   "ora": "13:51",
+   "titolo": "Petrolio fermo: Brent 90,07 (−0,1%), WTI 79,90 alle 12:38; forze USA distruggono un drone navale iraniano sospettato di posare mine a Hormuz"
+  },
+  {
+   "fonte": "Yahoo Finance",
+   "ora": "13:46",
+   "titolo": "Musk: SpaceX paga i chip Nvidia «same price as everyone else», dopo un articolo del NYT su sconti"
+  },
+  {
+   "fonte": "Reuters (WHTC)",
+   "ora": "12:25",
+   "titolo": "IonQ +4,8% nel pre-mercato: entra nell'S&P MidCap 400 dal 4 gennaio"
+  },
+  {
+   "fonte": "Reuters (Global Banking & Finance), Invezz",
    "ora": "09:21",
-   "titolo": "Europa: STOXX 600 a 663,13 (+0,2%), vicino al record di novembre; energia +1% (BP +1,4%), viaggi in calo (IAG −1,1%)",
-   "fonte": "Reuters (Global Banking & Finance), Invezz"
+   "titolo": "Europa: STOXX 600 a 663,13 (+0,2%), vicino al record di novembre; energia +1% (BP +1,4%), viaggi in calo (IAG −1,1%)"
   },
   {
    "fonte": "Feed prezzi del sito",
@@ -385,6 +430,38 @@
   {
    "titolo": "Yahoo Finance — Stock market today, 29 dicembre",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+  },
+  {
+   "titolo": "Forex Factory — calendario della settimana (JSON)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
+  {
+   "titolo": "StockTitan — Stock Market Today Live, 29 dicembre 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  },
+  {
+   "titolo": "Reuters (Yahoo Finance) — Wall St set for muted open as AI trade worries, rising yields dent sentiment",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+  },
+  {
+   "titolo": "Invezz — Nasdaq opens lower as chip export curbs, rising Treasury yields weigh",
+   "url": "https://invezz.com/news/2026/12/29/nasdaq-opens-lower-as-chip-export-curbs-rising-treasury-yields-weigh-on-wall-street/"
+  },
+  {
+   "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+  },
+  {
+   "titolo": "24/7 Wall St. — Strategy skipped bitcoin buying to repurchase $243 million of preferred",
+   "url": "https://247wallst.com/investing/2026/12/28/michael-saylors-strategy-skipped-bitcoin-buying-last-week-to-repurchase-243-million-of-preferred-stock-today-its-sliding-4-as-bitcoin-weakens/"
+  },
+  {
+   "titolo": "Bloomberg (Energy Connects) — EU's gas buffer depletion slows with stocks back at 2021 levels",
+   "url": "https://www.energyconnects.com/news/gas-lng/2026/december/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels/"
+  },
+  {
+   "titolo": "Trading Economics — EU Natural Gas TTF",
+   "url": "https://tradingeconomics.com/commodity/eu-natural-gas/news/512993"
   }
  ]
 }

@@ -1,6 +1,83 @@
 {
- "aggiornato": "2026-12-29T14:05:00Z",
+ "aggiornato": "2026-12-29T14:52:00Z",
  "articoli": [
+  {
+   "id": "2026-12-29-apertura-wall-street",
+   "t": "2026-12-29T14:44:00Z",
+   "categoria": "azionario",
+   "breaking": false,
+   "titolo": "Wall Street apre quasi piatta: i chip cedono meno del temuto",
+   "sottotitolo": "Nasdaq 100 e S&P 500 poco sotto la parità; in rialzo IonQ e i titoli delle terre rare",
+   "testo": [
+    "Dopo un pre-mercato debole, la Borsa di New York ha aperto senza direzione. Alle 15:44 italiane il Nasdaq 100 era a 27.911,66 (−0,05%) e l'S&P 500 a 7.414,39 (−0,06%), secondo il feed del sito. Il future NQ, aperto a 28.091,75, era risalito a 28.190,5.",
+    "I chip scendono, ma poco: AMD −0,9%, Intel −1,3%, Micron −1,1%, Qualcomm −0,8%, mentre Nvidia (−0,2%) e Broadcom (−0,1%) restano quasi ferme (feed del sito). Pesa la legge che limita le vendite di chip avanzati alla Cina, che Trump lascerà entrare in vigore senza firma; Pechino ha minacciato contromisure (Reuters, StockTitan).",
+    "In rialzo IonQ (+7,4% alle 15:01), che dal 4 gennaio entra nell'S&P MidCap 400, e i titoli delle terre rare: Critical Metals +5,8% e USA Rare Earth +3,1% dopo i forti rialzi di lunedì (StockTitan). Secondo Reuters il Philadelphia Semiconductor guadagna oltre il 38% da inizio anno contro l'8% dell'S&P 500."
+   ],
+   "perche": "Il calo dei chip è stato più contenuto del previsto: finché il NQ resta sopra il minimo di oggi la pressione sul Nasdaq è limitata, ma i rendimenti sopra il 5% restano il freno principale.",
+   "livelli": [
+    "NQ: 28.064,5 (minimo di oggi) e 28.262,25 (massimo di oggi), feed del sito",
+    "NQ: 27.918 (minimo della sessione USA di ieri)",
+    "ES: 7.467–7.488 (range di oggi)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, indici, azioni)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "StockTitan — Stock Market Today Live, 29 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "titolo": "Reuters (Yahoo Finance) — Wall St set for muted open as AI trade worries, rising yields dent sentiment",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-gas-europa",
+   "t": "2026-12-29T14:00:00Z",
+   "categoria": "materie",
+   "breaking": false,
+   "titolo": "Gas, l'Europa entra nel 2027 con gli stoccaggi ai minimi dal 2021",
+   "sottotitolo": "Riserve UE al 54,7% mentre il petrolio regge gli attacchi alle petroliere; dal 1° gennaio stop al GNL russo",
+   "testo": [
+    "Gli stoccaggi di gas dell'Unione europea erano pieni al 54,74% il 24 dicembre, appena sopra il 54,66% dello stesso giorno del 2021, finora il minimo storico per il periodo, e lontani dalla media di cinque anni del 73% (Gas Infrastructure Europe, via Bloomberg). Il ritmo dei prelievi è rallentato con il clima più mite.",
+    "Il prezzo del gas TTF di Amsterdam è intorno a 66 euro al megawattora, vicino al minimo da quattro mesi (Trading Economics), ma Bloomberg ricorda che resta più del doppio rispetto a un anno fa. Dal 1° gennaio l'UE smette di importare GNL russo e gli attacchi alle petroliere in Medio Oriente sono un rischio per i flussi dalla regione.",
+    "Il petrolio invece regge: il Brent è intorno a 90 dollari e il WTI vicino a 80, nonostante le petroliere colpite vicino all'Oman e le mine nello Stretto di Hormuz (Reuters, StockTitan)."
+   ],
+   "perche": "Con riserve così basse un inverno freddo o un nuovo stop nel Golfo può far salire in fretta il gas europeo: più energia cara significa più inflazione in Europa e più pressione sulla BCE.",
+   "livelli": [
+    "TTF: circa 66 euro/MWh (Trading Economics)",
+    "Brent: 90 e 91 dollari (massimo di stanotte), Reuters e HDFC Sky"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg (Energy Connects) — EU's gas buffer depletion slows with stocks back at 2021 levels",
+     "url": "https://www.energyconnects.com/news/gas-lng/2026/december/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels/"
+    },
+    {
+     "titolo": "Trading Economics — EU Natural Gas TTF",
+     "url": "https://tradingeconomics.com/commodity/eu-natural-gas/news/512993"
+    },
+    {
+     "titolo": "Reuters (Yahoo Finance) — Oil prices steady as traders weigh attacks on tankers in Hormuz",
+     "url": "https://finance.yahoo.com/energy/articles/oil-prices-steady-traders-weigh-125158417.html"
+    },
+    {
+     "titolo": "StockTitan — Stock Market Today Live, 29 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ]
+  },
   {
    "id": "2026-12-29-treasury-5-10",
    "t": "2026-12-29T13:36:00Z",
@@ -11,7 +88,8 @@
    "testo": [
     "Il rendimento del Treasury a 10 anni è salito fino al 5,10%, il livello più alto da quasi quattro settimane, dal 5,03% di lunedì sera (AP). Reuters lo indicava a 5,099%, +6 punti base, sopra il 5% per la prima volta dal 4 dicembre.",
     "Il movimento arriva dopo le aste deboli di lunedì su 2 e 5 anni e prima dei 44 miliardi a 7 anni che il Tesoro vende stasera alle 19:00 italiane. Secondo Reuters i mercati monetari prezzano almeno altri due rialzi Fed nel 2027; il FedWatch del CME dà circa l'82% a un rialzo a gennaio (Yahoo Finance).",
-    "Il dollaro resta forte: il DXY ha toccato 106,51 ed era a 106,47 alle 14:33 (feed del sito), con il dollaro/yen a 162,75 e l'euro a 1,068 (Reuters, AP)."
+    "Il dollaro resta forte: il DXY ha toccato 106,51 ed era a 106,47 alle 14:33 (feed del sito), con il dollaro/yen a 162,75 e l'euro a 1,068 (Reuters, AP).",
+    "Prima dell'apertura di Wall Street il rendimento è sceso a 5,06%, dopo il massimo a 5,105%; il 30 anni era al 5,46% (StockTitan, 15:01 italiane)."
    ],
    "perche": "Rendimenti sopra il 5% sono un freno per oro e Nasdaq e un sostegno per il dollaro: l'asta delle 19:00 può allungare o fermare il movimento.",
    "livelli": [
@@ -41,6 +119,10 @@
     {
      "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "StockTitan — Stock Market Today Live, 29 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
     }
    ]
   },
@@ -49,10 +131,10 @@
    "t": "2026-12-29T13:36:00Z",
    "categoria": "azionario",
    "breaking": false,
-   "titolo": "Chip USA di nuovo sotto pressione: AMD perde oltre il 6% prima dell'apertura",
-   "sottotitolo": "La legge che limita i chip verso la Cina entra in vigore venerdì; giù anche crociere e compagnie aeree per Cuba",
+   "titolo": "Chip USA in calo prima dell'apertura, ma meno di quanto sembrava",
+   "sottotitolo": "AMD, Intel e Qualcomm intorno a −1% con la legge sui chip verso la Cina; giù anche crociere e compagnie aeree per Cuba",
    "testo": [
-    "Il rimbalzo dei chip asiatici della notte non è passato a Wall Street. Nel pre-mercato di oggi AMD cedeva oltre il 6%, Broadcom il 3%, Astera Labs quasi il 4% e Nvidia era in lieve calo (AP). Pesa la legge che restringe l'accesso cinese ai chip avanzati: Trump ha detto che la lascerà diventare legge senza firmarla ed entra in vigore venerdì 1° gennaio.",
+    "Il rimbalzo dei chip asiatici della notte non è passato a Wall Street. Nel pre-mercato Reuters indicava Qualcomm −1,1%, Intel −1,4%, AMD −1,0% e Broadcom −0,7%; alle 15:03 StockTitan riportava Intel −1,6% e AMD −1,1%. Una prima versione di questo articolo, basata su un lancio AP, indicava cali molto più forti (AMD oltre −6%) che il mercato non ha confermato: all'apertura AMD perdeva lo 0,9% (feed del sito). Pesa la legge che restringe l'accesso cinese ai chip avanzati: Trump ha detto che la lascerà diventare legge senza firmarla ed entra in vigore venerdì 1° gennaio.",
     "Secondo Reuters il timore principale del mercato resta la tenuta del tema dell'intelligenza artificiale. A metà giornata i future sul Nasdaq perdevano lo 0,4% e quelli sull'S&P 500 lo 0,2%. Nel feed del sito il future NQ era a 28.136 alle 14:33, con un minimo a 28.064,5. In controtendenza IonQ (+4,8%), che dal 4 gennaio entra nell'S&P MidCap 400 (Reuters).",
     "Scendono anche i titoli legati ai viaggi dopo l'attacco USA a Cuba: Norwegian Cruise −3,3%, Carnival e Royal Caribbean −2,2%, American Airlines −1,6%, Delta −1% (AP)."
    ],
@@ -67,6 +149,14 @@
     "ES"
    ],
    "fonti": [
+    {
+     "titolo": "StockTitan — Stock Market Today Live, 29 dicembre 2026",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "titolo": "Reuters (Yahoo Finance) — Wall St set for muted open as AI trade worries, rising yields dent sentiment",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+    },
     {
      "titolo": "AP (WPTF) — Before the bell: futures point lower, travel and tech lead the way down",
      "url": "https://www.wptf.com/2026/12/29/20266/"
@@ -528,6 +618,46 @@
     },
     {
      "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-strategy-strc",
+   "t": "2026-12-28T13:00:00Z",
+   "categoria": "crypto",
+   "breaking": false,
+   "titolo": "Strategy salta gli acquisti di bitcoin e ricompra le sue azioni privilegiate",
+   "sottotitolo": "Con 300 milioni raccolti vendendo azioni ordinarie ha riacquistato 242,6 milioni di STRC",
+   "testo": [
+    "Nella settimana dal 21 al 27 dicembre Strategy, la società di Michael Saylor, non ha comprato né venduto bitcoin. Lo dice il modulo 8-K depositato alla SEC il 28 dicembre: è la prima pausa dopo otto settimane consecutive di acquisti (24/7 Wall St.).",
+    "La società ha venduto 4.870.765 azioni ordinarie MSTR per 300 milioni netti e ne ha usati 242,6 milioni per ricomprare 2.477.886 azioni privilegiate STRC; il resto è andato in cassa. Restano 722,5 milioni nel programma di riacquisto delle privilegiate (SEC).",
+    "Strategy detiene 855.000 bitcoin, comprati in media a 75.340 dollari, ben sopra il prezzo attuale: bitcoin era a 48.211 dollari stamattina (Yahoo Finance). La riserva in dollari è di 3,64 miliardi. Lunedì il titolo MSTR perdeva circa il 4% nel pomeriggio (24/7 Wall St.); oggi all'apertura saliva dell'1% a 64,26 dollari (feed del sito)."
+   ],
+   "perche": "Strategy è stato il compratore più costante di bitcoin: una pausa toglie un sostegno al prezzo proprio mentre bitcoin resta sotto 50.000 dollari e i rendimenti alti pesano sugli asset più rischiosi.",
+   "livelli": [
+    "Bitcoin: 50.681 (picco di Natale) e 47.646 (minimo di lunedì mattina), fonti CoinTurk e crypto.news",
+    "Costo medio Strategy: 75.340 dollari (SEC)"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+    },
+    {
+     "titolo": "24/7 Wall St. — Strategy skipped bitcoin buying to repurchase $243 million of preferred",
+     "url": "https://247wallst.com/investing/2026/12/28/michael-saylors-strategy-skipped-bitcoin-buying-last-week-to-repurchase-243-million-of-preferred-stock-today-its-sliding-4-as-bitcoin-weakens/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 29 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, indici, azioni)",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
     }
    ]
