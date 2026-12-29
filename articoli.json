@@ -1,6 +1,123 @@
 {
- "aggiornato": "2026-12-29T14:52:00Z",
+ "aggiornato": "2026-12-29T21:54:30Z",
  "articoli": [
+  {
+   "id": "2026-12-29-chip-chiusura",
+   "t": "2026-12-29T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "I chip scivolano a fine seduta: Micron −4,5%, il Nasdaq 100 chiude a −0,6%",
+   "sottotitolo": "La tenuta dell'apertura non è durata; venerdì entra in vigore la legge sui chip verso la Cina",
+   "testo": [
+    "All'apertura i produttori di chip perdevano poco, ma la pressione è cresciuta durante il pomeriggio: Micron ha chiuso a −4,5%, Astera Labs a −5,3%, AMD a −1,5%, Intel a −1,6% e Nvidia a −1,2%, che nel 2026 perde circa il 25% (AP). Fra i grandi nomi in calo anche Alphabet (−1,6%) e Netflix (−2,4%).",
+    "Il Nasdaq 100 ha chiuso a 27.755,77 (−0,60%), dopo un massimo a 27.943,5 subito dopo l'apertura (feed del sito). Il future NQ ha fatto il minimo a 27.962,75 alle 20:25, dopo l'asta dei Treasury a 7 anni. Fra i pochi in rialzo Moderna (+6,9%) e Okta (+5%) (AP)."
+   ],
+   "perche": "I chip pesano molto sul Nasdaq: finché la legge sulla Cina e i rendimenti sopra il 5% fanno da freno, i rimbalzi del NQ restano fragili.",
+   "livelli": [
+    "NQ (future): 27.962,75 (minimo di oggi) e 28.262,25 (massimo di oggi), feed del sito"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (BNN Bloomberg) — Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY, titoli)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-review",
+   "tipo": "review",
+   "t": "2026-12-29T21:00:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: l'asta a 7 anni affonda i Treasury, il dollaro sale e l'oro chiude sul minimo",
+   "sottotitolo": "S&P 500 −0,34%, Nasdaq 100 −0,60% con i chip; oro −1,5% a 3.555, DXY a 106,8.",
+   "testo": [
+    "Wall Street ha aperto quasi piatta e ha chiuso in calo: S&P 500 a 7.393,40 (−25,57 punti, −0,34%), Nasdaq Composite a 24.936,33 (−0,6%), Dow a 50.455,94 (−0,05%) (AP); il Nasdaq 100 ha chiuso a 27.755,77 (−0,60%) (feed del sito). Hanno pesato i chip a tre giorni dall'entrata in vigore della legge che limita le vendite alla Cina: Micron −4,5%, Astera Labs −5,3%, AMD −1,5%, Intel −1,6%, Nvidia −1,2%. In calo anche Alphabet (−1,6%), Netflix (−2,4%) e i titoli dei viaggi esposti a Cuba; Moderna (+6,9%) è stata la migliore dell'S&P 500 (AP).",
+    "Nessun dato importante in calendario, ma l'asta del Treasury a 7 anni delle 19:00 ha cambiato la giornata: 44 miliardi collocati al 4,985% contro il 4,708% di novembre, con la domanda più bassa da cinque anni (Seeking Alpha). Il 10 anni ha chiuso al 5,06% dopo un massimo al 5,10% (AP) e il dollaro è salito: DXY fino a 106,83 alle 20:40, chiusura a 106,79 (feed del sito). Il mercato vede all'82–85% un rialzo Fed a gennaio (CME FedWatch, citato da Yahoo Finance).",
+    "L'oro future ha rotto il minimo del 23 dicembre e ha chiuso a 3.555 (−1,5%), sul minimo di giornata; nel 2026 perde circa il 18% (FinScans, feed del sito). L'argento ha perso l'1,3% a 41,3 dollari. Il Brent ha chiuso a 89,37 dollari (−0,9%) nonostante i nuovi attacchi alle petroliere a Hormuz (AP). Bitcoin è rimasto debole intorno a 47.900 dollari nel pomeriggio (Yahoo Finance)."
+   ],
+   "perche": "Domani (mercoledì 30) l'evento chiave sono i verbali della Fed alle 20:00: diranno quanto è largo il consenso per altri rialzi. Prima, Chicago PMI alle 15:45 e scorte di petrolio EIA alle 16:30. Restano aperti la risposta cinese alla legge sui chip, Cuba (Trump parla di «phase one») e Hormuz. Giovedì PMI cinesi e sussidi, venerdì mercati chiusi.",
+   "livelli": [
+    "NQ (future): 28.212 e 28.262 sopra; 27.962,75 e 27.918 sotto",
+    "ES (future): 7.467 e 7.488 sopra; 7.438 e 7.400 (stima) sotto",
+    "Oro (future): 3.581,6 e 3.604,5 sopra; 3.550,2 e 3.500 (stima) sotto",
+    "DXY: 106,83 e 107,00 (stima) sopra; 106,51 e 106,27 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (BNN Bloomberg) — Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    },
+    {
+     "titolo": "Seeking Alpha — U.S. 7-year notes draw weakest demand in years at final 2026 coupon auction",
+     "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction"
+    },
+    {
+     "titolo": "FinScans — Gold sinks 1.33% to $3,555 as precious metals face sharp 2026 losses",
+     "url": "https://finscans.com/news/2026/12/29/gold-sinks-133-to-3555-as-precious-metals-face-sharp-2026"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 29 dicembre 2026",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY, titoli)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-29-asta-7-anni",
+   "t": "2026-12-29T18:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Asta a 7 anni, la domanda più debole da cinque anni",
+   "sottotitolo": "Collocati 44 miliardi al 4,985%: è la terza asta fiacca in due giorni",
+   "testo": [
+    "Il Tesoro americano ha venduto 44 miliardi di titoli a 7 anni al 4,985%, contro il 4,708% dell'asta di novembre (Seeking Alpha). Il rapporto fra domanda e offerta è sceso a 2,30 volte, il più basso da cinque anni, e la quota degli investitori esteri (indiretti) al 50,5%, la più bassa da febbraio 2021. Il rendimento finale è stato di 1,5 punti base sopra quello di mercato prima dell'asta, la cosiddetta coda (Helious).",
+    "Lunedì erano andate male anche le aste a 2 anni (4,864%, massimo da maggio 2024) e a 5 anni (4,888%). Il 10 anni ha chiuso al 5,06% (AP) e dopo l'asta il dollaro è salito fino a 106,83, mentre oro e indici hanno toccato i minimi della giornata (feed del sito)."
+   ],
+   "perche": "Aste deboli vogliono dire che per vendere il debito USA servono rendimenti più alti: un freno per oro e indici e un sostegno al dollaro. Domani i verbali Fed alle 20:00 possono rafforzare o smorzare questa pressione.",
+   "livelli": [
+    "10 anni: 5,10% (massimo di oggi, AP)",
+    "DXY: 106,83 (massimo di oggi, feed del sito)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Seeking Alpha — U.S. 7-year notes draw weakest demand in years at final 2026 coupon auction",
+     "url": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction"
+    },
+    {
+     "titolo": "Helious — 7-Year Note Auction, Dec 29, 2026: 4.985% high",
+     "url": "https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak"
+    },
+    {
+     "titolo": "AP (BNN Bloomberg) — Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (future CME, DXY, titoli)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
   {
    "id": "2026-12-29-apertura-wall-street",
    "t": "2026-12-29T14:44:00Z",
@@ -341,7 +458,8 @@
     "Nella notte il Brent è salito di circa l'1% fino a 91,1 dollari al barile e il WTI dell'1,1% a 80,8 (HDFC Sky), dopo che lunedì avevano chiuso in calo a 90,15 e 79,89. SquawkNews segnalava il Brent a 91,04 poco dopo le 02:00 italiane.",
     "A spingere i prezzi sono gli attacchi alle navi: secondo l'agenzia marittima britannica UKMTO lunedì due petroliere sono state colpite vicino all'Oman mentre attraversavano lo stretto. Un sito che pubblica testi generati in automatico (PiQ Markets) riporta altri due attacchi oggi e almeno nove navi colpite dal 24 dicembre: dato da confermare. Sul fronte diplomatico l'Iran ha detto che non tratterà con Washington se non vengono tolte le sanzioni e il blocco navale, condizioni che l'offerta americana di colloqui diretti non comprendeva.",
     "Sullo sfondo, la riserva strategica di petrolio degli Stati Uniti è scesa a 255,7 milioni di barili, il livello più basso da quando esistono i dati nel 1982 (dati del Dipartimento dell'Energia citati da HDFC Sky). Il Brent è salito di oltre il 48% nel 2026.",
-    "Nel corso della mattinata il rialzo si è fermato: alle 12:38 italiane il Brent era a 90,07 dollari (−0,1%) e il WTI a 79,90 (Reuters). Reuters conferma che lunedì due petroliere sono state colpite vicino all'Oman (UKMTO) e riporta che le forze USA hanno distrutto un drone navale iraniano sospettato di voler posare mine nello stretto."
+    "Nel corso della mattinata il rialzo si è fermato: alle 12:38 italiane il Brent era a 90,07 dollari (−0,1%) e il WTI a 79,90 (Reuters). Reuters conferma che lunedì due petroliere sono state colpite vicino all'Oman (UKMTO) e riporta che le forze USA hanno distrutto un drone navale iraniano sospettato di voler posare mine nello stretto.",
+    "A fine giornata il rialzo si è perso: il Brent ha chiuso a 89,37 dollari, −0,9% (AP)."
    ],
    "perche": "Petrolio più caro vuol dire più pressione sull'inflazione e quindi su Fed e rendimenti, che restano sopra il 5% sul 10 anni: è un sostegno per il dollaro e un freno per oro e indici. Attenzione ai titoli su Hormuz: possono muovere i prezzi in pochi minuti.",
    "livelli": [
@@ -371,6 +489,10 @@
     {
      "titolo": "Reuters (Yahoo Finance) — Oil prices steady as traders weigh attacks on tankers in Hormuz",
      "url": "https://finance.yahoo.com/energy/articles/oil-prices-steady-traders-weigh-125158417.html"
+    },
+    {
+     "titolo": "AP (BNN Bloomberg) — Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+     "url": "https://bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market"
     }
    ]
   },
@@ -378,19 +500,20 @@
    "id": "2026-12-29-oro-rimbalzo",
    "t": "2026-12-29T02:03:00Z",
    "categoria": "materie",
-   "titolo": "L'oro tenta il rimbalzo ma lo restituisce con i rendimenti in salita",
-   "sottotitolo": "Future fino a 3.637,7 stamattina, poi di nuovo verso 3.600; spot a 3.591 nel primo pomeriggio",
+   "titolo": "L'oro perde il rimbalzo e chiude sul minimo: 3.555 dopo l'asta debole",
+   "sottotitolo": "Future fino a 3.637,7 al mattino, poi fino a 3.550,2 la sera con dollaro e rendimenti in salita",
    "testo": [
     "Alle 03:03 italiane l'oro spot saliva dello 0,3% a 3.602,22 dollari l'oncia e il future di febbraio a 3.615, dopo un calo di oltre l'1% lunedì (Reuters). Alle 08:33 il future era a 3.631,4, +0,65% rispetto a ieri sera (feed del sito). Argento +0,5% a 42,09, platino +1,6% a 1.397,10.",
     "L'attacco USA a Cuba non ha portato acquisti di oro: il denaro in cerca di riparo è andato sul dollaro, rimasto vicino ai massimi da 21 mesi (Reuters, FX Leaders). I trader vedono all'83% un nuovo rialzo dei tassi Fed a gennaio (CME FedWatch, citato da Reuters) e i verbali della riunione di dicembre escono domani alle 20:00 italiane. Un analista di KCM Trade sintetizza: «gold's immediate upside looks capped».",
     "Nel 2026 l'oro perde oltre il 16%, il calo annuale più forte dal 2013 (Reuters).",
-    "Il rimbalzo non è durato: con il 10 anni salito fino al 5,10% (AP) il future è sceso a un minimo di 3.594,7 ed era a 3.610,6 alle 14:33, dopo un massimo a 3.637,7 (feed del sito). Reuters indicava lo spot a 3.591 dollari, −0,1%."
+    "Il rimbalzo non è durato: con il 10 anni salito fino al 5,10% (AP) il future è sceso a un minimo di 3.594,7 ed era a 3.610,6 alle 14:33, dopo un massimo a 3.637,7 (feed del sito). Reuters indicava lo spot a 3.591 dollari, −0,1%.",
+    "In serata la discesa è accelerata: dopo l'asta a 7 anni delle 19:00 il future ha rotto il minimo del 23 dicembre (3.581,6) e ha toccato 3.550,2 alle 20:35, chiudendo a 3.555,1, −1,46% da ieri sera (feed del sito). Il future di gennaio ha chiuso a 3.555,30 (−1,33%) e l'argento a 41,335 (−1,33%); nel 2026 l'oro perde circa il 18% dal record di 5.626 (FinScans)."
    ],
-   "perche": "Con tassi Fed in salita e Treasury sopra il 5% l'oro fatica: il rimbalzo di stamattina resta tecnico finché il dollaro non scende sotto 106,3.",
+   "perche": "Con tassi Fed in salita, Treasury sopra il 5% e il dollaro ai massimi da quasi due anni, l'oro resta sotto pressione: domani i verbali Fed alle 20:00.",
    "livelli": [
-    "Future: 3.594,7 (minimo di oggi) e 3.637,7 (massimo di oggi), feed del sito",
-    "Future: 3.581,6 (minimo del 23/12) e 3.647 (chiusura di giovedì)",
-    "Spot: supporto 3.597, resistenza 3.660 (FX Leaders)"
+    "Future: 3.550,2 (minimo di oggi) e 3.637,7 (massimo di oggi), feed del sito",
+    "Future: 3.581,6 (ex supporto, ora resistenza)",
+    "3.500 (tondo, stima)"
    ],
    "asset": [
     "XAUUSD",
@@ -416,6 +539,10 @@
     {
      "titolo": "Reuters (Yerepouni) — European stocks steady, US futures weaken as AI fears linger",
      "url": "https://www.yerepouni-news.com/european-stocks-steady-us-futures-weaken-as-ai-fears-linger/"
+    },
+    {
+     "titolo": "FinScans — Gold sinks 1.33% to $3,555 as precious metals face sharp 2026 losses",
+     "url": "https://finscans.com/news/2026/12/29/gold-sinks-133-to-3555-as-precious-metals-face-sharp-2026"
     }
    ],
    "breaking": false
