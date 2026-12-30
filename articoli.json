@@ -1,6 +1,297 @@
 {
- "aggiornato": "2026-12-30T15:00:00Z",
+ "aggiornato": "2026-12-30T22:05:00Z",
  "articoli": [
+  {
+   "id": "2026-12-30-dollaro-107",
+   "t": "2026-12-30T21:33:00Z",
+   "categoria": "tassi",
+   "titolo": "Il dollaro tocca 107 e la curva dei Treasury si irripidisce",
+   "sottotitolo": "DXY a 106,99 in chiusura, 2 anni giù al 4,845%, 30 anni su al 5,477%",
+   "testo": [
+    "L'indice del dollaro ha toccato 107,02 in serata e ha chiuso a 106,99, ai massimi da 22 mesi (feed del sito, Yahoo Finance). Dopo i verbali Fed il dollaro ha ceduto un po' contro euro (+0,25% per la moneta unica), sterlina e dollaro australiano, ma ha chiuso in rialzo contro lo yen (investingLive).",
+    "Sui titoli di Stato i verbali hanno fatto scendere i rendimenti a breve: il 2 anni ha chiuso al 4,845% (−1,9 punti base) e il 5 anni al 4,877%, mentre il 10 anni è rimasto al 5,062% e il 30 anni è salito al 5,477% (+1,7 punti base). La curva quindi si è irripidita (investingLive)."
+   ],
+   "perche": "Un DXY sopra 107 sarebbe un nuovo massimo dell'anno e una pressione in più su oro e indici; il 10 anni fermo sotto il 5,10% dice che per ora i verbali non hanno cambiato il quadro sui tassi lunghi.",
+   "livelli": [
+    "DXY: 107,00–107,02 sopra; 106,70 (minimo di oggi) e 106,51 sotto",
+    "10 anni USA: 5,10% sopra, 5,00% sotto (tondo, stima)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Americas FX news wrap 30 dicembre",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (indici cash, DXY, future)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-chiusura-wall-street",
+   "t": "2026-12-30T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street chiude in calo per il terzo giorno: si salva solo la cybersicurezza",
+   "sottotitolo": "S&P 500 −0,84%, Dow −0,98%, Russell 2000 −1,5%; Rubrik +10%, CoreWeave −4,7%",
+   "testo": [
+    "Gli indici hanno aperto piatti e sono scesi per tutto il pomeriggio, con un'ulteriore spinta al ribasso dopo i verbali Fed delle 20:00. In chiusura il Dow ha perso 493 punti (−0,98%) a 49.967,99, l'S&P 500 lo 0,84% a 7.331,42, il Nasdaq lo 0,83% a 24.729,82 e il Nasdaq 100 lo 0,72% a 27.555,18; le small cap del Russell 2000 hanno ceduto l'1,5%. Tutti gli 11 settori dell'S&P 500 hanno chiuso in rosso, con materiali (−1,7%) e utility (−1,4%) in coda (investingLive, Unusual Whales).",
+    "In controtendenza la cybersicurezza, spinta dalla notizia del furto di codice dei modelli Gemini di Google: Rubrik +10,2%, Netskope +8,2%, SentinelOne +7,7%, Cloudflare +4,9%, Okta +4,8%. Secondo Reuters, citato da Unusual Whales, il paniere di titoli cyber di Goldman Sachs ha guadagnato il 18% a dicembre.",
+    "Tra i peggiori CoreWeave (−4,7%), Cerebras (−4%), Lennar (−4,2%) e Skydance (−6,3%); Nvidia e Meta hanno perso circa il 2%. SpaceX ha ceduto fra il 2% e il 3% dopo che Elon Musk ha contestato un articolo del New York Times (Unusual Whales, Yahoo Finance). Il VIX è salito a 16,89 (+8,6%)."
+   ],
+   "perche": "Tre cali di fila nell'ultima settimana dell'anno, con volumi bassi, mostrano che il mercato fatica a digerire tassi al 5% e una Fed che vuole alzare ancora. Sotto i minimi di oggi gli indici entrano nel 2027 sulla difensiva.",
+   "livelli": [
+    "S&P 500 (cash): 7.300,64 (minimo di oggi) sotto; 7.393,40 (chiusura di ieri) e 7.401,70 sopra",
+    "Nasdaq 100 (cash): 27.374,61 (minimo di oggi) sotto; 27.755,77 e 27.885,47 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Americas FX news wrap 30 dicembre",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "titolo": "Unusual Whales — Chiusura del 30 dicembre",
+     "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (indici cash, DXY, future)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-oro-chiusura",
+   "t": "2026-12-30T21:00:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, chiusura a 3.523 dollari: nuovo minimo da un mese dopo i verbali Fed",
+   "sottotitolo": "Spot −0,5%, argento −1,75%; il rame invece sale quasi dell'1%",
+   "testo": [
+    "L'oro spot ha chiuso la giornata a 3.523,10 dollari l'oncia (−0,5%), sotto il minimo della mattina a 3.528,40, il livello più basso da un mese (investingLive, Business Upturn). Il future di febbraio si era mosso fra 3.531,7 e 3.583 fino al primo pomeriggio (feed del sito).",
+    "A pesare sono stati il dollaro, salito fino a 107,02 sull'indice DXY, e i verbali Fed che indicano altri rialzi dei tassi. L'argento ha perso l'1,75% a 40,45 dollari, mentre il rame è salito dello 0,96% a 5,49 dollari la libbra (investingLive)."
+   ],
+   "perche": "Con tassi reali alti e un dollaro ai massimi da 22 mesi l'oro non trova compratori: il tondo di 3.500 è il prossimo test. Un dollaro che non riesce a superare 107 potrebbe invece dare respiro.",
+   "livelli": [
+    "Oro spot: 3.500 (tondo, stima) sotto; 3.528,4 (minimo del mattino) e 3.555 sopra",
+    "Oro future: 3.583 (massimo di oggi, feed del sito)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Americas FX news wrap 30 dicembre",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "titolo": "Business Upturn — Gold falls to one-month low",
+     "url": "https://businessupturn.com/usa/money/us-markets/gold-falls-to-one-month-low-as-strong-us-dollar-and-hawkish-fed-outlook-weigh-on-prices/"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (indici cash, DXY, future)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-review",
+   "tipo": "review",
+   "t": "2026-12-30T21:00:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: verbali Fed da falco, indici giù per il terzo giorno, oro al minimo da un mese",
+   "sottotitolo": "S&P 500 −0,84%, Nasdaq 100 −0,72%; DXY a 106,99, oro spot 3.523, Brent 87",
+   "testo": [
+    "Wall Street ha chiuso in calo per la terza seduta di fila: S&P 500 a 7.331,42 (−0,84%), Nasdaq 100 a 27.555,18 (−0,72%), Dow a 49.967,99 (−0,98%), Russell 2000 −1,5%, con tutti gli 11 settori in rosso (investingLive). Hanno pesato Nvidia e Meta (circa −2%), CoreWeave (−4,7%) e Cerebras (−4%); unica isola verde la cybersicurezza, con Rubrik +10,2% e SentinelOne +7,7% dopo il furto di codice a Google (Unusual Whales). Il VIX è salito a 16,89.",
+    "La giornata l'hanno decisa i verbali Fed delle 20:00: quasi tutti i membri vedono altri rialzi probabili e un paio aveva valutato mezzo punto già a dicembre. I rendimenti però si sono mossi poco: 2 anni al 4,845% (−1,9 pb), 10 anni al 5,062%, 30 anni al 5,477%. Il dollaro ha toccato 107,02 e chiuso a 106,99 sul DXY, ai massimi da 22 mesi (investingLive, feed del sito). In Europa l'inflazione spagnola è scesa al 3,5%; il Chicago PMI di dicembre non è stato verificabile su nessuna fonte.",
+    "L'oro spot ha chiuso a 3.523,10 (−0,5%), minimo da un mese, e l'argento a 40,45 (−1,75%); il rame è salito dello 0,96%. Il petrolio ha perso quasi il 3% dopo le scorte EIA a +5 milioni di barili: Brent 87,03, WTI 76,36, anche se nel 2026 restano in rialzo del 43% e del 33% (Reuters). Bitcoin ha chiuso intorno a 48.200 dollari (+0,4%)."
+   ],
+   "perche": "Domani (giovedì 31) è l'ultima seduta dell'anno: PMI cinesi alle 02:30, sussidi di disoccupazione alle 14:30, Borse di Milano e Francoforte chiuse e mercato dei Treasury chiuso alle 20:00, quindi volumi molto bassi. Da guardare se il DXY rompe 107 e se l'oro tiene il tondo di 3.500. Venerdì 1 gennaio mercati chiusi ed entra in vigore la legge USA sui chip verso la Cina.",
+   "livelli": [
+    "NQ (Nasdaq 100 cash): 27.755,77 e 27.885,47 sopra; 27.374,61 e 27.000 (stima) sotto",
+    "ES (S&P 500 cash): 7.393,40 e 7.401,70 sopra; 7.300,64 e 7.250 (stima) sotto",
+    "Oro spot: 3.528,4 e 3.555 sopra; 3.500 (stima) sotto",
+    "DXY: 107,00–107,02 sopra; 106,70 e 106,51 sotto"
+   ],
+   "asset": [
+    "NQ",
+    "ES",
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Americas FX news wrap 30 dicembre",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "titolo": "Unusual Whales — Chiusura del 30 dicembre",
+     "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Reuters (GV Wire) — Oil down 3% as US inventories rise",
+     "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+    },
+    {
+     "titolo": "N Globe News — US crude inventories jump 5 million barrels",
+     "url": "https://nglobenews.com/en/article/us-eia-crude-inventories-rise-5-million-barrels-2026-12-30"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (indici cash, DXY, future)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-bitcoin-48mila",
+   "t": "2026-12-30T21:00:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin chiude la giornata intorno a 48.200 dollari, poco mosso dai verbali Fed",
+   "sottotitolo": "+0,4% nella giornata, lontano dal picco di Natale a 50.681",
+   "testo": [
+    "Dopo una notte debole (47.889 dollari, −0,4%, secondo Bloomberg) e un pomeriggio europeo in recupero a 48.652 (Yahoo Finance), bitcoin ha chiuso la seduta americana intorno a 48.200 dollari, in rialzo dello 0,4% (investingLive). Lunedì era sceso a 47.646, circa il 6% sotto il picco di Natale a 50.681 (CoinTurk).",
+    "I verbali Fed, che indicano altri rialzi dei tassi, non hanno provocato vendite forti sulle crypto, mentre il Nasdaq ha chiuso in calo dello 0,83%. Strategy, la società più esposta a bitcoin, ha chiuso a 62,42 dollari (feed del sito); lunedì aveva comunicato di aver usato la liquidità per ricomprare azioni privilegiate invece di comprare bitcoin (SEC, modulo 8-K)."
+   ],
+   "perche": "Bitcoin ha tenuto meglio del Nasdaq in una giornata da falco: se la tenuta continua, è un segnale di vendite già esaurite in area 47.600–48.000.",
+   "livelli": [
+    "48.000 (soglia psicologica) e 47.646 (minimo di lunedì) sotto; 48.652 (massimo del pomeriggio) e 50.681 (picco di Natale) sopra"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Americas FX news wrap 30 dicembre",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "CoinTurk — Bitcoin falls 6% from Christmas peak",
+     "url": "https://en.coin-turk.com/bitcoin-falls-6yuzde-from-christmas-peak-as-geopolitical-tensions-rise/"
+    },
+    {
+     "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi (indici cash, DXY, future)",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-petrolio-houthi",
+   "t": "2026-12-30T19:30:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio giù di quasi il 3%: le scorte EIA confermano l'aumento, gli attacchi Houthi non pesano",
+   "sottotitolo": "Brent chiude a 87,03, WTI a 76,36 dopo +5 milioni di barili di greggio nei depositi USA",
+   "testo": [
+    "Le scorte ufficiali EIA delle 16:30 hanno confermato il segnale dell'API: nella settimana al 25 dicembre il greggio nei depositi USA è salito di 5 milioni di barili a 428,3 milioni, mentre il sondaggio Reuters si aspettava un calo di 2,1 milioni. I distillati sono aumentati di 4,4 milioni, la benzina è scesa di 463.000 barili e Cushing di 39.000 (N Globe News).",
+    "In chiusura il Brent ha perso 2,34 dollari (−2,62%) a 87,03 e il WTI 2,57 dollari (−3,26%) a 76,36 (Reuters via GV Wire). Gli attacchi rivendicati dagli Houthi contro impianti energetici sauditi a Najran, Jazan e vicino a Yanbu non hanno avuto conferma da Riad, e anche l'effetto dell'azione militare USA a Cuba è durato poco.",
+    "Nonostante il calo di oggi, il 2026 resta un anno forte per il petrolio: Brent +43% e WTI +33%, i rialzi annui più ampi dal 2021 (Reuters)."
+   ],
+   "perche": "Un petrolio in calo raffredda le attese di inflazione: oggi è stato uno dei pochi fattori a favore dei titoli di Stato, insieme alla discesa del 2 anni dopo i verbali Fed.",
+   "livelli": [
+    "Brent: 87,03 (chiusura), 90 (soglia psicologica) sopra",
+    "WTI: 76,36 (chiusura), 75 (tondo, stima) sotto"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (GV Wire) — Oil down 3% as US inventories rise",
+     "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+    },
+    {
+     "titolo": "N Globe News — US crude inventories jump 5 million barrels",
+     "url": "https://nglobenews.com/en/article/us-eia-crude-inventories-rise-5-million-barrels-2026-12-30"
+    },
+    {
+     "titolo": "PrimeXBT (Reuters) — Oil falls more than 2% as US inventory rise outweighs Houthi strikes",
+     "url": "https://primexbt.com/news/oil-falls-more-than-2-as-us-inventory-rise-outweighs-houthi-strikes/"
+    },
+    {
+     "titolo": "Free Press Journal — Crude oil prices fall over 1% as US inventories rise",
+     "url": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-1-as-us-inventories-rise-markets-shrug-off-saudi-attacks-cuba-tensions"
+    },
+    {
+     "titolo": "Anadolu (aNews) — Yemen's Houthis claim 4 attacks on Saudi energy facilities",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/30/yemens-houthis-claim-4-attacks-on-saudi-energy-facilities-airport"
+    },
+    {
+     "titolo": "FXNX — Economic Calendar 30 December 2026",
+     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-verbali-fed",
+   "t": "2026-12-30T19:00:00Z",
+   "categoria": "tassi",
+   "breaking": true,
+   "titolo": "Verbali Fed da falco: «quasi tutti» vedono altri rialzi, un paio voleva già mezzo punto",
+   "sottotitolo": "Per la maggior parte dei membri i progressi sull'inflazione si sono fermati; Borsa in calo, rendimenti quasi fermi",
+   "testo": [
+    "Alle 20:00 italiane la Fed ha pubblicato i verbali della riunione dell'8-9 dicembre, quella del rialzo di un quarto di punto al 4,00-4,25% votato all'unanimità. Il messaggio è chiaro: quasi tutti i partecipanti ritengono che altri rialzi sarebbero probabilmente appropriati, e un paio di loro aveva valutato un aumento di mezzo punto già a dicembre, salvo poi votare per 25 punti base (investingLive, Yahoo Finance).",
+    "Secondo i verbali, per la maggior parte dei membri i progressi verso il 2% di inflazione si sono fermati, e diversi hanno alzato la loro stima del tasso neutro; le condizioni finanziarie non vengono considerate restrittive. La riunione è precedente al dato di novembre sul PCE core, salito al 3,4% (investingLive).",
+    "La reazione è stata composta: le Borse, già in calo, hanno allungato il ribasso e chiuso con l'S&P 500 a −0,84%, mentre i rendimenti brevi sono scesi un poco (2 anni al 4,845%) e il 10 anni ha chiuso quasi fermo al 5,06%. Prima della pubblicazione il mercato dava all'85% circa un rialzo a gennaio (CME FedWatch, citato da investingLive)."
+   ],
+   "perche": "I verbali confermano che la Fed non ha finito: per oro e Nasdaq resta un contesto con tassi alti e dollaro forte. Il fatto che i rendimenti non siano saliti dice però che gran parte di questo era già nei prezzi.",
+   "livelli": [
+    "DXY: 107,00–107,02 (tondo e massimo di oggi, feed del sito)",
+    "10 anni USA: 5,10% (massimo di lunedì), 5,06% chiusura di oggi",
+    "Oro spot: 3.500 (tondo, stima) sotto, 3.528,4 sopra"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Americas FX news wrap 30 dicembre",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Unusual Whales — Chiusura del 30 dicembre",
+     "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+    }
+   ]
+  },
   {
    "id": "2026-12-30-apertura-wall-street",
    "t": "2026-12-30T14:37:00Z",
@@ -67,42 +358,6 @@
     {
      "titolo": "The Company Chronicle — SK Hynix orders $7 billion of ASML machines",
      "url": "https://thecompanychronicle.com/story/sk-hynix-asml-duv-order-9-trillion-won-december-30-2026"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-30-bitcoin-48mila",
-   "t": "2026-12-30T12:39:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin risale verso 48.650 dollari, ma resta lontano dal picco di Natale",
-   "sottotitolo": "+0,7% nel pomeriggio europeo dopo il −0,4% della notte",
-   "testo": [
-    "Dopo una notte debole (47.889 dollari, −0,4%, secondo Bloomberg), bitcoin è risalito a 48.652 dollari (+0,7%) nel primo pomeriggio europeo (Yahoo Finance). Lunedì era sceso a 47.646, circa il 6% sotto il picco di Natale a 50.681 (CoinTurk).",
-    "Il clima resta difficile per gli asset più rischiosi: rendimenti USA sopra il 5%, dollaro forte e attese di altri rialzi Fed. Lunedì Strategy ha comunicato di aver usato la liquidità per ricomprare azioni privilegiate invece di comprare bitcoin (SEC, modulo 8-K)."
-   ],
-   "perche": "Bitcoin si muove spesso con il Nasdaq: stasera i verbali Fed contano anche per le crypto.",
-   "livelli": [
-    "48.000 (soglia psicologica), 50.681 (picco di Natale) sopra; 47.646 (minimo di lunedì) sotto"
-   ],
-   "asset": [
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
-    },
-    {
-     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
-     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
-    },
-    {
-     "titolo": "CoinTurk — Bitcoin falls 6% from Christmas peak",
-     "url": "https://en.coin-turk.com/bitcoin-falls-6yuzde-from-christmas-peak-as-geopolitical-tensions-rise/"
-    },
-    {
-     "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
     }
    ]
   },
@@ -245,45 +500,6 @@
    ]
   },
   {
-   "id": "2026-12-30-petrolio-houthi",
-   "t": "2026-12-30T09:56:00Z",
-   "categoria": "materie",
-   "titolo": "Petrolio giù di oltre il 2%: le scorte USA pesano più degli attacchi Houthi",
-   "sottotitolo": "Brent a 87,36 dopo la stima API di +8,5 milioni di barili; nessuna conferma saudita dei danni",
-   "testo": [
-    "In mattinata il calo si è allargato: alle 10:56 italiane il Brent perdeva 2,01 dollari (−2,3%) a 87,36 e il WTI 1,80 dollari (−2,3%) a 77,13 (Reuters via PrimeXBT). Il motivo principale è la stima dell'API, che vede le scorte di greggio USA salite di 8,5 milioni di barili nella settimana al 25 dicembre, mentre gli analisti si aspettavano un calo di circa 525.000.",
-    "Gli Houthi dello Yemen hanno rivendicato attacchi a depositi di energia a Najran e Jazan, a una stazione di pompaggio di Aramco vicino a Yanbu e all'aeroporto di Abha, ma l'Arabia Saudita non li ha confermati (Anadolu). Anche l'effetto dell'azione militare USA a Cuba sui prezzi è durato poco; martedì due metaniere hanno cambiato rotta secondo i dati di tracciamento navale (Free Press Journal).",
-    "Alle 16:30 escono le scorte ufficiali EIA, che diranno se il dato API è confermato. Nel 2026 Brent e WTI restano comunque in rialzo di circa il 43% e il 34% (Reuters)."
-   ],
-   "perche": "Un petrolio in calo toglie un po' di pressione alle attese di inflazione e quindi ai rendimenti: oggi è uno dei pochi fattori che va contro il quadro da falco prima dei verbali Fed.",
-   "livelli": [
-    "Brent: 90 (soglia psicologica), 87,36 (area di metà mattina, Reuters)",
-    "WTI: 77,13 (area di metà mattina, Reuters)"
-   ],
-   "asset": [
-    "XAUUSD",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "PrimeXBT (Reuters) — Oil falls more than 2% as US inventory rise outweighs Houthi strikes",
-     "url": "https://primexbt.com/news/oil-falls-more-than-2-as-us-inventory-rise-outweighs-houthi-strikes/"
-    },
-    {
-     "titolo": "Free Press Journal — Crude oil prices fall over 1% as US inventories rise",
-     "url": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-1-as-us-inventories-rise-markets-shrug-off-saudi-attacks-cuba-tensions"
-    },
-    {
-     "titolo": "Anadolu (aNews) — Yemen's Houthis claim 4 attacks on Saudi energy facilities",
-     "url": "https://www.anews.com.tr/middle-east/2026/12/30/yemens-houthis-claim-4-attacks-on-saudi-energy-facilities-airport"
-    },
-    {
-     "titolo": "FXNX — Economic Calendar 30 December 2026",
-     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
-    }
-   ]
-  },
-  {
    "id": "2026-12-30-spagna-inflazione",
    "t": "2026-12-30T08:00:00Z",
    "categoria": "macro",
@@ -307,53 +523,6 @@
     {
      "titolo": "Olive Press — Spain's inflation rate falls to 3.5%",
      "url": "https://www.theolivepress.es/spain-news/2026/12/30/spains-inflation-rate-falls-to-3-5-boosted-by-fuel-price-cuts/"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-30-verbali-fed",
-   "t": "2026-12-30T07:10:00Z",
-   "categoria": "tassi",
-   "breaking": true,
-   "titolo": "Verbali Fed stasera alle 20:00: il mercato vuole capire se gennaio è già deciso",
-   "sottotitolo": "Gli swap danno quasi al 90% un nuovo rialzo; i verbali diranno quanto è compatta la Fed",
-   "testo": [
-    "Alle 20:00 italiane la Fed pubblica i verbali della riunione dell'8-9 dicembre, quella in cui ha alzato i tassi di un quarto di punto al 4,00-4,25% all'unanimità e ha indicato altri rialzi nel 2027 (Gotrade, AP). È l'unico evento ad alto impatto della giornata (FXNX).",
-    "Il mercato è già sbilanciato: secondo Bloomberg gli swap prezzano quasi al 90% un altro rialzo a gennaio, poi un altro ad aprile; per Reuters i mercati monetari vedono almeno due rialzi nel 2027. Sul tavolo ci sono un'inflazione ancora alta (PCE core di novembre al 3,4%) e un mercato del lavoro che a novembre ha perso 6.000 posti.",
-    "I punti da leggere nei verbali sono tre: quanti membri volevano una mossa più ampia, quanto sostegno c'è per gennaio e se qualcuno teme che tassi così alti stiano frenando l'economia (Gotrade)."
-   ],
-   "perche": "Con il 10 anni al 5,06% e il dollaro ai massimi da 22 mesi, un tono da falco può allungare la discesa dell'oro e pesare sugli indici; un tono più prudente può far rimbalzare oro e Nasdaq. La prima candela sui verbali spesso inganna.",
-   "livelli": [
-    "Oro future: 3.541,3 (minimo della notte) e 3.583 (massimo della notte), feed del sito",
-    "NQ future: 27.962,75 e 28.169,5, feed del sito",
-    "DXY: 106,84 (massimo della notte), 107 (tondo, stima)"
-   ],
-   "asset": [
-    "XAUUSD",
-    "NQ",
-    "ES",
-    "DXY"
-   ],
-   "fonti": [
-    {
-     "titolo": "Gotrade — FOMC Minutes Dec 30, US Stocks in the Final Week of 2026",
-     "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
-    },
-    {
-     "titolo": "FXNX — Economic Calendar 30 December 2026",
-     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
-    },
-    {
-     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end, yen advances",
-     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
-    },
-    {
-     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady ahead of Fed minutes",
-     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
-    },
-    {
-     "titolo": "AP (ClickOrlando) — Asian shares are mixed",
-     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
     }
    ]
   },

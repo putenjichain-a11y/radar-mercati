@@ -1,69 +1,64 @@
 {
  "data": "2026-12-30",
- "etichetta": "Mer 30 · Verbali Fed alle 20:00",
- "aggiornato": "2026-12-30T14:55:00Z",
- "titolo": "Wall Street apre piatta, l'oro tocca un nuovo minimo mensile (3.528,40 spot) e il dollaro resta vicino ai massimi da 22 mesi: tutto appeso ai verbali Fed delle 20:00.",
- "sintesi": "Wall Street ha aperto piatta alle 15:30: S&P 500 a 7.390,10 (−0,04%) e Dow fra 50.438 e 50.460, con il Nasdaq incerto fra −0,02% e +0,3% a seconda delle fonti (Business Upturn, TokenPost, Yahoo); salgono i titoli di cybersicurezza (CrowdStrike +4%, Palo Alto oltre +3%), mentre le memorie restano deboli dopo il trimestre peggiore dal 2000 per Samsung (−34,4%). Il dollaro resta vicino ai massimi da 22 mesi (DXY 106,8–106,9) con il 10 anni USA al 5,08%, massimo da quasi quattro settimane, e l'oro spot è sceso fino a 3.528,40, minimo da un mese, prima di risalire intorno a 3.544–3.551. In Europa l'inflazione spagnola di dicembre è scesa al 3,5% da 4,0% (attesa 3,7%) grazie ai carburanti. Il Chicago PMI delle 15:45 (atteso 56,1–56,6) non era ancora verificabile su una fonte al momento di questo aggiornamento: ora conta tutto sui verbali Fed delle 20:00, con un rialzo a gennaio prezzato all'85% circa (CME FedWatch). Nota fonti: il feed prezzi del sito è fermo alle 13:29, quindi i livelli dopo l'apertura vengono da fonti web; calendario Forex Factory letto (copia delle 14:22); pagina news di bedroomtrader letta, con 8 temi nuovi tutti coperti.",
+ "etichetta": "Mer 30 · Verbali Fed da falco",
+ "aggiornato": "2026-12-30T22:05:00Z",
+ "titolo": "Verbali Fed da falco: Wall Street chiude in calo (S&P 500 −0,84%), il dollaro chiude a un passo da 107 e l'oro spot finisce a 3.523, minimo da un mese.",
+ "sintesi": "Giornata in calo a Wall Street, peggiorata dopo i verbali Fed delle 20:00: S&P 500 7.331,42 (−0,84%), Nasdaq 100 27.555,18 (−0,72%), Dow 49.967,99 (−0,98%), Russell 2000 −1,5%, con tutti gli 11 settori in rosso; ha tenuto solo la cybersicurezza (Rubrik +10,2%, SentinelOne +7,7%). Nei verbali «quasi tutti» i membri vedono altri rialzi probabili, un paio valutava già 50 pb a dicembre e per la maggior parte i progressi sull'inflazione si sono fermati: era già in buona parte nei prezzi, tanto che il 10 anni ha chiuso piatto al 5,06% e il 2 anni è sceso al 4,845% (investingLive, Yahoo). Il dollaro ha chiuso a 106,99 (massimo 107,02) e l'oro spot a 3.523,10 (−0,5%), sotto il minimo del mattino; petrolio giù con le scorte EIA salite di 5 milioni di barili (Brent 87,03, WTI 76,36). Nota fonti: Chicago PMI di dicembre non trovato su nessuna fonte verificabile; pagina news di bedroomtrader non raggiungibile in questo giro; feed future del sito fermo alle 17:18, quindi i livelli di chiusura vengono da investingLive, Yahoo e dal feed cash/DXY del sito. Per domani: giovedì 31 PMI cinesi alle 02:30 e sussidi alle 14:30, Borse di Milano e Francoforte chiuse e Treasury chiusi alle 20:00; resta aperto se l'oro tiene il tondo di 3.500 e se il DXY rompe 107; venerdì mercati chiusi ed entra in vigore la legge sui chip verso la Cina.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "ribassista · nuovo minimo da un mese, rimbalzi deboli sotto 3.583",
-   "nota": "Spot fino a 3.528,40 (−0,4%) a inizio giornata, poi 3.543,84 alle 12:16; future febbraio 3.554,70 (−0,3%) prima dell'apertura USA (Business Upturn, dati Reuters). Benzinga: spot 3.550,90 (+0,29%) in mattinata. Il dollaro forte e il 10 anni al 5,08% pesano; sotto 3.528,4 si apre il tondo di 3.500. Il feed del sito è fermo alle 13:29 (future 3.544,6).",
-   "prezzo": "Spot 3.543,84 alle 12:16 (Business Upturn); minimo spot di giornata 3.528,40; future 3.554,70 a inizio seduta USA",
+   "direzione": "ribassista · chiusura sotto il minimo del mattino, minimo da un mese",
+   "nota": "Verbali da falco e dollaro vicino a 107 hanno spinto l'oro sui minimi da un mese; argento 40,45 (−1,75%), rame 5,49 (+0,96%) (investingLive). Range future fino alle 17:18: 3.531,7–3.583 (feed del sito).",
+   "prezzo": "Spot 3.523,10 a fine seduta USA (−0,5%, investingLive); future 3.539,1 alle 17:18 (feed del sito, poi fermo)",
    "resistenze": [
-    "3.550–3.555 (minimo di ieri e area future)",
-    "3.581,6–3.583 (massimo della notte, future)",
-    "3.604,5 (future)"
+    "3.528,4 (minimo spot del mattino, ora resistenza)",
+    "3.555 (area future di ieri)",
+    "3.583 (massimo future di oggi)"
    ],
    "supporti": [
-    "3.528,4 (minimo spot di oggi)",
-    "3.541,3 (minimo future della notte)",
+    "3.523 (chiusura spot)",
     "3.500 (tondo, stima)"
    ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale · apertura incerta, cybersicurezza su e memorie giù",
-   "nota": "All'apertura Nasdaq Composite fra −0,02% (24.932,30 alle 15:35, Business Upturn) e +0,29% (TokenPost, 15:32); Yahoo: +0,2%. CrowdStrike +4%, Palo Alto oltre +3%. Livelli future dal feed del sito, fermo alle 13:29.",
-   "prezzo": "Future 28.156 alle 13:29 (feed del sito, poi fermo); Nasdaq Composite 24.932,30 alle 15:35",
+   "direzione": "ribassista · terzo calo di fila, chiusura nella parte bassa del range",
+   "nota": "Livelli sul cash perché il feed future è fermo dalle 17:18 (range future fino ad allora 27.873,75–28.196). Pesano Nvidia e Meta (circa −2%), CoreWeave −4,7%, Cerebras −4%; su la cybersicurezza (Yahoo, Unusual Whales).",
+   "prezzo": "Nasdaq 100 cash 27.555,18 (−0,72%) in chiusura (investingLive, feed del sito); future: ultimo dato 27.900 alle 17:18 (feed del sito)",
    "resistenze": [
-    "28.172,25 (massimo di giornata del future)",
-    "28.262,25 (massimo di ieri)"
+    "27.755,77 (chiusura di ieri, cash)",
+    "27.885,47 (massimo di giornata, cash)"
    ],
    "supporti": [
-    "27.973,5 (minimo della notte)",
-    "27.962,75 (minimo di ieri)",
-    "27.800 (tondo, stima)"
+    "27.374,61 (minimo di giornata, cash)",
+    "27.000 (tondo, stima)"
    ]
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "neutrale · apertura piatta sotto la chiusura di ieri",
-   "nota": "S&P 500 cash 7.390,10 (−0,04%) alle 15:35 (Business Upturn), 7.394,31 piatto su Yahoo; Yahoo segnala la «death cross» (media a 50 sotto quella a 200). Livelli future dal feed del sito, fermo alle 13:29.",
-   "prezzo": "S&P 500 7.390,10 alle 15:35; future 7.464,75 alle 13:29 (feed del sito)",
+   "direzione": "ribassista · rotto il minimo di ieri, tutti i settori in calo",
+   "nota": "Livelli sul cash (feed future fermo dalle 17:18; range future fino ad allora 7.412,5–7.472). Materiali −1,7%, utility −1,4%; VIX 16,89 (+8,6%) (Unusual Whales, Yahoo).",
+   "prezzo": "S&P 500 cash 7.331,42 (−0,84%) in chiusura (investingLive); future: ultimo dato 7.416,75 alle 17:18 (feed del sito)",
    "resistenze": [
-    "7.471 (massimo della notte, future)",
-    "7.488 (massimo di ieri, future)"
+    "7.393,40 (chiusura di ieri, cash)",
+    "7.401,70 (massimo di giornata, cash)"
    ],
    "supporti": [
-    "7.446,5 (minimo della notte, future)",
-    "7.438 (minimo di ieri, future)",
-    "7.400 (tondo, stima)"
+    "7.300,64 (minimo di giornata, cash)",
+    "7.250 (stima)"
    ]
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista · vicino ai massimi da 22 mesi",
-   "nota": "Benzinga: 106,886 (+0,10%) a inizio seduta di New York; Business Upturn: 106,78, verso un guadagno annuo di quasi il 9%. 10 anni USA al 5,08% all'apertura (Yahoo).",
-   "prezzo": "106,89 a inizio seduta di New York (Benzinga); massimo di giornata 106,94 (feed del sito, 12:55)",
+   "direzione": "rialzista · ai massimi da 22 mesi, sotto la soglia di 107",
+   "nota": "Dopo i verbali il dollaro ha ceduto un po' contro euro, sterlina e dollaro australiano, ma ha chiuso in rialzo contro lo yen (investingLive). 10 anni 5,062%, 2 anni 4,845%: curva più ripida.",
+   "prezzo": "106,99 alle 22:33 (feed del sito); massimo di giornata 107,02",
    "resistenze": [
-    "106,94 (massimo di giornata)",
-    "107,00 (tondo, stima)"
+    "107,00–107,02 (tondo e massimo di oggi)"
    ],
    "supporti": [
-    "106,70 (minimo della notte)",
-    "106,51",
-    "106,27 (minimo di ieri)"
+    "106,70 (minimo di giornata)",
+    "106,51"
    ]
   }
  ],
@@ -92,12 +87,72 @@
      "tipo": "freddo"
     }
    ],
-   "contesto": "Il 9 dicembre la Fed ha alzato i tassi di 25 pb al 4,00–4,25% all'unanimità; la mediana dei punti indica altri due rialzi nel 2027. Il mercato prezza all'85% circa un rialzo a gennaio (CME FedWatch) e intorno al 64% un altro a marzo. Dopo l'apertura il quadro della mattina regge: indici piatti, dollaro vicino ai massimi, oro su un nuovo minimo mensile spot (3.528,40). Da guardare nei verbali: quanti volevano una mossa più ampia, quanto sostegno c'è per gennaio e se c'è preoccupazione per l'economia dopo i −6.000 posti di novembre. Il quadro da falco è già in buona parte nei prezzi.",
+   "contesto": "Il 9 dicembre la Fed ha alzato i tassi di 25 pb al 4,00–4,25% all'unanimità; la mediana dei punti indica altri due rialzi nel 2027. Il mercato prezzava all'85% circa un rialzo a gennaio (CME FedWatch). ESITO (22:45): ha vinto lo scenario «Verbali da falco» su indici, oro e dollaro: «quasi tutti» vedono altri rialzi e un paio valutava 50 pb; S&P 500 −0,84% a 7.331, oro spot a 3.523,10 sotto 3.528,4, DXY 106,99 con massimo 107,02. Non si è visto però lo strappo dei rendimenti: il 10 anni ha chiuso piatto al 5,06%, sotto 5,10%, e il 2 anni è sceso.",
    "quando": "20:00 (finestra senza ordini 19:45–20:15)",
    "titolo": "Verbali Fed della riunione dell'8-9 dicembre"
   }
  ],
  "news": [
+  {
+   "fonte": "investingLive, Yahoo Finance",
+   "ora": "22:00",
+   "titolo": "Wall Street chiude in calo: Dow 49.967,99 (−0,98%), S&P 500 7.331,42 (−0,84%), Nasdaq 24.729,82 (−0,83%), Nasdaq 100 27.555,18 (−0,72%), Russell 2000 −1,5%; tutti gli 11 settori in rosso"
+  },
+  {
+   "fonte": "Unusual Whales",
+   "ora": "22:00",
+   "titolo": "Cybersicurezza unica isola verde: Rubrik +10,2%, Netskope +8,2%, SentinelOne +7,7%, Cloudflare +4,9%, Okta +4,8%; giù CoreWeave −4,7%, Cerebras −4%, Lennar −4,2%, Skydance −6,3%"
+  },
+  {
+   "fonte": "investingLive, Yahoo Finance",
+   "ora": "22:00",
+   "titolo": "Treasury in chiusura: 2 anni 4,845% (−1,9 pb), 10 anni 5,062%, 30 anni 5,477% (+1,7 pb), curva più ripida; VIX 16,89 (+8,6%)"
+  },
+  {
+   "fonte": "investingLive",
+   "ora": "22:00",
+   "titolo": "Oro spot 3.523,10 (−0,5%), minimo da un mese; argento 40,45 (−1,75%), rame 5,49 (+0,96%); bitcoin 48.213 (+0,4%)"
+  },
+  {
+   "fonte": "Feed prezzi del sito, investingLive",
+   "ora": "22:33",
+   "titolo": "DXY a 106,99 a fine seduta, massimo di giornata 107,02; dopo i verbali il dollaro cede un po' su euro e sterlina ma sale sullo yen"
+  },
+  {
+   "fonte": "Unusual Whales, Yahoo Finance",
+   "ora": "22:00",
+   "titolo": "SpaceX perde fra il 2% e il 3% dopo che Musk contesta un articolo del New York Times"
+  },
+  {
+   "fonte": "Reuters (GV Wire)",
+   "ora": "20:30",
+   "titolo": "Petrolio, chiusure: Brent 87,03 (−2,62%), WTI 76,36 (−3,26%); nel 2026 Brent +43% e WTI +33%, l'anno migliore dal 2021"
+  },
+  {
+   "fonte": "investingLive, Yahoo Finance",
+   "ora": "20:00",
+   "titolo": "Verbali Fed: «quasi tutti» vedono altri rialzi probabili, un paio valutava 50 pb già a dicembre, per la maggior parte i progressi sull'inflazione si sono fermati; diversi alzano la stima del tasso neutro"
+  },
+  {
+   "fonte": "investingLive",
+   "ora": "20:00",
+   "titolo": "Dopo i verbali la Borsa allunga il calo, i rendimenti brevi scendono un poco e il dollaro restituisce parte del rialzo"
+  },
+  {
+   "fonte": "Reuters (N Globe News)",
+   "ora": "16:30",
+   "titolo": "Scorte EIA: greggio +5,0 milioni di barili a 428,3 milioni (attese −2,1), benzina −463.000, distillati +4,4 milioni, Cushing −39.000"
+  },
+  {
+   "fonte": "Reuters (GV Wire)",
+   "ora": "16:30",
+   "titolo": "Houthi: nessuna conferma saudita degli attacchi a Najran, Jazan e alla stazione Aramco vicino a Yanbu; effetto sul petrolio solo breve, come per Cuba"
+  },
+  {
+   "fonte": "investingLive",
+   "ora": "21:30",
+   "titolo": "Cremlino: i colloqui sull'Ucraina potrebbero iniziare ad Abu Dhabi a gennaio"
+  },
   {
    "fonte": "Yahoo Finance, Business Upturn, TokenPost",
    "ora": "15:37",
@@ -282,10 +337,10 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Verbali oggi alle 20:00. Rialzo a gennaio prezzato all'85% circa (CME FedWatch), un altro a marzo intorno al 64%; dot plot con altri due rialzi nel 2027. 10 anni al 5,08% all'apertura USA (Yahoo).",
+   "nota": "Verbali usciti alle 20:00: «quasi tutti» vedono altri rialzi probabili, un paio valutava 50 pb a dicembre, per la maggior parte i progressi sull'inflazione si sono fermati, diversi alzano la stima del tasso neutro (investingLive, Yahoo). Prima dei verbali rialzo a gennaio all'85% circa (CME FedWatch). In chiusura 10 anni 5,062%, 2 anni 4,845%.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
-   "tono": "Da falco: +25 pb il 9 dicembre all'unanimità, altri rialzi nelle proiezioni 2027"
+   "tono": "Da falco: +25 pb il 9 dicembre all'unanimità, verbali che indicano altri rialzi"
   },
   {
    "nome": "BCE",
@@ -296,14 +351,14 @@
   },
   {
    "nome": "BoE",
-   "nota": "Sterlina a 1,2731, vicino ai minimi da diversi mesi (Reuters).",
+   "nota": "Sterlina vicino ai minimi da diversi mesi (1,2731 al mattino, Reuters), in lieve recupero sul dollaro dopo i verbali (investingLive).",
    "prossima": "4 febbraio 2027",
    "tasso": "4,00%",
    "tono": "Ferma a sorpresa, ma divisa 5 a 4"
   },
   {
    "nome": "BoJ",
-   "nota": "Yen in recupero a 162,05–162,36 dopo il minimo di ieri (162,75); a luglio Tokyo e Washington erano intervenute insieme (Reuters). JGB a 10 anni 2,785%.",
+   "nota": "Yen in recupero al mattino (162,05–162,36), poi di nuovo debole in serata: −0,26% sul dollaro (investingLive). JGB a 10 anni 2,785%.",
    "prossima": "21–22 gennaio 2027",
    "tasso": "1,50%",
    "tono": "Altri rialzi in arrivo, ma senza tempi"
@@ -467,6 +522,22 @@
   {
    "titolo": "Forex Factory — calendario settimanale (JSON)",
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
+  {
+   "titolo": "investingLive — Americas FX news wrap 30 Dec: hawkish Fed minutes add to stock market woes",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/"
+  },
+  {
+   "titolo": "Unusual Whales — SPY falls 0.9% on day Fed minutes point to more hikes; cybersecurity stocks rally",
+   "url": "https://unusualwhales.com/news/stock-market-close-fed-minutes-cybersecurity-rally-2026-12-30"
+  },
+  {
+   "titolo": "Reuters (GV Wire) — Oil down 3% as US inventories rise, prices still up sharply for year",
+   "url": "https://gvwire.com/2026/12/30/oil-down-3-as-us-inventories-rise-prices-still-up-sharply-for-year/"
+  },
+  {
+   "titolo": "N Globe News — US crude inventories jump 5 million barrels",
+   "url": "https://nglobenews.com/en/article/us-eia-crude-inventories-rise-5-million-barrels-2026-12-30"
   }
  ]
 }
