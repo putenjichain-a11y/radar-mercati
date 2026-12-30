@@ -1,6 +1,273 @@
 {
- "aggiornato": "2026-12-29T21:54:30Z",
+ "aggiornato": "2026-12-30T07:56:34Z",
  "articoli": [
+  {
+   "id": "2026-12-30-oro-minimo-notte",
+   "t": "2026-12-30T07:33:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, nuovo minimo nella notte a 3.541 e poi rimbalzo",
+   "sottotitolo": "Il future torna verso 3.570 ma resta sotto la soglia rotta ieri",
+   "testo": [
+    "Dopo la chiusura sul minimo di ieri, il future dell'oro ha toccato 3.541,3 nella notte, sotto il minimo di martedì (3.550,2), ed è poi risalito fino a 3.583 prima di assestarsi a 3.570,2 alle 08:33 (feed del sito). Lo spot è salito dello 0,3% a 3.554,39 secondo Bloomberg e dello 0,65% a 3.564,62 secondo Reuters.",
+    "Il rimbalzo arriva con un dollaro fermo e uno yen più forte, ma il quadro di fondo non è cambiato: rendimenti USA sopra il 5% e attese di altri rialzi Fed. Nel 2026 l'oro perde circa il 18% dal record di 5.626 dollari (FinScans)."
+   ],
+   "perche": "L'area 3.581,6–3.583 è il primo vero test: sopra torna il range di ieri, sotto resta la pressione. Stasera i verbali Fed possono decidere la direzione.",
+   "livelli": [
+    "Supporti: 3.550,2 e 3.541,3 (future, feed del sito); 3.500 (tondo, stima)",
+    "Resistenze: 3.581,6–3.583, 3.604,5, 3.637,7 (future, feed del sito)"
+   ],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "Reuters (AOL) — Asia shares stumble",
+     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+    },
+    {
+     "titolo": "FinScans — Gold sinks 1.33% to $3,555",
+     "url": "https://finscans.com/news/2026/12/29/gold-sinks-133-to-3555-as-precious-metals-face-sharp-2026"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-verbali-fed",
+   "t": "2026-12-30T07:10:00Z",
+   "categoria": "tassi",
+   "breaking": true,
+   "titolo": "Verbali Fed stasera alle 20:00: il mercato vuole capire se gennaio è già deciso",
+   "sottotitolo": "Gli swap danno quasi al 90% un nuovo rialzo; i verbali diranno quanto è compatta la Fed",
+   "testo": [
+    "Alle 20:00 italiane la Fed pubblica i verbali della riunione dell'8-9 dicembre, quella in cui ha alzato i tassi di un quarto di punto al 4,00-4,25% all'unanimità e ha indicato altri rialzi nel 2027 (Gotrade, AP). È l'unico evento ad alto impatto della giornata (FXNX).",
+    "Il mercato è già sbilanciato: secondo Bloomberg gli swap prezzano quasi al 90% un altro rialzo a gennaio, poi un altro ad aprile; per Reuters i mercati monetari vedono almeno due rialzi nel 2027. Sul tavolo ci sono un'inflazione ancora alta (PCE core di novembre al 3,4%) e un mercato del lavoro che a novembre ha perso 6.000 posti.",
+    "I punti da leggere nei verbali sono tre: quanti membri volevano una mossa più ampia, quanto sostegno c'è per gennaio e se qualcuno teme che tassi così alti stiano frenando l'economia (Gotrade)."
+   ],
+   "perche": "Con il 10 anni al 5,06% e il dollaro ai massimi da 22 mesi, un tono da falco può allungare la discesa dell'oro e pesare sugli indici; un tono più prudente può far rimbalzare oro e Nasdaq. La prima candela sui verbali spesso inganna.",
+   "livelli": [
+    "Oro future: 3.541,3 (minimo della notte) e 3.583 (massimo della notte), feed del sito",
+    "NQ future: 27.962,75 e 28.169,5, feed del sito",
+    "DXY: 106,84 (massimo della notte), 107 (tondo, stima)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Gotrade — FOMC Minutes Dec 30, US Stocks in the Final Week of 2026",
+     "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-28/"
+    },
+    {
+     "titolo": "FXNX — Economic Calendar 30 December 2026",
+     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
+    },
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end, yen advances",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady ahead of Fed minutes",
+     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+    },
+    {
+     "titolo": "AP (ClickOrlando) — Asian shares are mixed",
+     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-yen-recupero",
+   "t": "2026-12-30T06:58:00Z",
+   "categoria": "tassi",
+   "titolo": "Lo yen rialza la testa: dollaro/yen torna a 162",
+   "sottotitolo": "Recupero improvviso nel pomeriggio di Tokyo, il dollaro resta forte sul resto",
+   "testo": [
+    "Lo yen si è rafforzato fino a 162,05 per dollaro con un recupero improvviso nel pomeriggio asiatico (FinancialJuice), dopo il livello di 162,75 di ieri (AP). Bloomberg indica uno yen +0,3% a 162,30.",
+    "Il resto del dollaro è fermo: euro a 1,0627, sterlina a 1,2731 vicino ai minimi da mesi (Reuters); il DXY è a 106,80, vicino ai massimi da 22 mesi (feed del sito). Reuters ricorda che a luglio Tokyo e Washington erano intervenute insieme per sostenere lo yen."
+   ],
+   "perche": "Uno yen che si rafforza in fretta può togliere spinta al dollaro e segnalare timori di intervento: per chi segue DXY e oro è un segnale da non ignorare, soprattutto prima dei verbali Fed.",
+   "livelli": [
+    "Dollaro/yen: 162,75 (massimo di ieri), 162,05 (minimo di stamattina)",
+    "DXY: 106,73–106,84 (range della notte, feed del sito)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "FinancialJuice — Asia market wrap",
+     "url": "https://features.financialjuice.com/2026/12/30/stocks-edge-higher-yen-strengthens-asia-market-wrap/"
+    },
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end, yen advances",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady",
+     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+    },
+    {
+     "titolo": "AP (ClickOrlando) — Asian shares are mixed",
+     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-petrolio-houthi",
+   "t": "2026-12-30T06:10:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio sotto 89 dollari nonostante gli attacchi rivendicati dagli Houthi",
+   "sottotitolo": "Pesano le scorte USA in aumento; nessuna conferma saudita dei danni",
+   "testo": [
+    "Il Brent è sceso intorno a 88,50 dollari (−1%) e il WTI a 78,11 dopo dati che indicano un aumento delle scorte di greggio negli Stati Uniti (Reuters). AP riporta cali più ampi, con Brent a 86,01 e WTI a 77,94 (−1,3%).",
+    "Gli Houthi dello Yemen hanno rivendicato quattro attacchi in Arabia Saudita: depositi di energia a Najran e nella provincia di Jazan, una stazione di pompaggio di Aramco a est di Yanbu e l'aeroporto di Abha. L'Arabia Saudita non ha confermato gli attacchi; la coalizione a guida saudita dice di aver distrutto impianti degli Houthi per missili e droni (Anadolu).",
+    "Oggi alle 16:30 escono le scorte settimanali EIA (la settimana scorsa +0,8 milioni di barili, FXNX)."
+   ],
+   "perche": "Il petrolio pesa sulle attese di inflazione e quindi sulla Fed: un calo del greggio toglie un po' di pressione ai rendimenti, mentre una conferma di danni in Arabia Saudita lo farebbe risalire in fretta.",
+   "livelli": [
+    "Brent: 90 dollari (soglia psicologica), 88,50 (area di stamattina, Reuters)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady",
+     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+    },
+    {
+     "titolo": "AP (ClickOrlando) — Asian shares are mixed",
+     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    },
+    {
+     "titolo": "Anadolu (aNews) — Yemen's Houthis claim 4 attacks on Saudi energy facilities",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/30/yemens-houthis-claim-4-attacks-on-saudi-energy-facilities-airport"
+    },
+    {
+     "titolo": "FXNX — Economic Calendar 30 December 2026",
+     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-cuba-onu",
+   "t": "2026-12-30T06:10:00Z",
+   "categoria": "macro",
+   "titolo": "Cuba, l'ONU condanna i raid e Trump avverte: pazienza «non illimitata»",
+   "sottotitolo": "L'Avana promette di non attaccare ma di difendersi; il mercato resta in guardia",
+   "testo": [
+    "Al Consiglio di sicurezza dell'ONU riunito d'urgenza, il segretario generale Guterres ha condannato i raid USA su Cuba come una violazione del diritto internazionale (ABC News). Il presidente cubano Díaz-Canel ha scritto che Cuba non attaccherà mai gli Stati Uniti ma non rinuncerà a difendersi (Fox News).",
+    "Trump ha definito l'operazione la «fase 1» e ha detto che non è la fine; nella notte ha aggiunto che la pazienza di Washington con L'Avana «non è illimitata» (Reuters). Martedì i Treasury erano stati venduti anche per il timore di un'escalation (Bloomberg)."
+   ],
+   "perche": "Finora il rifugio legato a Cuba è andato al dollaro più che all'oro; un'escalation può muovere rendimenti, dollaro e titoli di viaggi e crociere.",
+   "livelli": [],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "ABC News — Cuba strike live updates",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+    },
+    {
+     "titolo": "Fox News — Cuba strikes live updates",
+     "url": "https://www.foxnews.com/live-news/cuba-strikes-trump-war-us-florida-december-29"
+    },
+    {
+     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady",
+     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+    },
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-bitcoin-48mila",
+   "t": "2026-12-30T05:58:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin fermo sotto 48.000 dollari nell'ultima settimana dell'anno",
+   "sottotitolo": "−0,4% nella notte, lontano dal picco di Natale",
+   "testo": [
+    "Bitcoin scambia a 47.889 dollari (−0,4%) ed ether a 1.542 (+0,2%) secondo Bloomberg. Lunedì era sceso a 47.646, circa il 6% sotto il picco di Natale a 50.681 (CoinTurk).",
+    "Il clima resta difficile per gli asset più rischiosi: rendimenti USA sopra il 5%, dollaro forte e attese di altri rialzi Fed. Lunedì Strategy ha comunicato di aver usato la liquidità per ricomprare azioni privilegiate invece di comprare bitcoin (SEC, modulo 8-K)."
+   ],
+   "perche": "Bitcoin si muove spesso con il Nasdaq: stasera i verbali Fed contano anche per le crypto.",
+   "livelli": [
+    "48.000 e 50.681 (picco di Natale) sopra; 47.646 (minimo di lunedì) sotto"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "CoinTurk — Bitcoin falls 6% from Christmas peak",
+     "url": "https://en.coin-turk.com/bitcoin-falls-6yuzde-from-christmas-peak-as-geopolitical-tensions-rise/"
+    },
+    {
+     "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-asia-chip-coreani",
+   "t": "2026-12-30T05:10:00Z",
+   "categoria": "azionario",
+   "titolo": "Asia divisa: Hong Kong sale, Seul affonda con Samsung e SK Hynix",
+   "sottotitolo": "I chip coreani verso il trimestre peggiore da anni; future USA in leggero recupero",
+   "testo": [
+    "Dopo la seconda chiusura in calo di Wall Street, l'Asia si è mossa in ordine sparso: Hang Seng +1,1% a 22.744,52, Nikkei +0,4% a 60.985,36, mentre il Kospi ha perso l'1,6% a 5.153,39 (AP). Shanghai e Sydney sono rimaste quasi ferme.",
+    "A pesare su Seul sono stati i chip: SK Hynix −3,8% e Samsung −3% (AP). Secondo Bloomberg e FinancialJuice i due gruppi vanno verso il trimestre peggiore dal 2000 (Samsung) e dal 2008 (SK Hynix). Venerdì entra in vigore la legge USA che limita l'accesso della Cina ai chip avanzati e alle macchine per produrli.",
+    "I future USA hanno recuperato: Reuters indica Nasdaq +0,46% e S&P +0,18%. Fra le notizie societarie, Bloomberg cita un possibile prestito fino a 15,7 miliardi da Broadcom a Oracle per comprare chip su misura di OpenAI (The Information), e Google ha detto che un hacker ha copiato il codice di due modelli Gemini da un ambiente di test."
+   ],
+   "perche": "Il settore dei semiconduttori guida il Nasdaq: la debolezza dei chip asiatici dice che la pressione sul tema non è finita, a due giorni dalla legge sulla Cina.",
+   "livelli": [
+    "NQ future: 27.973,5 (minimo della notte), 28.169,5 (massimo della notte), feed del sito",
+    "ES future: 7.446,5–7.471 (range della notte), feed del sito"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "AP (ClickOrlando) — Asian shares are mixed",
+     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+    },
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "FinancialJuice — Asia market wrap",
+     "url": "https://features.financialjuice.com/2026/12/30/stocks-edge-higher-yen-strengthens-asia-market-wrap/"
+    },
+    {
+     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady",
+     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+    }
+   ]
+  },
   {
    "id": "2026-12-29-chip-chiusura",
    "t": "2026-12-29T21:00:00Z",
