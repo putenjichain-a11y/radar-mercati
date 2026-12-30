@@ -1,6 +1,75 @@
 {
- "aggiornato": "2026-12-30T13:58:00Z",
+ "aggiornato": "2026-12-30T15:00:00Z",
  "articoli": [
+  {
+   "id": "2026-12-30-apertura-wall-street",
+   "t": "2026-12-30T14:37:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street apre piatta: salgono i titoli di cybersicurezza",
+   "sottotitolo": "Indici fermi in attesa dei verbali Fed, CrowdStrike +4% e Palo Alto oltre +3%",
+   "testo": [
+    "L'apertura di mercoledì è stata quasi immobile. Alle 15:35 italiane l'S&P 500 era a 7.390,10 (−0,04%) e il Dow a 50.438 secondo Business Upturn; due minuti dopo Yahoo dava il Dow a 50.460,35 (+0,01%). Per il Nasdaq le fonti non coincidono: TokenPost lo vedeva a +0,29% subito dopo la campanella, Business Upturn a −0,02% (24.932,30).",
+    "A muoversi sono soprattutto i titoli di cybersicurezza, dopo che Google ha detto che un hacker ha copiato parte del codice di due modelli Gemini: CrowdStrike +4% e Palo Alto oltre +3% all'apertura (Yahoo). Il Russell 2000 delle piccole società cedeva lo 0,22%.",
+    "Sullo sfondo restano il 10 anni USA al 5,08%, massimo da quasi quattro settimane, e il dollaro vicino ai massimi da 22 mesi. Yahoo segnala anche la «death cross» sull'S&P 500, cioè la media mobile a 50 giorni scesa sotto quella a 200."
+   ],
+   "perche": "Con indici piatti e volumi di fine anno, la direzione della giornata dipende dai verbali Fed delle 20:00: un tono da falco spingerebbe ancora rendimenti e dollaro, con pressione su NQ e oro.",
+   "livelli": [
+    "S&P 500: chiusura di ieri 7.393,40 come spartiacque",
+    "ES future: 7.446,5 e 7.438 supporti, 7.471 e 7.488 resistenze (feed del sito, ultimi dati delle 13:29)",
+    "NQ future: 27.973,5 supporto, 28.172 e 28.262 resistenze"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Business Upturn — US indices edge lower at open",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-indices-edge-lower-at-open-on-wednesday/"
+    },
+    {
+     "titolo": "TokenPost — Nasdaq rises 0.29% as US indexes open mixed",
+     "url": "https://www.tokenpost.com/news/investing/84178"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-memorie-trimestre",
+   "t": "2026-12-30T14:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Memorie, il trimestre peggiore da 26 anni per Samsung ma gli ordini arrivano al 2028",
+   "sottotitolo": "Samsung −34,4% e SK Hynix −36,7% nel trimestre; SK Hynix ordina 6,53 miliardi di euro di macchinari ASML",
+   "testo": [
+    "L'ultima seduta dell'anno a Seul ha chiuso un trimestre pesantissimo per i produttori di memorie. Samsung ha perso il 34,4% negli ultimi tre mesi, il calo peggiore dal 2000, e SK Hynix il 36,7%, il più forte da fine 2008 (Benzinga). Oggi Samsung ha chiuso a 176.100 won (−2,76%) e SK Hynix a 1.124.000 won (−2,85%), bruciando insieme circa 53.000 miliardi di won di valore (Korea Economic Daily).",
+    "Il motivo sono le stime sul 2028: JPMorgan ha tagliato del 26,5% la previsione di utile operativo 2028 di SK Hynix, e il prezzo spot dei chip DDR5 da 16 Gb è sceso a 49,14 dollari, −20% da inizio dicembre e sotto il prezzo dei contratti fissi. Il mercato teme che il ciclo dei prezzi giri prima dei profitti.",
+    "Dall'altra parte, SK Hynix ha depositato un ordine ad ASML per 6,53 miliardi di euro di macchinari DUV con consegne fino a fine 2028, e dice che 14 grandi clienti hanno contratti lunghi su più di metà della capacità 2027-2028. Barclays riferisce che dai fornitori «non c'è nessun cambio negli ordini»."
+   ],
+   "perche": "Le memorie sono state il motore del rialzo dei chip nel 2026: se il mercato continua a scontare un picco dei profitti, Micron e i semiconduttori del Nasdaq 100 restano un freno per NQ.",
+   "livelli": [
+    "NQ future: 27.962,75 (minimo di ieri) come supporto chiave se i chip tornano a cedere"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Benzinga — Samsung stock: worst quarter since 2000",
+     "url": "https://www.benzinga.com/markets/asia/26/12/64500987/samsung-stock-worst-quarter-since-2000-nvidia-profit-micron"
+    },
+    {
+     "titolo": "Bloomingbit (Korea Economic Daily) — Samsung e SK Hynix, stime 2028 tagliate",
+     "url": "https://en.bloomingbit.io/feed/news/127676"
+    },
+    {
+     "titolo": "The Company Chronicle — SK Hynix orders $7 billion of ASML machines",
+     "url": "https://thecompanychronicle.com/story/sk-hynix-asml-duv-order-9-trillion-won-december-30-2026"
+    }
+   ]
+  },
   {
    "id": "2026-12-30-bitcoin-48mila",
    "t": "2026-12-30T12:39:00Z",
@@ -102,16 +171,17 @@
    "id": "2026-12-30-oro-minimo-notte",
    "t": "2026-12-30T12:18:00Z",
    "categoria": "materie",
-   "titolo": "Oro, il rimbalzo della notte si spegne: di nuovo vicino al minimo",
-   "sottotitolo": "Il future torna a 3.544,6 con il dollaro sul massimo di giornata",
+   "titolo": "Oro, nuovo minimo da un mese a 3.528 dollari: il rimbalzo della notte si spegne",
+   "sottotitolo": "Spot fino a 3.528,40 con il dollaro vicino ai massimi da 22 mesi; argento −0,7%",
    "testo": [
     "Nella notte il future dell'oro aveva toccato 3.541,3, sotto il minimo di martedì (3.550,2), ed era poi risalito fino a 3.583. In mattinata il rimbalzo si è esaurito: alle 13:18 italiane il future era a 3.544,6, a pochi dollari dal minimo della notte (feed del sito). Lo spot era intorno a 3.541,9 nelle prime ore asiatiche (PremarketDaily).",
-    "A pesare sono il dollaro, salito fino a 106,94 sul DXY, e i rendimenti USA: il 10 anni è sopra il 5% e il mercato prezza all'85% un rialzo Fed a gennaio (CNBC via PremarketDaily). Nel 2026 l'oro perde circa il 18% dal record di 5.626 dollari (FinScans)."
+    "A pesare sono il dollaro, salito fino a 106,94 sul DXY, e i rendimenti USA: il 10 anni è sopra il 5% e il mercato prezza all'85% un rialzo Fed a gennaio (CNBC via PremarketDaily). Nel 2026 l'oro perde circa il 18% dal record di 5.626 dollari (FinScans).",
+    "Aggiornamento dopo l'apertura USA: secondo Business Upturn, su dati Reuters, l'oro spot è sceso fino a 3.528,40 dollari (−0,4%), il livello più basso da un mese, per poi tornare a 3.543,84; il future di febbraio segnava 3.554,70 (−0,3%). Argento a 40,86 (−0,7%), platino −1%, palladio −2,4%. Da inizio anno l'oro perde oltre il 17%."
    ],
    "perche": "Sotto 3.541,3 il future farebbe un nuovo minimo prima ancora dei verbali Fed delle 20:00; con l'oro già sul minimo, un tono meno aggressivo della Fed potrebbe invece provocare una ricopertura veloce.",
    "livelli": [
-    "Supporti: 3.541,3 (minimo della notte, feed del sito); 3.500 (tondo, stima)",
-    "Resistenze: 3.550,2, 3.581,6–3.583, 3.604,5 (future, feed del sito)"
+    "XAUUSD spot: 3.528,4 (minimo di oggi), poi 3.500 (tondo, stima)",
+    "Future: 3.550–3.555 e 3.583 resistenze, 3.541,3 minimo della notte"
    ],
    "asset": [
     "XAUUSD"
@@ -128,6 +198,10 @@
     {
      "titolo": "FinScans — Gold sinks 1.33% to $3,555",
      "url": "https://finscans.com/news/2026/12/29/gold-sinks-133-to-3555-as-precious-metals-face-sharp-2026"
+    },
+    {
+     "titolo": "Business Upturn — Gold falls to one-month low",
+     "url": "https://businessupturn.com/usa/money/us-markets/gold-falls-to-one-month-low-as-strong-us-dollar-and-hawkish-fed-outlook-weigh-on-prices/"
     }
    ]
   },
@@ -206,6 +280,33 @@
     {
      "titolo": "FXNX — Economic Calendar 30 December 2026",
      "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-spagna-inflazione",
+   "t": "2026-12-30T08:00:00Z",
+   "categoria": "macro",
+   "titolo": "Spagna, l'inflazione scende al 3,5%: merito dei carburanti",
+   "sottotitolo": "Dato sotto le attese (3,7%), ma l'inflazione di fondo resta ferma al 2,6%",
+   "testo": [
+    "Secondo la stima anticipata dell'istituto di statistica INE, a dicembre i prezzi in Spagna sono saliti del 3,5% su anno, contro il 4,0% di novembre e il 3,7% atteso (FXBrokerTrust). L'indice armonizzato europeo è sceso al 3,4% da 4,1%, e sul mese i prezzi sono calati dello 0,2%.",
+    "Il calo viene quasi tutto dall'energia: l'INE cita i prezzi più bassi di carburanti e lubrificanti, con un aiuto anche da elettricità e pacchetti vacanza (Olive Press). Il governo ha prorogato fino al 31 gennaio i tagli alle accise: 20 centesimi al litro sul gasolio e 15 sulla benzina.",
+    "L'inflazione di fondo, senza energia e alimentari freschi, resta invece al 2,6% per il secondo mese: lo stesso livello di gennaio, prima delle tensioni con l'Iran."
+   ],
+   "perche": "La BCE ha appena alzato i tassi al 2,75%: un'inflazione che scende solo per l'energia non basta a fermarla, ma riduce la pressione per un nuovo rialzo a febbraio e può pesare sull'euro, quindi sostenere il DXY.",
+   "livelli": [],
+   "asset": [
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "FXBrokerTrust — Spain inflation cools more than expected in December",
+     "url": "https://www.fxbrokertrust.com/insights/spain-inflation-cools-more-than-expected-in-december"
+    },
+    {
+     "titolo": "Olive Press — Spain's inflation rate falls to 3.5%",
+     "url": "https://www.theolivepress.es/spain-news/2026/12/30/spains-inflation-rate-falls-to-3-5-boosted-by-fuel-price-cuts/"
     }
    ]
   },
@@ -327,6 +428,32 @@
     {
      "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
      "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-broadcom-oracle",
+   "t": "2026-12-30T05:58:00Z",
+   "categoria": "azionario",
+   "titolo": "Broadcom presta a Oracle per vendere chip: anche i rivali di Nvidia fanno la banca",
+   "sottotitolo": "Fino a 15,7 miliardi di finanziamento per i chip su misura di OpenAI",
+   "testo": [
+    "Secondo The Information, ripreso da Bloomberg e Yahoo, Oracle potrebbe farsi prestare fino a 15,7 miliardi di dollari da Broadcom per comprare i chip su misura progettati per OpenAI. In pratica il fornitore finanzia il cliente che compra i suoi stessi chip.",
+    "È lo stesso schema che negli ultimi mesi ha fatto discutere su Nvidia, che finanzia clienti e partner dell'intelligenza artificiale. Prima dell'apertura Broadcom guadagnava circa l'1% e Oracle lo 0,6% (TradingKey)."
+   ],
+   "perche": "Il finanziamento circolare tiene alta la domanda di chip, ma aumenta il rischio se i ricavi dell'AI deludono: è uno dei temi che rendono nervoso il Nasdaq 100 a fine anno.",
+   "livelli": [],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "TradingKey (HK MoneyClub) — US stock futures edge higher ahead of Fed minutes",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/30/us-stock-futures-edge-higher-as-markets-await-fed-minutes-for-guidance/"
     }
    ]
   },
@@ -487,6 +614,32 @@
    ]
   },
   {
+   "id": "2026-12-30-urals-sconto",
+   "t": "2026-12-29T15:52:00Z",
+   "categoria": "materie",
+   "titolo": "Il petrolio russo vale 40 dollari meno del Brent: sconto record dal 2022",
+   "sottotitolo": "Urals a 50,22 dollari nel Baltico e sotto 49 nel Mar Nero",
+   "testo": [
+    "Secondo l'agenzia di prezzi Argus, ripresa da Meduza, lo sconto del petrolio russo Urals sul greggio del Mare del Nord ha superato i 40 dollari al barile per la prima volta dal 2022. I carichi dai porti del Baltico valgono 50,22 dollari, quelli di Novorossiysk 48,72, contro quasi 92 del riferimento.",
+    "Le cause: l'India compra meno petrolio russo da quando le navi sono tornate a passare da Hormuz e il greggio mediorientale è più conveniente; in più mancano petroliere e il maltempo nel Baltico fa salire i noli. Quartz, citando Bloomberg, parla dello sconto più ampio di sempre."
+   ],
+   "perche": "Il mercato del petrolio si sta dividendo in due: il barile russo non toglie offerta al resto del mondo, e questo aiuta a tenere il Brent sotto pressione insieme alle scorte USA.",
+   "livelli": [],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Meduza — Urals crude at steepest discount since 2022",
+     "url": "https://meduza.io/en/news/2026/12/29/russian-urals-crude-is-selling-at-its-steepest-discount-since-2022-more-than-40-a-barrel-below-benchmark-oil-prices"
+    },
+    {
+     "titolo": "Quartz — Russian oil sells at a record discount",
+     "url": "https://qz.com/russian-oil-record-discount-urals-below-50-barrel-122926"
+    }
+   ]
+  },
+  {
    "id": "2026-12-29-apertura-wall-street",
    "t": "2026-12-29T14:44:00Z",
    "categoria": "azionario",
@@ -520,6 +673,33 @@
     {
      "titolo": "Reuters (Yahoo Finance) — Wall St set for muted open as AI trade worries, rising yields dent sentiment",
      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-case-usa-ottobre",
+   "t": "2026-12-29T14:00:00Z",
+   "categoria": "macro",
+   "titolo": "Case USA, i prezzi scendono o salgono a seconda di chi li misura",
+   "sottotitolo": "FHFA −0,6% sul mese a ottobre, Case-Shiller +1,9% su anno",
+   "testo": [
+    "Due indici, due letture diverse. Per la FHFA a ottobre i prezzi delle case sono scesi dello 0,6% sul mese (+1,5% su anno); secondo alcuni analisti è il calo mensile più forte da marzo 2011. Il Case-Shiller nazionale è invece salito dell'1,9% su anno, contro il 2,1% di settembre (Calculated Risk).",
+    "Al netto dell'inflazione i prezzi calano da 17 mesi di fila. Le differenze tra città sono ampie: Chicago +6,5%, New York +5,3%, Seattle −2,8%. Il Case-Shiller è una media di tre mesi di compravendite, quindi arriva in ritardo; i mutui a 30 anni erano al 7,2% a fine ottobre."
+   ],
+   "perche": "Case che rallentano con i mutui oltre il 7% sono uno dei segnali che i rialzi Fed stanno facendo effetto: argomento per le colombe nei verbali di stasera.",
+   "livelli": [],
+   "asset": [
+    "DXY",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Calculated Risk — Case-Shiller national index +1.9% in October",
+     "url": "https://calculatedrisk.substack.com/p/case-shiller-national-house-price-2c6"
+    },
+    {
+     "titolo": "N Globe News — FHFA house prices fall 0.6% in October",
+     "url": "https://nglobenews.com/en/article/us-fhfa-house-prices-fall-october-case-shiller-2026-12-29/"
     }
    ]
   },
@@ -694,6 +874,37 @@
     {
      "titolo": "Invezz — STOXX 600 nears record high as energy and tech lead",
      "url": "https://invezz.com/news/2026/12/29/stoxx-600-nears-record-high-as-energy-and-tech-stocks-lead-europes-rally/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-banche-hacker",
+   "t": "2026-12-29T12:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Banche olandesi e belghe spengono i servizi online per paura degli hacker",
+   "sottotitolo": "NIBC, Ayvens, BNG e due banche belghe chiudono app e siti; nessuna violazione confermata",
+   "testo": [
+    "Tra il 28 e il 29 dicembre almeno cinque banche medio-piccole di Olanda e Belgio hanno chiuso o limitato l'accesso online. In Olanda NIBC, Ayvens Bank e BNG; in Belgio Nagelmackers e Degroof Petercam, che parlano di precauzione (Crypto Briefing). ING, ABN AMRO e Rabobank non risultano colpite.",
+    "BNG ha confermato un incidente di sicurezza la sera del 28 e ha spento il portale dei pagamenti; alcuni comuni hanno avvisato che i sussidi arriveranno in ritardo. Il 30 NIBC ha riaperto e poi richiuso il sito dei depositi (Secure.com). Il centro olandese per la cybersicurezza non ha trovato per ora legami tra i casi.",
+    "Reuters inserisce l'episodio in un'ondata di attacchi al settore finanziario: Maybank Singapore ha bloccato l'home banking dopo bonifici non autorizzati, Coinbase ha perso una piccola parte di liquidità aziendale e Nexi ha subito il furto di dati su circa 42.000 transazioni."
+   ],
+   "perche": "Insieme al furto di codice Gemini, spiega perché oggi i titoli di cybersicurezza guidano il Nasdaq: per ora è un tema di settore, non un rischio per l'intero mercato.",
+   "livelli": [],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (Claims Journal) — Global finance industry grapples with surge in cyberattacks",
+     "url": "https://www.claimsjournal.com/news/national/2026/12/29/342053.htm"
+    },
+    {
+     "titolo": "Secure.com — Dutch banks shut online services over cyber threats",
+     "url": "https://www.secure.com/news/dutch-banks-cyber-threats"
+    },
+    {
+     "titolo": "Crypto Briefing (cryptonews.net) — Dutch and Belgian banks shut online access",
+     "url": "https://cryptonews.net/news/security/33960494/"
     }
    ]
   },
