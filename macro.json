@@ -1,103 +1,142 @@
 {
  "data": "2026-12-30",
  "etichetta": "Mer 30 · Verbali Fed alle 20:00",
- "aggiornato": "2026-12-30T07:55:00Z",
- "titolo": "Oggi conta la sera: alle 20:00 i verbali Fed diranno quanto è sicuro il rialzo di gennaio; oro sotto 3.581,6 e dollaro a 106,8 restano il quadro di partenza.",
- "sintesi": "Ieri Wall Street ha chiuso in calo (S&P 500 −0,34%, Nasdaq −0,6%) dopo un'asta a 7 anni debolissima: 10 anni al 5,06%, dollaro ai massimi da 22 mesi e oro sul minimo. Nella notte l'Asia è mista: Hang Seng +1,1%, Nikkei +0,4%, ma Kospi −1,6% con Samsung e SK Hynix in calo; i future USA recuperano poco (NQ 28.097, ES 7.460,75 alle 08:33), l'oro ha fatto un nuovo minimo a 3.541,3 e poi è tornato a 3.570, lo yen si rafforza a 162,3 e il Brent scende sotto 89 dollari con le scorte USA in aumento. Gli swap prezzano quasi al 90% un rialzo Fed a gennaio (Bloomberg): oggi conta soprattutto la sera, con i verbali della riunione del 9 dicembre alle 20:00, dopo il Chicago PMI delle 15:45 e le scorte EIA delle 16:30. Le pagine del calendario Forex Factory e delle news di bedroomtrader non erano raggiungibili in questo giro (richiesta di accesso non approvata in tempo): calendario ricostruito da FXNX e Gotrade, temi coperti dalle fonti primarie.",
+ "aggiornato": "2026-12-30T13:55:00Z",
+ "titolo": "Nessun dato USA alle 14:30: dollaro su un nuovo massimo di giornata (106,94) e oro di nuovo sul minimo della notte; tutto rimandato ai verbali Fed delle 20:00.",
+ "sintesi": "Oggi alle 14:30 non c'erano dati USA: il primo numero è il Chicago PMI delle 15:45 (atteso 56,1 da 57,4), poi le scorte EIA alle 16:30 e i verbali Fed alle 20:00. Nella mattinata europea il dollaro si è rafforzato ancora (DXY a 106,90, massimo di giornata 106,94 alle 12:55) con il 10 anni USA intorno al 5,07%, e l'oro ha perso il rimbalzo della notte: il future è tornato a 3.544,6, a un passo dal minimo di 3.541,3. I future sugli indici restano in leggero rialzo (NQ 28.156, ES 7.464,75 alle 14:18, feed del sito) con il recupero dei titoli di cybersicurezza dopo il furto di codice Gemini ad Alphabet, mentre il petrolio cede oltre il 2% (Brent 87,36) per il forte aumento delle scorte USA stimato dall'API. Il mercato prezza all'85-90% un rialzo Fed a gennaio (CNBC, Bloomberg): i verbali diranno se è davvero deciso. Anche in questo giro le pagine del calendario Forex Factory e delle news di bedroomtrader non erano raggiungibili (richiesta di accesso non approvata in tempo); il dato effettivo dell'inflazione spagnola di dicembre non è stato verificato su fonte ufficiale e resta vuoto.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "ribassista · sotto 3.581,6, rimbalzo tecnico dal minimo della notte",
-   "nota": "Finché il future resta sotto 3.581,6 il quadro di ieri tiene; i verbali delle 20:00 sono il test: toni da falco spingono dollaro e rendimenti. Fonte prezzi: feed del sito (future CME), Bloomberg (swissinfo) e Reuters (AOL) per lo spot.",
-   "prezzo": "Future 3.570,2 alle 08:33 (feed del sito); notte 3.541,3–3.583,0. Spot 3.554–3.565 (Bloomberg, Reuters)",
-   "resistenze": [
-    "3.581,6–3.583 (ex minimo del 23/12 e massimo della notte)",
-    "3.604,5",
-    "3.637,7 (massimo di ieri)"
-   ],
+   "prezzo": "Future 3.544,6 alle 13:18 (feed del sito); giornata 3.541,3–3.583,0",
+   "direzione": "ribassista · rimbalzo della notte annullato, di nuovo sul minimo",
    "supporti": [
-    "3.550,2 (minimo di ieri)",
     "3.541,3 (minimo della notte)",
     "3.500 (tondo, stima)"
-   ]
+   ],
+   "resistenze": [
+    "3.550,2 (minimo di ieri, ora resistenza)",
+    "3.581,6–3.583 (massimo della notte)",
+    "3.604,5"
+   ],
+   "nota": "Il rimbalzo fino a 3.583 si è spento con il dollaro sui massimi e il 10 anni sopra il 5%. Una rottura di 3.541,3 prima dei verbali aprirebbe un nuovo minimo mensile. Fonte prezzi: feed del sito (future CME); PremarketDaily per lo spot (3.541,93 nella notte asiatica)."
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "neutrale · rimbalzo debole dopo due chiusure in calo",
-   "nota": "Chip asiatici deboli (SK Hynix −3,8%, Samsung −3%) a due giorni dalla legge sui chip verso la Cina; Reuters indica future Nasdaq +0,46% in Asia. Fonte prezzi: feed del sito.",
-   "prezzo": "Future 28.097,25 alle 08:33 (feed del sito, +0,3% circa da 28.009,5); notte 27.973,5–28.169,5",
-   "resistenze": [
-    "28.169,5 (massimo della notte)",
-    "28.262,25 (massimo di ieri)"
-   ],
+   "prezzo": "Future 28.156 alle 13:18 (feed del sito); giornata 27.973,5–28.172,25",
+   "direzione": "neutrale · leggero rialzo, sopra 28.000",
    "supporti": [
     "27.973,5 (minimo della notte)",
     "27.962,75 (minimo di ieri)",
     "27.800 (tondo, stima)"
-   ]
+   ],
+   "resistenze": [
+    "28.172,25 (massimo di giornata)",
+    "28.262,25 (massimo di ieri)"
+   ],
+   "nota": "Future Nasdaq 100 fra +0,3% e +0,5% secondo Yahoo e TradingKey alle 13:35; sostegno dai titoli di cybersicurezza, Alphabet debole. Fonte prezzi: feed del sito."
   },
   {
    "asset": "ES (S&P 500)",
+   "prezzo": "Future 7.464,75 alle 13:18 (feed del sito); giornata 7.446,5–7.471",
    "direzione": "neutrale · range stretto sotto i massimi di ieri",
-   "nota": "S&P 500 cash a 7.393,40, a circa il 5,5% dal record di ottobre (AP). Fonte prezzi: feed del sito.",
-   "prezzo": "Future 7.460,75 alle 08:33 (feed del sito, +0,1% da 7.452); notte 7.446,5–7.471",
-   "resistenze": [
-    "7.471 (massimo della notte)",
-    "7.488 (massimo di ieri)"
-   ],
    "supporti": [
     "7.446,5 (minimo della notte)",
     "7.438 (minimo di ieri)",
     "7.400 (tondo, stima)"
-   ]
+   ],
+   "resistenze": [
+    "7.471 (massimo della notte)",
+    "7.488 (massimo di ieri)"
+   ],
+   "nota": "Future S&P +0,1/+0,15% (TradingKey, Yahoo). S&P 500 cash a 7.393,40, circa il 5,4% sotto il record del 6 ottobre (PremarketDaily). Fonte prezzi: feed del sito."
   },
   {
    "asset": "DXY",
-   "direzione": "rialzista · fermo vicino ai massimi da 22 mesi",
-   "nota": "Yen più forte (162,30–162,36), euro fermo a 1,0627 (Reuters, AP); il dollaro sale di oltre l'8% nel 2026 (Reuters). Fonte prezzi DXY: feed del sito.",
-   "prezzo": "106,80 alle 08:33 (feed del sito); notte 106,73–106,84",
-   "resistenze": [
-    "106,84 (massimo della notte)",
-    "107,00 (tondo, stima)"
-   ],
+   "prezzo": "106,90 alle 13:18 (feed del sito); giornata 106,70–106,94",
+   "direzione": "rialzista · nuovo massimo di giornata, vicino ai massimi da 22 mesi",
    "supporti": [
-    "106,73 (minimo della notte)",
+    "106,70 (minimo della notte)",
     "106,51",
     "106,27 (minimo di ieri)"
-   ]
+   ],
+   "resistenze": [
+    "106,94 (massimo di giornata, 12:55)",
+    "107,00 (tondo, stima)"
+   ],
+   "nota": "Il recupero dello yen della notte non ha fermato il dollaro; 10 anni USA 5,078% e 2 anni 4,87% nella notte (PremarketDaily, dati CNBC). Fonte prezzi DXY: feed del sito."
   }
  ],
  "scenari": [
   {
    "casi": [
     {
-     "condizione": "Diversi membri aperti a 50 pb o largo consenso per un rialzo già a gennaio, timori sull'inflazione (PCE core 3,4%)",
-     "effetto": "10 anni sopra 5,10%, DXY sopra 106,84 verso 107; oro sotto 3.541,3 verso 3.500 (future); NQ sotto 27.962,75 verso 27.800; ES sotto 7.438 verso 7.400",
+     "tipo": "caldo",
      "nome": "Verbali da falco",
-     "prob": "~35% (stima)",
-     "tipo": "caldo"
+     "condizione": "Diversi membri aperti a 50 pb o largo consenso per un rialzo già a gennaio, timori sull'inflazione (PCE core 3,4%)",
+     "effetto": "10 anni sopra 5,10%, DXY sopra 106,94 verso 107; oro sotto 3.541,3 verso 3.500 (future); NQ sotto 27.962,75 verso 27.800; ES sotto 7.438 verso 7.400",
+     "prob": "~35% (stima)"
     },
     {
-     "condizione": "Rialzo di gennaio indicato come probabile ma legato ai dati, nessuna sorpresa sulla mossa più ampia",
-     "effetto": "Prima candela spesso falsa, poi ritorno ai livelli della giornata: oro fra 3.541 e 3.583, NQ fra 27.973 e 28.170, ES fra 7.446 e 7.471",
+     "tipo": "linea",
      "nome": "Conferma di quanto già prezzato",
-     "prob": "~45% (stima)",
-     "tipo": "linea"
+     "condizione": "Rialzo di gennaio indicato come probabile ma legato ai dati, nessuna sorpresa sulla mossa più ampia",
+     "effetto": "Prima candela spesso falsa, poi ritorno ai livelli della giornata: oro fra 3.541 e 3.583, NQ fra 27.973 e 28.172, ES fra 7.446 e 7.471",
+     "prob": "~45% (stima)"
     },
     {
-     "condizione": "Diversi membri preoccupati per lavoro e crescita, rialzo di gennaio non scontato",
-     "effetto": "DXY sotto 106,51; oro sopra 3.583 verso 3.604,5–3.637,7 (future); NQ sopra 28.169,5 verso 28.262; ES sopra 7.471 verso 7.488",
+     "tipo": "freddo",
      "nome": "Verbali più prudenti",
-     "prob": "~20% (stima)",
-     "tipo": "freddo"
+     "condizione": "Diversi membri preoccupati per lavoro e crescita, rialzo di gennaio non scontato",
+     "effetto": "DXY sotto 106,70 verso 106,51; oro sopra 3.550,2 e poi 3.583 verso 3.604,5 (future), con possibile ricopertura veloce dato che è sul minimo; NQ sopra 28.172 verso 28.262; ES sopra 7.471 verso 7.488",
+     "prob": "~20% (stima)"
     }
    ],
-   "contesto": "Il 9 dicembre la Fed ha alzato i tassi di 25 pb al 4,00–4,25% all'unanimità e ha indicato altri rialzi nel 2027. Il mercato prezza quasi al 90% un altro rialzo a gennaio (swap, Bloomberg). Da guardare: quanti volevano una mossa più ampia, quanto sostegno c'è per gennaio e se c'è preoccupazione per l'economia dopo i −6.000 posti di novembre (Gotrade, AP).",
+   "contesto": "Il 9 dicembre la Fed ha alzato i tassi di 25 pb al 4,00–4,25% all'unanimità; la mediana dei punti indica altri due rialzi nel 2027 e 8 membri su 19 ne vedono tre (TradingKey). Il mercato prezza all'85% (CNBC) o quasi al 90% (Bloomberg) un rialzo a gennaio. Da guardare: quanti volevano una mossa più ampia, quanto sostegno c'è per gennaio e se c'è preoccupazione per l'economia dopo i −6.000 posti di novembre. Si arriva ai verbali con dollaro sul massimo di giornata e oro sul minimo della notte: il quadro da falco è già in buona parte nei prezzi.",
    "quando": "20:00 (finestra senza ordini 19:45–20:15)",
    "titolo": "Verbali Fed della riunione dell'8-9 dicembre"
   }
  ],
  "news": [
+  {
+   "ora": "14:18",
+   "titolo": "Feed: DXY su un nuovo massimo di giornata a 106,94 (12:55), ora 106,90; oro future tornato a 3.544,6 vicino al minimo della notte (3.541,3); NQ 28.156, ES 7.464,75; VIX 15,58",
+   "fonte": "Feed prezzi del sito"
+  },
+  {
+   "ora": "13:39",
+   "titolo": "Future Nasdaq 100 +0,5%, S&P 500 +0,15%, Dow poco sopra la parità; Chicago PMI atteso a 56 da 57,4; nessuna trimestrale di rilievo oggi",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "ora": "13:39",
+   "titolo": "Bitcoin a 48.652 dollari (+0,7%)",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "ora": "13:35",
+   "titolo": "Cybersicurezza in rialzo prima dell'apertura: CrowdStrike e Palo Alto oltre +3%, Fortinet +2,8%; Alphabet −0,5% dopo il furto di parte del codice di due modelli Gemini 4",
+   "fonte": "TradingKey (HK MoneyClub)"
+  },
+  {
+   "ora": "13:35",
+   "titolo": "Broadcom +1%, Oracle +0,6% prima dell'apertura sul possibile prestito fino a 15,7 miliardi per i chip su misura di OpenAI",
+   "fonte": "TradingKey (HK MoneyClub)"
+  },
+  {
+   "ora": "11:02",
+   "titolo": "Treasury: 10 anni al 5,07% in chiusura ieri e 5,078% stanotte, 30 anni 5,47%, 2 anni 4,87%; CNBC: 85% di probabilità di un rialzo Fed a gennaio",
+   "fonte": "PremarketDaily (dati CNBC, FRED)"
+  },
+  {
+   "ora": "10:56",
+   "titolo": "Petrolio −2,3%: Brent 87,36, WTI 77,13; l'API stima scorte USA +8,5 milioni di barili contro attese di un calo di 525.000",
+   "fonte": "PrimeXBT (Reuters)"
+  },
+  {
+   "ora": "05:35",
+   "titolo": "Due metaniere hanno cambiato rotta martedì dopo l'azione militare USA a Cuba (dati di tracciamento navale)",
+   "fonte": "Free Press Journal"
+  },
   {
    "fonte": "FinancialJuice",
    "ora": "07:58",
@@ -192,7 +231,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Verbali oggi alle 20:00. Swap quasi al 90% per un rialzo a gennaio (Bloomberg); PCE core di novembre 3,4% a/a (BEA via Gotrade). Asta a 7 anni debole ieri, 10 anni 5,06%.",
+   "nota": "Verbali oggi alle 20:00. Rialzo a gennaio prezzato all'85% (CNBC) o quasi al 90% (Bloomberg); dot plot con altri due rialzi nel 2027. 10 anni 5,07%, 2 anni 4,87% (PremarketDaily).",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre all'unanimità, altri rialzi nelle proiezioni 2027"
@@ -285,6 +324,26 @@
   {
    "titolo": "Radar Mercati — feed prezzi (future CME, DXY)",
    "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+  },
+  {
+   "titolo": "TradingKey (HK MoneyClub) — US stock futures edge higher as markets await Fed minutes",
+   "url": "https://www.hkmoneyclub.com/en/2026/12/30/us-stock-futures-edge-higher-as-markets-await-fed-minutes-for-guidance/"
+  },
+  {
+   "titolo": "PremarketDaily — Fed minutes due with 10-year yield above 5%",
+   "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  },
+  {
+   "titolo": "PrimeXBT (Reuters) — Oil falls more than 2% as US inventory rise outweighs Houthi strikes",
+   "url": "https://primexbt.com/news/oil-falls-more-than-2-as-us-inventory-rise-outweighs-houthi-strikes/"
+  },
+  {
+   "titolo": "Free Press Journal — Crude oil prices fall over 1% as US inventories rise",
+   "url": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-1-as-us-inventories-rise-markets-shrug-off-saudi-attacks-cuba-tensions"
   }
  ]
 }

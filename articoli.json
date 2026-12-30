@@ -1,40 +1,211 @@
 {
- "aggiornato": "2026-12-30T07:56:34Z",
+ "aggiornato": "2026-12-30T13:58:00Z",
  "articoli": [
   {
-   "id": "2026-12-30-oro-minimo-notte",
-   "t": "2026-12-30T07:33:00Z",
-   "categoria": "materie",
-   "titolo": "Oro, nuovo minimo nella notte a 3.541 e poi rimbalzo",
-   "sottotitolo": "Il future torna verso 3.570 ma resta sotto la soglia rotta ieri",
+   "id": "2026-12-30-bitcoin-48mila",
+   "t": "2026-12-30T12:39:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin risale verso 48.650 dollari, ma resta lontano dal picco di Natale",
+   "sottotitolo": "+0,7% nel pomeriggio europeo dopo il −0,4% della notte",
    "testo": [
-    "Dopo la chiusura sul minimo di ieri, il future dell'oro ha toccato 3.541,3 nella notte, sotto il minimo di martedì (3.550,2), ed è poi risalito fino a 3.583 prima di assestarsi a 3.570,2 alle 08:33 (feed del sito). Lo spot è salito dello 0,3% a 3.554,39 secondo Bloomberg e dello 0,65% a 3.564,62 secondo Reuters.",
-    "Il rimbalzo arriva con un dollaro fermo e uno yen più forte, ma il quadro di fondo non è cambiato: rendimenti USA sopra il 5% e attese di altri rialzi Fed. Nel 2026 l'oro perde circa il 18% dal record di 5.626 dollari (FinScans)."
+    "Dopo una notte debole (47.889 dollari, −0,4%, secondo Bloomberg), bitcoin è risalito a 48.652 dollari (+0,7%) nel primo pomeriggio europeo (Yahoo Finance). Lunedì era sceso a 47.646, circa il 6% sotto il picco di Natale a 50.681 (CoinTurk).",
+    "Il clima resta difficile per gli asset più rischiosi: rendimenti USA sopra il 5%, dollaro forte e attese di altri rialzi Fed. Lunedì Strategy ha comunicato di aver usato la liquidità per ricomprare azioni privilegiate invece di comprare bitcoin (SEC, modulo 8-K)."
    ],
-   "perche": "L'area 3.581,6–3.583 è il primo vero test: sopra torna il range di ieri, sotto resta la pressione. Stasera i verbali Fed possono decidere la direzione.",
+   "perche": "Bitcoin si muove spesso con il Nasdaq: stasera i verbali Fed contano anche per le crypto.",
    "livelli": [
-    "Supporti: 3.550,2 e 3.541,3 (future, feed del sito); 3.500 (tondo, stima)",
-    "Resistenze: 3.581,6–3.583, 3.604,5, 3.637,7 (future, feed del sito)"
+    "48.000 (soglia psicologica), 50.681 (picco di Natale) sopra; 47.646 (minimo di lunedì) sotto"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
+     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+    },
+    {
+     "titolo": "CoinTurk — Bitcoin falls 6% from Christmas peak",
+     "url": "https://en.coin-turk.com/bitcoin-falls-6yuzde-from-christmas-peak-as-geopolitical-tensions-rise/"
+    },
+    {
+     "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-cybersicurezza-gemini",
+   "t": "2026-12-30T12:35:00Z",
+   "categoria": "azionario",
+   "titolo": "Cybersicurezza in rialzo prima dell'apertura dopo il furto di codice ad Alphabet",
+   "sottotitolo": "CrowdStrike e Palo Alto oltre +3%, Alphabet −0,5%; future Nasdaq in lieve rialzo",
+   "testo": [
+    "I titoli della sicurezza informatica sono i più forti del pre-mercato: CrowdStrike e Palo Alto Networks salgono di oltre il 3% e Fortinet del 2,8% circa (TradingKey). La spinta arriva dopo che Alphabet ha comunicato che degli hacker hanno ottenuto parte del codice di due modelli Gemini 4; il titolo Google cede circa lo 0,5%.",
+    "Bene anche i chip: Broadcom +1%, AMD, Intel e Nvidia in leggero rialzo, Oracle +0,6% sulla notizia del possibile prestito fino a 15,7 miliardi da Broadcom per comprare chip su misura di OpenAI (The Information, via TradingKey). I future sul Nasdaq 100 salgono fra lo 0,3% e lo 0,5%, quelli sull'S&P 500 dello 0,1–0,15% (TradingKey, Yahoo Finance). Oggi non ci sono trimestrali di rilievo."
+   ],
+   "perche": "Dopo due chiusure in calo il Nasdaq prova a rimbalzare, ma con volumi di fine anno e i verbali Fed in serata il movimento può essere fragile.",
+   "livelli": [
+    "NQ future: 27.973,5 (minimo della notte), 28.172,25 (massimo di giornata), 28.262,25 (massimo di ieri), feed del sito"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "TradingKey (HK MoneyClub) — US stock futures edge higher as markets await Fed minutes",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/30/us-stock-futures-edge-higher-as-markets-await-fed-minutes-for-guidance/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-chicago-pmi-attese",
+   "t": "2026-12-30T12:35:00Z",
+   "categoria": "macro",
+   "titolo": "Nessun dato USA alle 14:30: il primo numero è il Chicago PMI delle 15:45",
+   "sottotitolo": "Atteso in calo a 56 da 57,4; poi scorte EIA alle 16:30 e verbali Fed alle 20:00",
+   "testo": [
+    "Oggi la sessione americana non ha dati alle 14:30. Il primo numero è l'indice PMI di Chicago di dicembre alle 15:45 italiane, quasi insieme all'apertura di Wall Street: Yahoo Finance indica un'attesa di 56 dopo il 57,4 di novembre, sopra la soglia di 50 che separa crescita e contrazione.",
+    "Alle 16:30 arrivano le scorte di petrolio EIA, dopo che la stima API ha indicato un aumento di 8,5 milioni di barili (Reuters), e alle 20:00 i verbali della riunione Fed di dicembre. Domani la Borsa USA è aperta tutto il giorno, venerdì 1 gennaio è chiusa (Yahoo Finance)."
+   ],
+   "perche": "Il Chicago PMI esce mentre aprono gli indici: un dato molto diverso dalle attese può amplificare la prima mezz'ora, ma la direzione della giornata dipende dai verbali.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "PrimeXBT (Reuters) — Oil falls more than 2% as US inventory rise outweighs Houthi strikes",
+     "url": "https://primexbt.com/news/oil-falls-more-than-2-as-us-inventory-rise-outweighs-houthi-strikes/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-oro-minimo-notte",
+   "t": "2026-12-30T12:18:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, il rimbalzo della notte si spegne: di nuovo vicino al minimo",
+   "sottotitolo": "Il future torna a 3.544,6 con il dollaro sul massimo di giornata",
+   "testo": [
+    "Nella notte il future dell'oro aveva toccato 3.541,3, sotto il minimo di martedì (3.550,2), ed era poi risalito fino a 3.583. In mattinata il rimbalzo si è esaurito: alle 13:18 italiane il future era a 3.544,6, a pochi dollari dal minimo della notte (feed del sito). Lo spot era intorno a 3.541,9 nelle prime ore asiatiche (PremarketDaily).",
+    "A pesare sono il dollaro, salito fino a 106,94 sul DXY, e i rendimenti USA: il 10 anni è sopra il 5% e il mercato prezza all'85% un rialzo Fed a gennaio (CNBC via PremarketDaily). Nel 2026 l'oro perde circa il 18% dal record di 5.626 dollari (FinScans)."
+   ],
+   "perche": "Sotto 3.541,3 il future farebbe un nuovo minimo prima ancora dei verbali Fed delle 20:00; con l'oro già sul minimo, un tono meno aggressivo della Fed potrebbe invece provocare una ricopertura veloce.",
+   "livelli": [
+    "Supporti: 3.541,3 (minimo della notte, feed del sito); 3.500 (tondo, stima)",
+    "Resistenze: 3.550,2, 3.581,6–3.583, 3.604,5 (future, feed del sito)"
    ],
    "asset": [
     "XAUUSD"
    ],
    "fonti": [
     {
-     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
-     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
+     "titolo": "Radar Mercati — feed prezzi",
+     "url": "https://putenjichain-a11y.github.io/radar-mercati/"
     },
     {
-     "titolo": "Reuters (AOL) — Asia shares stumble",
-     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
+     "titolo": "PremarketDaily — Fed minutes due with 10-year yield above 5%",
+     "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
     },
     {
      "titolo": "FinScans — Gold sinks 1.33% to $3,555",
      "url": "https://finscans.com/news/2026/12/29/gold-sinks-133-to-3555-as-precious-metals-face-sharp-2026"
-    },
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-dollaro-massimo-giornata",
+   "t": "2026-12-30T11:55:00Z",
+   "categoria": "tassi",
+   "titolo": "Dollaro su un nuovo massimo di giornata a 106,94, 10 anni sopra il 5%",
+   "sottotitolo": "Il recupero dello yen della notte non ferma il biglietto verde prima dei verbali",
+   "testo": [
+    "Il DXY ha toccato 106,94 alle 12:55 italiane, nuovo massimo della giornata, e alle 13:18 era a 106,90 (feed del sito); il dollaro resta vicino ai massimi da 22 mesi (Yahoo Finance). Il rafforzamento dello yen visto nella notte in Asia non ha cambiato il quadro.",
+    "Sotto il dollaro ci sono i rendimenti: il 10 anni ha chiuso ieri al 5,07% e nella notte era al 5,078%, il 30 anni al 5,47% e il 2 anni al 4,87%, vicino ai massimi dell'anno (PremarketDaily su dati CNBC; TradingKey). Secondo CNBC il mercato prezza all'85% un rialzo Fed di un quarto di punto a gennaio."
+   ],
+   "perche": "Dollaro e rendimenti alti sono il freno principale per oro e Nasdaq: se i verbali confermano un rialzo a gennaio, il DXY può puntare a 107; se lo mettono in dubbio, il primo a muoversi sarà proprio il dollaro.",
+   "livelli": [
+    "DXY: 106,94 (massimo di giornata), 107 (tondo, stima); 106,70 e 106,51 sotto (feed del sito)",
+    "10 anni USA: 5% (soglia), 5,10% (stima)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
     {
      "titolo": "Radar Mercati — feed prezzi",
      "url": "https://putenjichain-a11y.github.io/radar-mercati/"
+    },
+    {
+     "titolo": "PremarketDaily — Fed minutes due with 10-year yield above 5%",
+     "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 30 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+     "titolo": "TradingKey (HK MoneyClub) — US stock futures edge higher as markets await Fed minutes",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/30/us-stock-futures-edge-higher-as-markets-await-fed-minutes-for-guidance/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-30-petrolio-houthi",
+   "t": "2026-12-30T09:56:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio giù di oltre il 2%: le scorte USA pesano più degli attacchi Houthi",
+   "sottotitolo": "Brent a 87,36 dopo la stima API di +8,5 milioni di barili; nessuna conferma saudita dei danni",
+   "testo": [
+    "In mattinata il calo si è allargato: alle 10:56 italiane il Brent perdeva 2,01 dollari (−2,3%) a 87,36 e il WTI 1,80 dollari (−2,3%) a 77,13 (Reuters via PrimeXBT). Il motivo principale è la stima dell'API, che vede le scorte di greggio USA salite di 8,5 milioni di barili nella settimana al 25 dicembre, mentre gli analisti si aspettavano un calo di circa 525.000.",
+    "Gli Houthi dello Yemen hanno rivendicato attacchi a depositi di energia a Najran e Jazan, a una stazione di pompaggio di Aramco vicino a Yanbu e all'aeroporto di Abha, ma l'Arabia Saudita non li ha confermati (Anadolu). Anche l'effetto dell'azione militare USA a Cuba sui prezzi è durato poco; martedì due metaniere hanno cambiato rotta secondo i dati di tracciamento navale (Free Press Journal).",
+    "Alle 16:30 escono le scorte ufficiali EIA, che diranno se il dato API è confermato. Nel 2026 Brent e WTI restano comunque in rialzo di circa il 43% e il 34% (Reuters)."
+   ],
+   "perche": "Un petrolio in calo toglie un po' di pressione alle attese di inflazione e quindi ai rendimenti: oggi è uno dei pochi fattori che va contro il quadro da falco prima dei verbali Fed.",
+   "livelli": [
+    "Brent: 90 (soglia psicologica), 87,36 (area di metà mattina, Reuters)",
+    "WTI: 77,13 (area di metà mattina, Reuters)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "PrimeXBT (Reuters) — Oil falls more than 2% as US inventory rise outweighs Houthi strikes",
+     "url": "https://primexbt.com/news/oil-falls-more-than-2-as-us-inventory-rise-outweighs-houthi-strikes/"
+    },
+    {
+     "titolo": "Free Press Journal — Crude oil prices fall over 1% as US inventories rise",
+     "url": "https://www.freepressjournal.in/business/crude-oil-prices-fall-over-1-as-us-inventories-rise-markets-shrug-off-saudi-attacks-cuba-tensions"
+    },
+    {
+     "titolo": "Anadolu (aNews) — Yemen's Houthis claim 4 attacks on Saudi energy facilities",
+     "url": "https://www.anews.com.tr/middle-east/2026/12/30/yemens-houthis-claim-4-attacks-on-saudi-energy-facilities-airport"
+    },
+    {
+     "titolo": "FXNX — Economic Calendar 30 December 2026",
+     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
     }
    ]
   },
@@ -124,44 +295,6 @@
    ]
   },
   {
-   "id": "2026-12-30-petrolio-houthi",
-   "t": "2026-12-30T06:10:00Z",
-   "categoria": "materie",
-   "titolo": "Petrolio sotto 89 dollari nonostante gli attacchi rivendicati dagli Houthi",
-   "sottotitolo": "Pesano le scorte USA in aumento; nessuna conferma saudita dei danni",
-   "testo": [
-    "Il Brent è sceso intorno a 88,50 dollari (−1%) e il WTI a 78,11 dopo dati che indicano un aumento delle scorte di greggio negli Stati Uniti (Reuters). AP riporta cali più ampi, con Brent a 86,01 e WTI a 77,94 (−1,3%).",
-    "Gli Houthi dello Yemen hanno rivendicato quattro attacchi in Arabia Saudita: depositi di energia a Najran e nella provincia di Jazan, una stazione di pompaggio di Aramco a est di Yanbu e l'aeroporto di Abha. L'Arabia Saudita non ha confermato gli attacchi; la coalizione a guida saudita dice di aver distrutto impianti degli Houthi per missili e droni (Anadolu).",
-    "Oggi alle 16:30 escono le scorte settimanali EIA (la settimana scorsa +0,8 milioni di barili, FXNX)."
-   ],
-   "perche": "Il petrolio pesa sulle attese di inflazione e quindi sulla Fed: un calo del greggio toglie un po' di pressione ai rendimenti, mentre una conferma di danni in Arabia Saudita lo farebbe risalire in fretta.",
-   "livelli": [
-    "Brent: 90 dollari (soglia psicologica), 88,50 (area di stamattina, Reuters)"
-   ],
-   "asset": [
-    "XAUUSD",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "Reuters (AOL) — Asia shares stumble, dollar steady",
-     "url": "https://www.aol.com/articles/asia-shares-stumble-dollar-steady-013048000.html"
-    },
-    {
-     "titolo": "AP (ClickOrlando) — Asian shares are mixed",
-     "url": "https://www.clickorlando.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
-    },
-    {
-     "titolo": "Anadolu (aNews) — Yemen's Houthis claim 4 attacks on Saudi energy facilities",
-     "url": "https://www.anews.com.tr/middle-east/2026/12/30/yemens-houthis-claim-4-attacks-on-saudi-energy-facilities-airport"
-    },
-    {
-     "titolo": "FXNX — Economic Calendar 30 December 2026",
-     "url": "https://fxnx.com/en/blog/economic-calendar-wednesday-30-december-2026-usd-fomc"
-    }
-   ]
-  },
-  {
    "id": "2026-12-30-cuba-onu",
    "t": "2026-12-30T06:10:00Z",
    "categoria": "macro",
@@ -194,38 +327,6 @@
     {
      "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
      "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-30-bitcoin-48mila",
-   "t": "2026-12-30T05:58:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin fermo sotto 48.000 dollari nell'ultima settimana dell'anno",
-   "sottotitolo": "−0,4% nella notte, lontano dal picco di Natale",
-   "testo": [
-    "Bitcoin scambia a 47.889 dollari (−0,4%) ed ether a 1.542 (+0,2%) secondo Bloomberg. Lunedì era sceso a 47.646, circa il 6% sotto il picco di Natale a 50.681 (CoinTurk).",
-    "Il clima resta difficile per gli asset più rischiosi: rendimenti USA sopra il 5%, dollaro forte e attese di altri rialzi Fed. Lunedì Strategy ha comunicato di aver usato la liquidità per ricomprare azioni privilegiate invece di comprare bitcoin (SEC, modulo 8-K)."
-   ],
-   "perche": "Bitcoin si muove spesso con il Nasdaq: stasera i verbali Fed contano anche per le crypto.",
-   "livelli": [
-    "48.000 e 50.681 (picco di Natale) sopra; 47.646 (minimo di lunedì) sotto"
-   ],
-   "asset": [
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Bloomberg (swissinfo) — Stocks fluctuate as 2026 nears end",
-     "url": "https://www.swissinfo.ch/eng/stocks-fluctuate-as-2026-nears-end,-yen-advances:-markets-wrap/92612489"
-    },
-    {
-     "titolo": "CoinTurk — Bitcoin falls 6% from Christmas peak",
-     "url": "https://en.coin-turk.com/bitcoin-falls-6yuzde-from-christmas-peak-as-geopolitical-tensions-rise/"
-    },
-    {
-     "titolo": "SEC — Strategy Inc, Form 8-K del 28 dicembre 2026",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
     }
    ]
   },
