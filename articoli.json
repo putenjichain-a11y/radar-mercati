@@ -1,18 +1,18 @@
 {
- "aggiornato": "2026-12-31T07:58:22Z",
+ "aggiornato": "2026-12-31T13:58:00Z",
  "articoli": [
   {
    "id": "2026-12-31-sussidi-capodanno",
-   "t": "2026-12-31T07:30:00Z",
+   "t": "2026-12-31T13:30:00Z",
    "categoria": "macro",
-   "titolo": "San Silvestro: un solo dato USA, i sussidi delle 14:30, e Borse a orario ridotto",
-   "sottotitolo": "Attese 188–189 mila richieste da 181 mila; domani mercati chiusi",
+   "titolo": "Sussidi USA a 188 mila, esattamente come atteso, nel giorno di San Silvestro",
+   "sottotitolo": "Settimana precedente rivista a 182 mila; continuative a 1,637 milioni",
    "testo": [
-    "L'unico dato importante della giornata sono le richieste settimanali di sussidi di disoccupazione negli Stati Uniti, alle 14:30 italiane: le attese sono fra 188 e 189 mila, da 181 mila della settimana precedente (NDFX).",
-    "Il calendario è ridotto anche dalle festività: Milano, Francoforte e Zurigo sono chiuse, così come Tokyo e Seul; Londra lavora mezza giornata e il mercato dei titoli di Stato USA chiude in anticipo alle 20:00 italiane, mentre Wall Street resta aperta fino alle 22:00 (NDFX, investingLive). Domani, 1° gennaio, i mercati sono chiusi quasi ovunque.",
-    "Il 1° gennaio entrano in vigore anche il dazio USA del 15% sul rame raffinato e la legge sui chip verso la Cina. La prossima settimana arrivano i dati più pesanti sul lavoro USA: JOLTS martedì 5 e rapporto sull'occupazione venerdì 8 gennaio."
+    "Le richieste settimanali di sussidi di disoccupazione negli Stati Uniti sono state 188.000, esattamente come previsto, in aumento di 6.000 rispetto ai 182.000 della settimana precedente (dato rivisto da 181.000). Le richieste continuative sono scese di 1.000 a 1,637 milioni (Dipartimento del Lavoro, via Bloomingbit).",
+    "Il dato conferma un mercato del lavoro ancora solido e non cambia le attese su un rialzo della Fed a gennaio. La giornata è guidata invece dal petrolio, salito di oltre il 5% sulle voci di nuovi attacchi USA all'Iran.",
+    "Il calendario resta ridotto dalle festività: Milano, Francoforte e Zurigo chiuse, Londra a mezza giornata, Treasury chiusi alle 20:00 italiane e Wall Street aperta fino alle 22:00. Domani mercati chiusi; la prossima settimana JOLTS martedì 5 e rapporto sull'occupazione venerdì 8 gennaio."
    ],
-   "perche": "Con poca liquidità anche un dato di impatto medio come i sussidi può dare una candela ampia: è il primo test per dollaro e oro dopo i verbali Fed. Il rapporto sull'occupazione dell'8 gennaio sarà decisivo per il rialzo Fed di fine mese.",
+   "perche": "Un dato in linea toglie un motivo di volatilità: oggi contano petrolio, rendimenti e flussi di fine anno. Il rapporto sull'occupazione dell'8 gennaio sarà decisivo per il rialzo Fed di fine mese.",
    "livelli": [
     "DXY: 107,00 (sopra) e 106,70 (sotto) come riferimenti alla pubblicazione",
     "Oro: 3.600 (tondo, stima) e 3.530 (area di ieri sera)"
@@ -25,6 +25,10 @@
    ],
    "fonti": [
     {
+     "titolo": "Bloomingbit — US Initial Jobless Claims Match Forecast at 188,000",
+     "url": "https://en.bloomingbit.io/feed/news/127764"
+    },
+    {
      "titolo": "NDFX — China PMI & US Jobless Claims, 31 dicembre",
      "url": "https://www.ndfxbonus.com/china-pmi-us-jobless-claims-daily-market-update-dec-31-2026/"
     },
@@ -35,26 +39,99 @@
    ]
   },
   {
-   "id": "2026-12-31-future-san-silvestro",
-   "t": "2026-12-31T07:20:00Z",
-   "categoria": "azionario",
-   "titolo": "Future USA fermi nell'ultima seduta dell'anno, dopo tre giorni di calo",
-   "sottotitolo": "S&P 500 a +7,1% nel 2026; la media a 50 giorni scende sotto quella a 200",
+   "id": "2026-12-31-petrolio-iran",
+   "t": "2026-12-31T13:20:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio +5%: Trump valuta di tornare a colpire l'Iran",
+   "sottotitolo": "Brent a 89 dollari e WTI sopra 80 nell'ultimo giorno dell'anno",
    "testo": [
-    "Stamattina i future USA sono quasi immobili: Dow −24 punti, S&P 500 −0,08%, Nasdaq 100 −0,1% (IC Markets). Ieri Wall Street ha chiuso in calo per il terzo giorno, con S&P 500 a 7.331,42 (−0,84%) e Nasdaq 100 a 27.555,18 (−0,72%), appesantita da Nvidia, Meta e SpaceX (IC Markets, investingLive).",
-    "Da inizio anno l'S&P 500 guadagna il 7,1%, il Nasdaq il 6,4% e il Dow quasi il 4%. IC Markets segnala che la media mobile a 50 giorni dell'S&P 500 è scesa sotto quella a 200, il cosiddetto incrocio ribassista. Fuori orario si muovono i minerari dopo il dazio sul rame: Freeport +14,9% (StockAnalysis).",
-    "Fra le notizie aziendali, dpa-AFX riporta che Anthropic ha bloccato l'accesso ai modelli Claude ai dipendenti di SpaceX e Tesla, accusati di averne usato le risposte per addestrare Grok. In Asia, con Tokyo e Seul chiuse, Shanghai sale dello 0,15% e Hang Seng e ASX scendono (IC Markets)."
+    "Il petrolio sale di oltre il 5% nell'ultima seduta del 2026: alle 14:20 italiane il Brent era a 89 dollari (+5,5%) e il WTI a 80,73 (+5,7%), secondo Bloomberg.",
+    "La spinta arriva da un articolo del New York Times: il presidente Trump starebbe valutando un ritorno a grandi attacchi militari contro l'Iran, anche se una decisione finale non è stata presa. Sul mercato pesano anche gli attacchi rivendicati dagli Houthi contro l'Arabia Saudita, fra cui una stazione di pompaggio Aramco vicino a Yanbu (Reuters, via TipRanks).",
+    "Il rialzo del greggio si somma al dazio USA sul rame e spinge in alto i rendimenti, perché alimenta i timori sull'inflazione proprio mentre la Fed valuta un altro rialzo dei tassi a gennaio."
    ],
-   "perche": "Nell'ultima seduta dell'anno i volumi sono bassi e possono pesare i ribilanciamenti dei fondi: i movimenti possono essere ampi e poco significativi. L'incrocio ribassista delle medie è un segnale seguito da molti, ma non una previsione.",
+   "perche": "Petrolio caro vuol dire più inflazione attesa, rendimenti più alti e dollaro sostenuto: un mix che oggi pesa sugli indici. Per l'oro l'effetto è doppio: la tensione geopolitica aiuta, i rendimenti al 5,13% frenano.",
    "livelli": [
-    "S&P 500 cash: 7.300,64 (minimo di ieri) sotto, 7.393,40–7.401,70 sopra",
-    "Nasdaq 100 cash: 27.374,61 (minimo di ieri) sotto, 27.755,77–27.885,47 sopra"
+    "Brent: 89 dollari (livello di oggi, Bloomberg)",
+    "WTI: 80 dollari (soglia tonda, stima)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
+     "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "titolo": "TipRanks — Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5%",
+     "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-rendimenti-5",
+   "t": "2026-12-31T13:20:00Z",
+   "categoria": "tassi",
+   "titolo": "Il 10 anni USA sale al 5,13%: primo fine anno sopra il 5% dal 2001",
+   "sottotitolo": "Il petrolio spinge in alto i rendimenti, il dollaro resta forte",
+   "testo": [
+    "Il rendimento del Treasury a 10 anni sale di 6 punti base al 5,13% e si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001 (Bloomberg). Anche il gilt britannico a 10 anni sale di 7 punti base al 5,14%, mentre il Bund tedesco resta al 3,29%.",
+    "Il dollaro è stabile sull'indice Bloomberg e chiude il 2026 con un guadagno vicino al 6%; l'euro scende dello 0,2% a 1,0580 e il dollaro/yen è a 162,59. Il mercato dei Treasury chiude in anticipo, alle 20:00 italiane.",
+    "Sullo sfondo restano i verbali della Fed: il rialzo di dicembre è stato votato all'unanimità e la maggior parte dei membri si aspetta altre strette nel 2027."
+   ],
+   "perche": "Rendimenti sopra il 5% rendono più costoso tenere oro (che non paga interessi) e pesano sulle valutazioni dei titoli tecnologici. Un dollaro forte vicino a 107 sul DXY resta un freno per XAUUSD.",
+   "livelli": [
+    "DXY: 107,00–107,02 (massimo di ieri) e 106,70 (minimo di ieri)",
+    "10 anni USA: 5% (soglia tonda)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
+     "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-future-san-silvestro",
+   "t": "2026-12-31T13:14:00Z",
+   "categoria": "azionario",
+   "titolo": "Future USA in calo nell'ultima seduta dell'anno: pesano petrolio e rendimenti",
+   "sottotitolo": "Nasdaq 100 −0,7%, S&P 500 −0,5%: verso il quarto calo di fila",
+   "testo": [
+    "I future su Wall Street sono passati dalla calma del mattino al ribasso: alle 8:14 di New York (14:14 italiane) il Nasdaq 100 perdeva lo 0,7%, l'S&P 500 e il Dow lo 0,5% (Bloomberg). L'S&P 500 va verso il quarto calo consecutivo, ma resta in rialzo del 7,1% nel 2026.",
+    "A pesare sono il balzo del petrolio dopo le voci su nuovi attacchi all'Iran e il rendimento del 10 anni salito al 5,13%. Il VIX era a 17,97, in rialzo del 6,8% (Yahoo Finance).",
+    "Mercoledì l'S&P 500 aveva chiuso a 7.331,42 (−0,84%) e il Nasdaq 100 a 27.555,18 (−0,72%), terza seduta negativa di fila (investingLive). Secondo IC Markets la media mobile a 50 giorni dell'S&P è scesa sotto quella a 200."
+   ],
+   "perche": "Con volumi di fine anno molto bassi, la rottura dei minimi di ieri può essere veloce ma poco affidabile. L'apertura delle 15:30 dirà se il calo dei future regge.",
+   "livelli": [
+    "NQ (cash): 27.374,61 minimo di ieri, poi 27.000 (stima); sopra 27.555 chiusura di ieri",
+    "ES (cash): 7.300,64 minimo di ieri, poi 7.250 (stima); sopra 7.331 chiusura di ieri"
    ],
    "asset": [
     "NQ",
     "ES"
    ],
    "fonti": [
+    {
+     "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
+     "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 31 dicembre",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "titolo": "investingLive — Morning Kickstart, 31 dicembre",
+     "url": "https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/"
+    },
     {
      "titolo": "IC Markets — Stock Futures Steady as Wall Street Extends Losses, 31 dicembre",
      "url": "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/"
@@ -78,7 +155,8 @@
    "testo": [
     "Dopo il minimo da un mese toccato ieri con i verbali della Fed (spot fino a 3.513,57 dollari, il più basso dal 25 novembre, e chiusura a 3.526,40), l'oro ha recuperato nella notte. Il future COMEX segnava +1,5% a 3.585,80 dollari e lo spot intorno a 3.572 (+1,3%) in mattinata (Nation Press, dpa-AFX). Nella notte lo spot era ancora a 3.520,10 (FXBrokerTrust).",
     "Il rimbalzo arriva insieme al balzo del rame dopo il dazio USA e al rialzo del petrolio, mentre l'argento sale del 3,7% a 42,07 dollari. Il bilancio dell'anno resta però pesante: oro a circa −18%, il calo annuo più forte dal 2013, e oltre −37% dal record di gennaio; argento a quasi −44%, il peggior anno dal 1981 (Nation Press, FXBrokerTrust).",
-    "A pesare nel 2026 sono stati i due rialzi della Fed, il dollaro forte e i rendimenti saliti oltre il 5%: l'oro non paga interessi, quindi tassi più alti rendono più costoso tenerlo. Per il 2027 ING vede un recupero graduale verso una media di circa 4.200 dollari, senza nuovi record (FXBrokerTrust)."
+    "A pesare nel 2026 sono stati i due rialzi della Fed, il dollaro forte e i rendimenti saliti oltre il 5%: l'oro non paga interessi, quindi tassi più alti rendono più costoso tenerlo. Per il 2027 ING vede un recupero graduale verso una media di circa 4.200 dollari, senza nuovi record (FXBrokerTrust).",
+    "Aggiornamento delle 14:20: il rimbalzo si è ridotto. L'oro spot era a 3.553,73 dollari (+0,8%, Bloomberg), contro i 3.585,8 toccati dal future al mattino, frenato dal 10 anni USA al 5,13%."
    ],
    "perche": "Il rimbalzo è nato con poca liquidità e da fattori esterni (rame, petrolio): finché il dollaro resta vicino a 107 e la Fed è data all'85% per un rialzo a gennaio, il quadro di fondo resta contro l'oro.",
    "livelli": [
@@ -92,6 +170,10 @@
    ],
    "fonti": [
     {
+     "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
+     "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
      "titolo": "Nation Press — Gold set for worst year since 2013 on Fed hikes",
      "url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes"
     },
@@ -102,6 +184,39 @@
     {
      "titolo": "dpa-AFX/RTT (FinanzNachrichten) — European shares seen mixed at open",
      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494683-european-shares-seen-mixed-at-open-on-year-s-last-trading-day-020.htm"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bittensor",
+   "t": "2026-12-31T06:13:00Z",
+   "categoria": "crypto",
+   "titolo": "Bittensor ferma la rete dopo un furto da circa 39 milioni di dollari",
+   "sottotitolo": "TAO perde il 14%, mentre bitcoin torna sopra 50.000",
+   "testo": [
+    "La rete Bittensor ha sospeso le operazioni mercoledì dopo che dai conti degli utenti sono stati sottratti TAO per un valore stimato di 39 milioni di dollari. Il cofondatore Jacob Steeves ha detto che rimborserà personalmente gli utenti colpiti nelle prossime settimane (Cryptoticker).",
+    "Secondo la stessa fonte sono stati messi al sicuro 91.000 TAO, circa 14,3 milioni di dollari. Steeves attribuisce la falla a una tecnologia di prova di un altro fornitore; la causa non è stata confermata in modo indipendente. Il TAO quotava circa 154 dollari, il 14% in meno del giorno prima.",
+    "Il resto del mercato crypto va nella direzione opposta: bitcoin è salito del 4,2% a 50.888 dollari ed ether del 4,4% a 1.636 (Bloomberg), spinti dalla chiusura forzata delle posizioni corte."
+   ],
+   "perche": "Gli attacchi informatici restano un rischio per le crypto minori, ma oggi non hanno frenato bitcoin, che si muove in modo opposto agli indici USA.",
+   "livelli": [
+    "Bitcoin: 51.086 e 50.667 (area indicata da investingLive), 52.627 sopra"
+   ],
+   "asset": [
+    "BTC"
+   ],
+   "fonti": [
+    {
+     "titolo": "Cryptoticker — Crypto market December 31: short squeeze, Bittensor hack",
+     "url": "https://cryptoticker.io/en/crypto-market-december-31-2026"
+    },
+    {
+     "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
+     "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "titolo": "investingLive — Morning Kickstart, 31 dicembre",
+     "url": "https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/"
     }
    ]
   },

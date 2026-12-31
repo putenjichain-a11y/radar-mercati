@@ -1,255 +1,336 @@
 {
  "data": "2026-12-31",
- "etichetta": "Gio 31 · San Silvestro, dazio sul rame",
- "aggiornato": "2026-12-31T07:56:42Z",
- "titolo": "Ultimo giorno del 2026 con liquidità sottile: il dazio USA sul rame accende le materie prime, l'oro rimbalza verso 3.580 e l'unico dato è quello dei sussidi alle 14:30.",
- "sintesi": "Nella notte la Casa Bianca ha fissato un dazio del 15% sul rame raffinato dal 1° gennaio (30% dal 2028): rame a Londra +8% a 12.972 dollari, a New York +14% (Reuters, Investing.com). L'oro rimbalza dopo il minimo da un mese di ieri (future COMEX +1,5% a 3.585,8) ma chiude il peggior anno dal 2013; petrolio di nuovo su di oltre il 2% dopo l'allarme missili su Riyadh, bitcoin torna sopra 50.000. I future USA sono quasi fermi (Nasdaq 100 −0,1%), il dollaro resta vicino a 107 e il mercato dà all'85% un rialzo Fed a gennaio. Oggi conta solo il dato sui sussidi delle 14:30, con Milano e Francoforte chiuse, Londra a mezza giornata e Treasury chiusi alle 20:00: volumi bassi, movimenti facili da esagerare. Nota fonti: il calendario Forex Factory e la pagina news di bedroomtrader non sono stati raggiungibili in questo giro (calendario ricostruito da IC Markets, NDFX e investingLive); feed future del sito fermo dalle 17:18 di ieri.",
+ "etichetta": "Gio 31 · San Silvestro, petrolio su con l'Iran",
+ "aggiornato": "2026-12-31T13:54:00Z",
+ "titolo": "Sussidi in linea (188 mila), ma la giornata la decide il petrolio: Brent +5,5% sulle voci di nuovi attacchi USA all'Iran, rendimenti al 5,13% e future in calo prima dell'ultima apertura dell'anno.",
+ "sintesi": "Alle 14:30 i sussidi di disoccupazione USA sono usciti a 188.000, esattamente come atteso (precedente rivisto a 182.000; continuative 1,637 milioni): dato neutro, mercato del lavoro ancora solido. A muovere i mercati è il petrolio: Brent +5,5% a 89 dollari dopo che il New York Times ha scritto che Trump valuta di tornare a colpire l'Iran (decisione non ancora presa), con il 10 anni USA al 5,13% e i future in calo (Nasdaq 100 −0,7%, S&P 500 −0,5%, Bloomberg). L'oro tiene un +0,8% a 3.554 ma ha restituito parte del rimbalzo del mattino; il rame a New York è salito fino al 18% sul dazio, bitcoin sopra 50.800. Ora conta l'apertura di New York alle 15:30 in un mercato sottile, con i Treasury che chiudono alle 20:00. Nota fonti: il calendario Forex Factory e la pagina news di bedroomtrader non sono stati raggiungibili neanche in questo giro (permesso di lettura non concesso); livelli dalle fonti web citate.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "prezzo": "Future COMEX 3.585,80 (+1,5%) e spot intorno a 3.572 (+1,3%) in mattinata (Nation Press, dpa-AFX); spot era 3.520,10 alle 00:49",
-   "direzione": "neutrale · rimbalzo tecnico dentro un trend ribassista",
+   "direzione": "neutrale · il rimbalzo si sgonfia sotto 3.600",
+   "nota": "Petrolio e tensione sull'Iran danno supporto, ma il 10 anni al 5,13% e il dollaro forte frenano: dal mattino l'oro ha perso circa 20 dollari. Sussidi in linea, nessuna spinta dal dato. Livelli da fonti web (Bloomberg, investingLive, USA Today).",
+   "prezzo": "Spot 3.553,7 (+0,8%) alle 14:20 (Bloomberg via Swissinfo); 3.553,9 alle 14:11 (investingLive); future COMEX era 3.585,8 al mattino",
+   "resistenze": [
+    "3.572–3.586 (massimi del mattino, spot e future)",
+    "3.600 (tondo, stima)",
+    "3.663 (massimo future del 30)"
+   ],
    "supporti": [
     "3.528–3.530 (area di ieri sera)",
-    "3.513,6 (minimo spot di ieri, il più basso dal 25 novembre)",
+    "3.521,4 (chiusura di ieri, USA Today/Yahoo)",
+    "3.513,6 (minimo di ieri, il più basso dal 25 novembre)",
     "3.500 (tondo, stima)"
-   ],
-   "resistenze": [
-    "3.600 (tondo, stima)",
-    "3.663 (massimo future del 30, feed del sito)",
-    "3.700–3.750 (resistenza indicata da Nation Press)"
-   ],
-   "nota": "Il rimbalzo arriva con il rame alle stelle e il petrolio in rialzo, ma tassi al 5% e dollaro vicino a 107 restano contro. Anno a −18% circa (Nation Press, FXBrokerTrust). Livelli da fonti web: feed future del sito fermo dalle 17:18 del 30."
+   ]
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "prezzo": "Future −0,1% stamattina (IC Markets); cash ieri 27.555,18 (−0,72%)",
-   "direzione": "ribassista · tre cali di fila, notte senza spinta",
-   "supporti": [
-    "27.374,61 (minimo di ieri, cash)",
-    "27.000 (tondo, stima)"
-   ],
+   "direzione": "ribassista · verso il quarto calo di fila, petrolio e rendimenti contro",
+   "nota": "Livelli sul cash: nessun feed future verificato in questo giro. Ultimo giorno dell'anno, volumi bassi e possibili ribilanciamenti: rotture del minimo di ieri da confermare dopo le 15:30.",
+   "prezzo": "Future −0,7% alle 14:14 (Bloomberg); apertura implicita del cash circa −178 punti (investingLive, 14:11); cash ieri 27.555,18",
    "resistenze": [
+    "27.555,18 (chiusura di ieri, cash)",
     "27.755,77 (chiusura del 29, cash)",
     "27.885,47 (massimo di ieri, cash)"
    ],
-   "nota": "Livelli sul cash (feed future fermo dalle 17:18 di ieri, ultimo dato 27.900). Ultimo giorno dell'anno: possibili ribilanciamenti e volumi bassi. Da guardare i minerari (Freeport +14,9% fuori orario, StockAnalysis)."
+   "supporti": [
+    "27.374,61 (minimo di ieri, cash: l'apertura implicita è proprio lì)",
+    "27.000 (tondo, stima)"
+   ]
   },
   {
    "asset": "ES (S&P 500)",
-   "prezzo": "Future −0,08% stamattina (IC Markets); cash ieri 7.331,42 (−0,84%)",
-   "direzione": "ribassista · media a 50 giorni scesa sotto quella a 200 (incrocio ribassista)",
-   "supporti": [
-    "7.300,64 (minimo di ieri, cash)",
-    "7.250 (stima)"
-   ],
+   "direzione": "ribassista · media a 50 giorni sotto quella a 200, verso il quarto calo di fila",
+   "nota": "Livelli sul cash (IC Markets, investingLive). S&P 500 a +7,1% nel 2026 (TipRanks). VIX a 17,97 (+6,8%) secondo il widget di Yahoo Finance.",
+   "prezzo": "Future −0,5% alle 14:14 (Bloomberg); apertura implicita del cash circa −24 punti (investingLive, 14:11); cash ieri 7.331,42",
    "resistenze": [
+    "7.331,42 (chiusura di ieri, cash)",
     "7.393,40 (chiusura del 29, cash)",
     "7.401,70 (massimo di ieri, cash)"
    ],
-   "nota": "Livelli sul cash (feed future fermo dalle 17:18 di ieri, ultimo dato 7.416,75). L'incrocio ribassista delle medie è segnalato da IC Markets. S&P 500 a +7,1% da inizio anno."
+   "supporti": [
+    "7.300,64 (minimo di ieri, cash)",
+    "7.250 (stima)"
+   ]
   },
   {
    "asset": "DXY",
-   "prezzo": "Circa 106,97 (IC Markets); 106,98 alla chiusura di ieri (+0,18%, FXBrokerTrust)",
-   "direzione": "rialzista · vicino ai massimi da 22 mesi, miglior anno dal 2015",
-   "supporti": [
-    "106,70 (minimo di ieri)",
-    "106,51"
-   ],
+   "direzione": "rialzista · vicino ai massimi da 22 mesi, sostenuto dai rendimenti",
+   "nota": "10 anni USA +6 pb al 5,13%, verso la prima chiusura d'anno sopra il 5% dal 2001 (Bloomberg via Swissinfo). Il dollaro chiude il 2026 con un guadagno vicino al 6% sull'indice Bloomberg.",
+   "prezzo": "Nessun livello DXY verificato dopo il mattino (106,97, IC Markets); alle 14:20 indice dollaro Bloomberg piatto, euro 1,0580 (−0,2%), dollaro/yen 162,59 (Bloomberg)",
    "resistenze": [
     "107,00–107,02 (tondo e massimo di ieri)"
    ],
-   "nota": "10 anni USA al 5,09% (dpa-AFX). Dollaro/yen 162,4, dollaro neozelandese vicino ai minimi da quasi 18 anni (IC Markets). Il cambio di riferimento dello yuan fissato molto più debole delle attese (6,6988 contro 6,6659)."
+   "supporti": [
+    "106,70 (minimo di ieri)",
+    "106,51"
+   ]
   }
  ],
  "scenari": [
   {
-   "titolo": "Sussidi di disoccupazione (impatto medio, unico dato USA)",
-   "quando": "Gio 31 · 14:30",
-   "contesto": "Attesi 188–189 mila da 181 mila. Con la Fed data all'85% per un rialzo a gennaio, un mercato del lavoro solido conferma la linea dura. Liquidità di fine anno molto bassa: la reazione può essere esagerata e poi rientrare.",
    "casi": [
     {
-     "tipo": "caldo",
-     "nome": "Sussidi bassi",
      "condizione": "Sotto 180 mila",
      "effetto": "Dollaro verso 107,00–107,02, rendimenti su; oro respinto sotto 3.600 verso 3.530; NQ verso 27.374, ES verso 7.300",
-     "prob": "~25% (stima)"
+     "nome": "Sussidi bassi (non uscito)",
+     "prob": "scartato",
+     "tipo": "caldo"
     },
     {
-     "tipo": "linea",
-     "nome": "In linea",
      "condizione": "Fra 180 e 195 mila",
-     "effetto": "Poco effetto: il mercato resta guidato da rame, petrolio e flussi di fine anno; oro fra 3.560 e 3.600, indici dentro i range di ieri",
-     "prob": "~55% (stima)"
+     "effetto": "Poco effetto dal dato: oro intorno a 3.550 dopo il +0,8%, future giù per il petrolio (NQ −0,7%, ES −0,5%). Da qui contano il minimo di ieri sugli indici (27.374 NQ, 7.300 ES) e 3.528–3.530 / 3.572–3.586 sull'oro",
+     "nome": "In linea ✓ (uscito)",
+     "prob": "confermato",
+     "tipo": "linea"
     },
     {
-     "tipo": "freddo",
-     "nome": "Sussidi alti",
      "condizione": "Sopra 195 mila",
      "effetto": "Dollaro sotto 106,70, rendimenti giù; oro sopra 3.600 verso 3.663; NQ verso 27.755–27.885, ES verso 7.393–7.401",
-     "prob": "~20% (stima)"
+     "nome": "Sussidi alti (non uscito)",
+     "prob": "scartato",
+     "tipo": "freddo"
     }
-   ]
+   ],
+   "contesto": "Esito: 188.000, esattamente come atteso (precedente rivisto a 182.000), continuative 1,637 milioni. Ha vinto lo scenario «in linea»: il dato non ha cambiato il quadro, che resta guidato da petrolio/Iran, rendimenti al 5,13% e flussi di fine anno. Il mercato continua a dare per probabile un rialzo Fed a gennaio.",
+   "quando": "Gio 31 · 14:30",
+   "titolo": "Sussidi di disoccupazione (impatto medio, unico dato USA) · USCITO: 188.000"
   }
  ],
  "news": [
   {
+   "fonte": "Bloomingbit (Dipartimento del Lavoro)",
+   "ora": "14:30",
+   "titolo": "Sussidi di disoccupazione USA 188.000, come atteso; settimana prima rivista a 182.000; continuative 1,637 milioni (−1.000)"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo), TipRanks (Reuters)",
+   "ora": "14:20",
+   "titolo": "Petrolio +5,5%: Brent a 89 dollari, WTI 80,73 dopo che il New York Times scrive che Trump valuta un ritorno a grandi attacchi contro l'Iran; decisione non ancora presa"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo)",
+   "ora": "14:20",
+   "titolo": "10 anni USA +6 pb al 5,13%, verso la prima chiusura d'anno sopra il 5% dal 2001; gilt a 10 anni +7 pb al 5,14%, Bund al 3,29%"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo)",
+   "ora": "14:20",
+   "titolo": "Rame a New York fino a +18% sul dazio del 15%; in Europa guidano Antofagasta, Glencore e Anglo American"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo)",
+   "ora": "14:20",
+   "titolo": "Bitcoin +4,2% a 50.888, ether +4,4% a 1.636; oro spot +0,8% a 3.553,73"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo)",
+   "ora": "14:20",
+   "titolo": "Euro −0,2% a 1,0580, sterlina 1,2702, dollaro/yen 162,59; indice dollaro Bloomberg piatto, +6% circa nel 2026"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo)",
+   "ora": "14:20",
+   "titolo": "Stoxx 600 piatto nell'ultima seduta (+12% circa nel 2026); Renault giù dopo che Nissan valuta un aumento di capitale"
+  },
+  {
+   "fonte": "Bloomberg (Swissinfo), Yahoo Finance",
+   "ora": "14:14",
+   "titolo": "Future USA in calo: S&P 500 −0,5%, Nasdaq 100 −0,7%, Dow −0,5%; S&P verso il quarto calo di fila"
+  },
+  {
+   "fonte": "TipRanks (Reuters)",
+   "ora": "11:35",
+   "titolo": "Houthi: continuano gli attacchi rivendicati sull'Arabia Saudita (Riyadh, Najran, Jazan, stazione Aramco vicino a Yanbu)"
+  },
+  {
+   "fonte": "Cryptoticker",
+   "ora": "07:13",
+   "titolo": "Bittensor (TAO) ferma la rete dopo un furto stimato in 39 milioni di dollari; TAO −14% a circa 154 dollari; il cofondatore promette rimborsi"
+  },
+  {
+   "fonte": "IC Markets",
    "ora": "08:20",
-   "titolo": "Future USA quasi fermi: Dow −24 punti, S&P 500 −0,08%, Nasdaq 100 −0,1%; S&P 500 a +7,1% nel 2026, la media a 50 giorni scende sotto quella a 200",
-   "fonte": "IC Markets"
+   "titolo": "Future USA quasi fermi: Dow −24 punti, S&P 500 −0,08%, Nasdaq 100 −0,1%; S&P 500 a +7,1% nel 2026, la media a 50 giorni scende sotto quella a 200"
   },
   {
+   "fonte": "dpa-AFX (RTT)",
    "ora": "08:00",
-   "titolo": "Oro +1,3% a 3.572 dollari, ma verso il calo annuo più forte da 13 anni; dollaro vicino ai massimi da 22 mesi e verso il miglior anno dal 2015; 10 anni USA al 5,09%",
-   "fonte": "dpa-AFX (RTT)"
+   "titolo": "Oro +1,3% a 3.572 dollari, ma verso il calo annuo più forte da 13 anni; dollaro vicino ai massimi da 22 mesi e verso il miglior anno dal 2015; 10 anni USA al 5,09%"
   },
   {
+   "fonte": "dpa-AFX (RTT), investingLive",
    "ora": "08:00",
-   "titolo": "Europa attesa mista all'apertura; diverse Borse a mezza giornata, Milano e Francoforte chiuse",
-   "fonte": "dpa-AFX (RTT), investingLive"
+   "titolo": "Europa attesa mista all'apertura; diverse Borse a mezza giornata, Milano e Francoforte chiuse"
   },
   {
+   "fonte": "dpa-AFX (RTT)",
    "ora": "08:00",
-   "titolo": "Anthropic blocca l'accesso ai modelli Claude ai dipendenti di SpaceX e Tesla, accusati di averne usato le risposte per addestrare Grok",
-   "fonte": "dpa-AFX (RTT)"
+   "titolo": "Anthropic blocca l'accesso ai modelli Claude ai dipendenti di SpaceX e Tesla, accusati di averne usato le risposte per addestrare Grok"
   },
   {
+   "fonte": "Nation Press",
    "ora": "07:36",
-   "titolo": "Oro future COMEX +1,5% a 3.585,80, argento +3,7% a 42,07; nel 2026 oro −18% (peggior anno dal 2013), argento −44% (peggiore dal 1981)",
-   "fonte": "Nation Press"
+   "titolo": "Oro future COMEX +1,5% a 3.585,80, argento +3,7% a 42,07; nel 2026 oro −18% (peggior anno dal 2013), argento −44% (peggiore dal 1981)"
   },
   {
+   "fonte": "Reuters (Mining.com.au)",
    "ora": "07:36",
-   "titolo": "Rame a Londra +8,05% a 12.972 dollari alle 05:30 dopo aver superato 13.000; Shanghai al limite del 9%, poi +7,98% a 98.770 yuan",
-   "fonte": "Reuters (Mining.com.au)"
+   "titolo": "Rame a Londra +8,05% a 12.972 dollari alle 05:30 dopo aver superato 13.000; Shanghai al limite del 9%, poi +7,98% a 98.770 yuan"
   },
   {
+   "fonte": "StockAnalysis",
    "ora": "06:45",
-   "titolo": "Freeport +14,9% a 57,50 fuori orario, Southern Copper +10%, Rio Tinto +4,7% dopo il dazio sul rame",
-   "fonte": "StockAnalysis"
+   "titolo": "Freeport +14,9% a 57,50 fuori orario, Southern Copper +10%, Rio Tinto +4,7% dopo il dazio sul rame"
   },
   {
+   "fonte": "IC Markets",
    "ora": "06:43",
-   "titolo": "Asia a ranghi ridotti (Tokyo e Seul chiuse): Shanghai +0,15%, Hang Seng −0,3%, ASX −0,9%",
-   "fonte": "IC Markets"
+   "titolo": "Asia a ranghi ridotti (Tokyo e Seul chiuse): Shanghai +0,15%, Hang Seng −0,3%, ASX −0,9%"
   },
   {
+   "fonte": "IC Markets, Reuters (Business Recorder)",
    "ora": "06:43",
-   "titolo": "Dollaro/yen 162,4, yen −3,55% nel 2026; dollaro australiano 0,6472, neozelandese 0,5345 vicino ai minimi da quasi 18 anni",
-   "fonte": "IC Markets, Reuters (Business Recorder)"
+   "titolo": "Dollaro/yen 162,4, yen −3,55% nel 2026; dollaro australiano 0,6472, neozelandese 0,5345 vicino ai minimi da quasi 18 anni"
   },
   {
+   "fonte": "Investing.com (Reuters)",
    "ora": "04:53",
-   "titolo": "Rame COMEX +14,2% a 6,30 dollari la libbra",
-   "fonte": "Investing.com (Reuters)"
+   "titolo": "Rame COMEX +14,2% a 6,30 dollari la libbra"
   },
   {
+   "fonte": "Stocktwits (CoinGlass)",
    "ora": "04:35",
-   "titolo": "Bitcoin a 50.817,58, massimo da 26 giorni; liquidazioni per 776,6 milioni in 24 ore, quasi tutte su posizioni corte; ether 1.642,90",
-   "fonte": "Stocktwits (CoinGlass)"
+   "titolo": "Bitcoin a 50.817,58, massimo da 26 giorni; liquidazioni per 776,6 milioni in 24 ore, quasi tutte su posizioni corte; ether 1.642,90"
   },
   {
+   "fonte": "Bloomberg, Reuters, StockAnalysis",
    "ora": "03:53",
-   "titolo": "Dazio USA del 15% sul rame raffinato dal 1° gennaio, al 30% dal 2028, in aggiunta agli altri dazi; nessuna esenzione per Paese ma possibili accordi",
-   "fonte": "Bloomberg, Reuters, StockAnalysis"
+   "titolo": "Dazio USA del 15% sul rame raffinato dal 1° gennaio, al 30% dal 2028, in aggiunta agli altri dazi; nessuna esenzione per Paese ma possibili accordi"
   },
   {
+   "fonte": "Xinhua, investingLive",
    "ora": "02:32",
-   "titolo": "Cina, PMI manifatturiero NBS 49,5 come atteso (da 49,4), terzo mese sotto 50; non manifatturiero 50,0 da 49,7, composito 50,4; hi-tech 50,4",
-   "fonte": "Xinhua, investingLive"
+   "titolo": "Cina, PMI manifatturiero NBS 49,5 come atteso (da 49,4), terzo mese sotto 50; non manifatturiero 50,0 da 49,7, composito 50,4; hi-tech 50,4"
   },
   {
+   "fonte": "investingLive (stima Reuters)",
    "ora": "02:17",
-   "titolo": "PBoC fissa lo yuan a 6,6988 per dollaro contro una stima di 6,6659: fixing molto più debole delle attese",
-   "fonte": "investingLive (stima Reuters)"
+   "titolo": "PBoC fissa lo yuan a 6,6988 per dollaro contro una stima di 6,6659: fixing molto più debole delle attese"
   },
   {
+   "fonte": "Reuters (Yahoo Finance, Euronext)",
    "ora": "02:15",
-   "titolo": "Petrolio +2,4%: Brent 86,33, WTI 78,18 dopo l'allarme a Riyadh (gli Houthi chiedono di evacuare la torre Al Majdoul, cessato allarme dopo 10 minuti)",
-   "fonte": "Reuters (Yahoo Finance, Euronext)"
+   "titolo": "Petrolio +2,4%: Brent 86,33, WTI 78,18 dopo l'allarme a Riyadh (gli Houthi chiedono di evacuare la torre Al Majdoul, cessato allarme dopo 10 minuti)"
   },
   {
+   "fonte": "investingLive",
    "ora": "01:54",
-   "titolo": "Bitcoin torna a 50.000 da 48.100: gli sviluppatori del piano anti-quantistico Waystone rendono facoltativa la nuova firma",
-   "fonte": "investingLive"
+   "titolo": "Bitcoin torna a 50.000 da 48.100: gli sviluppatori del piano anti-quantistico Waystone rendono facoltativa la nuova firma"
   },
   {
+   "fonte": "FXBrokerTrust",
    "ora": "01:49",
-   "titolo": "Oro spot a 3.520,10 nella notte; ieri chiusura a 3.526,40 (−0,47%) e minimo a 3.513,57, il più basso dal 25 novembre; FedWatch: 85% per un rialzo a gennaio",
-   "fonte": "FXBrokerTrust"
+   "titolo": "Oro spot a 3.520,10 nella notte; ieri chiusura a 3.526,40 (−0,47%) e minimo a 3.513,57, il più basso dal 25 novembre; FedWatch: 85% per un rialzo a gennaio"
   },
   {
+   "fonte": "Reuters (Business Recorder)",
    "ora": "Mer 30",
-   "titolo": "Nikkei chiude l'anno a 61.060,46 (+0,5%), +20% nel 2026; JGB a 10 anni 2,775%, il livello di fine anno più alto dal 1995",
-   "fonte": "Reuters (Business Recorder)"
+   "titolo": "Nikkei chiude l'anno a 61.060,46 (+0,5%), +20% nel 2026; JGB a 10 anni 2,775%, il livello di fine anno più alto dal 1995"
   },
   {
+   "fonte": "Reuters (Yahoo Finance)",
    "ora": "Mer 30",
-   "titolo": "Houthi rivendicano quattro attacchi in Arabia Saudita (Najran, Jazan, stazione Aramco vicino a Yanbu) dopo una petroliera colpita vicino a una raffineria Aramco sul Mar Rosso",
-   "fonte": "Reuters (Yahoo Finance)"
+   "titolo": "Houthi rivendicano quattro attacchi in Arabia Saudita (Najran, Jazan, stazione Aramco vicino a Yanbu) dopo una petroliera colpita vicino a una raffineria Aramco sul Mar Rosso"
   },
   {
+   "fonte": "investingLive, Yahoo Finance",
    "ora": "Mer 30",
-   "titolo": "Wall Street chiude in calo per il terzo giorno: S&P 500 7.331,42 (−0,84%), Nasdaq 100 27.555,18 (−0,72%), Dow −0,98%",
-   "fonte": "investingLive, Yahoo Finance"
+   "titolo": "Wall Street chiude in calo per il terzo giorno: S&P 500 7.331,42 (−0,84%), Nasdaq 100 27.555,18 (−0,72%), Dow −0,98%"
   },
   {
+   "fonte": "investingLive, FXBrokerTrust",
    "ora": "Mer 30",
-   "titolo": "Verbali Fed: «quasi tutti» vedono altri rialzi probabili; Fed al 4,00–4,25% dopo il rialzo di dicembre",
-   "fonte": "investingLive, FXBrokerTrust"
+   "titolo": "Verbali Fed: «quasi tutti» vedono altri rialzi probabili; Fed al 4,00–4,25% dopo il rialzo di dicembre"
   },
   {
+   "fonte": "dpa-AFX (RTT)",
    "ora": "Mer 30",
-   "titolo": "Europa chiude in lieve rialzo: STOXX 600 +0,2% (nono rialzo di fila), DAX +0,4%, CAC 40 +0,1%",
-   "fonte": "dpa-AFX (RTT)"
+   "titolo": "Europa chiude in lieve rialzo: STOXX 600 +0,2% (nono rialzo di fila), DAX +0,4%, CAC 40 +0,1%"
   }
  ],
  "banche": [
   {
    "nome": "Fed",
-   "tasso": "4,00–4,25%",
-   "tono": "Da falco: +25 pb il 9 dicembre all'unanimità, verbali che indicano altri rialzi",
+   "nota": "Sussidi in linea (188 mila): nessun cambio al quadro. 10 anni USA al 5,13% alle 14:20 (Bloomberg). FedWatch all'85% per un rialzo a gennaio (FXBrokerTrust, mattino). Treasury chiusi alle 20:00.",
    "prossima": "26–27 gennaio 2027",
-   "nota": "CME FedWatch: 85% di probabilità di un rialzo di 25 pb a gennaio (FXBrokerTrust). 10 anni al 5,09% stamattina (dpa-AFX). Treasury chiusi alle 20:00."
+   "tasso": "4,00–4,25%",
+   "tono": "Da falco: +25 pb il 9 dicembre all'unanimità, verbali che indicano altri rialzi nel 2027"
   },
   {
    "nome": "BCE",
-   "tasso": "Depositi 2,75% · rifinanziamento 2,90% (dal 23 dicembre)",
-   "tono": "Terzo rialzo dell'anno, nessun impegno sul prossimo",
+   "nota": "Oggi Francoforte e Milano chiuse. Bund a 10 anni al 3,29% (Bloomberg). Euro a 1,0580.",
    "prossima": "4 febbraio 2027",
-   "nota": "Oggi Francoforte e Milano chiuse. Bund a 10 anni al 3,29% (IC Markets)."
+   "tasso": "Depositi 2,75% · rifinanziamento 2,90% (dal 23 dicembre)",
+   "tono": "Terzo rialzo dell'anno, nessun impegno sul prossimo"
   },
   {
    "nome": "BoE",
-   "tasso": "4,00%",
-   "tono": "Ferma a sorpresa, ma divisa 5 a 4",
+   "nota": "Londra a mezza giornata. Gilt a 10 anni +7 pb al 5,14% (Bloomberg). Sterlina 1,2702.",
    "prossima": "4 febbraio 2027",
-   "nota": "Londra a mezza giornata. Gilt a 10 anni al 5,07% (IC Markets)."
+   "tasso": "4,00%",
+   "tono": "Ferma a sorpresa, ma divisa 5 a 4"
   },
   {
    "nome": "BoJ",
-   "tasso": "1,50%",
-   "tono": "Altri rialzi in arrivo, ma senza tempi",
+   "nota": "Rialzo a 1,50% il 18 dicembre con voto 7 a 2 (IC Markets). Dollaro/yen 162,59 (Bloomberg); JGB a 10 anni 2,775%, il più alto a fine anno dal 1995 (Reuters). Tokyo chiusa oggi e domani.",
    "prossima": "21–22 gennaio 2027",
-   "nota": "Rialzo a 1,50% il 18 dicembre con voto 7 a 2 (IC Markets). Dollaro/yen 162,4; JGB a 10 anni 2,775%, il più alto a fine anno dal 1995 (Reuters). Tokyo chiusa oggi e domani."
+   "tasso": "1,50%",
+   "tono": "Altri rialzi in arrivo, ma senza tempi"
   },
   {
    "nome": "Norges Bank",
-   "tasso": "4,50%",
-   "tono": "Ferma, con tono da falco",
+   "nota": "Nessuna novità questa settimana.",
    "prossima": "21 gennaio 2027",
-   "nota": "Nessuna novità questa settimana."
+   "tasso": "4,50%",
+   "tono": "Ferma, con tono da falco"
   },
   {
    "nome": "PBoC",
-   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5% (ultimo dato verificato)",
-   "tono": "Accomodante",
+   "nota": "Fixing a 6,6988 contro una stima di 6,6659 (investingLive): segnale di tolleranza per uno yuan più debole. PMI manifatturiero 49,5.",
    "prossima": "gennaio 2027 (LPR)",
-   "nota": "Fixing a 6,6988 contro una stima di 6,6659 (investingLive): segnale di tolleranza per uno yuan più debole. PMI manifatturiero 49,5."
+   "tasso": "LPR 1 anno 3,0% · 5 anni 3,5% (ultimo dato verificato)",
+   "tono": "Accomodante"
   }
  ],
  "fonti": [
+  {
+   "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End, 31 dicembre",
+   "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+  },
+  {
+   "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  },
+  {
+   "titolo": "TipRanks — Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5%",
+   "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+  },
+  {
+   "titolo": "Bloomingbit — US Initial Jobless Claims Match Forecast at 188,000",
+   "url": "https://en.bloomingbit.io/feed/news/127764"
+  },
+  {
+   "titolo": "investingLive — Morning Kickstart: stocks under pressure as 2026 winds down",
+   "url": "https://investinglive.com/technical-analysis/morning-kickstart-stocks-under-pressure-as-2026-winds-down-copper-and-bitcoin-surge/"
+  },
+  {
+   "titolo": "Cryptoticker — Crypto market December 31: short squeeze, Bittensor hack",
+   "url": "https://cryptoticker.io/en/crypto-market-december-31-2026"
+  },
+  {
+   "titolo": "USA Today (Yahoo Finance) — Gold Price Today on December 31, 2026",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-31-110923931.html"
+  },
   {
    "titolo": "IC Markets — Stock Futures Steady as Wall Street Extends Losses, 31 dicembre",
    "url": "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/"
@@ -267,16 +348,8 @@
    "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
   },
   {
-   "titolo": "Xinhua — China's manufacturing PMI edges up as production expands",
-   "url": "https://english.news.cn/20261231/db434f18f7e940d180275fc16d507b00/c.html"
-  },
-  {
    "titolo": "investingLive — China's factories shrink for a third month",
    "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/"
-  },
-  {
-   "titolo": "investingLive — homepage e notizie della notte",
-   "url": "https://investinglive.com/"
   },
   {
    "titolo": "investingLive — Bitcoin tests $50,000",
@@ -297,10 +370,6 @@
   {
    "titolo": "StockAnalysis — Freeport, other copper stocks jump overnight",
    "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
-  },
-  {
-   "titolo": "Bloomberg — US to Impose 15% Tariff on Refined Copper Imports",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
   },
   {
    "titolo": "Reuters (Yahoo Finance) — Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
