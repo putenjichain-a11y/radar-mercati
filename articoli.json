@@ -1,6 +1,65 @@
 {
- "aggiornato": "2026-12-31T13:58:00Z",
+ "aggiornato": "2026-12-31T14:55:00Z",
  "articoli": [
+  {
+   "id": "2026-12-31-apertura-wall-street",
+   "t": "2026-12-31T14:35:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street apre in calo l'ultima seduta del 2026: S&P 500 subito sotto 7.300",
+   "sottotitolo": "Petrolio e rendimenti spingono verso il quarto ribasso di fila",
+   "testo": [
+    "All'apertura dell'ultima seduta dell'anno gli indici USA sono partiti in rosso: l'S&P 500 a 7.299,94 punti (−0,43%), il Dow Jones a 49.723,94 (−0,48%) e il Nasdaq Composite a 24.601,21 (−0,52%), secondo Business Upturn pochi minuti dopo le 15:30 italiane.",
+    "Con questo avvio l'S&P 500 scende sotto il minimo di ieri (7.300,64) e va verso il quarto calo di fila, pur restando a circa +7% nel 2026. A pesare sono il petrolio, con il Brent a 89,46 dollari (+6,1%, Trading Economics) dopo le voci di nuovi attacchi USA all'Iran, e il 10 anni USA al 5,13% (Bloomberg).",
+    "È una seduta dai volumi bassi: molte Borse europee sono chiuse o a mezza giornata, il mercato dei Treasury chiude alle 20:00 italiane e domani, Capodanno, Wall Street resta ferma."
+   ],
+   "perche": "Nelle sedute di fine anno con poca liquidità le rotture dei minimi possono essere false o esagerate. Per chi opera su NQ ed ES conta se il minimo di ieri tiene o cede in chiusura, perché lì si chiude anche il bilancio dell'anno.",
+   "livelli": [
+    "ES/S&P 500 cash: 7.300,64 (minimo di ieri, rotto in apertura) e 7.331,42 (chiusura di ieri)",
+    "ES: 7.250 (stima) sotto",
+    "NQ/Nasdaq 100 cash: 27.374,61 (minimo di ieri) e 27.555,18 (chiusura di ieri)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Upturn — US Stocks Edge Lower at Open on Final Trading Day of 2026",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-edge-lower-at-open-on-final-trading-day-of-2026/"
+    },
+    {
+     "titolo": "Trading Economics — Brent",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-auto-cinesi",
+   "t": "2026-12-31T09:00:00Z",
+   "categoria": "macro",
+   "titolo": "Trump firma il divieto sulle auto cinesi approvato dal Congresso",
+   "sottotitolo": "La legge chiude il mercato USA ai veicoli cinesi fino al 2042",
+   "testo": [
+    "Il presidente Trump ha firmato la legge che vieta la vendita negli Stati Uniti dei veicoli prodotti da aziende cinesi, secondo Yahoo Finance. Il Congresso l'aveva approvata a dicembre: la Camera ha dato il via libera finale il 17 dicembre, inviando il testo alla Casa Bianca (Al Jazeera).",
+    "Il divieto dura almeno fino al 2042, cioè circa 15 anni. Arriva insieme alla legge sui chip verso la Cina e al dazio del 15% sul rame raffinato, che entrano in vigore domani, e allunga la lista delle misure commerciali contro Pechino, che ha già promesso contromisure."
+   ],
+   "perche": "Ogni nuovo passo nello scontro commerciale con la Cina aumenta il rischio di risposte di Pechino, per esempio su terre rare e metalli critici. Per gli indici il tema pesa su auto e tecnologia; per il dollaro e l'oro conta come rischio geopolitico di sottofondo.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "titolo": "Al Jazeera — US House votes to approve Chinese car ban, sends to Trump",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+    }
+   ]
+  },
   {
    "id": "2026-12-31-sussidi-capodanno",
    "t": "2026-12-31T13:30:00Z",
@@ -42,16 +101,17 @@
    "id": "2026-12-31-petrolio-iran",
    "t": "2026-12-31T13:20:00Z",
    "categoria": "materie",
-   "titolo": "Petrolio +5%: Trump valuta di tornare a colpire l'Iran",
+   "titolo": "Petrolio quasi +6%: Trump valuta di tornare a colpire l'Iran",
    "sottotitolo": "Brent a 89 dollari e WTI sopra 80 nell'ultimo giorno dell'anno",
    "testo": [
     "Il petrolio sale di oltre il 5% nell'ultima seduta del 2026: alle 14:20 italiane il Brent era a 89 dollari (+5,5%) e il WTI a 80,73 (+5,7%), secondo Bloomberg.",
+    "Dopo l'apertura di Wall Street il rialzo si è allargato: Brent a 89,46 dollari (+6,1%) e WTI a 80,90 (+6%), secondo Trading Economics.",
     "La spinta arriva da un articolo del New York Times: il presidente Trump starebbe valutando un ritorno a grandi attacchi militari contro l'Iran, anche se una decisione finale non è stata presa. Sul mercato pesano anche gli attacchi rivendicati dagli Houthi contro l'Arabia Saudita, fra cui una stazione di pompaggio Aramco vicino a Yanbu (Reuters, via TipRanks).",
     "Il rialzo del greggio si somma al dazio USA sul rame e spinge in alto i rendimenti, perché alimenta i timori sull'inflazione proprio mentre la Fed valuta un altro rialzo dei tassi a gennaio."
    ],
    "perche": "Petrolio caro vuol dire più inflazione attesa, rendimenti più alti e dollaro sostenuto: un mix che oggi pesa sugli indici. Per l'oro l'effetto è doppio: la tensione geopolitica aiuta, i rendimenti al 5,13% frenano.",
    "livelli": [
-    "Brent: 89 dollari (livello di oggi, Bloomberg)",
+    "Brent: 89,46 dollari (livello dopo l'apertura USA, Trading Economics); 90 (tondo, stima)",
     "WTI: 80 dollari (soglia tonda, stima)"
    ],
    "asset": [
@@ -61,6 +121,10 @@
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "Trading Economics — Brent",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
     {
      "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
      "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
@@ -156,11 +220,12 @@
     "Dopo il minimo da un mese toccato ieri con i verbali della Fed (spot fino a 3.513,57 dollari, il più basso dal 25 novembre, e chiusura a 3.526,40), l'oro ha recuperato nella notte. Il future COMEX segnava +1,5% a 3.585,80 dollari e lo spot intorno a 3.572 (+1,3%) in mattinata (Nation Press, dpa-AFX). Nella notte lo spot era ancora a 3.520,10 (FXBrokerTrust).",
     "Il rimbalzo arriva insieme al balzo del rame dopo il dazio USA e al rialzo del petrolio, mentre l'argento sale del 3,7% a 42,07 dollari. Il bilancio dell'anno resta però pesante: oro a circa −18%, il calo annuo più forte dal 2013, e oltre −37% dal record di gennaio; argento a quasi −44%, il peggior anno dal 1981 (Nation Press, FXBrokerTrust).",
     "A pesare nel 2026 sono stati i due rialzi della Fed, il dollaro forte e i rendimenti saliti oltre il 5%: l'oro non paga interessi, quindi tassi più alti rendono più costoso tenerlo. Per il 2027 ING vede un recupero graduale verso una media di circa 4.200 dollari, senza nuovi record (FXBrokerTrust).",
-    "Aggiornamento delle 14:20: il rimbalzo si è ridotto. L'oro spot era a 3.553,73 dollari (+0,8%, Bloomberg), contro i 3.585,8 toccati dal future al mattino, frenato dal 10 anni USA al 5,13%."
+    "Aggiornamento delle 14:20: il rimbalzo si è ridotto. L'oro spot era a 3.553,73 dollari (+0,8%, Bloomberg), contro i 3.585,8 toccati dal future al mattino, frenato dal 10 anni USA al 5,13%.",
+    "Aggiornamento dopo l'apertura di New York: l'oro ha ripreso quota e segna 3.580,43 dollari (+1,59% sulla chiusura di ieri a 3.524,5, Trading Economics), di nuovo nella zona dei massimi del mattino, aiutato dal petrolio quasi +6%."
    ],
    "perche": "Il rimbalzo è nato con poca liquidità e da fattori esterni (rame, petrolio): finché il dollaro resta vicino a 107 e la Fed è data all'85% per un rialzo a gennaio, il quadro di fondo resta contro l'oro.",
    "livelli": [
-    "Oro: 3.600 (tondo, stima) e 3.663 (massimo future del 30) sopra",
+    "Oro: 3.572–3.586 (massimi del mattino), poi 3.600 (tondo, stima) e 3.663 (massimo future del 30) sopra",
     "Oro: 3.513,6 (minimo spot di ieri) e 3.500 (tondo) sotto",
     "Resistenza 3.700–3.750 indicata da Nation Press"
    ],
@@ -169,6 +234,10 @@
     "DXY"
    ],
    "fonti": [
+    {
+     "titolo": "Trading Economics — Oro",
+     "url": "https://tradingeconomics.com/commodity/gold"
+    },
     {
      "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
      "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"

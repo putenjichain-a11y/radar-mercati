@@ -1,15 +1,15 @@
 {
  "data": "2026-12-31",
  "etichetta": "Gio 31 · San Silvestro, petrolio su con l'Iran",
- "aggiornato": "2026-12-31T13:54:00Z",
- "titolo": "Sussidi in linea (188 mila), ma la giornata la decide il petrolio: Brent +5,5% sulle voci di nuovi attacchi USA all'Iran, rendimenti al 5,13% e future in calo prima dell'ultima apertura dell'anno.",
- "sintesi": "Alle 14:30 i sussidi di disoccupazione USA sono usciti a 188.000, esattamente come atteso (precedente rivisto a 182.000; continuative 1,637 milioni): dato neutro, mercato del lavoro ancora solido. A muovere i mercati è il petrolio: Brent +5,5% a 89 dollari dopo che il New York Times ha scritto che Trump valuta di tornare a colpire l'Iran (decisione non ancora presa), con il 10 anni USA al 5,13% e i future in calo (Nasdaq 100 −0,7%, S&P 500 −0,5%, Bloomberg). L'oro tiene un +0,8% a 3.554 ma ha restituito parte del rimbalzo del mattino; il rame a New York è salito fino al 18% sul dazio, bitcoin sopra 50.800. Ora conta l'apertura di New York alle 15:30 in un mercato sottile, con i Treasury che chiudono alle 20:00. Nota fonti: il calendario Forex Factory e la pagina news di bedroomtrader non sono stati raggiungibili neanche in questo giro (permesso di lettura non concesso); livelli dalle fonti web citate.",
+ "aggiornato": "2026-12-31T14:52:00Z",
+ "titolo": "Wall Street apre l'ultima seduta del 2026 in calo, con l'S&P 500 sotto il minimo di ieri: comandano petrolio (Brent quasi +6%) e rendimenti, l'oro risale verso 3.580.",
+ "sintesi": "Alle 15:30 Wall Street ha aperto in calo nell'ultima seduta dell'anno: S&P 500 a 7.299,94 (−0,43%), già sotto il minimo di ieri, Nasdaq Composite −0,52%, Dow −0,48% (Business Upturn, 15:35). A pesare sono il petrolio, con il Brent a 89,46 (+6,1%) e il WTI a 80,90 (Trading Economics) sulle voci di nuovi attacchi USA all'Iran (decisione non ancora presa), e il 10 anni USA al 5,13%. L'oro ha ripreso a salire e segna 3.580 (+1,6%, Trading Economics), bitcoin resta sopra 50.800; i sussidi delle 14:30 (188.000, in linea) non hanno cambiato nulla. Ora contano la tenuta di 7.300 sull'S&P e di 3.572–3.586 sull'oro in un mercato sottile, con i Treasury che chiudono alle 20:00 e domani tutto fermo. Nota fonti: il calendario Forex Factory ora risponde (confermati sussidi e scorte di gas, impatto basso); la pagina news di bedroomtrader è arrivata in una copia del 30 dicembre e i suoi temi sono già tutti coperti. Massimi e minimi della seduta USA non verificati da una fonte affidabile in questo giro; livelli dalle fonti web citate.",
  "bias": [
   {
    "asset": "XAUUSD",
-   "direzione": "neutrale · il rimbalzo si sgonfia sotto 3.600",
-   "nota": "Petrolio e tensione sull'Iran danno supporto, ma il 10 anni al 5,13% e il dollaro forte frenano: dal mattino l'oro ha perso circa 20 dollari. Sussidi in linea, nessuna spinta dal dato. Livelli da fonti web (Bloomberg, investingLive, USA Today).",
-   "prezzo": "Spot 3.553,7 (+0,8%) alle 14:20 (Bloomberg via Swissinfo); 3.553,9 alle 14:11 (investingLive); future COMEX era 3.585,8 al mattino",
+   "direzione": "neutrale-rialzista · torna sui massimi del mattino, ma sotto 3.600",
+   "nota": "Il petrolio quasi +6% fa da sostegno e l'oro ha recuperato il calo di metà giornata, ma il 10 anni al 5,13% e il dollaro forte restano un freno: 3.572–3.586 è la zona decisiva. Livelli da fonti web (Trading Economics, Bloomberg, USA Today).",
+   "prezzo": "3.580,43 (+1,59%) dopo l'apertura USA (Trading Economics); spot 3.553,7 alle 14:20 (Bloomberg); chiusura di ieri 3.524,5",
    "resistenze": [
     "3.572–3.586 (massimi del mattino, spot e future)",
     "3.600 (tondo, stima)",
@@ -24,9 +24,9 @@
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "ribassista · verso il quarto calo di fila, petrolio e rendimenti contro",
-   "nota": "Livelli sul cash: nessun feed future verificato in questo giro. Ultimo giorno dell'anno, volumi bassi e possibili ribilanciamenti: rotture del minimo di ieri da confermare dopo le 15:30.",
-   "prezzo": "Future −0,7% alle 14:14 (Bloomberg); apertura implicita del cash circa −178 punti (investingLive, 14:11); cash ieri 27.555,18",
+   "direzione": "ribassista · apertura vicina al minimo di ieri, quarto calo di fila in corso",
+   "nota": "Nessun livello Nasdaq 100 né future verificato dopo l'apertura: i valori sul cash sono stime ricavate dal calo del Composite. Massimo e minimo di seduta non verificati. Ultima seduta dell'anno, volumi bassi e ribilanciamenti: le rotture vanno confermate.",
+   "prezzo": "Nasdaq Composite 24.601,21 (−0,52%) all'apertura (Business Upturn, 15:35); Nasdaq 100 cash stimato intorno a 27.410 con lo stesso calo (stima); future −0,7% alle 14:14 (Bloomberg)",
    "resistenze": [
     "27.555,18 (chiusura di ieri, cash)",
     "27.755,77 (chiusura del 29, cash)",
@@ -40,23 +40,24 @@
   {
    "asset": "ES (S&P 500)",
    "direzione": "ribassista · media a 50 giorni sotto quella a 200, verso il quarto calo di fila",
-   "nota": "Livelli sul cash (IC Markets, investingLive). S&P 500 a +7,1% nel 2026 (TipRanks). VIX a 17,97 (+6,8%) secondo il widget di Yahoo Finance.",
-   "prezzo": "Future −0,5% alle 14:14 (Bloomberg); apertura implicita del cash circa −24 punti (investingLive, 14:11); cash ieri 7.331,42",
+   "nota": "Apertura subito sotto 7.300: se il cash non torna sopra 7.300,64 resta aperta la strada verso 7.250 (stima). Massimo e minimo di seduta non verificati. S&P 500 a +7,1% nel 2026 (Bloomberg). VIX 17,97 prima dell'apertura (Yahoo Finance).",
+   "prezzo": "Cash 7.299,94 (−0,43%) all'apertura (Business Upturn, 15:35), sotto il minimo di ieri 7.300,64; future −0,5% alle 14:14 (Bloomberg)",
    "resistenze": [
     "7.331,42 (chiusura di ieri, cash)",
     "7.393,40 (chiusura del 29, cash)",
     "7.401,70 (massimo di ieri, cash)"
    ],
    "supporti": [
-    "7.300,64 (minimo di ieri, cash)",
-    "7.250 (stima)"
+    "7.300,64 (minimo di ieri, cash: rotto in apertura)",
+    "7.250 (stima)",
+    "7.200 (tondo, stima)"
    ]
   },
   {
    "asset": "DXY",
    "direzione": "rialzista · vicino ai massimi da 22 mesi, sostenuto dai rendimenti",
    "nota": "10 anni USA +6 pb al 5,13%, verso la prima chiusura d'anno sopra il 5% dal 2001 (Bloomberg via Swissinfo). Il dollaro chiude il 2026 con un guadagno vicino al 6% sull'indice Bloomberg.",
-   "prezzo": "Nessun livello DXY verificato dopo il mattino (106,97, IC Markets); alle 14:20 indice dollaro Bloomberg piatto, euro 1,0580 (−0,2%), dollaro/yen 162,59 (Bloomberg)",
+   "prezzo": "Nessun livello DXY verificato dopo il mattino (106,97, IC Markets; chiusura di ieri 106,98, FXLeaders); alle 14:20 indice dollaro Bloomberg piatto, euro 1,0580, dollaro/yen 162,59 (Bloomberg)",
    "resistenze": [
     "107,00–107,02 (tondo e massimo di ieri)"
    ],
@@ -78,7 +79,7 @@
     },
     {
      "condizione": "Fra 180 e 195 mila",
-     "effetto": "Poco effetto dal dato: oro intorno a 3.550 dopo il +0,8%, future giù per il petrolio (NQ −0,7%, ES −0,5%). Da qui contano il minimo di ieri sugli indici (27.374 NQ, 7.300 ES) e 3.528–3.530 / 3.572–3.586 sull'oro",
+     "effetto": "Poco effetto dal dato. All'apertura S&P 500 sotto 7.300 (minimo di ieri rotto), oro su a 3.580 dentro la zona 3.572–3.586. Da qui: S&P sotto 7.300 apre verso 7.250 (stima), oro sopra 3.586 punta a 3.600; ritorno sotto 3.550 riporta l'oro verso 3.528–3.530",
      "nome": "In linea ✓ (uscito)",
      "prob": "confermato",
      "tipo": "linea"
@@ -91,12 +92,37 @@
      "tipo": "freddo"
     }
    ],
-   "contesto": "Esito: 188.000, esattamente come atteso (precedente rivisto a 182.000), continuative 1,637 milioni. Ha vinto lo scenario «in linea»: il dato non ha cambiato il quadro, che resta guidato da petrolio/Iran, rendimenti al 5,13% e flussi di fine anno. Il mercato continua a dare per probabile un rialzo Fed a gennaio.",
+   "contesto": "Esito: 188.000, esattamente come atteso (precedente rivisto a 182.000), continuative 1,637 milioni. Ha vinto lo scenario «in linea»: il dato non ha cambiato il quadro, che resta guidato da petrolio/Iran, rendimenti al 5,13% e flussi di fine anno. Il mercato continua a dare per probabile un rialzo Fed a gennaio. Dopo l'apertura delle 15:30: indici in calo (S&P 500 7.299,94, −0,43%), oro risalito a 3.580, petrolio quasi +6%. Resta valido il quadro del mattino: il dato non conta, conta il petrolio.",
    "quando": "Gio 31 · 14:30",
    "titolo": "Sussidi di disoccupazione (impatto medio, unico dato USA) · USCITO: 188.000"
   }
  ],
  "news": [
+  {
+   "ora": "15:35",
+   "titolo": "Wall Street apre in calo l'ultima seduta del 2026: S&P 500 7.299,94 (−0,43%), sotto il minimo di ieri; Nasdaq Composite 24.601,21 (−0,52%); Dow 49.723,94 (−0,48%)",
+   "fonte": "Business Upturn"
+  },
+  {
+   "ora": "15:35",
+   "titolo": "Petrolio ai massimi di giornata: Brent 89,46 (+6,1%), WTI 80,90 (+6%)",
+   "fonte": "Trading Economics"
+  },
+  {
+   "ora": "15:35",
+   "titolo": "Oro di nuovo su: 3.580,43 (+1,59%) da 3.524,5 di ieri, recuperato il calo di metà giornata",
+   "fonte": "Trading Economics"
+  },
+  {
+   "ora": "12:00",
+   "titolo": "Nvidia chiude il 2026 al quarto posto fra le società più grandi, dopo aver perso il primo",
+   "fonte": "Yahoo Finance"
+  },
+  {
+   "ora": "10:00",
+   "titolo": "Trump firma il divieto di vendita delle auto cinesi negli USA approvato dal Congresso a dicembre",
+   "fonte": "Yahoo Finance, Al Jazeera"
+  },
   {
    "fonte": "Bloomingbit (Dipartimento del Lavoro)",
    "ora": "14:30",
@@ -261,7 +287,7 @@
  "banche": [
   {
    "nome": "Fed",
-   "nota": "Sussidi in linea (188 mila): nessun cambio al quadro. 10 anni USA al 5,13% alle 14:20 (Bloomberg). FedWatch all'85% per un rialzo a gennaio (FXBrokerTrust, mattino). Treasury chiusi alle 20:00.",
+   "nota": "Sussidi in linea (188 mila): nessun cambio al quadro. 10 anni USA al 5,13% (Bloomberg, 14:20). FedWatch all'85% per un rialzo a gennaio (FXBrokerTrust). Treasury chiusi alle 20:00.",
    "prossima": "26–27 gennaio 2027",
    "tasso": "4,00–4,25%",
    "tono": "Da falco: +25 pb il 9 dicembre all'unanimità, verbali che indicano altri rialzi nel 2027"
@@ -303,6 +329,30 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "Business Upturn — US Stocks Edge Lower at Open on Final Trading Day of 2026",
+   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-edge-lower-at-open-on-final-trading-day-of-2026/"
+  },
+  {
+   "titolo": "Trading Economics — Oro",
+   "url": "https://tradingeconomics.com/commodity/gold"
+  },
+  {
+   "titolo": "Trading Economics — Brent",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "titolo": "TalkMarkets (NordFX) — Market Pulse, 31 dicembre",
+   "url": "https://talkmarkets.com/article/market-pulse-thursday-dec-31"
+  },
+  {
+   "titolo": "Al Jazeera — US House votes to approve Chinese car ban, sends to Trump",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+  },
+  {
+   "titolo": "FXLeaders — 2026 Market Recap",
+   "url": "https://www.fxleaders.com/news/2026/12/31/2026-market-recap-iran-war-oil-gold-stocks-bitcoin/"
+  },
   {
    "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End, 31 dicembre",
    "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
