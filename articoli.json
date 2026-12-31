@@ -1,6 +1,302 @@
 {
- "aggiornato": "2026-12-30T22:05:00Z",
+ "aggiornato": "2026-12-31T07:58:22Z",
  "articoli": [
+  {
+   "id": "2026-12-31-sussidi-capodanno",
+   "t": "2026-12-31T07:30:00Z",
+   "categoria": "macro",
+   "titolo": "San Silvestro: un solo dato USA, i sussidi delle 14:30, e Borse a orario ridotto",
+   "sottotitolo": "Attese 188–189 mila richieste da 181 mila; domani mercati chiusi",
+   "testo": [
+    "L'unico dato importante della giornata sono le richieste settimanali di sussidi di disoccupazione negli Stati Uniti, alle 14:30 italiane: le attese sono fra 188 e 189 mila, da 181 mila della settimana precedente (NDFX).",
+    "Il calendario è ridotto anche dalle festività: Milano, Francoforte e Zurigo sono chiuse, così come Tokyo e Seul; Londra lavora mezza giornata e il mercato dei titoli di Stato USA chiude in anticipo alle 20:00 italiane, mentre Wall Street resta aperta fino alle 22:00 (NDFX, investingLive). Domani, 1° gennaio, i mercati sono chiusi quasi ovunque.",
+    "Il 1° gennaio entrano in vigore anche il dazio USA del 15% sul rame raffinato e la legge sui chip verso la Cina. La prossima settimana arrivano i dati più pesanti sul lavoro USA: JOLTS martedì 5 e rapporto sull'occupazione venerdì 8 gennaio."
+   ],
+   "perche": "Con poca liquidità anche un dato di impatto medio come i sussidi può dare una candela ampia: è il primo test per dollaro e oro dopo i verbali Fed. Il rapporto sull'occupazione dell'8 gennaio sarà decisivo per il rialzo Fed di fine mese.",
+   "livelli": [
+    "DXY: 107,00 (sopra) e 106,70 (sotto) come riferimenti alla pubblicazione",
+    "Oro: 3.600 (tondo, stima) e 3.530 (area di ieri sera)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "NDFX — China PMI & US Jobless Claims, 31 dicembre",
+     "url": "https://www.ndfxbonus.com/china-pmi-us-jobless-claims-daily-market-update-dec-31-2026/"
+    },
+    {
+     "titolo": "investingLive — Heads up: German markets are closed today",
+     "url": "https://investinglive.com/news/heads-up-german-markets-are-closed-today-for-new-year-s-eve/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-future-san-silvestro",
+   "t": "2026-12-31T07:20:00Z",
+   "categoria": "azionario",
+   "titolo": "Future USA fermi nell'ultima seduta dell'anno, dopo tre giorni di calo",
+   "sottotitolo": "S&P 500 a +7,1% nel 2026; la media a 50 giorni scende sotto quella a 200",
+   "testo": [
+    "Stamattina i future USA sono quasi immobili: Dow −24 punti, S&P 500 −0,08%, Nasdaq 100 −0,1% (IC Markets). Ieri Wall Street ha chiuso in calo per il terzo giorno, con S&P 500 a 7.331,42 (−0,84%) e Nasdaq 100 a 27.555,18 (−0,72%), appesantita da Nvidia, Meta e SpaceX (IC Markets, investingLive).",
+    "Da inizio anno l'S&P 500 guadagna il 7,1%, il Nasdaq il 6,4% e il Dow quasi il 4%. IC Markets segnala che la media mobile a 50 giorni dell'S&P 500 è scesa sotto quella a 200, il cosiddetto incrocio ribassista. Fuori orario si muovono i minerari dopo il dazio sul rame: Freeport +14,9% (StockAnalysis).",
+    "Fra le notizie aziendali, dpa-AFX riporta che Anthropic ha bloccato l'accesso ai modelli Claude ai dipendenti di SpaceX e Tesla, accusati di averne usato le risposte per addestrare Grok. In Asia, con Tokyo e Seul chiuse, Shanghai sale dello 0,15% e Hang Seng e ASX scendono (IC Markets)."
+   ],
+   "perche": "Nell'ultima seduta dell'anno i volumi sono bassi e possono pesare i ribilanciamenti dei fondi: i movimenti possono essere ampi e poco significativi. L'incrocio ribassista delle medie è un segnale seguito da molti, ma non una previsione.",
+   "livelli": [
+    "S&P 500 cash: 7.300,64 (minimo di ieri) sotto, 7.393,40–7.401,70 sopra",
+    "Nasdaq 100 cash: 27.374,61 (minimo di ieri) sotto, 27.755,77–27.885,47 sopra"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "IC Markets — Stock Futures Steady as Wall Street Extends Losses, 31 dicembre",
+     "url": "https://www.ic.com/blog/stock-futures-steady-as-wall-street-extends-losses-31th-december-2026-ic/"
+    },
+    {
+     "titolo": "StockAnalysis — Freeport, other copper stocks jump overnight",
+     "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
+    },
+    {
+     "titolo": "dpa-AFX/RTT (FinanzNachrichten) — European shares seen mixed at open",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494683-european-shares-seen-mixed-at-open-on-year-s-last-trading-day-020.htm"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-oro-rimbalzo",
+   "t": "2026-12-31T06:43:00Z",
+   "categoria": "materie",
+   "titolo": "L'oro rimbalza verso 3.580 nell'ultimo giorno, ma chiude il peggior anno dal 2013",
+   "sottotitolo": "Dal minimo da un mese di ieri a +1,5% in mattinata; nel 2026 circa −18%, l'argento −44%",
+   "testo": [
+    "Dopo il minimo da un mese toccato ieri con i verbali della Fed (spot fino a 3.513,57 dollari, il più basso dal 25 novembre, e chiusura a 3.526,40), l'oro ha recuperato nella notte. Il future COMEX segnava +1,5% a 3.585,80 dollari e lo spot intorno a 3.572 (+1,3%) in mattinata (Nation Press, dpa-AFX). Nella notte lo spot era ancora a 3.520,10 (FXBrokerTrust).",
+    "Il rimbalzo arriva insieme al balzo del rame dopo il dazio USA e al rialzo del petrolio, mentre l'argento sale del 3,7% a 42,07 dollari. Il bilancio dell'anno resta però pesante: oro a circa −18%, il calo annuo più forte dal 2013, e oltre −37% dal record di gennaio; argento a quasi −44%, il peggior anno dal 1981 (Nation Press, FXBrokerTrust).",
+    "A pesare nel 2026 sono stati i due rialzi della Fed, il dollaro forte e i rendimenti saliti oltre il 5%: l'oro non paga interessi, quindi tassi più alti rendono più costoso tenerlo. Per il 2027 ING vede un recupero graduale verso una media di circa 4.200 dollari, senza nuovi record (FXBrokerTrust)."
+   ],
+   "perche": "Il rimbalzo è nato con poca liquidità e da fattori esterni (rame, petrolio): finché il dollaro resta vicino a 107 e la Fed è data all'85% per un rialzo a gennaio, il quadro di fondo resta contro l'oro.",
+   "livelli": [
+    "Oro: 3.600 (tondo, stima) e 3.663 (massimo future del 30) sopra",
+    "Oro: 3.513,6 (minimo spot di ieri) e 3.500 (tondo) sotto",
+    "Resistenza 3.700–3.750 indicata da Nation Press"
+   ],
+   "asset": [
+    "XAUUSD",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Nation Press — Gold set for worst year since 2013 on Fed hikes",
+     "url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes"
+    },
+    {
+     "titolo": "FXBrokerTrust — Hawkish Fed minutes push gold to five-week low",
+     "url": "https://www.fxbrokertrust.com/insights/hawkish-fed-minutes-push-gold-to-fiveweek-low"
+    },
+    {
+     "titolo": "dpa-AFX/RTT (FinanzNachrichten) — European shares seen mixed at open",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494683-european-shares-seen-mixed-at-open-on-year-s-last-trading-day-020.htm"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-dollaro-anno",
+   "t": "2026-12-31T06:00:00Z",
+   "categoria": "tassi",
+   "titolo": "Il dollaro chiude l'anno vicino ai massimi da 22 mesi: il miglior 2026 dal 2015",
+   "sottotitolo": "DXY intorno a 106,97, yen a 162,4, 10 anni USA al 5,09%",
+   "testo": [
+    "Nell'ultima seduta dell'anno il dollaro resta vicino ai massimi da 22 mesi e si avvia al miglior rialzo annuo dal 2015 (dpa-AFX). Il DXY è intorno a 106,97, dopo aver chiuso ieri a 106,98 (+0,18%) (IC Markets, FXBrokerTrust).",
+    "A spingerlo sono i verbali della Fed, che indicano altri rialzi: il mercato dà all'85% un aumento di un quarto di punto a gennaio (CME FedWatch, citato da FXBrokerTrust) e il rendimento del Treasury a 10 anni è salito al 5,09% (dpa-AFX). Oggi il mercato dei titoli di Stato USA chiude in anticipo, alle 20:00 italiane.",
+    "Fra le altre valute, il dollaro/yen è a circa 162,4 con lo yen in calo del 3,55% nel 2026, nonostante il rialzo della BoJ all'1,50%; il dollaro australiano scende a 0,6472 e il neozelandese a 0,5345, vicino ai minimi da quasi 18 anni (IC Markets, Reuters)."
+   ],
+   "perche": "Un dollaro forte con rendimenti sopra il 5% è il principale freno per oro e Nasdaq: finché il DXY resta sopra 106,50 il quadro non cambia. Con la liquidità di fine anno, un dato inatteso sui sussidi può muoverlo più del solito.",
+   "livelli": [
+    "DXY: 107,00–107,02 (tondo e massimo di ieri) sopra",
+    "DXY: 106,70 e 106,51 sotto",
+    "10 anni USA: 5,10% (massimo recente) e 5,06% (chiusura del 30)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "dpa-AFX/RTT (FinanzNachrichten) — European shares seen mixed at open",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494683-european-shares-seen-mixed-at-open-on-year-s-last-trading-day-020.htm"
+    },
+    {
+     "titolo": "IC Markets — Asia Fundamental Forecast, 31 dicembre",
+     "url": "https://www.icmarkets.com.au/blog/asia-fundamental-forecast-31-december-2026-ic-markets/"
+    },
+    {
+     "titolo": "FXBrokerTrust — Hawkish Fed minutes push gold to five-week low",
+     "url": "https://www.fxbrokertrust.com/insights/hawkish-fed-minutes-push-gold-to-fiveweek-low"
+    },
+    {
+     "titolo": "Reuters (Business Recorder) — Nikkei completes 20pc annual surge as yen, JGBs tumble",
+     "url": "https://www.brecorder.com/news/40456108/nikkei-completes-20pc-annual-surge-as-yen-jgbs-tumble"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-rame-dazio",
+   "t": "2026-12-31T02:53:00Z",
+   "categoria": "materie",
+   "breaking": true,
+   "titolo": "Dazio USA del 15% sul rame raffinato: il metallo vola fino al 14% in una notte",
+   "sottotitolo": "Scatta il 1° gennaio e sale al 30% nel 2028; Freeport +15% fuori orario",
+   "testo": [
+    "La Casa Bianca ha firmato mercoledì un provvedimento che mette un dazio del 15% sulle importazioni di rame raffinato a partire dal 1° gennaio 2027, con un aumento al 30% dal 1° gennaio 2028. Il dazio si somma agli altri già in vigore e non prevede esenzioni per singoli Paesi, ma il Dipartimento del Commercio potrà sospenderlo o modificarlo per chi firma un accordo commerciale con gli Stati Uniti entro il 2028 (StockAnalysis, Bloomberg).",
+    "La reazione è stata immediata. A Londra il rame a tre mesi è salito dell'8,05% a 12.972 dollari la tonnellata alle 05:30 italiane, dopo aver superato quota 13.000; a Shanghai il contratto più scambiato ha toccato il limite giornaliero del 9% e a metà giornata segnava +7,98% a 98.770 yuan (Reuters). Il future di New York è arrivato a +14,2%, a 6,30 dollari la libbra (Investing.com).",
+    "Fra i titoli, poco dopo la mezzanotte di New York Freeport-McMoRan segnava +14,9% a 57,50 dollari, Southern Copper +10% e Rio Tinto +4,7% (StockAnalysis). Con questo balzo il rame a Londra passa da un possibile calo annuo a un rialzo di oltre il 4% nel 2026 (Reuters)."
+   ],
+   "perche": "È il fatto che muove di più le materie prime nell'ultimo giorno dell'anno: il rialzo del rame trascina anche oro e argento e riporta il tema dei dazi, che alimenta l'inflazione e quindi l'idea di una Fed ancora più dura. Sugli indici pesa poco, ma i minerari possono muovere l'apertura di oggi.",
+   "livelli": [
+    "Rame Londra: 13.000 dollari (tondo superato stanotte), record a 14.875 (settembre 2026, Reuters)",
+    "Rame New York: 6,30 dollari la libbra (massimo della notte, Investing.com)",
+    "Oro: 3.600 (tondo, stima) come primo ostacolo del rimbalzo"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (Mining.com.au) — Copper surges over 9% as Trump imposes US import tariffs",
+     "url": "https://mining.com.au/copper-surges-over-9-as-trump-imposes-us-import-tariffs/"
+    },
+    {
+     "titolo": "StockAnalysis — Freeport, other copper stocks jump overnight as Trump sets 15% tariff",
+     "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
+    },
+    {
+     "titolo": "Investing.com — U.S. to impose 15% tariff on refined copper imports",
+     "url": "https://au.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-4858826"
+    },
+    {
+     "titolo": "Bloomberg — US to Impose 15% Tariff on Refined Copper Imports",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-pmi-cina",
+   "t": "2026-12-31T01:30:00Z",
+   "categoria": "macro",
+   "titolo": "Cina, le fabbriche restano sotto 50 per il terzo mese, ma i servizi tornano in pari",
+   "sottotitolo": "PMI manifatturiero 49,5 come atteso, non manifatturiero 50,0, composito 50,4",
+   "testo": [
+    "L'istituto di statistica cinese ha comunicato che il PMI manifatturiero di dicembre è salito a 49,5 da 49,4, in linea con le attese: è il terzo mese di fila sotto 50, la soglia che separa crescita e contrazione (Xinhua, investingLive). Il PMI non manifatturiero è salito a 50,0 da 49,7 e il composito a 50,4 da 50,0 (investingLive).",
+    "Dentro il dato, la produzione è salita a 51,2 mentre i nuovi ordini sono scesi a 49,3. I prezzi restano deboli: costi delle materie prime a 47,1 e prezzi di vendita a 45,2. Crescono i settori hi-tech (50,4) e dei macchinari (50,2), e le grandi imprese (50,8), mentre medie e piccole sono in calo a 48,1 e 47,0 (Xinhua).",
+    "Nella stessa notte la banca centrale cinese ha fissato il cambio di riferimento a 6,6988 yuan per dollaro, molto più debole della stima di 6,6659 raccolta da Reuters (investingLive)."
+   ],
+   "perche": "Una Cina debole con prezzi in calo esporta deflazione e frena la domanda di materie prime; un fixing dello yuan più debole del previsto rafforza ancora il dollaro, già vicino ai massimi da 22 mesi.",
+   "livelli": [
+    "DXY: 107,00–107,02 (massimo di ieri) sopra, 106,70 sotto",
+    "Yuan: 6,6988 per dollaro (fixing di oggi)"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Xinhua — China's manufacturing PMI rises to 49.5 in December",
+     "url": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+    },
+    {
+     "titolo": "Xinhua — China's manufacturing PMI edges up as production expands",
+     "url": "https://english.news.cn/20261231/db434f18f7e940d180275fc16d507b00/c.html"
+    },
+    {
+     "titolo": "investingLive — China's factories shrink for a third month",
+     "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/"
+    },
+    {
+     "titolo": "investingLive — homepage (fixing PBoC del 31 dicembre)",
+     "url": "https://investinglive.com/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-petrolio-riyadh",
+   "t": "2026-12-31T01:15:00Z",
+   "categoria": "materie",
+   "titolo": "Petrolio di nuovo su di oltre il 2% dopo l'allarme missili su Riyadh",
+   "sottotitolo": "Gli Houthi chiedono di evacuare una torre della capitale saudita; cessato allarme dopo dieci minuti",
+   "testo": [
+    "Dopo il calo di circa il 3% di ieri, legato all'aumento delle scorte USA, il petrolio è risalito nella notte: alle 02:15 italiane il Brent guadagnava 2,01 dollari (+2,4%) a 86,33 e il WTI 1,82 dollari (+2,4%) a 78,18 (Reuters).",
+    "A muovere i prezzi è stato un avviso degli Houthi yemeniti, che hanno chiesto di evacuare subito la torre Al Majdoul a Riyadh. Le autorità saudite hanno diffuso un allarme di pericolo e lo hanno ritirato circa dieci minuti dopo. Gli Houthi avevano già rivendicato attacchi a quattro siti sauditi, fra cui impianti energetici a Najran e Jazan e una stazione di pompaggio Aramco vicino a Yanbu, poche ore dopo che una petroliera era stata colpita vicino a una raffineria Aramco sul Mar Rosso (Reuters).",
+    "Reuters descrive lo scontro fra Houthi e Arabia Saudita come una ricaduta della guerra di Stati Uniti e Israele contro l'Iran iniziata a fine febbraio, che ha già limitato il traffico nelle rotte marittime della regione. In mattinata dpa-AFX indicava il Brent sopra 87 dollari, quasi +4%."
+   ],
+   "perche": "Il petrolio più caro tiene alta l'inflazione attesa e quindi i rendimenti, un problema per il Nasdaq. Finora però gli allarmi nel Golfo hanno avuto effetti brevi sui prezzi: conta se arrivano conferme di danni reali.",
+   "livelli": [
+    "Brent: 87 dollari (area di stamattina, dpa-AFX), 88,50 (livello di martedì mattina, Reuters)",
+    "WTI: 76,36 (chiusura di ieri) sotto, 78,18 stanotte"
+   ],
+   "asset": [
+    "ES",
+    "NQ",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Reuters (Yahoo Finance) — Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+     "url": "https://ca.finance.yahoo.com/news/oil-prices-rise-more-2-015302293.html"
+    },
+    {
+     "titolo": "Reuters (Euronext) — Oil prices rise more than 2% after fresh Houthi strikes on Riyadh",
+     "url": "https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-after-fresh-houthi-strikes-riyadh"
+    },
+    {
+     "titolo": "dpa-AFX/RTT (FinanzNachrichten) — European shares seen mixed at open",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494683-european-shares-seen-mixed-at-open-on-year-s-last-trading-day-020.htm"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bitcoin-50mila",
+   "t": "2026-12-31T00:54:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin torna sopra 50.000 dollari: gli sviluppatori ammorbidiscono il piano anti-quantistico",
+   "sottotitolo": "Massimo da 26 giorni e quasi 780 milioni di posizioni liquidate, soprattutto ribassiste",
+   "testo": [
+    "Bitcoin è risalito da un minimo pomeridiano vicino a 48.100 dollari fino a quota 50.000 nella notte, dopo che il gruppo di sviluppatori del piano Waystone contro i rischi dei computer quantistici ha tolto l'obbligo di usare un secondo schema di firma più robusto: resta consigliato ma non obbligatorio, e nessuna moneta verrebbe congelata. Non c'è ancora una data di attivazione (investingLive).",
+    "Alle 04:35 italiane bitcoin era a 50.817,58 dollari, massimo da 26 giorni e circa +25% dal minimo del 5 dicembre vicino a 40.800; ether a 1.642,90. Nelle 24 ore le liquidazioni sono state circa 776,6 milioni di dollari, per 603 milioni su posizioni ribassiste (Stocktwits, dati CoinGlass).",
+    "Il contesto resta difficile: il 2026 si chiude con bitcoin in calo di quasi il 50%, fra guerra con l'Iran, rialzi Fed e timori legati alla crittografia (Crypto Briefing, da Decrypt). Mercoledì agenzie USA come NSA e NIST hanno invitato a sostituire in fretta una famiglia di crittografia a curve ellittiche, senza citare bitcoin (investingLive)."
+   ],
+   "perche": "Bitcoin si muove come un termometro della voglia di rischio: un rimbalzo guidato da chiusure di posizioni corte, con poca liquidità, può rientrare in fretta. Per il Nasdaq conta poco, per i titoli legati alle crypto molto.",
+   "livelli": [
+    "Bitcoin: 50.000 (tondo), 51.000 (area di massimo citata da Stocktwits)",
+    "Bitcoin: 48.100 (minimo di ieri pomeriggio) sotto"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "investingLive — Bitcoin tests $50,000 as developers drop a divisive rule",
+     "url": "https://investinglive.com/cryptocurrency/bitcoin-tests-50-000-as-developers-drop-a-divisive-rule-from-their-quantum-plan/"
+    },
+    {
+     "titolo": "Stocktwits (Asianet) — Bitcoin climbs to 26-day high",
+     "url": "https://newsable.asianetnews.com/markets/bitcoin-climbs-to-26-day-high-as-developers-draw-the-line-on-quantum-security-articleshow-qzxeab8"
+    },
+    {
+     "titolo": "Crypto Briefing — Bitcoin loses nearly half its value in 2026",
+     "url": "https://cryptobriefing.com/bitcoin-loses-nearly-half-value-2026/"
+    }
+   ]
+  },
   {
    "id": "2026-12-30-dollaro-107",
    "t": "2026-12-30T21:33:00Z",
