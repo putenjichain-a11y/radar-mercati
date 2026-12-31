@@ -1,6 +1,143 @@
 {
- "aggiornato": "2026-12-31T14:55:00Z",
+ "aggiornato": "2026-12-31T22:10:00Z",
  "articoli": [
+  {
+   "id": "2026-12-31-review",
+   "tipo": "review",
+   "t": "2026-12-31T21:30:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review: petrolio e rendimenti chiudono il 2026 in rosso, l'oro rimbalza",
+   "sottotitolo": "Quarto calo di fila per gli indici, Brent +6,9%, 10 anni al 5,21%",
+   "testo": [
+    "Indici: S&P 500 7.265,61 (−0,90%), Nasdaq Composite 24.493,17 (−0,96%), Dow 49.520,78 (−0,88%) (Motley Fool). Giù chip e big tech, con Nvidia −1,8% e Micron −2,8%; giù le compagnie aeree, con JetBlue −13,1%; su i minerari del rame, con Freeport +12,5% (AP, Unusual Whales). Nel 2026 l'S&P 500 chiude a +6,1%.",
+    "Dati e tassi: i sussidi settimanali sono usciti a 188.000, esattamente come atteso, e non hanno mosso il mercato. A muovere sono stati i rendimenti: il 10 anni è salito al 5,21% e il 2 anni al 4,99% (AP), con un rialzo Fed a gennaio considerato molto probabile. Il dollaro resta vicino ai massimi da 22 mesi; la chiusura del DXY non è verificata.",
+    "Materie prime e crypto: il Brent è salito del 6,9% a 90,17 dollari (AP) sul rischio di nuovi attacchi all'Iran; il rame di circa il 10% per il dazio del 15% in vigore dal 1° gennaio. L'oro ha chiuso a 3.586,20 (+1,49%, Motley Fool), ma il 2026 resta il suo anno peggiore dal 2013. Bitcoin è tornato intorno a 49.150 dollari (Yahoo Finance)."
+   ],
+   "perche": "Venerdì 1 gennaio i mercati sono chiusi; si riparte con i future domenica sera. Restano aperti la decisione di Trump sull'Iran, l'effetto del dazio sul rame e i rendimenti sopra il 5,2%. Nella prima settimana del 2027 contano JOLTS martedì 5 e il rapporto sul lavoro (NFP) venerdì 8.",
+   "livelli": [
+    "NQ: 27.374 resistenza, 27.000 supporto sul cash (stima)",
+    "ES: 7.300 resistenza, 7.250 e 7.200 supporti (stima)",
+    "Oro: 3.600 resistenza, 3.572 e 3.528 supporti",
+    "DXY: 107,00 resistenza, 106,70 supporto"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Motley Fool — Stock Market Today, 31 dicembre",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    },
+    {
+     "titolo": "Unusual Whales — SPY falls 0.8% on the last day of 2026",
+     "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+    },
+    {
+     "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "titolo": "Nation Press — Gold set for worst year since 2013",
+     "url": "https://www.nationpress.com/business/gold-set-for-worst-year-since-2013-on-fed-hikes"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-chiusura-wall-street",
+   "t": "2026-12-31T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Wall Street chiude il 2026 con il quarto calo di fila: S&P 500 a 7.265",
+   "sottotitolo": "Ultima seduta in rosso per petrolio e rendimenti; l'anno si chiude con il guadagno più piccolo dal 2022",
+   "testo": [
+    "Nell'ultima seduta dell'anno l'S&P 500 ha perso lo 0,90% a 7.265,61 punti, il Nasdaq Composite lo 0,96% a 24.493,17 e il Dow lo 0,88% a 49.520,78 (Motley Fool). È il quarto calo consecutivo per l'S&P 500, che ha chiuso sotto quota 7.300.",
+    "Le vendite hanno colpito soprattutto i titoli dei chip e le big tech: Nvidia −1,8%, Micron −2,8%, AMD −2,2%, Microsoft −1,5%, Apple −1% (AP). Hanno tenuto i minerari legati al rame, con Freeport in rialzo del 12,5% circa.",
+    "Nel 2026 l'S&P 500 guadagna il 6,1%, il Nasdaq il 5,3% e il Dow il 3% (AP, Unusual Whales): il risultato più debole dal 2022."
+   ],
+   "perche": "Gli indici chiudono l'anno sotto i livelli chiave con petrolio e rendimenti in salita: alla riapertura di lunedì 4 gennaio il mercato parte da una tendenza di breve ribassista, con la Fed attesa in rialzo a gennaio.",
+   "livelli": [
+    "ES: 7.300 resistenza (minimo del 30 rotto), 7.250 e 7.200 supporti (stima)",
+    "NQ: 27.374 resistenza sul cash, 27.000 supporto (stima)"
+   ],
+   "asset": [
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Motley Fool — Stock Market Today, 31 dicembre",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    },
+    {
+     "titolo": "Unusual Whales — SPY falls 0.8% on the last day of 2026",
+     "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-compagnie-aeree",
+   "t": "2026-12-31T21:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Il petrolio affonda le compagnie aeree: JetBlue −13%",
+   "sottotitolo": "Con il Brent sopra 90 dollari il carburante torna a pesare sui conti dei vettori",
+   "testo": [
+    "Le compagnie aeree sono state le peggiori di Wall Street nell'ultima seduta del 2026: JetBlue ha perso il 13,1% e Frontier il 10,3% (Motley Fool), United il 4,2% e Southwest il 3,8% (Unusual Whales).",
+    "Il motivo è il carburante: il Brent è salito del 6,9% a 90,17 dollari (AP) sul rischio di nuovi attacchi americani all'Iran. In calo anche crociere come Carnival (−4%)."
+   ],
+   "perche": "Le compagnie aeree sono il termometro più rapido dell'effetto del petrolio sui conti delle aziende: se il greggio resta alto, il peso si allarga ai consumi e all'inflazione, e quindi alla Fed.",
+   "livelli": [],
+   "asset": [
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Motley Fool — Stock Market Today, 31 dicembre",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+     "titolo": "Unusual Whales — SPY falls 0.8% on the last day of 2026",
+     "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-31-bitcoin-anno",
+   "t": "2026-12-31T18:30:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin ripiega sotto 50.000 e chiude un 2026 da circa −43%",
+   "sottotitolo": "Toccati 51.567 dollari nelle 24 ore, poi il ritorno sotto la soglia",
+   "testo": [
+    "Dopo la corsa della notte, bitcoin ha toccato 51.567 dollari nelle 24 ore ed è poi tornato intorno a 49.150 nel pomeriggio americano (Yahoo Finance).",
+    "Il bilancio dell'anno resta pesante: da inizio 2026 la criptovaluta ha perso circa il 43% (Yahoo Finance), mentre il dollaro forte e i rendimenti sopra il 5% hanno tolto spazio agli asset più rischiosi."
+   ],
+   "perche": "Bitcoin si muove spesso insieme al Nasdaq quando i rendimenti salgono: la tenuta di 50.000 è un indicatore della voglia di rischio alla riapertura.",
+   "livelli": [
+    "Bitcoin: 50.000 (tondo), 51.567 massimo delle 24 ore, 48.100 minimo del 30 (stima da fonti)"
+   ],
+   "asset": [
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    }
+   ]
+  },
   {
    "id": "2026-12-31-apertura-wall-street",
    "t": "2026-12-31T14:35:00Z",
@@ -30,33 +167,6 @@
     {
      "titolo": "Trading Economics — Brent",
      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-31-auto-cinesi",
-   "t": "2026-12-31T09:00:00Z",
-   "categoria": "macro",
-   "titolo": "Trump firma il divieto sulle auto cinesi approvato dal Congresso",
-   "sottotitolo": "La legge chiude il mercato USA ai veicoli cinesi fino al 2042",
-   "testo": [
-    "Il presidente Trump ha firmato la legge che vieta la vendita negli Stati Uniti dei veicoli prodotti da aziende cinesi, secondo Yahoo Finance. Il Congresso l'aveva approvata a dicembre: la Camera ha dato il via libera finale il 17 dicembre, inviando il testo alla Casa Bianca (Al Jazeera).",
-    "Il divieto dura almeno fino al 2042, cioè circa 15 anni. Arriva insieme alla legge sui chip verso la Cina e al dazio del 15% sul rame raffinato, che entrano in vigore domani, e allunga la lista delle misure commerciali contro Pechino, che ha già promesso contromisure."
-   ],
-   "perche": "Ogni nuovo passo nello scontro commerciale con la Cina aumenta il rischio di risposte di Pechino, per esempio su terre rare e metalli critici. Per gli indici il tema pesa su auto e tecnologia; per il dollaro e l'oro conta come rischio geopolitico di sottofondo.",
-   "livelli": [],
-   "asset": [
-    "NQ",
-    "ES"
-   ],
-   "fonti": [
-    {
-     "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
-    },
-    {
-     "titolo": "Al Jazeera — US House votes to approve Chinese car ban, sends to Trump",
-     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
     }
    ]
   },
@@ -107,7 +217,8 @@
     "Il petrolio sale di oltre il 5% nell'ultima seduta del 2026: alle 14:20 italiane il Brent era a 89 dollari (+5,5%) e il WTI a 80,73 (+5,7%), secondo Bloomberg.",
     "Dopo l'apertura di Wall Street il rialzo si è allargato: Brent a 89,46 dollari (+6,1%) e WTI a 80,90 (+6%), secondo Trading Economics.",
     "La spinta arriva da un articolo del New York Times: il presidente Trump starebbe valutando un ritorno a grandi attacchi militari contro l'Iran, anche se una decisione finale non è stata presa. Sul mercato pesano anche gli attacchi rivendicati dagli Houthi contro l'Arabia Saudita, fra cui una stazione di pompaggio Aramco vicino a Yanbu (Reuters, via TipRanks).",
-    "Il rialzo del greggio si somma al dazio USA sul rame e spinge in alto i rendimenti, perché alimenta i timori sull'inflazione proprio mentre la Fed valuta un altro rialzo dei tassi a gennaio."
+    "Il rialzo del greggio si somma al dazio USA sul rame e spinge in alto i rendimenti, perché alimenta i timori sull'inflazione proprio mentre la Fed valuta un altro rialzo dei tassi a gennaio.",
+    "Aggiornamento in chiusura: il Brent ha finito la giornata a 90,17 dollari, in rialzo del 6,9% (AP). Funzionari dell'amministrazione si sono riuniti per discutere le opzioni militari, mentre l'Iran ha avvertito che un nuovo attacco porterebbe a una guerra più ampia in tutta la regione (AP, Unusual Whales). Una decisione non è stata annunciata."
    ],
    "perche": "Petrolio caro vuol dire più inflazione attesa, rendimenti più alti e dollaro sostenuto: un mix che oggi pesa sugli indici. Per l'oro l'effetto è doppio: la tensione geopolitica aiuta, i rendimenti al 5,13% frenano.",
    "livelli": [
@@ -132,6 +243,14 @@
     {
      "titolo": "TipRanks — Wall Street Braces for Final Trading Day of 2026 as Oil Prices Jump 5%",
      "url": "https://www.tipranks.com/news/wall-street-braces-for-final-trading-day-of-2026-as-oil-prices-jump-5"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    },
+    {
+     "titolo": "Unusual Whales — SPY falls 0.8% on the last day of 2026",
+     "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
     }
    ]
   },
@@ -144,7 +263,8 @@
    "testo": [
     "Il rendimento del Treasury a 10 anni sale di 6 punti base al 5,13% e si avvia a chiudere l'anno sopra il 5% per la prima volta dal 2001 (Bloomberg). Anche il gilt britannico a 10 anni sale di 7 punti base al 5,14%, mentre il Bund tedesco resta al 3,29%.",
     "Il dollaro è stabile sull'indice Bloomberg e chiude il 2026 con un guadagno vicino al 6%; l'euro scende dello 0,2% a 1,0580 e il dollaro/yen è a 162,59. Il mercato dei Treasury chiude in anticipo, alle 20:00 italiane.",
-    "Sullo sfondo restano i verbali della Fed: il rialzo di dicembre è stato votato all'unanimità e la maggior parte dei membri si aspetta altre strette nel 2027."
+    "Sullo sfondo restano i verbali della Fed: il rialzo di dicembre è stato votato all'unanimità e la maggior parte dei membri si aspetta altre strette nel 2027.",
+    "Aggiornamento in chiusura: il 10 anni ha terminato la seduta, accorciata alle 20:00 italiane, al 5,21% dal 5,06% di mercoledì; il 2 anni è salito al 4,99% dal 4,83% (AP)."
    ],
    "perche": "Rendimenti sopra il 5% rendono più costoso tenere oro (che non paga interessi) e pesano sulle valutazioni dei titoli tecnologici. Un dollaro forte vicino a 107 sul DXY resta un freno per XAUUSD.",
    "livelli": [
@@ -160,6 +280,10 @@
     {
      "titolo": "Bloomberg (Swissinfo) — Oil Jump Weighs on Stocks and Bonds Into Year-End",
      "url": "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
     }
    ]
   },
@@ -211,6 +335,33 @@
    ]
   },
   {
+   "id": "2026-12-31-auto-cinesi",
+   "t": "2026-12-31T09:00:00Z",
+   "categoria": "macro",
+   "titolo": "Trump firma il divieto sulle auto cinesi approvato dal Congresso",
+   "sottotitolo": "La legge chiude il mercato USA ai veicoli cinesi fino al 2042",
+   "testo": [
+    "Il presidente Trump ha firmato la legge che vieta la vendita negli Stati Uniti dei veicoli prodotti da aziende cinesi, secondo Yahoo Finance. Il Congresso l'aveva approvata a dicembre: la Camera ha dato il via libera finale il 17 dicembre, inviando il testo alla Casa Bianca (Al Jazeera).",
+    "Il divieto dura almeno fino al 2042, cioè circa 15 anni. Arriva insieme alla legge sui chip verso la Cina e al dazio del 15% sul rame raffinato, che entrano in vigore domani, e allunga la lista delle misure commerciali contro Pechino, che ha già promesso contromisure."
+   ],
+   "perche": "Ogni nuovo passo nello scontro commerciale con la Cina aumenta il rischio di risposte di Pechino, per esempio su terre rare e metalli critici. Per gli indici il tema pesa su auto e tecnologia; per il dollaro e l'oro conta come rischio geopolitico di sottofondo.",
+   "livelli": [],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+     "titolo": "Al Jazeera — US House votes to approve Chinese car ban, sends to Trump",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+    }
+   ]
+  },
+  {
    "id": "2026-12-31-oro-rimbalzo",
    "t": "2026-12-31T06:43:00Z",
    "categoria": "materie",
@@ -221,7 +372,8 @@
     "Il rimbalzo arriva insieme al balzo del rame dopo il dazio USA e al rialzo del petrolio, mentre l'argento sale del 3,7% a 42,07 dollari. Il bilancio dell'anno resta però pesante: oro a circa −18%, il calo annuo più forte dal 2013, e oltre −37% dal record di gennaio; argento a quasi −44%, il peggior anno dal 1981 (Nation Press, FXBrokerTrust).",
     "A pesare nel 2026 sono stati i due rialzi della Fed, il dollaro forte e i rendimenti saliti oltre il 5%: l'oro non paga interessi, quindi tassi più alti rendono più costoso tenerlo. Per il 2027 ING vede un recupero graduale verso una media di circa 4.200 dollari, senza nuovi record (FXBrokerTrust).",
     "Aggiornamento delle 14:20: il rimbalzo si è ridotto. L'oro spot era a 3.553,73 dollari (+0,8%, Bloomberg), contro i 3.585,8 toccati dal future al mattino, frenato dal 10 anni USA al 5,13%.",
-    "Aggiornamento dopo l'apertura di New York: l'oro ha ripreso quota e segna 3.580,43 dollari (+1,59% sulla chiusura di ieri a 3.524,5, Trading Economics), di nuovo nella zona dei massimi del mattino, aiutato dal petrolio quasi +6%."
+    "Aggiornamento dopo l'apertura di New York: l'oro ha ripreso quota e segna 3.580,43 dollari (+1,59% sulla chiusura di ieri a 3.524,5, Trading Economics), di nuovo nella zona dei massimi del mattino, aiutato dal petrolio quasi +6%.",
+    "Aggiornamento in chiusura: a fine seduta americana l'oro segnava 3.586,20 dollari, in rialzo dell'1,49% (Motley Fool). Il rimbalzo dell'ultimo giorno non cambia il bilancio dell'anno, il peggiore dal 2013."
    ],
    "perche": "Il rimbalzo è nato con poca liquidità e da fattori esterni (rame, petrolio): finché il dollaro resta vicino a 107 e la Fed è data all'85% per un rialzo a gennaio, il quadro di fondo resta contro l'oro.",
    "livelli": [
@@ -253,6 +405,10 @@
     {
      "titolo": "dpa-AFX/RTT (FinanzNachrichten) — European shares seen mixed at open",
      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70494683-european-shares-seen-mixed-at-open-on-year-s-last-trading-day-020.htm"
+    },
+    {
+     "titolo": "Motley Fool — Stock Market Today, 31 dicembre",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
     }
    ]
   },
@@ -340,7 +496,8 @@
    "testo": [
     "La Casa Bianca ha firmato mercoledì un provvedimento che mette un dazio del 15% sulle importazioni di rame raffinato a partire dal 1° gennaio 2027, con un aumento al 30% dal 1° gennaio 2028. Il dazio si somma agli altri già in vigore e non prevede esenzioni per singoli Paesi, ma il Dipartimento del Commercio potrà sospenderlo o modificarlo per chi firma un accordo commerciale con gli Stati Uniti entro il 2028 (StockAnalysis, Bloomberg).",
     "La reazione è stata immediata. A Londra il rame a tre mesi è salito dell'8,05% a 12.972 dollari la tonnellata alle 05:30 italiane, dopo aver superato quota 13.000; a Shanghai il contratto più scambiato ha toccato il limite giornaliero del 9% e a metà giornata segnava +7,98% a 98.770 yuan (Reuters). Il future di New York è arrivato a +14,2%, a 6,30 dollari la libbra (Investing.com).",
-    "Fra i titoli, poco dopo la mezzanotte di New York Freeport-McMoRan segnava +14,9% a 57,50 dollari, Southern Copper +10% e Rio Tinto +4,7% (StockAnalysis). Con questo balzo il rame a Londra passa da un possibile calo annuo a un rialzo di oltre il 4% nel 2026 (Reuters)."
+    "Fra i titoli, poco dopo la mezzanotte di New York Freeport-McMoRan segnava +14,9% a 57,50 dollari, Southern Copper +10% e Rio Tinto +4,7% (StockAnalysis). Con questo balzo il rame a Londra passa da un possibile calo annuo a un rialzo di oltre il 4% nel 2026 (Reuters).",
+    "Aggiornamento in chiusura: a Wall Street Freeport-McMoRan ha chiuso in rialzo del 12,5% circa a 56,30 dollari, Southern Copper del 4,5% e Teck del 4,3% (Unusual Whales, Motley Fool). Il rame ha chiuso la giornata in rialzo di circa il 10% (AP)."
    ],
    "perche": "È il fatto che muove di più le materie prime nell'ultimo giorno dell'anno: il rialzo del rame trascina anche oro e argento e riporta il tema dei dazi, che alimenta l'inflazione e quindi l'idea di una Fed ancora più dura. Sugli indici pesa poco, ma i minerari possono muovere l'apertura di oggi.",
    "livelli": [
@@ -369,6 +526,18 @@
     {
      "titolo": "Bloomberg — US to Impose 15% Tariff on Refined Copper Imports",
      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
+    },
+    {
+     "titolo": "Unusual Whales — SPY falls 0.8% on the last day of 2026",
+     "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+    },
+    {
+     "titolo": "Motley Fool — Stock Market Today, 31 dicembre",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
     }
    ]
   },
