@@ -1,14 +1,14 @@
 {
  "data": "2027-01-01",
  "etichetta": "Ven 01 · Capodanno, mercati chiusi",
- "aggiornato": "2027-01-01T15:05:00Z",
- "titolo": "Capodanno a mercati chiusi: oggi non si opera, conta cosa succede con l'Iran prima della riapertura di domenica sera (23:00).",
- "sintesi": "Oggi Borse, future e forex sono chiusi per Capodanno: si riparte domenica 3 alle 23:00 italiane con forex e future, il cash USA lunedì 4 (NDFX). Il 2026 si è chiuso con S&P 500 a 7.265,61, oro future a 3.596,70, WTI a 80,87, dollaro (DXY) intorno a 107,4, massimo da febbraio 2025, e 10 anni USA sopra il 5,2% (Motley Fool, NDFX, AP). Nelle ultime ore: Trump alza al 35% i dazi sulle auto canadesi (Casa Bianca), la Corea del Sud segna un export record a dicembre (+103%, chip +258%) trainato dal prezzo delle memorie, il bitcoin resta sotto 50.000 (circa 49.400 alle 14:10); sull'Iran Teheran dice che altre due petroliere hanno urtato mine a Hormuz venerdì mattina, mentre Trump ripete che non c'è «niente di imminente»; cinque ministri della regione sono attesi a Teheran nei prossimi giorni (Euronews). La settimana prossima conta il lavoro: JOLTS e ISM martedì 5, NFP venerdì 8 (attesi +70.000, Admiral Markets). Nota fonti (giro 15:45): New York oggi non apre, quindi niente livelli del giorno; gli scenari del mattino per la riapertura di domenica restano validi. La pagina news di bedroomtrader è stata letta (copia delle 14:48 italiane): nessun titolo nuovo, tutti i temi sono coperti.",
+ "aggiornato": "2027-01-01T22:00:00Z",
+ "titolo": "Capodanno a mercati chiusi: la settimana finisce con indici a −2%, dollaro ai massimi da febbraio 2025 e tutto in mano all'Iran prima della riapertura di domenica alle 23:00.",
+ "sintesi": "Oggi Borse, future e forex sono rimasti chiusi per Capodanno: nessun prezzo nuovo, si riparte domenica 3 alle 23:00 italiane con forex e future, il cash USA lunedì 4 (NDFX). La settimana corta si chiude in rosso: S&P 500 −2,2% a 7.265,61, Nasdaq 100 −2,6% a 27.264,36, Dow −2,0% (calcolo sulle chiusure del 24 e del 31; Motley Fool, Strategitz, Kronos), con il 10 anni USA al 5,21% (AP), il dollaro (DXY) intorno a 107,4, massimo da febbraio 2025, e l'oro future a 3.596,70, −1,4% sulla settimana (NDFX, Kronos). In serata il Regno Unito ha ritirato in via precauzionale il personale dall'Iran (The New Arab), mentre Teheran dice che altre due petroliere hanno urtato mine a Hormuz e domenica riceve i ministri di cinque Paesi della regione; Trump ripete che non c'è «niente di imminente». Nota fonti (giro 22:45): la pagina news di bedroomtrader stasera non si è potuta leggere (la richiesta non è stata autorizzata in tempo), i suoi temi dei giri precedenti restano coperti; oggi nessuna chiusura nuova perché i mercati erano chiusi. Per domani: sabato mercati chiusi; contano l'incontro di domenica a Teheran e le notizie da Hormuz prima della riapertura delle 23:00, poi la settimana del lavoro con JOLTS e ISM martedì 5 alle 16:00 e NFP venerdì 8 alle 14:30 (attesi +70.000, Admiral Markets).",
  "bias": [
   {
    "asset": "XAUUSD",
    "direzione": "neutrale-rialzista · rimbalzo di fine anno sostenuto da petrolio e paura di guerra, ma sotto 3.600",
-   "nota": "Mercato chiuso oggi. Alla riapertura di domenica sera un'escalation con l'Iran può portare un gap sopra 3.600; distensione riporta verso 3.572. Nel 2026 oro −17/−18%, peggior anno dal 2013. Livelli da fonti web (NDFX, Motley Fool, Admiral Markets).",
+   "nota": "Mercato chiuso oggi. Settimana −1,4% sul future (3.646,70 il 24 secondo Kronos, 3.596,70 il 31 secondo NDFX). Alla riapertura di domenica sera un'escalation con l'Iran può portare un gap sopra 3.600; distensione riporta verso 3.572. Nel 2026 oro −17/−18%, peggior anno dal 2013. Livelli da fonti web (NDFX, Motley Fool, Admiral Markets).",
    "prezzo": "Future febbraio 3.596,70 (+1,78%) al settlement del 31; spot vicino a 3.598 (NDFX); 3.586,20 a fine seduta USA (Motley Fool)",
    "resistenze": [
     "3.600 (tondo, stima)",
@@ -24,9 +24,9 @@
   },
   {
    "asset": "NQ (Nasdaq 100)",
-   "direzione": "ribassista · quattro cali di fila, chip deboli; da oggi-domani la nuova legge USA sull'export di chip verso la Cina",
-   "nota": "Chiusura del Nasdaq 100 e del future non verificata. Legge sui chip: stop alle licenze per i chip più avanzati (come Nvidia Blackwell) verso la Cina (TechTimes). Alla riapertura possibili gap: aspettare conferma.",
-   "prezzo": "Nasdaq Composite 24.493,17 (−0,96%) il 31 (Motley Fool); Nasdaq 100 cash stimato intorno a 27.290 (stima, chiusura non trovata)",
+   "direzione": "ribassista · quattro cali di fila e settimana −2,6%, chip deboli con la nuova legge USA sull'export verso la Cina",
+   "nota": "Chiusura cash del 31 da Strategitz; variazione settimanale calcolata sulla chiusura del 24 (28.003,51, Kronos). Legge sui chip: stop alle licenze per i chip più avanzati (come Nvidia Blackwell) verso la Cina (TechTimes). Alla riapertura possibili gap: aspettare conferma.",
+   "prezzo": "Nasdaq 100 cash 27.264,36 (−1,06%) il 31 (Strategitz); Nasdaq Composite 24.493,17 (−0,96%, Motley Fool)",
    "resistenze": [
     "27.374,61 (minimo del 30, cash)",
     "27.555,18 (chiusura del 30, cash)",
@@ -39,8 +39,8 @@
   },
   {
    "asset": "ES (S&P 500)",
-   "direzione": "ribassista · sotto 7.300 e sotto la media a 200 giorni (7.391, Admiral Markets)",
-   "nota": "Giornata chiusa. Petrolio e 10 anni sopra il 5,2% restano il freno principale. Livelli da fonti web.",
+   "direzione": "ribassista · sotto 7.300 e sotto la media a 200 giorni (7.391, Admiral Markets), settimana −2,2%",
+   "nota": "Giornata chiusa. Petrolio e 10 anni sopra il 5,2% restano il freno principale. Settimana calcolata sulla chiusura del 24 (7.430,93). Livelli da fonti web.",
    "prezzo": "Cash 7.265,61 (−0,90%) il 31 (Motley Fool); 2026 +6,1% (AP)",
    "resistenze": [
     "7.300 (minimo del 30 rotto)",
@@ -55,7 +55,7 @@
   {
    "asset": "DXY",
    "direzione": "rialzista · rendimenti USA sopra il 5,2% e Fed vista in rialzo a gennaio",
-   "nota": "Forex chiuso oggi, riapre domenica alle 23:00 italiane. Euro 1,0585 (fixing BCE), dollaro/yen 162,60 (NDFX).",
+   "nota": "Forex chiuso oggi, riapre domenica alle 23:00 italiane. Settimana circa +1,3% (da circa 106,0 il 24). Euro 1,0585 (fixing BCE), dollaro/yen 162,60 (NDFX).",
    "prezzo": "Intorno a 107,4 (+0,4%) il 31, chiusura più alta da febbraio 2025 (NDFX, citando TheStreet)",
    "resistenze": [
     "107,50 (stima)",
@@ -99,19 +99,29 @@
  ],
  "news": [
   {
-   "ora": "13:12",
-   "titolo": "L'Iran dice che venerdì mattina altre due petroliere hanno urtato mine nella sua zona «riservata» di Hormuz; esplosioni segnalate anche vicino a Isfahan, smentite sia da Teheran sia dal CENTCOM",
-   "fonte": "Euronews"
+   "fonte": "The New Arab (Foreign Office britannico)",
+   "ora": "19:45",
+   "titolo": "Il Regno Unito ritira temporaneamente il personale dall'Iran «per la situazione di sicurezza»: cresce il timore di nuovi attacchi USA e israeliani"
   },
   {
-   "ora": "13:12",
-   "titolo": "Vertice regionale a Teheran nei prossimi giorni con Qatar, Arabia Saudita, Egitto, Turchia e Pakistan; gli Emirati non parteciperanno. Giovedì telefonata fra l'emiro del Qatar e Trump",
-   "fonte": "Euronews (QNA)"
+   "fonte": "The New Arab",
+   "ora": "19:46",
+   "titolo": "Teheran prepara per domenica colloqui sulla sicurezza con i ministri degli Esteri di Egitto, Pakistan, Arabia Saudita, Turchia e Qatar"
   },
   {
+   "fonte": "Euronews",
+   "ora": "13:12",
+   "titolo": "L'Iran dice che venerdì mattina altre due petroliere hanno urtato mine nella sua zona «riservata» di Hormuz; esplosioni segnalate anche vicino a Isfahan, smentite sia da Teheran sia dal CENTCOM"
+  },
+  {
+   "fonte": "Euronews (QNA)",
+   "ora": "13:12",
+   "titolo": "Vertice regionale a Teheran nei prossimi giorni con Qatar, Arabia Saudita, Egitto, Turchia e Pakistan; gli Emirati non parteciperanno. Giovedì telefonata fra l'emiro del Qatar e Trump"
+  },
+  {
+   "fonte": "EA WorldView (UKMTO, JMIC)",
    "ora": "09:05",
-   "titolo": "JMIC: almeno 22 navi colpite a Hormuz da inizio dicembre, minaccia «critica», circa 184 navi commerciali ferme a est dello stretto",
-   "fonte": "EA WorldView (UKMTO, JMIC)"
+   "titolo": "JMIC: almeno 22 navi colpite a Hormuz da inizio dicembre, minaccia «critica», circa 184 navi commerciali ferme a est dello stretto"
   },
   {
    "fonte": "The Company Chronicle (Coinbase), VuFine",
@@ -172,6 +182,11 @@
    "fonte": "Iran International, Al Arabiya, NewsNation",
    "ora": "01:12",
    "titolo": "Esplosioni segnalate a Bandar Abbas e sull'isola di Qeshm; fonte del CENTCOM: «nessun attacco USA»"
+  },
+  {
+   "fonte": "Strategitz, Kronos (calcolo)",
+   "ora": "Gio 31",
+   "titolo": "Settimana corta in rosso: Nasdaq 100 a 27.264,36 (−1,06% il 31, circa −2,6% sulla settimana), S&P 500 circa −2,2%, Dow circa −2,0%"
   },
   {
    "fonte": "Casa Bianca, Fox Business",
@@ -284,6 +299,22 @@
   }
  ],
  "fonti": [
+  {
+   "titolo": "The New Arab — UK withdraws Iran staff amid war fears",
+   "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza"
+  },
+  {
+   "titolo": "The New Arab — Iran to host regional talks as Trump mulls war",
+   "url": "https://www.newarab.com/news/israel-kills-20-gaza-iran-host-six-way-talks-avert-war"
+  },
+  {
+   "titolo": "Strategitz — Global Markets Close 12/31/26",
+   "url": "https://strategitz.substack.com/p/global-markets-close-123126-oil-spike"
+  },
+  {
+   "titolo": "Kronos — Weekly Briefing (chiusure del 24 dicembre)",
+   "url": "https://kronosproject.substack.com/p/kronos-weekly-briefing-week-of-december-995"
+  },
   {
    "titolo": "Iran International — Liveblog",
    "url": "https://www.iranintl.com/en/liveblog/202612267802"

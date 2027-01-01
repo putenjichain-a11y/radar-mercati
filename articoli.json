@@ -1,6 +1,100 @@
 {
- "aggiornato": "2027-01-01T15:05:00Z",
+ "aggiornato": "2027-01-01T22:00:00Z",
  "articoli": [
+  {
+   "id": "2027-01-01-review-settimana",
+   "tipo": "review",
+   "t": "2027-01-01T21:45:00Z",
+   "categoria": "macro",
+   "titolo": "Market Review della settimana: indici giù del 2%, rendimenti sopra il 5,2% e dollaro ai massimi da febbraio 2025",
+   "sottotitolo": "Quattro sedute in calo a fine 2026, petrolio in fiamme per Hormuz, oro in rimbalzo solo nell'ultimo giorno",
+   "testo": [
+    "La settimana corta di fine anno si è chiusa con quattro ribassi di fila. L'S&P 500 è passato da 7.430,93 a 7.265,61 (circa −2,2%), il Nasdaq 100 da 28.003,51 a 27.264,36 (circa −2,6%), il Nasdaq Composite a 24.493,17 (circa −2,8%) e il Dow a 49.520,78 (circa −2,0%); le percentuali sono calcolate sulle chiusure del 24 e del 31 (Motley Fool, Strategitz, Kronos). Hanno pesato i chip con la legge sull'export verso la Cina diventata legge senza la firma di Trump (Micron −4,5% martedì) e, giovedì, le compagnie aeree sul petrolio (JetBlue −13%); in controtendenza i minerari del rame come Freeport (+12,5%). Nel 2026 l'S&P 500 chiude a +6,1% (AP).",
+    "Sul fronte tassi la settimana l'hanno fatta le aste del Tesoro con domanda debole (7 anni al 4,985%, domanda minima da cinque anni) e i verbali Fed da falco di mercoledì: il 10 anni è salito da circa 5,03% a 5,21% e il 2 anni al 4,99% (AP, Seeking Alpha). Il mercato vede molto probabile un rialzo Fed a gennaio. Il dollaro (DXY) è passato da circa 106 a circa 107,4, la chiusura più alta da febbraio 2025, e lo yen è sceso a 162,60 per dollaro (NDFX). Pochi dati: deficit commerciale dei beni record a 162,7 miliardi e sussidi a 188.000, come atteso.",
+    "L'oro future è passato da 3.646,70 a 3.596,70 (circa −1,4%): ha toccato 3.513,6 il 30 e poi è rimbalzato dell'1,8% giovedì, ma il 2026 resta il suo anno peggiore dal 2013 (Kronos, NDFX). Il petrolio è salito con gli attacchi alle petroliere a Hormuz e nel Mar Rosso: Brent a 90,17 dollari (+6,9% giovedì, AP), WTI intorno a 80,9, quasi invariato sulla settimana. Il rame è volato sul dazio USA del 15% in vigore da oggi. Il bitcoin è sceso da oltre 50.000 dollari di Natale a circa 49.400 oggi e chiude il 2026 intorno a −43%."
+   ],
+   "perche": "Settimana prossima tutta sul lavoro: ISM manifatturiero e JOLTS martedì 5 alle 16:00, inflazione dell'area euro mercoledì 6 alle 11:00, ADP mercoledì alle 14:15, ISM servizi giovedì 7 alle 16:00, NFP venerdì 8 alle 14:30 (attesi +70.000 dopo −6.000, disoccupazione attesa al 4,1%) e fiducia del Michigan alle 16:00. Prima ancora conta l'Iran: incontro regionale a Teheran domenica e riapertura di forex e future alle 23:00. La Fed decide il 26–27 gennaio.",
+   "livelli": [
+    "NQ (Nasdaq 100 cash): 27.374,61 e 27.555,18 sopra; 27.000 e 26.800 sotto (stima)",
+    "ES (S&P 500 cash): 7.300 e 7.331,42 sopra; 7.250 e 7.200 sotto (stima)",
+    "Oro (future): 3.600 e 3.663 sopra; 3.572 e 3.528 sotto",
+    "DXY: 107,50 e 108,00 sopra (stima); 107,00 e 106,70 sotto"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Motley Fool — Stock Market Today, Dec. 31",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+     "titolo": "Strategitz — Global Markets Close 12/31/26",
+     "url": "https://strategitz.substack.com/p/global-markets-close-123126-oil-spike"
+    },
+    {
+     "titolo": "Kronos — Weekly Briefing (chiusure del 24 dicembre)",
+     "url": "https://kronosproject.substack.com/p/kronos-weekly-briefing-week-of-december-995"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    },
+    {
+     "titolo": "NDFX — New Year Holiday & NFP Week Daily Market Update",
+     "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
+    },
+    {
+     "titolo": "Admiral Markets — Nonfarm Payrolls Preview 8 January 2027",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-preview-8-january-2027"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-regno-unito-iran",
+   "t": "2027-01-01T18:45:00Z",
+   "categoria": "macro",
+   "titolo": "Il Regno Unito ritira il personale dall'Iran: cresce la paura di nuovi attacchi",
+   "sottotitolo": "Londra parla di misura precauzionale, mentre domenica Teheran riceve cinque ministri della regione",
+   "testo": [
+    "Venerdì sera il ministero degli Esteri britannico ha aggiornato gli avvisi di viaggio: il personale del Regno Unito in Iran viene ritirato temporaneamente «come misura precauzionale» per la situazione di sicurezza (The New Arab). La decisione arriva un giorno dopo che Trump ha detto che contro l'Iran non c'è «niente di imminente».",
+    "Nelle stesse ore Teheran ha confermato che domenica ospiterà colloqui sulla sicurezza con i ministri degli Esteri di Egitto, Pakistan, Arabia Saudita, Turchia e Qatar. La marina iraniana sostiene che altre due petroliere hanno urtato mine a Hormuz venerdì mattina, dopo le sette di giovedì (Euronews, Reuters).",
+    "I mercati sono chiusi per Capodanno: il primo test sarà la riapertura di forex e future domenica alle 23:00 italiane. Il Brent ha chiuso il 2026 a 90,17 dollari dopo un +6,9% nell'ultima seduta (AP)."
+   ],
+   "perche": "Il ritiro di diplomatici è un segnale che i governi vedono concreto il rischio di attacchi: se nel weekend arrivano fatti nuovi, petrolio, oro e dollaro possono aprire in gap domenica sera e gli indici in calo. Se invece l'incontro di domenica apre uno spiraglio, il premio di rischio sul petrolio può sgonfiarsi.",
+   "livelli": [
+    "Oro (future): 3.600 e 3.663 sopra, 3.572 e 3.528 sotto",
+    "ES (cash): 7.300 sopra, 7.250 e 7.200 sotto (stima)",
+    "Brent: 90 dollari come riferimento della chiusura del 31"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "The New Arab — UK withdraws Iran staff amid war fears",
+     "url": "https://www.newarab.com/news/uk-withdraws-iran-staff-amid-war-fears-israel-kills-20-gaza"
+    },
+    {
+     "titolo": "The New Arab — Iran to host regional talks as Trump mulls war",
+     "url": "https://www.newarab.com/news/israel-kills-20-gaza-iran-host-six-way-talks-avert-war"
+    },
+    {
+     "titolo": "Euronews — Mystery explosions rock Iran on New Year's night",
+     "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    }
+   ]
+  },
   {
    "id": "2027-01-01-bitcoin-2027",
    "t": "2027-01-01T13:10:00Z",
