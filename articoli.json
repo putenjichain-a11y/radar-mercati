@@ -1,6 +1,210 @@
 {
- "aggiornato": "2026-12-31T22:10:00Z",
+ "aggiornato": "2027-01-01T08:00:00Z",
  "articoli": [
+  {
+   "id": "2027-01-01-settimana-nfp",
+   "t": "2027-01-01T07:30:00Z",
+   "categoria": "macro",
+   "titolo": "La prima settimana del 2027 è tutta sul lavoro: JOLTS, ISM e NFP",
+   "sottotitolo": "Venerdì 8 alle 14:30 le buste paga di dicembre dopo il −6.000 di novembre",
+   "testo": [
+    "Martedì 5 alle 16:00 escono l'ISM manifatturiero (atteso 55,0 da 55,4) e le offerte di lavoro JOLTS (attese 7,75 milioni). Mercoledì 6 arrivano l'inflazione flash dell'area euro (attesa 3,7%) e l'ADP (atteso +40.000); giovedì 7 l'ISM servizi (atteso 55,3).",
+    "Venerdì 8 alle 14:30 italiane il rapporto sul lavoro USA di dicembre: il calendario di Admiral Markets indica +70.000 posti e disoccupazione al 4,1%, dopo il −6.000 e il 4,0% di novembre. Le stime possono cambiare nei prossimi giorni.",
+    "La Fed decide il 26-27 gennaio e il mercato dà per molto probabile un altro rialzo."
+   ],
+   "perche": "Con la Fed vista in rialzo, un NFP forte può spingere ancora dollaro e rendimenti e pesare su oro e indici; un dato debole farebbe l'opposto.",
+   "livelli": [],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Admiral Markets — Week Ahead 4-8 January 2027",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+    },
+    {
+     "titolo": "Admiral Markets — Nonfarm Payrolls Preview",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-preview-8-january-2027"
+    },
+    {
+     "titolo": "NDFX — Daily Market Update 1 gennaio",
+     "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-bitcoin-2027",
+   "t": "2027-01-01T06:03:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin parte dal 2027 intorno a 49.100 dollari, quasi metà di un anno fa",
+   "sottotitolo": "CryptoQuant vede scenari fra 74.000 e 99.000 nel 2027, ma teme il rischio quantistico",
+   "testo": [
+    "Il bitcoin apre il nuovo anno vicino a 49.100 dollari, contro circa 87.500 del Capodanno 2026.",
+    "Nel suo scenario per il 2027 la società di analisi CryptoQuant indica 74.000 dollari nel caso peggiore, 84.000 nel caso base e 99.000 nel migliore, con resistenze fra 68.000 e 72.000. Il prezzo realizzato era intorno a 49.400 al 28 dicembre: il bitcoin scambia quasi al costo medio dei detentori.",
+    "Per CryptoQuant il rischio più grande dell'anno è quello legato ai computer quantistici; gli sviluppatori puntano a bozze di aggiornamento entro fine gennaio."
+   ],
+   "perche": "Il bitcoin scambia anche nei giorni festivi ed è spesso il primo termometro del rischio quando le Borse sono chiuse.",
+   "livelli": [
+    "BTC: 50.000 (tondo), 51.567 massimo del 31, 49.400 prezzo realizzato (CryptoQuant)"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Global Eye 24 — Bitcoin starts 2027 at $49,100",
+     "url": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
+    },
+    {
+     "titolo": "The Block — CryptoQuant 2027 outlook",
+     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-legge-chip",
+   "t": "2027-01-01T06:00:00Z",
+   "categoria": "azionario",
+   "titolo": "Chip verso la Cina: la nuova legge USA entra in vigore senza la firma di Trump",
+   "sottotitolo": "Stop alle licenze per i processori più avanzati, come Nvidia Blackwell",
+   "testo": [
+    "Il Congresso aveva approvato a dicembre una legge che stringe l'export di chip verso la Cina: il Senato all'unanimità, la Camera 331 a 0. Trump ha detto che non la firmerà né porrà il veto, così diventa legge allo scadere dei dieci giorni, fra il 1° e il 2 gennaio secondo TechTimes.",
+    "Da subito il Commercio deve negare le licenze per i chip «ristretti», fra cui i Blackwell di Nvidia; chip come l'H200 restano autorizzabili con limiti. Le regole sul cloud e sui macchinari per produrre chip arriveranno nei prossimi mesi. Pechino ha promesso «contromisure decise».",
+    "La pausa cinese sui controlli più ampi sulle terre rare scade il 10 gennaio."
+   ],
+   "perche": "I semiconduttori pesano molto sul Nasdaq 100: una reazione cinese (per esempio sulle terre rare) può aumentare la volatilità su NQ alla riapertura.",
+   "livelli": [
+    "NQ cash: 27.374 resistenza, 27.000 supporto (stima)"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "TechTimes — Trump will let Nvidia Blackwell China chip ban become law",
+     "url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm"
+    },
+    {
+     "titolo": "Archyde — U.S. chip export controls set to take effect",
+     "url": "https://www.archyde.com/chip-export-controls-take-effect-impact-china-global-supply/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-dollaro-oro-chiusure",
+   "t": "2027-01-01T04:07:00Z",
+   "categoria": "tassi",
+   "titolo": "Il dollaro chiude il 2026 ai massimi da febbraio 2025, l'oro sfiora 3.600",
+   "sottotitolo": "DXY intorno a 107,4 con il 10 anni USA sopra il 5,2%",
+   "testo": [
+    "Nell'ultima seduta dell'anno l'indice del dollaro è salito di circa lo 0,4% intorno a 107,4, la chiusura più alta da febbraio 2025 secondo NDFX. Il 10 anni americano ha chiuso al 5,21% e il 2 anni al 4,99% (AP).",
+    "Nonostante dollaro e rendimenti, l'oro future di febbraio ha chiuso a 3.596,70 dollari (+1,78%) e l'argento è salito di circa il 7%: ha pesato la paura di un nuovo conflitto con l'Iran. Nel 2026 l'oro perde però circa il 17%, il peggior anno dal 2013.",
+    "L'euro è a 1,0585 (fixing BCE) e il dollaro/yen a 162,60."
+   ],
+   "perche": "Dollaro forte e rendimenti alti sono il freno principale per l'oro: finché restano qui, i rimbalzi dell'oro dipendono dalla geopolitica.",
+   "livelli": [
+    "DXY: 107,00 supporto, 107,50 e 108,00 resistenze (stima)",
+    "XAUUSD: 3.600 resistenza, 3.572 e 3.568 supporti"
+   ],
+   "asset": [
+    "DXY",
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "NDFX — Daily Market Update 1 gennaio",
+     "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-iran-trump",
+   "t": "2027-01-01T02:07:00Z",
+   "categoria": "macro",
+   "breaking": true,
+   "titolo": "Trump: contro l'Iran «niente di imminente», ma Teheran si dice pronta alla guerra",
+   "sottotitolo": "Notte di Capodanno con esplosioni segnalate nel sud dell'Iran e smentite americane",
+   "testo": [
+    "Poco prima della festa di Capodanno a Mar-a-Lago, Trump ha detto ai giornalisti che sull'Iran non c'è «niente di imminente», aggiungendo però che Teheran «si comporta male» e che non annuncerebbe in anticipo un attacco. Secondo Axios non ha ancora deciso se riprendere i grandi raid.",
+    "Nella notte i media statali iraniani hanno segnalato esplosioni a Bandar Abbas e sull'isola di Qeshm. Fonti militari americane citate da Al Arabiya e NewsNation hanno negato attacchi USA. Il ministro degli Esteri Araghchi ha detto che l'Iran è «pronto alla guerra, più che mai».",
+    "Sul fronte diplomatico, secondo Axios domenica i ministri degli Esteri di Qatar, Turchia, Arabia Saudita, Egitto e Pakistan sono attesi a Teheran. Intanto Fox News ha mostrato aerei cisterna americani atterrati a Tel Aviv."
+   ],
+   "perche": "I mercati sono chiusi oggi: tutto quello che succede fra Iran e USA nel weekend si scarica alla riapertura di domenica sera (23:00 italiane). Un'escalation spinge petrolio e oro e pesa su indici; segnali di dialogo fanno l'opposto.",
+   "livelli": [
+    "XAUUSD: 3.600 sopra, 3.572 sotto (stima sui livelli del 31)",
+    "ES: 7.300 resistenza, 7.250 supporto (stima)",
+    "Brent: area 90 dollari, chiusura del 31 a 90,17 (AP)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "NQ",
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Iran International — liveblog 1 gennaio",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "titolo": "Al Jazeera — Tehran 'ready for war' as US mulls next steps",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+    },
+    {
+     "titolo": "Times of Israel — liveblog 1 gennaio 2027",
+     "url": "https://www.timesofisrael.com/liveblog-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-hormuz-petroliere",
+   "t": "2026-12-31T23:24:00Z",
+   "categoria": "materie",
+   "titolo": "Hormuz, petroliere colpite: il petrolio entra nel 2027 con il premio di rischio",
+   "sottotitolo": "Mine e proiettili vicino allo Stretto dopo un WTI a +5,9% nell'ultima seduta",
+   "testo": [
+    "La marina iraniana sostiene che sette petroliere hanno preso fuoco dopo aver urtato mine a est dello Stretto di Hormuz; non ha dato dettagli su danni o vittime e la notizia non è verificata in modo indipendente. Nella notte l'agenzia britannica UKMTO ha segnalato una petroliera colpita da un proiettile non identificato 9 miglia a nord di Sohar, in Oman, senza feriti.",
+    "Il 31 dicembre il WTI ha chiuso a 80,87 dollari (+5,9%) e il Brent a 90,17 (+6,9%), spinti dalle voci su nuovi attacchi USA all'Iran.",
+    "Oggi i mercati sono chiusi: il prossimo prezzo arriverà con la riapertura dei future domenica sera."
+   ],
+   "perche": "Petrolio più caro significa inflazione attesa più alta, rendimenti su e pressione sugli indici; l'oro tende a beneficiare della paura, ma il dollaro forte lo frena.",
+   "livelli": [
+    "Brent: 90 dollari (chiusura del 31 a 90,17, AP)",
+    "WTI: 80,87 (settlement del 31, NDFX)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Iran says seven tankers caught fire",
+     "url": "https://www.brecorder.com/news/40456168/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz"
+    },
+    {
+     "titolo": "Iran International — liveblog (UKMTO)",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "titolo": "NDFX — Daily Market Update 1 gennaio",
+     "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    }
+   ]
+  },
   {
    "id": "2026-12-31-review",
    "tipo": "review",
@@ -497,7 +701,8 @@
     "La Casa Bianca ha firmato mercoledì un provvedimento che mette un dazio del 15% sulle importazioni di rame raffinato a partire dal 1° gennaio 2027, con un aumento al 30% dal 1° gennaio 2028. Il dazio si somma agli altri già in vigore e non prevede esenzioni per singoli Paesi, ma il Dipartimento del Commercio potrà sospenderlo o modificarlo per chi firma un accordo commerciale con gli Stati Uniti entro il 2028 (StockAnalysis, Bloomberg).",
     "La reazione è stata immediata. A Londra il rame a tre mesi è salito dell'8,05% a 12.972 dollari la tonnellata alle 05:30 italiane, dopo aver superato quota 13.000; a Shanghai il contratto più scambiato ha toccato il limite giornaliero del 9% e a metà giornata segnava +7,98% a 98.770 yuan (Reuters). Il future di New York è arrivato a +14,2%, a 6,30 dollari la libbra (Investing.com).",
     "Fra i titoli, poco dopo la mezzanotte di New York Freeport-McMoRan segnava +14,9% a 57,50 dollari, Southern Copper +10% e Rio Tinto +4,7% (StockAnalysis). Con questo balzo il rame a Londra passa da un possibile calo annuo a un rialzo di oltre il 4% nel 2026 (Reuters).",
-    "Aggiornamento in chiusura: a Wall Street Freeport-McMoRan ha chiuso in rialzo del 12,5% circa a 56,30 dollari, Southern Copper del 4,5% e Teck del 4,3% (Unusual Whales, Motley Fool). Il rame ha chiuso la giornata in rialzo di circa il 10% (AP)."
+    "Aggiornamento in chiusura: a Wall Street Freeport-McMoRan ha chiuso in rialzo del 12,5% circa a 56,30 dollari, Southern Copper del 4,5% e Teck del 4,3% (Unusual Whales, Motley Fool). Il rame ha chiuso la giornata in rialzo di circa il 10% (AP).",
+    "Aggiornamento 1° gennaio: il dazio del 15% è in vigore da oggi e salirà al 30% a gennaio 2028. I principali fornitori degli USA sono Cile, Congo e Canada; per l'analista di ING Ewa Manthey «i dazi non creeranno più rame»."
    ],
    "perche": "È il fatto che muove di più le materie prime nell'ultimo giorno dell'anno: il rialzo del rame trascina anche oro e argento e riporta il tema dei dazi, che alimenta l'inflazione e quindi l'idea di una Fed ancora più dura. Sugli indici pesa poco, ma i minerari possono muovere l'apertura di oggi.",
    "livelli": [
@@ -538,6 +743,10 @@
     {
      "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
      "url": "https://www.947qdr.com/2026/12/31/20344/"
+    },
+    {
+     "titolo": "Al Jazeera — Trump announces 15 percent tariff on copper imports",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
     }
    ]
   },
