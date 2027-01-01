@@ -1,9 +1,9 @@
 {
  "data": "2027-01-01",
  "etichetta": "Ven 01 · Capodanno, mercati chiusi",
- "aggiornato": "2027-01-01T14:05:00Z",
+ "aggiornato": "2027-01-01T15:05:00Z",
  "titolo": "Capodanno a mercati chiusi: oggi non si opera, conta cosa succede con l'Iran prima della riapertura di domenica sera (23:00).",
- "sintesi": "Oggi Borse, future e forex sono chiusi per Capodanno: si riparte domenica 3 alle 23:00 italiane con forex e future, il cash USA lunedì 4 (NDFX). Il 2026 si è chiuso con S&P 500 a 7.265,61, oro future a 3.596,70, WTI a 80,87, dollaro (DXY) intorno a 107,4, massimo da febbraio 2025, e 10 anni USA sopra il 5,2% (Motley Fool, NDFX, AP). Nelle ultime ore: Trump alza al 35% i dazi sulle auto canadesi (Casa Bianca), la Corea del Sud segna un export record a dicembre (+103%, chip +258%) trainato dal prezzo delle memorie, il bitcoin resta sotto 50.000 (circa 49.400 alle 14:10); sull'Iran nessun fatto nuovo dopo il «niente di imminente» di Trump, e domenica cinque ministri della regione sono attesi a Teheran. La settimana prossima conta il lavoro: JOLTS e ISM martedì 5, NFP venerdì 8 (attesi +70.000, Admiral Markets). Nota fonti (giro 14:45): nessun dato USA alle 14:30, il calendario Forex Factory di questa settimana contiene solo festività; la pagina news di bedroomtrader è stata letta e tutti i suoi temi sono coperti.",
+ "sintesi": "Oggi Borse, future e forex sono chiusi per Capodanno: si riparte domenica 3 alle 23:00 italiane con forex e future, il cash USA lunedì 4 (NDFX). Il 2026 si è chiuso con S&P 500 a 7.265,61, oro future a 3.596,70, WTI a 80,87, dollaro (DXY) intorno a 107,4, massimo da febbraio 2025, e 10 anni USA sopra il 5,2% (Motley Fool, NDFX, AP). Nelle ultime ore: Trump alza al 35% i dazi sulle auto canadesi (Casa Bianca), la Corea del Sud segna un export record a dicembre (+103%, chip +258%) trainato dal prezzo delle memorie, il bitcoin resta sotto 50.000 (circa 49.400 alle 14:10); sull'Iran Teheran dice che altre due petroliere hanno urtato mine a Hormuz venerdì mattina, mentre Trump ripete che non c'è «niente di imminente»; cinque ministri della regione sono attesi a Teheran nei prossimi giorni (Euronews). La settimana prossima conta il lavoro: JOLTS e ISM martedì 5, NFP venerdì 8 (attesi +70.000, Admiral Markets). Nota fonti (giro 15:45): New York oggi non apre, quindi niente livelli del giorno; gli scenari del mattino per la riapertura di domenica restano validi. La pagina news di bedroomtrader è stata letta (copia delle 14:48 italiane): nessun titolo nuovo, tutti i temi sono coperti.",
  "bias": [
   {
    "asset": "XAUUSD",
@@ -98,6 +98,21 @@
   }
  ],
  "news": [
+  {
+   "ora": "13:12",
+   "titolo": "L'Iran dice che venerdì mattina altre due petroliere hanno urtato mine nella sua zona «riservata» di Hormuz; esplosioni segnalate anche vicino a Isfahan, smentite sia da Teheran sia dal CENTCOM",
+   "fonte": "Euronews"
+  },
+  {
+   "ora": "13:12",
+   "titolo": "Vertice regionale a Teheran nei prossimi giorni con Qatar, Arabia Saudita, Egitto, Turchia e Pakistan; gli Emirati non parteciperanno. Giovedì telefonata fra l'emiro del Qatar e Trump",
+   "fonte": "Euronews (QNA)"
+  },
+  {
+   "ora": "09:05",
+   "titolo": "JMIC: almeno 22 navi colpite a Hormuz da inizio dicembre, minaccia «critica», circa 184 navi commerciali ferme a est dello stretto",
+   "fonte": "EA WorldView (UKMTO, JMIC)"
+  },
   {
    "fonte": "The Company Chronicle (Coinbase), VuFine",
    "ora": "14:10",
@@ -376,6 +391,14 @@
   {
    "titolo": "Forex Factory — calendario della settimana (JSON)",
    "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
+  },
+  {
+   "titolo": "Euronews — Mystery explosions rock Iran on New Year's night",
+   "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+  },
+  {
+   "titolo": "EA WorldView — US War on Iran, Day 308",
+   "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/"
   }
  ]
 }

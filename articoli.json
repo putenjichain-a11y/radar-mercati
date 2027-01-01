@@ -1,5 +1,5 @@
 {
- "aggiornato": "2027-01-01T14:05:00Z",
+ "aggiornato": "2027-01-01T15:05:00Z",
  "articoli": [
   {
    "id": "2027-01-01-bitcoin-2027",
@@ -39,6 +39,55 @@
     {
      "titolo": "VuFine — Bitcoin price today January 1 2027",
      "url": "https://vufine.com/bitcoin-price-today-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-hormuz-petroliere",
+   "t": "2027-01-01T12:12:00Z",
+   "categoria": "materie",
+   "titolo": "Hormuz, petroliere colpite: il petrolio entra nel 2027 con il premio di rischio",
+   "sottotitolo": "Teheran parla di altre due navi sulle mine venerdì mattina; 184 mercantili fermi a est dello Stretto",
+   "testo": [
+    "La marina iraniana sostiene che sette petroliere hanno preso fuoco dopo aver urtato mine a est dello Stretto di Hormuz; non ha dato dettagli su danni o vittime e la notizia non è verificata in modo indipendente. Nella notte l'agenzia britannica UKMTO ha segnalato una petroliera colpita da un proiettile non identificato 9 miglia a nord di Sohar, in Oman, senza feriti.",
+    "Venerdì mattina l'Iran ha aggiunto che altre due petroliere hanno urtato mine nella zona dello Stretto che considera «riservata» (Euronews). Secondo il centro di coordinamento marittimo JMIC, da inizio dicembre le navi colpite nell'area sono almeno 22, il livello di minaccia è «critico» e circa 184 navi commerciali restano ferme a est dello Stretto (EA WorldView).",
+    "Il 31 dicembre il WTI ha chiuso a 80,87 dollari (+5,9%) e il Brent a 90,17 (+6,9%), spinti dalle voci su nuovi attacchi USA all'Iran.",
+    "Oggi i mercati sono chiusi: il prossimo prezzo arriverà con la riapertura dei future domenica alle 23:00 italiane, quando questi episodi potranno pesare tutti insieme."
+   ],
+   "perche": "Petrolio più caro significa inflazione attesa più alta, rendimenti su e pressione sugli indici; l'oro tende a beneficiare della paura, ma il dollaro forte lo frena.",
+   "livelli": [
+    "Brent: 90 dollari (chiusura del 31 a 90,17, AP)",
+    "WTI: 80,87 (settlement del 31, NDFX)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Business Recorder (Reuters) — Iran says seven tankers caught fire",
+     "url": "https://www.brecorder.com/news/40456168/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz"
+    },
+    {
+     "titolo": "Iran International — liveblog (UKMTO)",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802"
+    },
+    {
+     "titolo": "NDFX — Daily Market Update 1 gennaio",
+     "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
+    },
+    {
+     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
+     "url": "https://www.947qdr.com/2026/12/31/20344/"
+    },
+    {
+     "titolo": "Euronews — Mystery explosions rock Iran on New Year's night",
+     "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+    },
+    {
+     "titolo": "EA WorldView — US War on Iran, Day 308 (UKMTO, JMIC)",
+     "url": "https://eaworldview.com/2027/01/us-war-on-iran-israel-gaza-10-killed/"
     }
    ]
   },
@@ -241,46 +290,6 @@
     {
      "titolo": "AJP — KOSPI ends 2026 up 23%, nearly half off its peak",
      "url": "https://www.ajupress.com/view/20261230153343505"
-    }
-   ]
-  },
-  {
-   "id": "2027-01-01-hormuz-petroliere",
-   "t": "2026-12-31T23:24:00Z",
-   "categoria": "materie",
-   "titolo": "Hormuz, petroliere colpite: il petrolio entra nel 2027 con il premio di rischio",
-   "sottotitolo": "Mine e proiettili vicino allo Stretto dopo un WTI a +5,9% nell'ultima seduta",
-   "testo": [
-    "La marina iraniana sostiene che sette petroliere hanno preso fuoco dopo aver urtato mine a est dello Stretto di Hormuz; non ha dato dettagli su danni o vittime e la notizia non è verificata in modo indipendente. Nella notte l'agenzia britannica UKMTO ha segnalato una petroliera colpita da un proiettile non identificato 9 miglia a nord di Sohar, in Oman, senza feriti.",
-    "Il 31 dicembre il WTI ha chiuso a 80,87 dollari (+5,9%) e il Brent a 90,17 (+6,9%), spinti dalle voci su nuovi attacchi USA all'Iran.",
-    "Oggi i mercati sono chiusi: il prossimo prezzo arriverà con la riapertura dei future domenica sera."
-   ],
-   "perche": "Petrolio più caro significa inflazione attesa più alta, rendimenti su e pressione sugli indici; l'oro tende a beneficiare della paura, ma il dollaro forte lo frena.",
-   "livelli": [
-    "Brent: 90 dollari (chiusura del 31 a 90,17, AP)",
-    "WTI: 80,87 (settlement del 31, NDFX)"
-   ],
-   "asset": [
-    "XAUUSD",
-    "ES",
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Business Recorder (Reuters) — Iran says seven tankers caught fire",
-     "url": "https://www.brecorder.com/news/40456168/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz"
-    },
-    {
-     "titolo": "Iran International — liveblog (UKMTO)",
-     "url": "https://www.iranintl.com/en/liveblog/202612267802"
-    },
-    {
-     "titolo": "NDFX — Daily Market Update 1 gennaio",
-     "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
-    },
-    {
-     "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
-     "url": "https://www.947qdr.com/2026/12/31/20344/"
     }
    ]
   },
