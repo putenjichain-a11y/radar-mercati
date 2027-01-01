@@ -1,9 +1,9 @@
 {
  "data": "2027-01-01",
  "etichetta": "Ven 01 · Capodanno, mercati chiusi",
- "aggiornato": "2027-01-01T07:55:00Z",
+ "aggiornato": "2027-01-01T14:05:00Z",
  "titolo": "Capodanno a mercati chiusi: oggi non si opera, conta cosa succede con l'Iran prima della riapertura di domenica sera (23:00).",
- "sintesi": "Oggi Borse, future e forex sono chiusi per Capodanno; si riparte domenica 3 alle 23:00 italiane con forex e future, il cash USA lunedì 4 (NDFX). Il 2026 si è chiuso con S&P 500 a 7.265,61 (−0,90% nell'ultima seduta), oro future a 3.596,70 (+1,78%), WTI a 80,87 (+5,9%), dollaro (DXY) intorno a 107,4, la chiusura più alta da febbraio 2025, e 10 anni USA sopra il 5,2% (Motley Fool, NDFX). Nella notte Trump ha detto che contro l'Iran non c'è «niente di imminente», mentre Teheran si dice «pronta alla guerra»; esplosioni segnalate a Bandar Abbas e Qeshm, ma fonti militari USA negano attacchi americani (Iran International, Al Jazeera). Da oggi è in vigore il dazio USA del 15% sul rame raffinato; la settimana prossima conta il lavoro: JOLTS e ISM martedì 5, NFP venerdì 8 (attesi +70.000, Admiral Markets). Nota fonti: il calendario Forex Factory e la pagina news di bedroomtrader non sono stati letti in questo giro (richiesta di accesso non approvata in tempo): calendario ricostruito da Admiral Markets e NDFX.",
+ "sintesi": "Oggi Borse, future e forex sono chiusi per Capodanno: si riparte domenica 3 alle 23:00 italiane con forex e future, il cash USA lunedì 4 (NDFX). Il 2026 si è chiuso con S&P 500 a 7.265,61, oro future a 3.596,70, WTI a 80,87, dollaro (DXY) intorno a 107,4, massimo da febbraio 2025, e 10 anni USA sopra il 5,2% (Motley Fool, NDFX, AP). Nelle ultime ore: Trump alza al 35% i dazi sulle auto canadesi (Casa Bianca), la Corea del Sud segna un export record a dicembre (+103%, chip +258%) trainato dal prezzo delle memorie, il bitcoin resta sotto 50.000 (circa 49.400 alle 14:10); sull'Iran nessun fatto nuovo dopo il «niente di imminente» di Trump, e domenica cinque ministri della regione sono attesi a Teheran. La settimana prossima conta il lavoro: JOLTS e ISM martedì 5, NFP venerdì 8 (attesi +70.000, Admiral Markets). Nota fonti (giro 14:45): nessun dato USA alle 14:30, il calendario Forex Factory di questa settimana contiene solo festività; la pagina news di bedroomtrader è stata letta e tutti i suoi temi sono coperti.",
  "bias": [
   {
    "asset": "XAUUSD",
@@ -99,6 +99,16 @@
  ],
  "news": [
   {
+   "fonte": "The Company Chronicle (Coinbase), VuFine",
+   "ora": "14:10",
+   "titolo": "Bitcoin intorno a 49.400 dollari (−2,9% in 24 ore) dopo il picco di 51.692 del 31; ether a 1.616"
+  },
+  {
+   "fonte": "Ministero del Commercio coreano via Korea Times, Seoul Economic Daily",
+   "ora": "01:31",
+   "titolo": "Corea del Sud, export di dicembre record a 141,3 miliardi di dollari (+103,3%), chip 74,45 miliardi (+258%); nel 2026 export oltre 1.190 miliardi"
+  },
+  {
    "fonte": "Global Eye 24",
    "ora": "07:03",
    "titolo": "Bitcoin apre il 2027 intorno a 49.100 dollari, contro 87.500 di un anno fa"
@@ -117,6 +127,11 @@
    "fonte": "Iran International, Axios",
    "ora": "03:07",
    "titolo": "Trump sull'Iran: «niente di imminente, ma l'Iran si comporta male»; non ha ancora deciso se riprendere i grandi attacchi"
+  },
+  {
+   "fonte": "Iran International",
+   "ora": "03:02",
+   "titolo": "L'Iran smentisce un presunto incontro segreto in Turchia fra l'inviato USA Witkoff e un esponente iraniano; Pezeshkian: Washington ha respinto un'intesa raggiunta con Macron"
   },
   {
    "fonte": "Al Jazeera (AFP, Reuters, AP)",
@@ -142,6 +157,31 @@
    "fonte": "Iran International, Al Arabiya, NewsNation",
    "ora": "01:12",
    "titolo": "Esplosioni segnalate a Bandar Abbas e sull'isola di Qeshm; fonte del CENTCOM: «nessun attacco USA»"
+  },
+  {
+   "fonte": "Casa Bianca, Fox Business",
+   "ora": "Gio 31",
+   "titolo": "Trump alza dal 25% al 35% i dazi su auto e componenti canadesi (entro una settimana dalla pubblicazione ufficiale); Carney: «del tutto ingiustificato»"
+  },
+  {
+   "fonte": "The National, AP",
+   "ora": "Gio 31",
+   "titolo": "Brent oltre +6% intorno a 90 dollari: pesano l'ipotesi di nuovi attacchi USA all'Iran e l'allarme Houthi su un grattacielo di Riyadh"
+  },
+  {
+   "fonte": "UKMTO via The Defense Post, HNGN",
+   "ora": "Mer 30",
+   "titolo": "Proiettile su una petroliera alla raffineria Aramco di Jazan (Mar Rosso); gli Houthi rivendicano un attacco a una stazione di pompaggio a est di Yanbu, terminale dell'oleodotto che evita Hormuz"
+  },
+  {
+   "fonte": "AJP, Seoul Economic Daily",
+   "ora": "Mer 30",
+   "titolo": "Kospi chiude il 2026 a 5.177,80 (−1,16% nell'ultima seduta, +22,9% nell'anno), circa 43% sotto il record di giugno"
+  },
+  {
+   "fonte": "Kitco, World Gold Council via Admiral Markets",
+   "ora": "dic",
+   "titolo": "Banche centrali: la Cina compra oro per il 25° mese (circa 20 tonnellate a novembre); con la Polonia vale la grande maggioranza degli acquisti dichiarati"
   },
   {
    "fonte": "Al Jazeera",
@@ -230,12 +270,16 @@
  ],
  "fonti": [
   {
-   "titolo": "Iran International — Trump says Iran strikes not imminent, explosions reported in Bandar Abbas and Qeshm",
+   "titolo": "Iran International — Liveblog",
    "url": "https://www.iranintl.com/en/liveblog/202612267802"
   },
   {
    "titolo": "Al Jazeera — Iranian foreign minister says Tehran 'ready for war' as US mulls next steps",
    "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+  },
+  {
+   "titolo": "Anewz — Trump says no decision yet on how to proceed with Iran in 2027",
+   "url": "https://anewz.tv/world/world-news/28709/trump-says-no-decision-yet-on-how-to-proceed-with-iran-in-2027/news"
   },
   {
    "titolo": "Times of Israel — Liveblog 1 gennaio 2027",
@@ -246,7 +290,55 @@
    "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
   },
   {
-   "titolo": "NDFX — New Year Holiday & NFP Week Daily Market Update, 1 gennaio 2027",
+   "titolo": "Casa Bianca — Fact sheet sui dazi alle auto canadesi",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+  },
+  {
+   "titolo": "Fox Business — Trump hikes tariffs on Canadian cars and auto parts to 35%",
+   "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
+  },
+  {
+   "titolo": "Korea Times — Korea's monthly exports hit $141.3 bil. in Dec.",
+   "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+  },
+  {
+   "titolo": "Seoul Economic Daily — Korea's 2026 exports hit record $1.19 trillion",
+   "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+  },
+  {
+   "titolo": "AJP — KOSPI ends 2026 up 23%",
+   "url": "https://www.ajupress.com/view/20261230153343505"
+  },
+  {
+   "titolo": "Kitco — China extends gold-buying streak to 25 months",
+   "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+  },
+  {
+   "titolo": "Admiral Markets — China gold reserves 25th month",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/china-gold-reserves-25th-month"
+  },
+  {
+   "titolo": "HNGN — Saudi East-West pipeline explained",
+   "url": "https://www.hngn.com/articles/274280/20261230/what-saudi-arabias-east-west-pipeline-hormuz-bypass-explained.htm"
+  },
+  {
+   "titolo": "The Defense Post — Projectile hits tanker at Saudi Red Sea refinery",
+   "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/"
+  },
+  {
+   "titolo": "The National — Oil rises after Houthi threat to Riyadh tower",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+  },
+  {
+   "titolo": "The Company Chronicle — Crypto prices today, January 1, 2027",
+   "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+  },
+  {
+   "titolo": "VuFine — Bitcoin price today January 1 2027",
+   "url": "https://vufine.com/bitcoin-price-today-january-1-2027/"
+  },
+  {
+   "titolo": "NDFX — New Year Holiday & NFP Week Daily Market Update",
    "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
   },
   {
@@ -262,7 +354,7 @@
    "url": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
   },
   {
-   "titolo": "The Block — CryptoQuant says bitcoin price could hit $99,000 in 2027",
+   "titolo": "The Block — CryptoQuant 2027 outlook",
    "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
   },
   {
@@ -270,12 +362,8 @@
    "url": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm"
   },
   {
-   "titolo": "Business Recorder (Reuters) — Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+   "titolo": "Business Recorder (Reuters) — Seven tankers caught fire after hitting mines in Hormuz",
    "url": "https://www.brecorder.com/news/40456168/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz"
-  },
-  {
-   "titolo": "Press TV — Seven tankers hit sea mines in Hormuz Strait overnight",
-   "url": "https://www.presstv.co.uk/Detail/2026/12/31/784506/seven-tankers-hit-sea-mines-in-hormuz-strait-irans-navy-warns-of-further-explosions"
   },
   {
    "titolo": "Motley Fool — Stock Market Today, Dec. 31",
@@ -284,6 +372,10 @@
   {
    "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
    "url": "https://www.947qdr.com/2026/12/31/20344/"
+  },
+  {
+   "titolo": "Forex Factory — calendario della settimana (JSON)",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
   }
  ]
 }

@@ -1,6 +1,80 @@
 {
- "aggiornato": "2027-01-01T08:00:00Z",
+ "aggiornato": "2027-01-01T14:05:00Z",
  "articoli": [
+  {
+   "id": "2027-01-01-bitcoin-2027",
+   "t": "2027-01-01T13:10:00Z",
+   "categoria": "crypto",
+   "titolo": "Bitcoin scende sotto 50.000 dopo il picco di fine anno: 49.400 dollari il primo giorno del 2027",
+   "sottotitolo": "Il 31 era arrivato a 51.692, poi le vendite; CryptoQuant vede scenari fra 74.000 e 99.000 nel 2027",
+   "testo": [
+    "Il bitcoin scambiava intorno a 49.400 dollari su Coinbase alle 14:10 italiane, −2,9% in 24 ore, con un intervallo fra 48.800 e 51.170 (The Company Chronicle). L'ether era a 1.616 dollari. Un anno fa, a Capodanno 2026, il bitcoin valeva circa 87.500 dollari: il 2026 si chiude intorno a −43%.",
+    "Il 31 dicembre c'era stato uno strappo fino a 51.692 dollari, spinto soprattutto dalla chiusura forzata di posizioni al ribasso (circa 343 milioni di dollari, secondo i dati ripresi da VuFine). Negli ultimi minuti del 2026 però il prezzo non ha tenuto quota 50.000 e nella notte sono state liquidate posizioni al rialzo per 182 milioni (CoinGlass).",
+    "Per il 2027 CryptoQuant indica 74.000 dollari nel caso peggiore, 84.000 nel caso base e 99.000 nel migliore; il prezzo realizzato, cioè il costo medio dei detentori, era intorno a 49.400 al 28 dicembre. Il rischio principale per la società è quello dei computer quantistici."
+   ],
+   "perche": "Il bitcoin scambia anche nei giorni festivi ed è spesso il primo termometro del rischio quando le Borse sono chiuse.",
+   "livelli": [
+    "BTC: 51.692 massimo del 31 (VuFine)",
+    "BTC: 50.000 (tondo)",
+    "BTC: 49.400 prezzo realizzato (CryptoQuant)",
+    "BTC: 48.800 minimo delle 24 ore (Coinbase)"
+   ],
+   "asset": [
+    "BTC",
+    "NQ"
+   ],
+   "fonti": [
+    {
+     "titolo": "Global Eye 24 — Bitcoin starts 2027 at $49,100",
+     "url": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
+    },
+    {
+     "titolo": "The Block — CryptoQuant 2027 outlook",
+     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
+    },
+    {
+     "titolo": "The Company Chronicle — Crypto prices today, January 1, 2027",
+     "url": "https://thecompanychronicle.com/story/crypto-prices-today-january-1-2027"
+    },
+    {
+     "titolo": "VuFine — Bitcoin price today January 1 2027",
+     "url": "https://vufine.com/bitcoin-price-today-january-1-2027/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-oro-banche-centrali",
+   "t": "2027-01-01T12:00:00Z",
+   "categoria": "materie",
+   "titolo": "Oro, le banche centrali comprano ancora ma quasi tutto arriva da Cina e Polonia",
+   "sottotitolo": "Pechino al 25° mese di acquisti; Varsavia ha raggiunto 700 tonnellate di riserve",
+   "testo": [
+    "Secondo i dati del World Gold Council ripresi da più fonti, a ottobre le banche centrali hanno comprato in netto circa 40 tonnellate d'oro, il settimo mese di fila. La Cina ne ha aggiunte 26 a ottobre e circa 20 a novembre (25° mese consecutivo), portando le riserve a circa 2.455 tonnellate; la Polonia 17 a ottobre, e a inizio novembre il governatore Glapiński ha annunciato di aver raggiunto l'obiettivo di 700 tonnellate.",
+    "Nel terzo trimestre, sulle circa 120 tonnellate di acquisti dichiarati, Cina (+63) e Polonia (+40) valevano insieme circa l'86%. Il resto degli acquisti stimati dal WGC non è dichiarato ufficialmente.",
+    "Dall'altra parte ci sono venditori come Russia (−9 tonnellate a ottobre) e Kazakistan. Il dato di novembre di tutte le banche centrali non è ancora uscito."
+   ],
+   "perche": "La domanda delle banche centrali ha fatto da pavimento all'oro anche in un 2026 chiuso intorno a −17%. Se dipende da due soli Paesi, una pausa di Pechino o Varsavia toglierebbe un sostegno importante.",
+   "livelli": [
+    "XAUUSD: 3.600 resistenza (tondo, stima), 3.568 minimo di dicembre (Admiral Markets)"
+   ],
+   "asset": [
+    "XAUUSD"
+   ],
+   "fonti": [
+    {
+     "titolo": "Kitco — China extends gold-buying streak to 25 months",
+     "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains"
+    },
+    {
+     "titolo": "Admiral Markets — China buys gold for the 25th straight month",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/china-gold-reserves-25th-month"
+    },
+    {
+     "titolo": "CommodityLens — Why central banks kept buying gold in 2026",
+     "url": "https://commoditylens.com/analysis/central-bank-gold-buying-2026/"
+    }
+   ]
+  },
   {
    "id": "2027-01-01-settimana-nfp",
    "t": "2027-01-01T07:30:00Z",
@@ -32,36 +106,6 @@
     {
      "titolo": "NDFX — Daily Market Update 1 gennaio",
      "url": "https://www.ndfxbonus.com/new-year-holiday-nfp-week-daily-market-update-jan-1-2027/"
-    }
-   ]
-  },
-  {
-   "id": "2027-01-01-bitcoin-2027",
-   "t": "2027-01-01T06:03:00Z",
-   "categoria": "crypto",
-   "titolo": "Bitcoin parte dal 2027 intorno a 49.100 dollari, quasi metà di un anno fa",
-   "sottotitolo": "CryptoQuant vede scenari fra 74.000 e 99.000 nel 2027, ma teme il rischio quantistico",
-   "testo": [
-    "Il bitcoin apre il nuovo anno vicino a 49.100 dollari, contro circa 87.500 del Capodanno 2026.",
-    "Nel suo scenario per il 2027 la società di analisi CryptoQuant indica 74.000 dollari nel caso peggiore, 84.000 nel caso base e 99.000 nel migliore, con resistenze fra 68.000 e 72.000. Il prezzo realizzato era intorno a 49.400 al 28 dicembre: il bitcoin scambia quasi al costo medio dei detentori.",
-    "Per CryptoQuant il rischio più grande dell'anno è quello legato ai computer quantistici; gli sviluppatori puntano a bozze di aggiornamento entro fine gennaio."
-   ],
-   "perche": "Il bitcoin scambia anche nei giorni festivi ed è spesso il primo termometro del rischio quando le Borse sono chiuse.",
-   "livelli": [
-    "BTC: 50.000 (tondo), 51.567 massimo del 31, 49.400 prezzo realizzato (CryptoQuant)"
-   ],
-   "asset": [
-    "BTC",
-    "NQ"
-   ],
-   "fonti": [
-    {
-     "titolo": "Global Eye 24 — Bitcoin starts 2027 at $49,100",
-     "url": "https://globaleye24.com/news/bitcoin-starts-2027-at-49-100-down-from-87-500-a-year-earlier-7878"
-    },
-    {
-     "titolo": "The Block — CryptoQuant 2027 outlook",
-     "url": "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106"
     }
    ]
   },
@@ -166,6 +210,41 @@
    ]
   },
   {
+   "id": "2027-01-01-corea-export",
+   "t": "2027-01-01T00:31:00Z",
+   "categoria": "azionario",
+   "titolo": "Corea del Sud, export record a dicembre: chip +258% grazie al prezzo delle memorie",
+   "sottotitolo": "141,3 miliardi di dollari in un mese, più del doppio di un anno fa; nel 2026 superato per la prima volta il trilione",
+   "testo": [
+    "Il ministero del Commercio di Seul ha comunicato che a dicembre le esportazioni sudcoreane sono salite a 141,3 miliardi di dollari, +103,3% su un anno, il massimo mensile di sempre. I chip da soli valgono 74,45 miliardi, +258%. Le importazioni sono cresciute del 39% a 79,72 miliardi, per un avanzo commerciale record di 61,58 miliardi nel mese.",
+    "Su tutto il 2026 l'export arriva a 1.193 miliardi di dollari (+68%), prima volta sopra i mille miliardi. I semiconduttori salgono a 534,2 miliardi e pesano per il 44,8% del totale, contro il 24,4% del 2025.",
+    "Dietro il salto c'è soprattutto il prezzo delle memorie: secondo il Seoul Economic Daily il prezzo a contratto di un chip DRAM DDR5 da 16 Gb è passato da una media di 7,7 dollari nel 2025 a 49 dollari nel quarto trimestre 2026. TrendForce però vede per il primo trimestre 2027 rialzi più lenti della DRAM (+3/8%) e un calo della NAND (−3/8%). Intanto il Kospi ha chiuso l'anno il 30 dicembre a 5.177,80: +22,9% nel 2026 ma circa 43% sotto il record di giugno (9.114,55)."
+   ],
+   "perche": "I conti dell'export coreano dicono quanto vale oggi il ciclo delle memorie per l'intelligenza artificiale: se i prezzi rallentano, a soffrire sono i titoli dei chip che pesano molto sul Nasdaq 100 (Micron, Nvidia, fornitori di macchinari).",
+   "livelli": [
+    "Kospi: 5.177,80 chiusura del 30 dicembre, riapre lunedì 4",
+    "Kospi: 9.114,55 record di chiusura del 22 giugno 2026"
+   ],
+   "asset": [
+    "NQ",
+    "ES"
+   ],
+   "fonti": [
+    {
+     "titolo": "Korea Times (Yonhap) — Korea's monthly exports hit $141.3 bil. in Dec. on record chip sales",
+     "url": "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+    },
+    {
+     "titolo": "Seoul Economic Daily — Korea's 2026 exports hit record $1.19 trillion on chip boom",
+     "url": "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+    },
+    {
+     "titolo": "AJP — KOSPI ends 2026 up 23%, nearly half off its peak",
+     "url": "https://www.ajupress.com/view/20261230153343505"
+    }
+   ]
+  },
+  {
    "id": "2027-01-01-hormuz-petroliere",
    "t": "2026-12-31T23:24:00Z",
    "categoria": "materie",
@@ -202,6 +281,34 @@
     {
      "titolo": "AP (94.7 QDR) — The Closing Bell, 31 dicembre",
      "url": "https://www.947qdr.com/2026/12/31/20344/"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-canada-auto-dazi",
+   "t": "2026-12-31T21:36:00Z",
+   "categoria": "macro",
+   "titolo": "Trump alza al 35% i dazi sulle auto canadesi, Carney: «del tutto ingiustificato»",
+   "sottotitolo": "Dal 25% al 35% su auto e componenti; scatta entro una settimana dalla pubblicazione ufficiale",
+   "testo": [
+    "La Casa Bianca ha annunciato la sera del 31 dicembre che il dazio sulle auto canadesi sale dal 25% al 35%; lo stesso 35% vale per i componenti principali. La misura usa la Sezione 232 (sicurezza nazionale) ed entra in vigore entro una settimana dalla pubblicazione nel registro federale, che giovedì sera non era ancora uscita (Fox Business).",
+    "Per i veicoli e i pezzi che rispettano l'accordo nordamericano USMCA il dazio si applica solo alla parte di valore non americana. Washington parla di risposta ai dazi di ritorsione del Canada sulle auto USA.",
+    "Il premier canadese Mark Carney ha definito la mossa «del tutto ingiustificata» e ha detto che Ottawa reagirà se verrà applicata. In Canada si producono modelli come Toyota RAV4, Honda CR-V e Chrysler Pacifica."
+   ],
+   "perche": "Un'altra stretta commerciale dopo il dazio sul rame: più costi per le case auto americane e un possibile peso su dollaro canadese e titoli auto alla riapertura di lunedì. Per gli indici conta soprattutto se il Canada risponde.",
+   "livelli": [],
+   "asset": [
+    "ES",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "Casa Bianca — Fact sheet sui dazi alle auto canadesi",
+     "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+    },
+    {
+     "titolo": "Fox Business — Trump hikes tariffs on Canadian cars and auto parts to 35%",
+     "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
     }
    ]
   },
@@ -339,6 +446,42 @@
     {
      "titolo": "Yahoo Finance — Stock market today, 31 dicembre (live)",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    }
+   ]
+  },
+  {
+   "id": "2027-01-01-petrolio-saudita-mar-rosso",
+   "t": "2026-12-31T15:19:00Z",
+   "categoria": "materie",
+   "titolo": "La via saudita che evita Hormuz ora è sotto tiro nel Mar Rosso",
+   "sottotitolo": "L'oleodotto Est-Ovest porta fino a 7 milioni di barili al giorno a Yanbu, ma gli Houthi minacciano i porti sauditi",
+   "testo": [
+    "Con le mine e gli attacchi nello Stretto di Hormuz, l'Arabia Saudita esporta sempre più petrolio dal Mar Rosso: l'oleodotto Est-Ovest, circa 1.200 km da Abqaiq a Yanbu, ha una capacità di circa 7 milioni di barili al giorno e dall'inizio della guerra ne ha dirottati circa 4 milioni verso Yanbu (HNGN). I terminal di Yanbu però caricano in teoria circa 4,5 milioni di barili al giorno, meno di quanto l'oleodotto può portare.",
+    "Il 30 dicembre un proiettile ha colpito una petroliera ormeggiata alla raffineria Aramco di Jazan, sul Mar Rosso vicino allo Yemen; equipaggio salvo, nessun danno ambientale segnalato (UKMTO via The Defense Post). Gli Houthi hanno rivendicato anche un attacco a una stazione di pompaggio Aramco a est di Yanbu, non confermato da Riyadh, e hanno chiesto di evacuare i porti sauditi del Mar Rosso.",
+    "Il 31 dicembre il Brent è salito di oltre il 6% intorno a 90 dollari, spinto anche dall'allarme su un grattacielo di Riyadh, rientrato dopo pochi minuti (The National). Finora nessuna fonte ha segnalato mine nel Mar Rosso: le mine riguardano Hormuz."
+   ],
+   "perche": "Se anche il corridoio del Mar Rosso diventa rischioso, il premio di rischio sul petrolio resta alto: più inflazione attesa, rendimenti su e pressione su indici e oro alla riapertura.",
+   "livelli": [
+    "Brent: 90 dollari (tondo), 90,17 chiusura del 31 (AP)"
+   ],
+   "asset": [
+    "XAUUSD",
+    "ES",
+    "NQ",
+    "DXY"
+   ],
+   "fonti": [
+    {
+     "titolo": "HNGN — What is Saudi Arabia's East-West pipeline? The Hormuz bypass explained",
+     "url": "https://www.hngn.com/articles/274280/20261230/what-saudi-arabias-east-west-pipeline-hormuz-bypass-explained.htm"
+    },
+    {
+     "titolo": "The Defense Post — Projectile hits tanker moored at Saudi Red Sea refinery",
+     "url": "https://thedefensepost.com/2026/12/30/projectile-hits-tanker-moored-at-saudi-red-sea-refinery-ukmto-says/"
+    },
+    {
+     "titolo": "The National — Oil rises after Houthi threat to Riyadh tower",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
     }
    ]
   },
